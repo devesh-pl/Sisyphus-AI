@@ -1,0 +1,1 @@
+Read docs/CODEX_PLAN.md in full and docs/STATUS.md before work. Execute only the explicitly selected phase and stop. Local models only. Use only devesh-pl and https://github.com/devesh-pl/Sisyphus-AI. Preserve data and unrelated changes.

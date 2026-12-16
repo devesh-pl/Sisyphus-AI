@@ -1,0 +1,2 @@
+# 0001 · 2026-12-16 · Accepted for design
+The proposal seeks an explanation for failed games. Time spent alone conflates successful exploration, traps and late exits. We considered measuring dwell time, intervening on reward and changing one visible cue. Use the last option with fixed payoffs and report reachability independently. This sacrifices direct comparison to field engagement studies and confines the estimand to eligible prefixes. Evidence and reversal conditions appear in [the overlap matrix](../research/claims.md). Supersedes no prior repository decision.

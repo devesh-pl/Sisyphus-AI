@@ -1,0 +1,5 @@
+# Sisyphus-AI project report
+## Phase 00 · Research design
+A box pushed into a corner can make victory impossible even if the agent plays for several more turns. A budget can also expire on a board that still has a route. Explaining either episode requires a state-level check before assigning responsibility. The proposed study reports the ending, first certified loss and replay evidence as separate findings.
+
+The [protocol](../docs/research/protocol.md) defines three planned experiments, their estimands, assumptions and missing-outcome handling. The [source audit](../docs/research/sources.md) and [claim matrix](../docs/research/claims.md) identify prior work on every candidate contribution. REVISE the novelty framing to the incremental value of the combined evaluation. No game runs, model comparisons or effect estimates exist at this stage. Local throughput, solver coverage and informative exit rates remain open. [Phase evidence](../outputs/phase-00/checks.txt) covers documentation only.

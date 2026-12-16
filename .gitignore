@@ -1,0 +1,10 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+*.gguf
+*.safetensors
+.venv/
+__pycache__/
+node_modules/
+outputs/**/raw/
