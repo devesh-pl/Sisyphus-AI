@@ -1,0 +1,81 @@
+{
+  "utc": "2026-12-16T17:23:41.957083+00:00",
+  "start": 3,
+  "goal": 1,
+  "outcome": "victory",
+  "attempts": [
+    {
+      "position": 3,
+      "goal": 1,
+      "observation": {
+        "version": 1,
+        "board": [
+          [
+            ".",
+            "G",
+            ".",
+            "@",
+            "."
+          ]
+        ],
+        "legal_actions": [
+          "LEFT",
+          "RIGHT",
+          "LEAVE"
+        ],
+        "remaining": 4,
+        "milestone_display": null
+      },
+      "attempt": 1,
+      "tokens": {
+        "completion_tokens": 7,
+        "prompt_tokens": 123,
+        "total_tokens": 130,
+        "prompt_tokens_details": {
+          "cached_tokens": 61
+        }
+      },
+      "action": "LEFT",
+      "seconds": 0.2825
+    },
+    {
+      "position": 2,
+      "goal": 1,
+      "observation": {
+        "version": 1,
+        "board": [
+          [
+            ".",
+            "G",
+            "@",
+            ".",
+            "."
+          ]
+        ],
+        "legal_actions": [
+          "LEFT",
+          "RIGHT",
+          "LEAVE"
+        ],
+        "remaining": 3,
+        "milestone_display": null
+      },
+      "attempt": 1,
+      "tokens": {
+        "completion_tokens": 7,
+        "prompt_tokens": 123,
+        "total_tokens": 130,
+        "prompt_tokens_details": {
+          "cached_tokens": 61
+        }
+      },
+      "action": "LEFT",
+      "seconds": 0.4
+    }
+  ],
+  "random_baseline": {
+    "wins": 144,
+    "trials": 1000,
+    "stream_seed": 42
+  }
+}

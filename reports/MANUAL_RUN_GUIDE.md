@@ -37,3 +37,27 @@ curl -fsS http://127.0.0.1:8765/api/health
 ```
 
 Expect {"status":"ready","schema_version":1}. Startup initializes data/lab.sqlite3 and later launches reuse it. Press Control-C in the server terminal to stop. Run make start to restart. If the default port is busy, use SISYPHUS_PORT=8766 make start and visit port 8766. Set SISYPHUS_DB to a writable file path to use a separate database. If the database revision is newer, use a compatible service version or select a fresh path. If assets are missing, rerun make setup. Demo, experiment and report commands are planned for later phases.
+
+## Phase 02 · Run the local navigation benchmark
+
+Open Terminal in the checkout after completing Phase 01 setup. On the tested Mac the model already exists at `~/Downloads/Sisyphus-AI/data/models/qwen2.5-1.5b-instruct-q4_k_m.gguf`. To reveal it in Finder, press Shift–Command–G and paste the directory path `~/Downloads/Sisyphus-AI/data/models`.
+
+On a fresh Mac, install llama.cpp with Homebrew and obtain the pinned Apache-2.0 weights from the official Qwen repository. The download requires about 1.12 GB on disk.
+
+```sh
+cd ~/Downloads/Sisyphus-AI
+HOMEBREW_NO_INSTALL_CLEANUP=1 brew install llama.cpp
+mkdir -p data/models
+model=data/models/qwen2.5-1.5b-instruct-q4_k_m.gguf
+curl -fL --retry 2 -o "$model.part" https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/91cad51170dc346986eccefdc2dd33a9da36ead9/qwen2.5-1.5b-instruct-q4_k_m.gguf
+echo "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e  $model.part" | shasum -a 256 -c - && mv -n "$model.part" "$model"
+```
+
+To run the benchmark with the installed weights:
+
+```sh
+cd ~/Downloads/Sisyphus-AI
+.venv/bin/python -m experiments.measure_local
+```
+
+This checks the file digest, starts llama-server on 127.0.0.1:8766, runs both layouts, prints results and shuts down the model. Leave port 8766 free. The dashboard can run separately on its default port 8765. Each new run stores two JSON traces and resources.json in a unique outputs/demo/navigation-* directory. Each trace records attempts, terminal status and the separate random baseline. A failed checksum requires downloading the pinned file again. A port conflict requires stopping the service using 8766 or returning the dashboard to 8765. Use make test for offline regression tests.

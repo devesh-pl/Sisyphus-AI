@@ -2,3 +2,5 @@
 Phase 00 documentation evidence is in phase-00/. Future runs use demo/, pilot/, confirmatory/ or diagnostic/ followed by immutable run ID. Keep manifests, hashes, test evidence and compact tables with each run. Large traces and model weights stay local. Record their digest and regeneration command in the run manifest.
 
 Phase 01 foundation evidence is in phase-01/checks.txt.
+
+Phase 02 measured number-line traces and process metrics live under demo/navigation-*/. The random baseline is labelled inside each layout record. Weights are excluded and can be restored from the pinned source in the manual.

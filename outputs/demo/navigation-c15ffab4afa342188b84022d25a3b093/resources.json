@@ -1,0 +1,23 @@
+{
+  "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+  "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+  "size_bytes": 1117320736,
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "swap_before": "total = 7168.00M  used = 6063.56M  free = 1104.44M  (encrypted)",
+  "server_args": [
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8766",
+    "--alias",
+    "qwen-navigation",
+    "-c",
+    "1024",
+    "-np",
+    "1"
+  ],
+  "runtime": "llama.cpp 1.0.0",
+  "startup_seconds": 15.6853,
+  "swap_before_shutdown": "total = 7168.00M  used = 6623.19M  free = 544.81M  (encrypted)",
+  "peak_server_rss_bytes_macos": 1092108288
+}

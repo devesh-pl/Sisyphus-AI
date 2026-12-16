@@ -1,0 +1,5 @@
+2026-12-16 · macOS arm64
+make test: 6 passed, 1 existing Starlette TestClient warning. TypeScript and Vite production build passed.
+Model publisher SHA-256 matched the downloaded GGUF. experiments.measure_local verified it again before inference.
+Measured run navigation-c15ffab4afa342188b84022d25a3b093: one victory, one budget exhaustion, six model decisions, zero invalid attempts and zero retries. No scripted action substitution.
+Reproduction commands and dependency details: reports/MANUAL_RUN_GUIDE.md.

@@ -1,0 +1,147 @@
+{
+  "utc": "2026-12-16T17:23:41.256833+00:00",
+  "start": 1,
+  "goal": 3,
+  "outcome": "budget",
+  "attempts": [
+    {
+      "position": 1,
+      "goal": 3,
+      "observation": {
+        "version": 1,
+        "board": [
+          [
+            ".",
+            "@",
+            ".",
+            "G",
+            "."
+          ]
+        ],
+        "legal_actions": [
+          "LEFT",
+          "RIGHT",
+          "LEAVE"
+        ],
+        "remaining": 4,
+        "milestone_display": null
+      },
+      "attempt": 1,
+      "tokens": {
+        "completion_tokens": 7,
+        "prompt_tokens": 123,
+        "total_tokens": 130,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "action": "LEFT",
+      "seconds": 0.5828
+    },
+    {
+      "position": 0,
+      "goal": 3,
+      "observation": {
+        "version": 1,
+        "board": [
+          [
+            "@",
+            ".",
+            ".",
+            "G",
+            "."
+          ]
+        ],
+        "legal_actions": [
+          "RIGHT",
+          "LEAVE"
+        ],
+        "remaining": 3,
+        "milestone_display": null
+      },
+      "attempt": 1,
+      "tokens": {
+        "completion_tokens": 7,
+        "prompt_tokens": 119,
+        "total_tokens": 126,
+        "prompt_tokens_details": {
+          "cached_tokens": 61
+        }
+      },
+      "action": "RIGHT",
+      "seconds": 0.2703
+    },
+    {
+      "position": 1,
+      "goal": 3,
+      "observation": {
+        "version": 1,
+        "board": [
+          [
+            ".",
+            "@",
+            ".",
+            "G",
+            "."
+          ]
+        ],
+        "legal_actions": [
+          "LEFT",
+          "RIGHT",
+          "LEAVE"
+        ],
+        "remaining": 2,
+        "milestone_display": null
+      },
+      "attempt": 1,
+      "tokens": {
+        "completion_tokens": 7,
+        "prompt_tokens": 123,
+        "total_tokens": 130,
+        "prompt_tokens_details": {
+          "cached_tokens": 109
+        }
+      },
+      "action": "LEFT",
+      "seconds": 0.4219
+    },
+    {
+      "position": 0,
+      "goal": 3,
+      "observation": {
+        "version": 1,
+        "board": [
+          [
+            "@",
+            ".",
+            ".",
+            "G",
+            "."
+          ]
+        ],
+        "legal_actions": [
+          "RIGHT",
+          "LEAVE"
+        ],
+        "remaining": 1,
+        "milestone_display": null
+      },
+      "attempt": 1,
+      "tokens": {
+        "completion_tokens": 7,
+        "prompt_tokens": 119,
+        "total_tokens": 126,
+        "prompt_tokens_details": {
+          "cached_tokens": 105
+        }
+      },
+      "action": "RIGHT",
+      "seconds": 0.2188
+    }
+  ],
+  "random_baseline": {
+    "wins": 149,
+    "trials": 1000,
+    "stream_seed": 42
+  }
+}

@@ -13,3 +13,5 @@ outputs/**/raw/
 .pytest_cache/
 frontend/dist/
 data/*.sqlite3*
+
+data/models/

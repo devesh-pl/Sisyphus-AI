@@ -13,3 +13,10 @@
 | tests/test_foundation.py | Uses a temporary SQLite database and synthetic trace. Exercises repeat migration, future revision rejection, health, serialization, input rejection and config bounds. |
 
 Data flows from the browser to the health route and back to the status panel. The route reads the revision established during startup. The schema classes are reusable contracts for later games. The tracked empty directories reserve game, agent, solver, vault, diagnosis, research and experiment modules and local data storage.
+
+## Phase 02 · Navigation feasibility
+
+- agents/local.py constructs the visible prompt, posts to the fixed loopback server with a timeout, extracts usage and validates the chosen action against the legal list.
+- experiments/navigation.py defines the visible number line and deterministic transitions. It runs independent model decisions and seeded random controls under identical action masks, logging each attempt and bounded retry to a new run directory.
+- experiments/measure_local.py verifies the file digest before starting one server, measures startup, system swap and macOS process peak RSS, and stops the server when the benchmark ends.
+- tests/test_navigation.py exercises terminal rules, illegal output retention, retry exhaustion and absence of fallback actions using synthetic responses.
