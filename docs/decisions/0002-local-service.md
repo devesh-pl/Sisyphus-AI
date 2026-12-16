@@ -1,0 +1,2 @@
+# 0002 · 2026-12-16 · Single local service
+The initial shell only reads readiness. Compared a separate frontend dev server with serving compiled assets from FastAPI. Choose one loopback listener and same-origin requests so a fresh build needs one start command and one port. UI edits require rebuilding the bundle. The live browser check exercised this path. This decision introduces no change to the Phase 00 study design.

@@ -1,0 +1,8 @@
+/* Local-only system fonts keep the service dashboard usable offline. */
+:root { font: 16px "DM Sans", system-ui, sans-serif; color: #193735; background: #f4f3ed; }
+main { max-width: 56rem; margin: 12vh auto; padding: 1.5rem; }
+header { color: #506461; letter-spacing: .04em; }
+h1 { font-size: clamp(3rem, 9vw, 6rem); letter-spacing: -.065em; margin: .25em 0 .6em; }
+section { padding: 1.5rem; border-top: 3px solid #39635b; background: white; }
+h2 { margin: 0; }
+button { font: inherit; background: #24584f; color: white; border: 0; padding: .65rem 1rem; border-radius: .3rem; cursor: pointer; }

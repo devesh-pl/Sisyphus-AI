@@ -1,0 +1,38 @@
+"""Loopback API and compiled dashboard served from the same origin."""
+import json
+import logging
+from contextlib import asynccontextmanager
+
+from fastapi import FastAPI
+from fastapi.staticfiles import StaticFiles
+import uvicorn
+
+from backend.config import ROOT, Settings
+from backend.db import migrate
+
+log = logging.getLogger("uvicorn.error")
+
+
+def create_app(settings: Settings) -> FastAPI:
+    """Migrate on startup. A migration error prevents a healthy service from starting."""
+    @asynccontextmanager
+    async def lifespan(app: FastAPI):
+        app.state.revision = migrate(settings.database)
+        log.info(json.dumps({"event": "database_ready", "revision": app.state.revision}))
+        yield
+
+    app = FastAPI(title="Sisyphus Lab", version="0.1.0", lifespan=lifespan)
+
+    @app.get("/api/health")
+    def health():
+        """Report service readiness and the applied schema version without exposing paths."""
+        return {"status": "ready", "schema_version": app.state.revision}
+
+    app.mount("/", StaticFiles(directory=ROOT / "frontend/dist", html=True, check_dir=False), name="dashboard")
+    return app
+
+
+if __name__ == "__main__":
+    config = Settings.from_env()
+    logging.basicConfig(level=logging.INFO, format="%(message)s")
+    uvicorn.run(create_app(config), host="127.0.0.1", port=config.port, log_config=None)

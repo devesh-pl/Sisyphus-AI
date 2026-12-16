@@ -1,0 +1,12 @@
+Phase 01 · 2026-12-16 · native macOS arm64, 8589934592 bytes RAM
+Starting revision 31b7ea20256b061a9c7d721d7c182261766e93a6
+make setup: PASS, new .venv and npm ci, tsc --noEmit and Vite production build.
+make doctor: uv 0.13.16, Python 3.12.12, Node v26.13.1, npm 11.20.0, port 8765.
+make test: 3 passed. Starlette emitted one httpx TestClient deprecation warning. Frontend build passed with Vite 7.3.8.
+npm reported install-script advisories for esbuild and fsevents. The locked build succeeded on this Mac.
+make start: migration logged {"event":"database_ready","revision":1}
+GET http://127.0.0.1:8765/api/health => 200 {"status":"ready","schema_version":1}
+Isolated headless Chrome: GET / and both generated JS/CSS assets returned 200.
+Rendered http://127.0.0.1:8765/ contained heading Sisyphus Lab and live text Ready · SQLite schema 1.
+Browser requested optional favicon (404). Sent SIGINT after checking DOM. Server completed shutdown.
+Coverage is limited to the tested Mac, package locks, synthetic schemas, migration and local health flow.
