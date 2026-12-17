@@ -20,3 +20,16 @@ Data flows from the browser to the health route and back to the status panel. Th
 - experiments/navigation.py defines the visible number line and deterministic transitions. It runs independent model decisions and seeded random controls under identical action masks, logging each attempt and bounded retry to a new run directory.
 - experiments/measure_local.py verifies the file digest before starting one server, measures startup, system swap and macOS process peak RSS, and stops the server when the benchmark ends.
 - tests/test_navigation.py exercises terminal rules, illegal output retention, retry exhaustion and absence of fallback actions using synthetic responses.
+
+## Phase 03 · Game and evaluator interfaces
+
+| File | Inputs, outputs and failure handling |
+|---|---|
+| games/vault_maze.py | fixture(seed, sealed, budget) creates immutable v1 geometry. Layout validates symbols, dimensions, required tiles and budget. initial and legal_actions construct the start and current mask. advance returns a new State and event, rejects play after termination and charges invalid actions. Game wraps reset, step and trusted same-layout checkpoints. |
+| games/spatial.py | transform(layout, name) returns oriented geometry and a Mapping describing vectors, positions, actions and full dynamic state. Name must be one of ORIENTATIONS. |
+| games/play_vault.py | render formats the visible board. main reads commands from stdin until a terminal event or end-of-input. Start with python -m games.play_vault. |
+| solvers/vault_maze.py | solve(rows) accepts validated ASCII geometry and returns the shortest witness or exhaustive failure plus expanded-state count. Result.classification compares physical distance with the supplied budget. |
+| experiments/verify_spatial.py | verify_geometry checks tile bijection and adjacency. verify_graph checks action masks and transitions from each active state. verify_family independently solves all orientations and replays viable witnesses. manifest builds the complete deterministic certificate set and fails on discrepancies. |
+| tests/test_vault_maze.py | Regresses seed behaviour, action and budget rules, snapshot replay, rotation direction, exhaustive transition checks, certificates, alternate seeds and board boundaries. |
+
+The CLI calls only the game engine and transform module. The independent solver accepts map rows on the evaluator side. The [manual](../../reports/MANUAL_RUN_GUIDE.md) shows the normal entry point and [fixture records](../../outputs/phase-03/transformations.json) show example outputs.

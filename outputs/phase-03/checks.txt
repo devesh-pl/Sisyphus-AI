@@ -1,0 +1,13 @@
+Phase 03 · 2026-12-17 UTC · deterministic fixture evidence
+Prerequisite: devesh-pl, main at 3cd725a5772d5badb187e1ce9c3abe02a65dc221, matching live origin.
+.venv/bin/python -m experiments.verify_spatial generated transformations.json, seed 42.
+18 records across 3 configurations × 6 orientations. All geometry, action and state checks passed.
+65,310 transitions checked across reachable active states, including blocked and unknown commands.
+Easy: 11-action optimal path, 22-turn budget. Replayed each solver witness and mapped original witness.
+Sealed: 46 states expanded to frontier exhaustion per orientation, no physical solution.
+Short budget: physical optimal distance 11 in every orientation, 10 turns available.
+make test: 17 passed; one existing Starlette TestClient deprecation warning. TypeScript and Vite build passed.
+Human-play CLI, scripted stdin: DOWN DOWN RIGHT RIGHT RIGHT UP UP INTERACT RIGHT RIGHT RIGHT
+Final screen: Turns 11 | Shards 2/2 | victory. Event: provisional_win. Seed 42, original orientation.
+Model file SHA-256 rechecked against Phase 02: 6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e
+Original adapter, benchmark and traces compared to Phase 02. Model decisions in Phase 03: zero.

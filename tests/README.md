@@ -4,3 +4,5 @@ Phase 00 checks plan fidelity, source identities, local documentation links and 
 Phase 01: make test exercises the foundation suite and frontend production build. See tests/test_foundation.py and outputs/phase-01/checks.txt.
 
 Phase 02 adds offline adapter and fixture tests to make test. The separately run experiments.measure_local command produces measured model evidence.
+
+Phase 03 tests/test_vault_maze.py exercises human-play rules and compares the independent solver, engine and transformation mappings. Rebuilding the manifest in memory checks that committed fixture evidence is reproducible.

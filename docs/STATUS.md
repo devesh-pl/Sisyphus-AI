@@ -1,2 +1,2 @@
-# Phase 02 · PASS
-One real local model independently completed one of two mirrored easy fixtures. The second layout exposed a directional failure. See the [phase report](phases/02.md). Phase 00's originality decision remains REVISE. Phase 03 awaits explicit selection.
+# Phase 03 · PASS
+Vault Maze is playable in the terminal. All six orientations passed independent shortest-path and transition checks across three fixture configurations. See the [phase report](phases/03.md), [certificates](../outputs/phase-03/transformations.json) and [research question](research/spatial_transformation_hypothesis.md). The Phase 02 model audit remains the latest model evidence. The research framing retains its Phase 00 REVISE verdict. Next selectable phase is 04, pending explicit selection.

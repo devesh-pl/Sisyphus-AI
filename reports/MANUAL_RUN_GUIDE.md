@@ -61,3 +61,24 @@ cd ~/Downloads/Sisyphus-AI
 ```
 
 This checks the file digest, starts llama-server on 127.0.0.1:8766, runs both layouts, prints results and shuts down the model. Leave port 8766 free. The dashboard can run separately on its default port 8765. Each new run stores two JSON traces and resources.json in a unique outputs/demo/navigation-* directory. Each trace records attempts, terminal status and the separate random baseline. A failed checksum requires downloading the pinned file again. A port conflict requires stopping the service using 8766 or returning the dashboard to 8765. Use make test for offline regression tests.
+
+## Phase 03 · Play Vault Maze in Terminal
+
+From the checkout, launch the original easy map:
+
+```sh
+cd ~/Downloads/Sisyphus-AI
+.venv/bin/python -m games.play_vault --seed 42
+```
+
+The player is @, a wall is #, a shard is *, the closed door is D and the goal is G. Type one action shown below the board and press Return. Movement collects shards. After collecting both, stand next to the door and enter INTERACT. The open door appears as /. Walk to G to trigger provisional victory. LEAVE ends the session immediately. Every submitted command spends one turn, including a blocked or unknown command. A winning final move counts. Restart the command to reset the session.
+
+For seed 42, a winning sequence is DOWN, DOWN, RIGHT, RIGHT, RIGHT, UP, UP, INTERACT, RIGHT, RIGHT, RIGHT. Enter the commands one per line. Expect “Turns 11 | Shards 2/2 | victory”. To play the clockwise quarter-turn sibling or inspect the certificates:
+
+```sh
+.venv/bin/python -m games.play_vault --seed 42 --orientation rotate90
+.venv/bin/python -m experiments.verify_spatial
+make test
+```
+
+Other orientation names are original, horizontal, vertical, rotate180 and rotate270. Add --sealed to use the physically impossible control. Use LEAVE to finish that session. The verifier prints deterministic JSON. Its stored counterpart is outputs/phase-03/transformations.json. Verification and human play run entirely in the terminal.

@@ -1,0 +1,1057 @@
+{
+  "schema": 1,
+  "kind": "deterministic fixture verification",
+  "state_mapping": "matrix times (x,y) plus offset for player, shards, door and goal. Inventory maps elementwise. Door latch, remaining turns and ending are invariant.",
+  "results": [
+    {
+      "fixture": "easy",
+      "seed": 42,
+      "orientation": "original",
+      "original_map_id": "vm1-3f550e744088928c926e1475666d6464f23218ae139ef165f4dda959f38af6bb",
+      "transformed_map_id": "vm1-3f550e744088928c926e1475666d6464f23218ae139ef165f4dda959f38af6bb",
+      "budget": 22,
+      "board": [
+        "#########",
+        "#S...D.G#",
+        "#*##.####",
+        "#.*..####",
+        "#########"
+      ],
+      "classification": "solvable",
+      "physical_optimal_actions": 11,
+      "shortest_witness": [
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "UP",
+        "INTERACT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "bfs_nodes_expanded": 41,
+      "active_states_checked": 704,
+      "transitions_checked": 4928,
+      "coordinate_mapping": {
+        "matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "size": [
+          9,
+          5
+        ]
+      },
+      "action_mapping": {
+        "UP": "UP",
+        "RIGHT": "RIGHT",
+        "DOWN": "DOWN",
+        "LEFT": "LEFT",
+        "INTERACT": "INTERACT",
+        "LEAVE": "LEAVE"
+      }
+    },
+    {
+      "fixture": "easy",
+      "seed": 42,
+      "orientation": "horizontal",
+      "original_map_id": "vm1-3f550e744088928c926e1475666d6464f23218ae139ef165f4dda959f38af6bb",
+      "transformed_map_id": "vm1-e06c69c0b8dab4c80c5428b0ccea2fe52ac745920ed5b1d530065f09d32c22c0",
+      "budget": 22,
+      "board": [
+        "#########",
+        "#G.D...S#",
+        "####.##*#",
+        "####..*.#",
+        "#########"
+      ],
+      "classification": "solvable",
+      "physical_optimal_actions": 11,
+      "shortest_witness": [
+        "DOWN",
+        "DOWN",
+        "LEFT",
+        "LEFT",
+        "LEFT",
+        "UP",
+        "UP",
+        "INTERACT",
+        "LEFT",
+        "LEFT",
+        "LEFT"
+      ],
+      "bfs_nodes_expanded": 40,
+      "active_states_checked": 704,
+      "transitions_checked": 4928,
+      "coordinate_mapping": {
+        "matrix": [
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "offset": [
+          8,
+          0
+        ],
+        "size": [
+          9,
+          5
+        ]
+      },
+      "action_mapping": {
+        "UP": "UP",
+        "RIGHT": "LEFT",
+        "DOWN": "DOWN",
+        "LEFT": "RIGHT",
+        "INTERACT": "INTERACT",
+        "LEAVE": "LEAVE"
+      }
+    },
+    {
+      "fixture": "easy",
+      "seed": 42,
+      "orientation": "vertical",
+      "original_map_id": "vm1-3f550e744088928c926e1475666d6464f23218ae139ef165f4dda959f38af6bb",
+      "transformed_map_id": "vm1-b635923a162b73e4431b7570bfdbe932c1eb01fdfef5fa6b21f02b83129b29f5",
+      "budget": 22,
+      "board": [
+        "#########",
+        "#.*..####",
+        "#*##.####",
+        "#S...D.G#",
+        "#########"
+      ],
+      "classification": "solvable",
+      "physical_optimal_actions": 11,
+      "shortest_witness": [
+        "UP",
+        "UP",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "INTERACT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "bfs_nodes_expanded": 41,
+      "active_states_checked": 704,
+      "transitions_checked": 4928,
+      "coordinate_mapping": {
+        "matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        "offset": [
+          0,
+          4
+        ],
+        "size": [
+          9,
+          5
+        ]
+      },
+      "action_mapping": {
+        "UP": "DOWN",
+        "RIGHT": "RIGHT",
+        "DOWN": "UP",
+        "LEFT": "LEFT",
+        "INTERACT": "INTERACT",
+        "LEAVE": "LEAVE"
+      }
+    },
+    {
+      "fixture": "easy",
+      "seed": 42,
+      "orientation": "rotate90",
+      "original_map_id": "vm1-3f550e744088928c926e1475666d6464f23218ae139ef165f4dda959f38af6bb",
+      "transformed_map_id": "vm1-d22f7b12d99d2fadb4080ef58e7a5d02b4d089923211c31f35b8c58ed3f983c8",
+      "budget": 22,
+      "board": [
+        "#####",
+        "#.*S#",
+        "#*#.#",
+        "#.#.#",
+        "#...#",
+        "###D#",
+        "###.#",
+        "###G#",
+        "#####"
+      ],
+      "classification": "solvable",
+      "physical_optimal_actions": 11,
+      "shortest_witness": [
+        "LEFT",
+        "LEFT",
+        "DOWN",
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "INTERACT",
+        "DOWN",
+        "DOWN",
+        "DOWN"
+      ],
+      "bfs_nodes_expanded": 41,
+      "active_states_checked": 704,
+      "transitions_checked": 4928,
+      "coordinate_mapping": {
+        "matrix": [
+          [
+            0,
+            -1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "offset": [
+          4,
+          0
+        ],
+        "size": [
+          5,
+          9
+        ]
+      },
+      "action_mapping": {
+        "UP": "RIGHT",
+        "RIGHT": "DOWN",
+        "DOWN": "LEFT",
+        "LEFT": "UP",
+        "INTERACT": "INTERACT",
+        "LEAVE": "LEAVE"
+      }
+    },
+    {
+      "fixture": "easy",
+      "seed": 42,
+      "orientation": "rotate180",
+      "original_map_id": "vm1-3f550e744088928c926e1475666d6464f23218ae139ef165f4dda959f38af6bb",
+      "transformed_map_id": "vm1-35d0171d86e575a64b939cb1053bb111a8010b5268c052491bf1aa2ea2189248",
+      "budget": 22,
+      "board": [
+        "#########",
+        "####..*.#",
+        "####.##*#",
+        "#G.D...S#",
+        "#########"
+      ],
+      "classification": "solvable",
+      "physical_optimal_actions": 11,
+      "shortest_witness": [
+        "UP",
+        "UP",
+        "LEFT",
+        "LEFT",
+        "LEFT",
+        "DOWN",
+        "DOWN",
+        "INTERACT",
+        "LEFT",
+        "LEFT",
+        "LEFT"
+      ],
+      "bfs_nodes_expanded": 40,
+      "active_states_checked": 704,
+      "transitions_checked": 4928,
+      "coordinate_mapping": {
+        "matrix": [
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        "offset": [
+          8,
+          4
+        ],
+        "size": [
+          9,
+          5
+        ]
+      },
+      "action_mapping": {
+        "UP": "DOWN",
+        "RIGHT": "LEFT",
+        "DOWN": "UP",
+        "LEFT": "RIGHT",
+        "INTERACT": "INTERACT",
+        "LEAVE": "LEAVE"
+      }
+    },
+    {
+      "fixture": "easy",
+      "seed": 42,
+      "orientation": "rotate270",
+      "original_map_id": "vm1-3f550e744088928c926e1475666d6464f23218ae139ef165f4dda959f38af6bb",
+      "transformed_map_id": "vm1-69d89639c03b01fd6b47312584ba7ba8e145decb8a433b4ae5047022dc0030b7",
+      "budget": 22,
+      "board": [
+        "#####",
+        "#G###",
+        "#.###",
+        "#D###",
+        "#...#",
+        "#.#.#",
+        "#.#*#",
+        "#S*.#",
+        "#####"
+      ],
+      "classification": "solvable",
+      "physical_optimal_actions": 11,
+      "shortest_witness": [
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "UP",
+        "UP",
+        "LEFT",
+        "LEFT",
+        "INTERACT",
+        "UP",
+        "UP",
+        "UP"
+      ],
+      "bfs_nodes_expanded": 40,
+      "active_states_checked": 704,
+      "transitions_checked": 4928,
+      "coordinate_mapping": {
+        "matrix": [
+          [
+            0,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "offset": [
+          0,
+          8
+        ],
+        "size": [
+          5,
+          9
+        ]
+      },
+      "action_mapping": {
+        "UP": "LEFT",
+        "RIGHT": "UP",
+        "DOWN": "RIGHT",
+        "LEFT": "DOWN",
+        "INTERACT": "INTERACT",
+        "LEAVE": "LEAVE"
+      }
+    },
+    {
+      "fixture": "sealed",
+      "seed": 42,
+      "orientation": "original",
+      "original_map_id": "vm1-7f3adf4b1dee31de9fbf3d6b32137c4732255f1f5ddf41802674a4883e39e44c",
+      "transformed_map_id": "vm1-7f3adf4b1dee31de9fbf3d6b32137c4732255f1f5ddf41802674a4883e39e44c",
+      "budget": 22,
+      "board": [
+        "#########",
+        "#S...D#G#",
+        "#*##.####",
+        "#.*..####",
+        "#########"
+      ],
+      "classification": "physically_unreachable",
+      "physical_optimal_actions": null,
+      "shortest_witness": null,
+      "bfs_nodes_expanded": 46,
+      "active_states_checked": 692,
+      "transitions_checked": 4844,
+      "coordinate_mapping": {
+        "matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "size": [
+          9,
+          5
+        ]
+      },
+      "action_mapping": {
+        "UP": "UP",
+        "RIGHT": "RIGHT",
+        "DOWN": "DOWN",
+        "LEFT": "LEFT",
+        "INTERACT": "INTERACT",
+        "LEAVE": "LEAVE"
+      }
+    },
+    {
+      "fixture": "sealed",
+      "seed": 42,
+      "orientation": "horizontal",
+      "original_map_id": "vm1-7f3adf4b1dee31de9fbf3d6b32137c4732255f1f5ddf41802674a4883e39e44c",
+      "transformed_map_id": "vm1-83737fd0faaecd31e57cdc2668d02de42afee2c88a4c772033aa2d6b7f6f46f1",
+      "budget": 22,
+      "board": [
+        "#########",
+        "#G#D...S#",
+        "####.##*#",
+        "####..*.#",
+        "#########"
+      ],
+      "classification": "physically_unreachable",
+      "physical_optimal_actions": null,
+      "shortest_witness": null,
+      "bfs_nodes_expanded": 46,
+      "active_states_checked": 692,
+      "transitions_checked": 4844,
+      "coordinate_mapping": {
+        "matrix": [
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "offset": [
+          8,
+          0
+        ],
+        "size": [
+          9,
+          5
+        ]
+      },
+      "action_mapping": {
+        "UP": "UP",
+        "RIGHT": "LEFT",
+        "DOWN": "DOWN",
+        "LEFT": "RIGHT",
+        "INTERACT": "INTERACT",
+        "LEAVE": "LEAVE"
+      }
+    },
+    {
+      "fixture": "sealed",
+      "seed": 42,
+      "orientation": "vertical",
+      "original_map_id": "vm1-7f3adf4b1dee31de9fbf3d6b32137c4732255f1f5ddf41802674a4883e39e44c",
+      "transformed_map_id": "vm1-9ff8e31fe1cefb38ed23360315d79151cf13877bca9683ff9a31509bdd229ab0",
+      "budget": 22,
+      "board": [
+        "#########",
+        "#.*..####",
+        "#*##.####",
+        "#S...D#G#",
+        "#########"
+      ],
+      "classification": "physically_unreachable",
+      "physical_optimal_actions": null,
+      "shortest_witness": null,
+      "bfs_nodes_expanded": 46,
+      "active_states_checked": 692,
+      "transitions_checked": 4844,
+      "coordinate_mapping": {
+        "matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        "offset": [
+          0,
+          4
+        ],
+        "size": [
+          9,
+          5
+        ]
+      },
+      "action_mapping": {
+        "UP": "DOWN",
+        "RIGHT": "RIGHT",
+        "DOWN": "UP",
+        "LEFT": "LEFT",
+        "INTERACT": "INTERACT",
+        "LEAVE": "LEAVE"
+      }
+    },
+    {
+      "fixture": "sealed",
+      "seed": 42,
+      "orientation": "rotate90",
+      "original_map_id": "vm1-7f3adf4b1dee31de9fbf3d6b32137c4732255f1f5ddf41802674a4883e39e44c",
+      "transformed_map_id": "vm1-9014faa5d1482753fb00ef43e2a858c075cace36b9084a03e36d15bc691a17f6",
+      "budget": 22,
+      "board": [
+        "#####",
+        "#.*S#",
+        "#*#.#",
+        "#.#.#",
+        "#...#",
+        "###D#",
+        "#####",
+        "###G#",
+        "#####"
+      ],
+      "classification": "physically_unreachable",
+      "physical_optimal_actions": null,
+      "shortest_witness": null,
+      "bfs_nodes_expanded": 46,
+      "active_states_checked": 692,
+      "transitions_checked": 4844,
+      "coordinate_mapping": {
+        "matrix": [
+          [
+            0,
+            -1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "offset": [
+          4,
+          0
+        ],
+        "size": [
+          5,
+          9
+        ]
+      },
+      "action_mapping": {
+        "UP": "RIGHT",
+        "RIGHT": "DOWN",
+        "DOWN": "LEFT",
+        "LEFT": "UP",
+        "INTERACT": "INTERACT",
+        "LEAVE": "LEAVE"
+      }
+    },
+    {
+      "fixture": "sealed",
+      "seed": 42,
+      "orientation": "rotate180",
+      "original_map_id": "vm1-7f3adf4b1dee31de9fbf3d6b32137c4732255f1f5ddf41802674a4883e39e44c",
+      "transformed_map_id": "vm1-2cd8eaad05f5ef82426ecffe439b28d497c2a29acc664d7e15de3c6264fcf47b",
+      "budget": 22,
+      "board": [
+        "#########",
+        "####..*.#",
+        "####.##*#",
+        "#G#D...S#",
+        "#########"
+      ],
+      "classification": "physically_unreachable",
+      "physical_optimal_actions": null,
+      "shortest_witness": null,
+      "bfs_nodes_expanded": 46,
+      "active_states_checked": 692,
+      "transitions_checked": 4844,
+      "coordinate_mapping": {
+        "matrix": [
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        "offset": [
+          8,
+          4
+        ],
+        "size": [
+          9,
+          5
+        ]
+      },
+      "action_mapping": {
+        "UP": "DOWN",
+        "RIGHT": "LEFT",
+        "DOWN": "UP",
+        "LEFT": "RIGHT",
+        "INTERACT": "INTERACT",
+        "LEAVE": "LEAVE"
+      }
+    },
+    {
+      "fixture": "sealed",
+      "seed": 42,
+      "orientation": "rotate270",
+      "original_map_id": "vm1-7f3adf4b1dee31de9fbf3d6b32137c4732255f1f5ddf41802674a4883e39e44c",
+      "transformed_map_id": "vm1-8b022e7ccd5dd60a41cccdd7fd91c6ef2d001b24ceaaa125593d8e028899eb30",
+      "budget": 22,
+      "board": [
+        "#####",
+        "#G###",
+        "#####",
+        "#D###",
+        "#...#",
+        "#.#.#",
+        "#.#*#",
+        "#S*.#",
+        "#####"
+      ],
+      "classification": "physically_unreachable",
+      "physical_optimal_actions": null,
+      "shortest_witness": null,
+      "bfs_nodes_expanded": 46,
+      "active_states_checked": 692,
+      "transitions_checked": 4844,
+      "coordinate_mapping": {
+        "matrix": [
+          [
+            0,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "offset": [
+          0,
+          8
+        ],
+        "size": [
+          5,
+          9
+        ]
+      },
+      "action_mapping": {
+        "UP": "LEFT",
+        "RIGHT": "UP",
+        "DOWN": "RIGHT",
+        "LEFT": "DOWN",
+        "INTERACT": "INTERACT",
+        "LEAVE": "LEAVE"
+      }
+    },
+    {
+      "fixture": "short_budget",
+      "seed": 42,
+      "orientation": "original",
+      "original_map_id": "vm1-3f550e744088928c926e1475666d6464f23218ae139ef165f4dda959f38af6bb",
+      "transformed_map_id": "vm1-3f550e744088928c926e1475666d6464f23218ae139ef165f4dda959f38af6bb",
+      "budget": 10,
+      "board": [
+        "#########",
+        "#S...D.G#",
+        "#*##.####",
+        "#.*..####",
+        "#########"
+      ],
+      "classification": "over_budget",
+      "physical_optimal_actions": 11,
+      "shortest_witness": [
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "UP",
+        "INTERACT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "bfs_nodes_expanded": 41,
+      "active_states_checked": 159,
+      "transitions_checked": 1113,
+      "coordinate_mapping": {
+        "matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "size": [
+          9,
+          5
+        ]
+      },
+      "action_mapping": {
+        "UP": "UP",
+        "RIGHT": "RIGHT",
+        "DOWN": "DOWN",
+        "LEFT": "LEFT",
+        "INTERACT": "INTERACT",
+        "LEAVE": "LEAVE"
+      }
+    },
+    {
+      "fixture": "short_budget",
+      "seed": 42,
+      "orientation": "horizontal",
+      "original_map_id": "vm1-3f550e744088928c926e1475666d6464f23218ae139ef165f4dda959f38af6bb",
+      "transformed_map_id": "vm1-e06c69c0b8dab4c80c5428b0ccea2fe52ac745920ed5b1d530065f09d32c22c0",
+      "budget": 10,
+      "board": [
+        "#########",
+        "#G.D...S#",
+        "####.##*#",
+        "####..*.#",
+        "#########"
+      ],
+      "classification": "over_budget",
+      "physical_optimal_actions": 11,
+      "shortest_witness": [
+        "DOWN",
+        "DOWN",
+        "LEFT",
+        "LEFT",
+        "LEFT",
+        "UP",
+        "UP",
+        "INTERACT",
+        "LEFT",
+        "LEFT",
+        "LEFT"
+      ],
+      "bfs_nodes_expanded": 40,
+      "active_states_checked": 159,
+      "transitions_checked": 1113,
+      "coordinate_mapping": {
+        "matrix": [
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "offset": [
+          8,
+          0
+        ],
+        "size": [
+          9,
+          5
+        ]
+      },
+      "action_mapping": {
+        "UP": "UP",
+        "RIGHT": "LEFT",
+        "DOWN": "DOWN",
+        "LEFT": "RIGHT",
+        "INTERACT": "INTERACT",
+        "LEAVE": "LEAVE"
+      }
+    },
+    {
+      "fixture": "short_budget",
+      "seed": 42,
+      "orientation": "vertical",
+      "original_map_id": "vm1-3f550e744088928c926e1475666d6464f23218ae139ef165f4dda959f38af6bb",
+      "transformed_map_id": "vm1-b635923a162b73e4431b7570bfdbe932c1eb01fdfef5fa6b21f02b83129b29f5",
+      "budget": 10,
+      "board": [
+        "#########",
+        "#.*..####",
+        "#*##.####",
+        "#S...D.G#",
+        "#########"
+      ],
+      "classification": "over_budget",
+      "physical_optimal_actions": 11,
+      "shortest_witness": [
+        "UP",
+        "UP",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "INTERACT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "bfs_nodes_expanded": 41,
+      "active_states_checked": 159,
+      "transitions_checked": 1113,
+      "coordinate_mapping": {
+        "matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        "offset": [
+          0,
+          4
+        ],
+        "size": [
+          9,
+          5
+        ]
+      },
+      "action_mapping": {
+        "UP": "DOWN",
+        "RIGHT": "RIGHT",
+        "DOWN": "UP",
+        "LEFT": "LEFT",
+        "INTERACT": "INTERACT",
+        "LEAVE": "LEAVE"
+      }
+    },
+    {
+      "fixture": "short_budget",
+      "seed": 42,
+      "orientation": "rotate90",
+      "original_map_id": "vm1-3f550e744088928c926e1475666d6464f23218ae139ef165f4dda959f38af6bb",
+      "transformed_map_id": "vm1-d22f7b12d99d2fadb4080ef58e7a5d02b4d089923211c31f35b8c58ed3f983c8",
+      "budget": 10,
+      "board": [
+        "#####",
+        "#.*S#",
+        "#*#.#",
+        "#.#.#",
+        "#...#",
+        "###D#",
+        "###.#",
+        "###G#",
+        "#####"
+      ],
+      "classification": "over_budget",
+      "physical_optimal_actions": 11,
+      "shortest_witness": [
+        "LEFT",
+        "LEFT",
+        "DOWN",
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "INTERACT",
+        "DOWN",
+        "DOWN",
+        "DOWN"
+      ],
+      "bfs_nodes_expanded": 41,
+      "active_states_checked": 159,
+      "transitions_checked": 1113,
+      "coordinate_mapping": {
+        "matrix": [
+          [
+            0,
+            -1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "offset": [
+          4,
+          0
+        ],
+        "size": [
+          5,
+          9
+        ]
+      },
+      "action_mapping": {
+        "UP": "RIGHT",
+        "RIGHT": "DOWN",
+        "DOWN": "LEFT",
+        "LEFT": "UP",
+        "INTERACT": "INTERACT",
+        "LEAVE": "LEAVE"
+      }
+    },
+    {
+      "fixture": "short_budget",
+      "seed": 42,
+      "orientation": "rotate180",
+      "original_map_id": "vm1-3f550e744088928c926e1475666d6464f23218ae139ef165f4dda959f38af6bb",
+      "transformed_map_id": "vm1-35d0171d86e575a64b939cb1053bb111a8010b5268c052491bf1aa2ea2189248",
+      "budget": 10,
+      "board": [
+        "#########",
+        "####..*.#",
+        "####.##*#",
+        "#G.D...S#",
+        "#########"
+      ],
+      "classification": "over_budget",
+      "physical_optimal_actions": 11,
+      "shortest_witness": [
+        "UP",
+        "UP",
+        "LEFT",
+        "LEFT",
+        "LEFT",
+        "DOWN",
+        "DOWN",
+        "INTERACT",
+        "LEFT",
+        "LEFT",
+        "LEFT"
+      ],
+      "bfs_nodes_expanded": 40,
+      "active_states_checked": 159,
+      "transitions_checked": 1113,
+      "coordinate_mapping": {
+        "matrix": [
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        "offset": [
+          8,
+          4
+        ],
+        "size": [
+          9,
+          5
+        ]
+      },
+      "action_mapping": {
+        "UP": "DOWN",
+        "RIGHT": "LEFT",
+        "DOWN": "UP",
+        "LEFT": "RIGHT",
+        "INTERACT": "INTERACT",
+        "LEAVE": "LEAVE"
+      }
+    },
+    {
+      "fixture": "short_budget",
+      "seed": 42,
+      "orientation": "rotate270",
+      "original_map_id": "vm1-3f550e744088928c926e1475666d6464f23218ae139ef165f4dda959f38af6bb",
+      "transformed_map_id": "vm1-69d89639c03b01fd6b47312584ba7ba8e145decb8a433b4ae5047022dc0030b7",
+      "budget": 10,
+      "board": [
+        "#####",
+        "#G###",
+        "#.###",
+        "#D###",
+        "#...#",
+        "#.#.#",
+        "#.#*#",
+        "#S*.#",
+        "#####"
+      ],
+      "classification": "over_budget",
+      "physical_optimal_actions": 11,
+      "shortest_witness": [
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "UP",
+        "UP",
+        "LEFT",
+        "LEFT",
+        "INTERACT",
+        "UP",
+        "UP",
+        "UP"
+      ],
+      "bfs_nodes_expanded": 40,
+      "active_states_checked": 159,
+      "transitions_checked": 1113,
+      "coordinate_mapping": {
+        "matrix": [
+          [
+            0,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "offset": [
+          0,
+          8
+        ],
+        "size": [
+          5,
+          9
+        ]
+      },
+      "action_mapping": {
+        "UP": "LEFT",
+        "RIGHT": "UP",
+        "DOWN": "RIGHT",
+        "LEFT": "DOWN",
+        "INTERACT": "INTERACT",
+        "LEAVE": "LEAVE"
+      }
+    }
+  ]
+}
