@@ -3,4 +3,6 @@ A local game study asks when a language agent chooses LEAVE and whether a failed
 
 Play Vault Maze with `.venv/bin/python -m games.play_vault --seed 42`. See the [orientation results](docs/phases/03.md) and [preliminary hypothesis](docs/research/spatial_transformation_hypothesis.md).
 
-For handoff, select a coding agent and explicitly request Phase 04 only. Have it read AGENTS.md, docs/CODEX_PLAN.md, docs/STATUS.md and docs/phases/03.md first.
+Watch local Qwen with `make agent-play`. See the [Phase 04 gameplay report](docs/phases/04.md) for recorded episodes, figures and replay commands.
+
+For handoff, select a coding agent and explicitly request Phase 05 only. Have it read AGENTS.md, docs/CODEX_PLAN.md, docs/STATUS.md and docs/phases/04.md first.

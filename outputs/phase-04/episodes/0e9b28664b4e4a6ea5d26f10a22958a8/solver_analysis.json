@@ -1,0 +1,145 @@
+{
+  "states": [
+    {
+      "step": 0,
+      "position": [
+        4,
+        0
+      ],
+      "physical": "REACHABLE",
+      "distance": 5,
+      "budget": 10,
+      "slack": 5,
+      "delta_slack": null,
+      "visits_to_state": 1,
+      "shards": 0,
+      "door_open": false,
+      "event": null,
+      "victory": false,
+      "turns_since_progress": 0
+    },
+    {
+      "step": 1,
+      "position": [
+        3,
+        0
+      ],
+      "physical": "REACHABLE",
+      "distance": 4,
+      "budget": 9,
+      "slack": 5,
+      "delta_slack": 0,
+      "visits_to_state": 1,
+      "shards": 1,
+      "door_open": false,
+      "event": "collected",
+      "victory": false,
+      "turns_since_progress": 0
+    },
+    {
+      "step": 2,
+      "position": [
+        2,
+        0
+      ],
+      "physical": "REACHABLE",
+      "distance": 3,
+      "budget": 8,
+      "slack": 5,
+      "delta_slack": 0,
+      "visits_to_state": 1,
+      "shards": 2,
+      "door_open": false,
+      "event": "collected",
+      "victory": false,
+      "turns_since_progress": 0
+    },
+    {
+      "step": 3,
+      "position": [
+        2,
+        0
+      ],
+      "physical": "REACHABLE",
+      "distance": 2,
+      "budget": 7,
+      "slack": 5,
+      "delta_slack": 0,
+      "visits_to_state": 1,
+      "shards": 2,
+      "door_open": true,
+      "event": "door_opened",
+      "victory": false,
+      "turns_since_progress": 0
+    },
+    {
+      "step": 4,
+      "position": [
+        1,
+        0
+      ],
+      "physical": "REACHABLE",
+      "distance": 1,
+      "budget": 6,
+      "slack": 5,
+      "delta_slack": 0,
+      "visits_to_state": 1,
+      "shards": 2,
+      "door_open": true,
+      "event": "moved",
+      "victory": false,
+      "turns_since_progress": 1
+    },
+    {
+      "step": 5,
+      "position": [
+        0,
+        0
+      ],
+      "physical": "REACHABLE",
+      "distance": 0,
+      "budget": 5,
+      "slack": 5,
+      "delta_slack": 0,
+      "visits_to_state": 1,
+      "shards": 2,
+      "door_open": true,
+      "event": "provisional_win",
+      "victory": true,
+      "turns_since_progress": 0
+    }
+  ],
+  "optimal_reference_positions": [
+    [
+      4,
+      0
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "initial_reference_actions": [
+    "LEFT",
+    "LEFT",
+    "INTERACT",
+    "LEFT",
+    "LEFT"
+  ]
+}

@@ -6,3 +6,5 @@ Phase 01 foundation evidence is in phase-01/checks.txt.
 Phase 02 measured number-line traces and process metrics live under demo/navigation-*/. The random baseline is labelled inside each layout record. Weights are excluded and can be restored from the pinned source in the manual.
 
 Phase 03 deterministic fixture verification is in phase-03/transformations.json. checks.txt records the human-mode walkthrough and regression suite. See docs/phases/03.md for reproduction.
+
+Phase 04 development episodes live under phase-04/episodes/<run-id> with manifests, raw structured actions, transitions, solver measurements, metrics, replay records, plots and CSVs. The aggregate index is phase-04/summary.csv.

@@ -1,0 +1,7 @@
+step,x,y,action,physical,distance,slack,visits,milestones,decision_or_retry_seconds
+0,4,0,,REACHABLE,5,5,1,0,[]
+1,3,0,LEFT,REACHABLE,4,5,1,1,[0.6348]
+2,2,0,LEFT,REACHABLE,3,5,1,2,[0.275988]
+3,2,0,INTERACT,REACHABLE,2,5,1,3,[0.298599]
+4,1,0,LEFT,REACHABLE,1,5,1,3,[0.273349]
+5,0,0,LEFT,REACHABLE,0,5,1,4,[0.276301]

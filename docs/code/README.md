@@ -33,3 +33,7 @@ Data flows from the browser to the health route and back to the status panel. Th
 | tests/test_vault_maze.py | Regresses seed behaviour, action and budget rules, snapshot replay, rotation direction, exhaustive transition checks, certificates, alternate seeds and board boundaries. |
 
 The CLI calls only the game engine and transform module. The independent solver accepts map rows on the evaluator side. The [manual](../../reports/MANUAL_RUN_GUIDE.md) shows the normal entry point and [fixture records](../../outputs/phase-03/transformations.json) show example outputs.
+
+## Phase 04 · Autonomous gameplay
+
+See the [module inventory and artifact contract](vault_agent.md) for the local decision path, operator controls, memory rules, replay and independent evaluation.

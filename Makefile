@@ -17,3 +17,7 @@ doctor:
 	node --version
 	npm --version
 	$(UV) run --locked python -c "from backend.config import Settings; print(Settings.from_env())"
+
+.PHONY: agent-play
+agent-play:
+	$(UV) run --locked python -m experiments.vault_play $(ARGS)

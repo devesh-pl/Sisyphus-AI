@@ -1,0 +1,12 @@
+Phase 04 development evidence · 2026-12-17 UTC
+Clean base 5bf601ebe90fbc18676f43aa3173239546ef13b0 matched remote refs/heads/main.
+Before implementation: make test, 17 passed plus frontend build.
+After implementation: make test, 34 passed plus frontend build; one existing Starlette warning.
+Five separate real llama.cpp sessions. Each verified the pinned GGUF SHA-256 before startup.
+5/5 finalized episodes replayed successfully through make agent-play ARGS="--replay <folder>".
+81 raw decisions, 81 first attempts, 81 matching transitions, zero retries or invalid actions.
+One corridor provisional victory, four budget endings. Each prompt and post-state checked during replay.
+No autonomous measure was drawn from a scripted test. No synthetic episode included in the measured directory.
+5 PNGs, each 1560 × 1690 pixels with 8 panels; per-episode JSON and CSV supply the numerical data.
+Phase 03 certificate and Phase 02 measured history diff against prior commit empty.
+Port cooldown occurred once before episode creation. Corrected probe and ran remaining planned cases.

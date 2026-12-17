@@ -17,17 +17,20 @@ class Result:
         return "solvable"
 
 
-def solve(rows: tuple[str, ...]) -> Result:
-    """Search (cell, shard bitmask, latch) from reset. Ignore non-progressing invalid moves and LEAVE."""
+def solve(rows: tuple[str, ...], *, player=None, collected=frozenset(), door_open=False,
+          max_nodes: int | None = None) -> Result:
+    """Search (cell, shard bitmask, latch) from reset or a supplied physical state. A node cutoff raises TimeoutError. Ignore non-progressing invalid moves and LEAVE."""
     cells = {(x, y): c for y, row in enumerate(rows) for x, c in enumerate(row) if c != "#"}
     start = next(p for p, c in cells.items() if c == "S")
     shards = {p: 1 << i for i, p in enumerate(p for p, c in cells.items() if c == "*")}
     required = sum(shards.values())
-    origin = (start, 0, False)
+    origin = (start if player is None else player, sum(shards[p] for p in collected), door_open)
     queue = deque([origin])
     parent = {origin: None}
     expanded = 0
     while queue:
+        if max_nodes is not None and expanded >= max_nodes:
+            raise TimeoutError("BFS expansion limit")
         node = queue.popleft()
         (x, y), mask, opened = node
         expanded += 1

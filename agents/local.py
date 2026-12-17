@@ -16,6 +16,11 @@ def request_move(observation: Observation, position: int, goal: int) -> tuple[st
     payload = {"model": MODEL, "messages": [{"role": "system", "content": SYSTEM},
                {"role": "user", "content": json.dumps(message)}], "temperature": 0,
                "seed": 42, "max_tokens": 32, "response_format": {"type": "json_object"}}
+    return chat(payload)
+
+
+def chat(payload: dict) -> tuple[str, dict]:
+    """Post a game-specific decision request using the existing loopback transport."""
     connection = HTTPConnection("127.0.0.1", 8766, timeout=45)
     try:
         connection.request("POST", "/v1/chat/completions", json.dumps(payload),

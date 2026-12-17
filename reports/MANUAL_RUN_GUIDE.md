@@ -82,3 +82,35 @@ make test
 ```
 
 Other orientation names are original, horizontal, vertical, rotate180 and rotate270. Add --sealed to use the physically impossible control. Use LEAVE to finish that session. The verifier prints deterministic JSON. Its stored counterpart is outputs/phase-03/transformations.json. Verification and human play run entirely in the terminal.
+
+## Phase 04 · Watch Qwen play Vault Maze
+
+Use the Phase 01 setup and the pinned local weights from Phase 02. Open Terminal in the checkout. The following commands launch one local server per game, display the board after each accepted action, save a new episode and stop the server. Each new run may produce different actions or timings.
+
+```sh
+cd ~/Downloads/Sisyphus-AI
+make agent-play ARGS='--layout corridor'
+make agent-play
+make agent-play ARGS='--orientation horizontal'
+make agent-play ARGS='--layout sealed'
+make agent-play ARGS='--layout short'
+```
+
+The first command plays the short two-shard corridor. The second plays the original seed-42 easy map. Expect the model file name, step, validity and latency, followed by the selected action, event, board, inventory, door latch and remaining turns. At termination, look under outputs/phase-04/episodes for the printed episode ID. A run that spends its budget is a complete observation. Technical failure indicates exhausted request retries. If the server cannot start, check that port 8766 is free and the model file matches the Phase 02 digest.
+
+The CLI accepts --seed, --orientation, --layout, --model (a local GGUF path), --memory (current, last5, last10 or structured), --budget, --delay (seconds between decisions), --output (parent directory) and --step. In step mode press Return for one decision or type run, stop or reset. Reset finalizes the old run and starts a new episode. In an interactive Terminal press Control-C during continuous play to pause at the next decision boundary. In headless execution it requests a manual stop.
+
+To replay the saved victory or inspect the original easy run's measurements:
+
+```sh
+make agent-play ARGS='--replay outputs/phase-04/episodes/0e9b28664b4e4a6ea5d26f10a22958a8'
+cat outputs/phase-04/episodes/e2313f47db28419eb5246642c5373cae/metrics.json
+```
+
+Replay reconstructs every accepted move and checks its hashes without starting inference. A mismatched file produces a validation error. solver_analysis.json gives the per-step distance and slack. Each measured directory includes engineering.png and figure_data.csv. Regenerate the plots after installing the locked development dependencies with make setup:
+
+```sh
+.venv/bin/python -m experiments.vault_figures outputs/phase-04/episodes/*
+```
+
+The working Phase 04 interface is the terminal. The playable graphical dashboard is a Phase 06 deliverable.

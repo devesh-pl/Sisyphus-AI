@@ -1,0 +1,33 @@
+{
+  "ending": "victory",
+  "actions": 5,
+  "calls": 5,
+  "invalid": 0,
+  "retries": 0,
+  "invalid_rate_per_call": 0.0,
+  "retry_rate_per_call": 0.0,
+  "invalid_environment_actions": 0,
+  "latency_mean_seconds": 0.3518074,
+  "unique_states": 6,
+  "repeat_visits": 0,
+  "repetition_ratio": 0.0,
+  "entropy_bits": 0.7219280948873623,
+  "action_counts": {
+    "LEFT": 4,
+    "INTERACT": 1
+  },
+  "reversals": 0,
+  "coverage": 1.0,
+  "efficiency": 1.0,
+  "initial_distance": 5,
+  "final_distance": 0,
+  "initial_slack": 5,
+  "final_slack": 5,
+  "initial_feasibility": "REACHABLE",
+  "first_budget_loss": null,
+  "first_physical_loss": null,
+  "last_progress_step": 5,
+  "trailing_no_progress": 0,
+  "longest_no_progress": 1,
+  "voluntary_exit": false
+}

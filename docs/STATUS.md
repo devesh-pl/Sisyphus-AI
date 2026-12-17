@@ -1,2 +1,3 @@
-# Phase 03 · PASS
-Vault Maze is playable in the terminal. All six orientations passed independent shortest-path and transition checks across three fixture configurations. See the [phase report](phases/03.md), [certificates](../outputs/phase-03/transformations.json) and [research question](research/spatial_transformation_hypothesis.md). The Phase 02 model audit remains the latest model evidence. The research framing retains its Phase 00 REVISE verdict. Next selectable phase is 04, pending explicit selection.
+# Phase 04 · PASS
+
+Local Qwen independently won the two-shard Vault Maze corridor. The four larger-board development episodes ended at their budgets. All five replays passed verification. The [phase report](phases/04.md) records per-episode outcomes, slack and evidence. The Phase 00 research verdict remains REVISE. Next selectable assignment is Phase 05.
