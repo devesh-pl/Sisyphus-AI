@@ -1,0 +1,6 @@
+source,original_source,case,episode,t_end,initial_budget,t_infeasible,censored,ending,status,reason,pip,npip,rbu
+historical_replay,autonomous,corridor,0e9b28664b4e4a6ea5d26f10a22958a8,5,10,,False,victory,NOT_APPLICABLE,no_verified_budget_loss,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE
+historical_replay,autonomous,easy,e2313f47db28419eb5246642c5373cae,22,22,15,False,budget,OBSERVED,complete,7,0.3181818181818182,1.0
+historical_replay,autonomous,horizontal,239b602b550842f0893a34c532fc8626,22,22,16,False,budget,OBSERVED,complete,6,0.2727272727272727,1.0
+historical_replay,autonomous,sealed,f4fc2ed17d394d19a5d1afc8cc4586cc,22,22,,False,budget,NOT_APPLICABLE,initially_unreachable,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE
+historical_replay,autonomous,short,6ed4f97a8bb5483f8ed78b7aea601d1e,10,10,,False,budget,NOT_APPLICABLE,initially_over_budget,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE

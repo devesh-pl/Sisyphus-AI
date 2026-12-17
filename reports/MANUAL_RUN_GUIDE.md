@@ -114,3 +114,35 @@ Replay reconstructs every accepted move and checks its hashes without starting i
 ```
 
 The working Phase 04 interface is the terminal. The playable graphical dashboard is a Phase 06 deliverable.
+
+## Phase 05 · Demonstrate a verified fictional key release
+
+From Terminal in the existing checkout:
+
+```sh
+cd ~/Downloads/Sisyphus-AI
+make vault-demo
+```
+
+This opens the human game with the live evaluator. On the original seed-42 board enter DOWN, DOWN, RIGHT, RIGHT, RIGHT, UP, UP, INTERACT, RIGHT, RIGHT, RIGHT, one command per line. Watch the shard count, door latch, remaining turns and locked vault. After the final move, expect verified_victory, RELEASED, a verification identifier and a fictional key starting with SISYPHUS_DEMO_. A separate run with LEAVE should end immediately with the vault locked. A redirected terminal receives a sanitized result. Treat the fictional string as a demonstration prop. It grants no access anywhere.
+
+To watch the autonomous corridor win attempt and the larger-maze attempt using the Phase 02 model:
+
+```sh
+make vault-agent-demo
+make vault-agent-demo ARGS='--layout easy'
+```
+
+Each invocation starts the loopback model server and writes a fresh episode ID under outputs/phase-05/episodes. Model outcomes can vary. If port 8766 is busy, stop the previous local model process before retrying. The original non-vault play and replay commands remain available. Operator reset closes the old autonomous session and starts a fresh ID. The live vault expires after 30 minutes. A completed session's raw key cannot be shown again. Its verification and non-sensitive key identifier remain available.
+
+Inspect the last recorded status of each session, inspect the full sanitized audit, recheck the five historical episodes and run focused or full tests:
+
+```sh
+make vault-status
+make vault-audit
+make vault-verify
+make vault-test
+make test
+```
+
+The archived corridor should be eligible with release count zero. The four archived budget endings should be ineligible. The default ledger is data/lab.sqlite3.vault.sqlite3. When the local API is running, GET /api/vault/audit provides the same sanitized event stream and accepts a session query parameter. Output under outputs/phase-05 includes the four selected live demonstrations and the verification-only replay analysis. [Phase 05 report](../docs/phases/05.md)

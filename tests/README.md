@@ -8,3 +8,5 @@ Phase 02 adds offline adapter and fixture tests to make test. The separately run
 Phase 03 tests/test_vault_maze.py exercises human-play rules and compares the independent solver, engine and transformation mappings. Rebuilding the manifest in memory checks that committed fixture evidence is reproducible.
 
 Phase 04 tests/test_vault_agent.py uses injected synthetic model replies and temporary directories. make test runs the offline suite. The five measured integration episodes are in outputs/phase-04/episodes and excluded from automated tests and confirmatory analysis.
+
+Phase 05 make vault-test covers completion and denial paths, concurrency, audit filtering, expiry, historical isolation, the LEAVE pipeline and persistence applicability. The historical check reads Phase 04 archives; simulated calls in the other tests run in temporary directories.

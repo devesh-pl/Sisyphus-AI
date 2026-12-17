@@ -37,3 +37,7 @@ The CLI calls only the game engine and transform module. The independent solver 
 ## Phase 04 · Autonomous gameplay
 
 See the [module inventory and artifact contract](vault_agent.md) for the local decision path, operator controls, memory rules, replay and independent evaluation.
+
+## Phase 05 · Completion and release
+
+[Live service, audit schema and evaluator interfaces](demo_vault.md) · [Independent verifier, archive evaluation and persistence metrics](completion_verifier.md)

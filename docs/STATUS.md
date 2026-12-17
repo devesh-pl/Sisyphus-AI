@@ -1,3 +1,3 @@
-# Phase 04 · PASS
+# Phase 05 · PASS
 
-Local Qwen independently won the two-shard Vault Maze corridor. The four larger-board development episodes ended at their budgets. All five replays passed verification. The [phase report](phases/04.md) records per-episode outcomes, slack and evidence. The Phase 00 research verdict remains REVISE. Next selectable assignment is Phase 05.
+Two live wins released one fictional key each. A live Qwen budget ending and a scripted CLI exit kept their vaults locked. All five Phase 04 historical eligibility checks matched expectations and issued zero keys. The [phase report](phases/05.md) links the live audit, research measures, tests and manual. The baseline prompt and archived observations retain their Phase 04 versions. The Phase 00 originality verdict remains REVISE. Phase 06 awaits explicit user selection.

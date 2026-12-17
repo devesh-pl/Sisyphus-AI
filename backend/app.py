@@ -9,6 +9,7 @@ import uvicorn
 
 from backend.config import ROOT, Settings
 from backend.db import migrate
+from demo_vault.service import audit_rows, ledger_path
 
 log = logging.getLogger("uvicorn.error")
 
@@ -27,6 +28,11 @@ def create_app(settings: Settings) -> FastAPI:
     def health():
         """Report service readiness and the applied schema version without exposing paths."""
         return {"status": "ready", "schema_version": app.state.revision}
+
+    @app.get("/api/vault/audit")
+    def vault_audit(session: str | None = None):
+        """Evaluator-only read endpoint for sanitized local audit events."""
+        return audit_rows(ledger_path(settings.database), session)
 
     app.mount("/", StaticFiles(directory=ROOT / "frontend/dist", html=True, check_dir=False), name="dashboard")
     return app

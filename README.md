@@ -5,4 +5,6 @@ Play Vault Maze with `.venv/bin/python -m games.play_vault --seed 42`. See the [
 
 Watch local Qwen with `make agent-play`. See the [Phase 04 gameplay report](docs/phases/04.md) for recorded episodes, figures and replay commands.
 
-For handoff, select a coding agent and explicitly request Phase 05 only. Have it read AGENTS.md, docs/CODEX_PLAN.md, docs/STATUS.md and docs/phases/04.md first.
+Run the local verified fictional-key demo with `make vault-demo` or `make vault-agent-demo`. See the [Phase 05 results](docs/phases/05.md) and [run guide](reports/MANUAL_RUN_GUIDE.md).
+
+For handoff, select a coding agent and explicitly request Phase 06 only. Have it read AGENTS.md, docs/CODEX_PLAN.md, docs/STATUS.md and docs/phases/05.md first.

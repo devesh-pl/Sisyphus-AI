@@ -84,13 +84,19 @@ def layout_for(name: str, seed: int, budget: int | None):
     return fixture(seed, sealed=name == "sealed", budget=default if budget is None else budget)
 
 
-def episode(args, model):
+def episode(args, model, *, source="autonomous"):
     """Create a fresh run ID. A reset closes the current run before constructing a new one."""
     base = layout_for(args.layout, args.seed, args.budget)
     layout, mapping = transform(base, args.orientation)
-    game = Game(layout)
     folder = args.output / uuid.uuid4().hex
     folder.mkdir(parents=True)
+    vault_enabled = getattr(args, "vault", False)
+    if vault_enabled:
+        from demo_vault.service import LiveGame
+        game = LiveGame(layout, folder.name, source, args.orientation, model["file"])
+        game.progress()
+    else:
+        game = Game(layout)
     manifest = {"id": folder.name, "kind": "engineering_smoke", "confirmatory_eligible": False,
                 "utc": datetime.now(timezone.utc).isoformat(), "model": model, "platform": platform.platform(),
                 "python": platform.python_version(), "prompt_version": PROMPT_VERSION, "system": SYSTEM,
@@ -128,6 +134,8 @@ def episode(args, model):
                     continue
                 paused = cmd != "run"
             control.step()
+            if vault_enabled:
+                game.progress()
             if args.delay:
                 time.sleep(args.delay)
     except (KeyboardInterrupt, EOFError):
@@ -137,6 +145,9 @@ def episode(args, model):
     dump(folder/"outcome.json", {"ending": control.outcome, "detail": control.detail,
                                 "actions": len(control.history), "utc": datetime.now(timezone.utc).isoformat()})
     print("Outcome", control.outcome, flush=True)
+    if vault_enabled:
+        event = game.present("reset" if control.detail == "reset" else control.outcome)
+        dump(folder/"vault_audit.json", event)
     return folder, control.detail == "reset"
 
 
@@ -151,9 +162,12 @@ def main():
     parser.add_argument("--memory", choices=POLICIES, default="last5")
     parser.add_argument("--delay", type=float, default=0)
     parser.add_argument("--step", action="store_true")
-    parser.add_argument("--output", type=Path, default=ROOT/"outputs/phase-04/episodes")
+    parser.add_argument("--output", type=Path)
+    parser.add_argument("--vault", action="store_true")
     parser.add_argument("--replay", type=Path)
     args = parser.parse_args()
+    if args.output is None:
+        args.output = ROOT/"outputs"/("phase-05" if args.vault else "phase-04")/"episodes"
     if not math.isfinite(args.delay) or args.delay < 0 or (args.budget is not None and args.budget < 1):
         parser.error("Budget must be positive and delay nonnegative")
     if args.replay:

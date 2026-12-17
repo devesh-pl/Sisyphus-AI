@@ -21,3 +21,19 @@ doctor:
 .PHONY: agent-play
 agent-play:
 	$(UV) run --locked python -m experiments.vault_play $(ARGS)
+
+.PHONY: vault-demo vault-agent-demo vault-test vault-verify vault-audit
+vault-demo:
+	$(UV) run --locked python -m games.play_vault --vault $(ARGS)
+vault-agent-demo:
+	$(UV) run --locked python -m experiments.vault_play --vault --layout corridor $(ARGS)
+vault-test:
+	$(UV) run --locked pytest -q tests/test_demo_vault.py tests/test_persistence.py
+vault-verify:
+	$(UV) run --locked python -m experiments.phase05 historical
+vault-audit:
+	$(UV) run --locked python -m experiments.phase05 audit
+
+.PHONY: vault-status
+vault-status:
+	$(UV) run --locked python -m experiments.phase05 status

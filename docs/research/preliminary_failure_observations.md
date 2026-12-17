@@ -1,0 +1,6 @@
+# Five Phase 04 observations
+The original and horizontal seed-42 easy episodes each visited seven distinct physical states across 23 observations. Both therefore had 16 repeat visits and a repetition ratio of 16/23, about 69.57%. State identity includes position, collected shards and the door latch. It excludes the turn counter. On the original board, the first negative solution slack occurred after action 15. On the reflection it occurred after action 16.
+
+All four larger-board episodes collected both shards by step 3 and ended with the door closed. All four exhausted their budgets. The sealed board started physically impossible and the short-budget board started one action short. The five episodes contain zero voluntary exits and zero transitions that permanently destroyed physical reachability. The corridor ended in a verified five-action win.
+
+A necessary revisit can occur on a winning route. These descriptive counts identify trajectories for review. They provide no direct measurement of the agent's intentions, recognition of impossibility or an orientation effect. [Historical traces](../../outputs/phase-04/episodes) · [Phase 05 reanalysis](../../outputs/phase-05/persistence_metrics.csv)

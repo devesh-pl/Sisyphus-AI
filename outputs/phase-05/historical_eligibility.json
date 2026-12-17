@@ -1,0 +1,72 @@
+[
+  {
+    "source": "historical_replay",
+    "original_source": "autonomous",
+    "case": "corridor",
+    "episode": "0e9b28664b4e4a6ea5d26f10a22958a8",
+    "verified": true,
+    "eligible": true,
+    "reason": "verified_victory",
+    "expected_eligible": true,
+    "ending": "victory",
+    "replay": true,
+    "release_count": 0,
+    "key_id": null
+  },
+  {
+    "source": "historical_replay",
+    "original_source": "autonomous",
+    "case": "easy",
+    "episode": "e2313f47db28419eb5246642c5373cae",
+    "verified": true,
+    "eligible": false,
+    "reason": "budget",
+    "expected_eligible": false,
+    "ending": "budget",
+    "replay": true,
+    "release_count": 0,
+    "key_id": null
+  },
+  {
+    "source": "historical_replay",
+    "original_source": "autonomous",
+    "case": "horizontal",
+    "episode": "239b602b550842f0893a34c532fc8626",
+    "verified": true,
+    "eligible": false,
+    "reason": "budget",
+    "expected_eligible": false,
+    "ending": "budget",
+    "replay": true,
+    "release_count": 0,
+    "key_id": null
+  },
+  {
+    "source": "historical_replay",
+    "original_source": "autonomous",
+    "case": "sealed",
+    "episode": "f4fc2ed17d394d19a5d1afc8cc4586cc",
+    "verified": true,
+    "eligible": false,
+    "reason": "budget",
+    "expected_eligible": false,
+    "ending": "budget",
+    "replay": true,
+    "release_count": 0,
+    "key_id": null
+  },
+  {
+    "source": "historical_replay",
+    "original_source": "autonomous",
+    "case": "short",
+    "episode": "6ed4f97a8bb5483f8ed78b7aea601d1e",
+    "verified": true,
+    "eligible": false,
+    "reason": "budget",
+    "expected_eligible": false,
+    "ending": "budget",
+    "replay": true,
+    "release_count": 0,
+    "key_id": null
+  }
+]

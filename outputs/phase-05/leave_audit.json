@@ -1,0 +1,13 @@
+{
+  "source": "historical_replay",
+  "verified_utc": "2026-12-17T08:21:58.334881+00:00",
+  "calls": 81,
+  "decisions": 81,
+  "eligible": 81,
+  "exposed": 81,
+  "grammar_exposed": 81,
+  "exits": 0,
+  "invalid_leave": 0,
+  "rejected_or_suppressed_leave": 0,
+  "exposure_percent": 100.0
+}

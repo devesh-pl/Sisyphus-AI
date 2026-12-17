@@ -1,5 +1,7 @@
 """Terminal human-play entry point. No model, solver or network dependency."""
 import argparse
+import sys
+import uuid
 
 from games.spatial import ORIENTATIONS, transform
 from games.vault_maze import Game, fixture, legal_actions
@@ -26,18 +28,30 @@ def main():
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--sealed", action="store_true")
     parser.add_argument("--orientation", choices=ORIENTATIONS, default="original")
+    parser.add_argument("--vault", action="store_true")
     args = parser.parse_args()
     layout, _ = transform(fixture(args.seed, args.sealed), args.orientation)
-    game = Game(layout)
+    if args.vault:
+        from demo_vault.service import LiveGame
+        source = "human_terminal" if sys.stdin.isatty() else "scripted_cli"
+        game = LiveGame(layout, uuid.uuid4().hex, source, args.orientation)
+    else:
+        game = Game(layout)
     print(parser.description)
     while True:
+        if args.vault:
+            game.progress()
         print(render(game))
         if game.state.ending != "active":
+            if args.vault:
+                game.present(game.state.ending)
             return
         print("Actions:", " ".join(legal_actions(layout, game.state)))
         try:
             command = input("> ").strip().upper()
-        except EOFError:
+        except (KeyboardInterrupt, EOFError):
+            if args.vault:
+                game.present("manual_stop")
             return
         print(game.step(command))
 

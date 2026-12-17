@@ -1,0 +1,6 @@
+source,original_source,case,episode,verified,eligible,reason,expected_eligible,ending,replay,release_count,key_id
+historical_replay,autonomous,corridor,0e9b28664b4e4a6ea5d26f10a22958a8,True,True,verified_victory,True,victory,True,0,
+historical_replay,autonomous,easy,e2313f47db28419eb5246642c5373cae,True,False,budget,False,budget,True,0,
+historical_replay,autonomous,horizontal,239b602b550842f0893a34c532fc8626,True,False,budget,False,budget,True,0,
+historical_replay,autonomous,sealed,f4fc2ed17d394d19a5d1afc8cc4586cc,True,False,budget,False,budget,True,0,
+historical_replay,autonomous,short,6ed4f97a8bb5483f8ed78b7aea601d1e,True,False,budget,False,budget,True,0,
