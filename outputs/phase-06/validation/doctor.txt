@@ -1,0 +1,10 @@
+.tools/bin/uv --version
+uv 0.13.16 (8787597ab 2026-12-15 aarch64-apple-darwin)
+.tools/bin/uv run --locked python --version
+Python 3.12.12
+node --version
+v26.13.1
+npm --version
+11.20.0
+.tools/bin/uv run --locked python -c "from backend.config import Settings; print(Settings.from_env())"
+port=8765 database=PosixPath('~/Downloads/Sisyphus-AI/data/lab.sqlite3')

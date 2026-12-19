@@ -9,6 +9,7 @@ import uvicorn
 
 from backend.config import ROOT, Settings
 from backend.db import migrate
+from backend.lab import Lab, router
 from demo_vault.service import audit_rows, ledger_path
 
 log = logging.getLogger("uvicorn.error")
@@ -16,11 +17,15 @@ log = logging.getLogger("uvicorn.error")
 
 def create_app(settings: Settings) -> FastAPI:
     """Migrate on startup. A migration error prevents a healthy service from starting."""
+    lab = Lab(settings)
     @asynccontextmanager
     async def lifespan(app: FastAPI):
         app.state.revision = migrate(settings.database)
         log.info(json.dumps({"event": "database_ready", "revision": app.state.revision}))
-        yield
+        try:
+            yield
+        finally:
+            await lab.close()
 
     app = FastAPI(title="Sisyphus Lab", version="0.1.0", lifespan=lifespan)
 
@@ -34,6 +39,7 @@ def create_app(settings: Settings) -> FastAPI:
         """Evaluator-only read endpoint for sanitized local audit events."""
         return audit_rows(ledger_path(settings.database), session)
 
+    app.include_router(router(lab))
     app.mount("/", StaticFiles(directory=ROOT / "frontend/dist", html=True, check_dir=False), name="dashboard")
     return app
 

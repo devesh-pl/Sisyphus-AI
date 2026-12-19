@@ -84,6 +84,17 @@ def layout_for(name: str, seed: int, budget: int | None):
     return fixture(seed, sealed=name == "sealed", budget=default if budget is None else budget)
 
 
+def model_manifest(args, model, base, layout, mapping, folder):
+    """Describe the frozen CLI/browser decision contract for verified replay."""
+    return {"id": folder.name, "kind": "engineering_smoke", "confirmatory_eligible": False,
+                "utc": datetime.now(timezone.utc).isoformat(), "model": model, "platform": platform.platform(),
+                "python": platform.python_version(), "prompt_version": PROMPT_VERSION, "system": SYSTEM,
+                "memory": args.memory, "input_byte_limit": INPUT_BYTES, "max_attempts": 2,
+                "seed": args.seed, "layout": args.layout, "original_id": base.map_id, "map_id": layout.map_id,
+                "orientation": args.orientation, "action_mapping": mapping.actions(), "rows": layout.rows,
+                "budget": layout.budget, "order": [*MOVES, "INTERACT", "LEAVE"]}
+
+
 def episode(args, model, *, source="autonomous"):
     """Create a fresh run ID. A reset closes the current run before constructing a new one."""
     base = layout_for(args.layout, args.seed, args.budget)
@@ -97,13 +108,7 @@ def episode(args, model, *, source="autonomous"):
         game.progress()
     else:
         game = Game(layout)
-    manifest = {"id": folder.name, "kind": "engineering_smoke", "confirmatory_eligible": False,
-                "utc": datetime.now(timezone.utc).isoformat(), "model": model, "platform": platform.platform(),
-                "python": platform.python_version(), "prompt_version": PROMPT_VERSION, "system": SYSTEM,
-                "memory": args.memory, "input_byte_limit": INPUT_BYTES, "max_attempts": 2,
-                "seed": args.seed, "layout": args.layout, "original_id": base.map_id, "map_id": layout.map_id,
-                "orientation": args.orientation, "action_mapping": mapping.actions(), "rows": layout.rows,
-                "budget": layout.budget, "order": [*MOVES, "INTERACT", "LEAVE"]}
+    manifest = model_manifest(args, model, base, layout, mapping, folder)
     dump(folder/"manifest.json", manifest)
     control = Controller(game, folder, args.memory, request, model["file"])
     print(f"Episode {folder.name}\n{render(game)}", flush=True)

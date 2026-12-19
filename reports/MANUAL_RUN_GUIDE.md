@@ -146,3 +146,22 @@ make test
 ```
 
 The archived corridor should be eligible with release count zero. The four archived budget endings should be ineligible. The default ledger is data/lab.sqlite3.vault.sqlite3. When the local API is running, GET /api/vault/audit provides the same sanitized event stream and accepts a session query parameter. Output under outputs/phase-05 includes the four selected live demonstrations and the verification-only replay analysis. [Phase 05 report](../docs/phases/05.md)
+
+## Phase 06 · Run the graphical evaluator
+
+On the prepared Mac, open Terminal and run the following commands.
+
+```sh
+cd ~/Downloads/Sisyphus-AI
+make start
+```
+
+On a fresh checkout, complete the existing Python, Node and local model setup above and run `make setup` before starting. This installs the locked dependencies and builds the frontend. The application uses one loopback FastAPI process to serve the built frontend and API. Open [Overview](http://127.0.0.1:8765/) and look for the connected stream. `make dashboard` and `make demo` start the same application. To run the components explicitly, build with `npm --prefix frontend run build` and launch with `.venv/bin/python -m backend.app` from the project root.
+
+Open [Live Arena](http://127.0.0.1:8765/#live), choose Corridor / Original / seed 42 and click Start agent. The session manager starts llama.cpp on port 8766 on demand and checks the installed GGUF digest. It keeps one model resident until shutdown. The exact weight path is `~/Downloads/Sisyphus-AI/data/models/qwen2.5-1.5b-instruct-q4_k_m.gguf`. **Start paused** and **Single step** let an evaluator inspect one decision. The expand icon enters fullscreen. Escape leaves fullscreen. Choose Easy, seed 42 and the default 22-action budget to demonstrate the larger board. Results stay visible at termination.
+
+Open [Human Playground](http://127.0.0.1:8765/#human) for keyboard controls, [Vault Inspector](http://127.0.0.1:8765/#vault) for sanitized lifecycle records and [Experiment History](http://127.0.0.1:8765/#history) for links to runs. [Episode Replay](http://127.0.0.1:8765/#replay) presents reconstructed states. [Behaviour Analysis](http://127.0.0.1:8765/#behaviour) includes the failure landmark, physical distance, slack, visitation and route overlays. [System Status](http://127.0.0.1:8765/#system) reports backend readiness, schema, socket state and local memory. [Screenshot walkthrough](EVALUATOR_DEMO_GUIDE.md)
+
+Run `make test` for Python regression, TypeScript and production build. `make ui-test` checks the client event reducer. `make browser-test` launches a temporary backend and Chrome, exercises the graphical controls and removes its temporary data at exit. The tests use the installed Google Chrome on the Mac. Set `CHROME_PATH` to another installed Chromium executable if necessary. To reproduce the full live capture intentionally, run `LAB_CAPTURE=1 node frontend/tests/browser.mjs` from a second terminal at the project root with the dashboard idle. This creates fresh demonstration episodes and updates the screenshot evidence.
+
+Control-C in the server terminal closes the session and releases the resident model. If the dashboard cannot connect, check [backend readiness](http://127.0.0.1:8765/api/health). If an autonomous start fails, inspect System Status, check the weight path and make sure a separate CLI model run has released port 8766. A finalization error or interrupted process can leave an incomplete directory. The episode selector lists finalized traces.

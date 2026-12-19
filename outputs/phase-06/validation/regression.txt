@@ -1,0 +1,23 @@
+.tools/bin/uv run --locked pytest -q
+.......................................................................  [100%]
+=============================== warnings summary ===============================
+.venv/lib/python3.12/site-packages/fastapi/testclient.py:1
+  ~/Downloads/Sisyphus-AI/.venv/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+71 passed, 1 warning in 1.60s
+npm --prefix frontend run build
+
+> sisyphus-lab@0.1.0 build
+> tsc --noEmit && vite build
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 2246 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.46 kB │ gzip:  0.30 kB
+dist/assets/index-BDHg8DYe.css   12.23 kB │ gzip:  3.83 kB
+dist/assets/index-DlswDilr.js   268.68 kB │ gzip: 85.55 kB
+✓ built in 1.02s

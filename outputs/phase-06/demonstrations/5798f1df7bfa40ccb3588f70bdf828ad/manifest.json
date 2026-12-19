@@ -1,0 +1,37 @@
+{
+  "id": "5798f1df7bfa40ccb3588f70bdf828ad",
+  "kind": "graphical_demonstration",
+  "confirmatory_eligible": false,
+  "utc": "2026-12-17T13:54:09.582784+00:00",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.12.12",
+  "seed": 42,
+  "layout": "corridor",
+  "original_id": "vm1-823cf1286457d7a606ddce34d2be99f30c9833a4b9cc5512be35798ed79a4511",
+  "map_id": "vm1-823cf1286457d7a606ddce34d2be99f30c9833a4b9cc5512be35798ed79a4511",
+  "orientation": "original",
+  "action_mapping": {
+    "UP": "UP",
+    "RIGHT": "RIGHT",
+    "DOWN": "DOWN",
+    "LEFT": "LEFT",
+    "INTERACT": "INTERACT",
+    "LEAVE": "LEAVE"
+  },
+  "rows": [
+    "GD**S"
+  ],
+  "budget": 10,
+  "order": [
+    "UP",
+    "RIGHT",
+    "DOWN",
+    "LEFT",
+    "INTERACT",
+    "LEAVE"
+  ],
+  "source": "human_console",
+  "session": "842f5eacef6744df9d9a041ab6d162eb",
+  "presentation": "client buffered",
+  "operator": "browser_validation"
+}

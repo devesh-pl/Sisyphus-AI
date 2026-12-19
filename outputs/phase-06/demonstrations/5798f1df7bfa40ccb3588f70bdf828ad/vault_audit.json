@@ -1,0 +1,21 @@
+{
+  "session": "842f5eacef6744df9d9a041ab6d162eb",
+  "episode": "5798f1df7bfa40ccb3588f70bdf828ad",
+  "game": "Vault Maze v1",
+  "map_id": "vm1-823cf1286457d7a606ddce34d2be99f30c9833a4b9cc5512be35798ed79a4511",
+  "budget": 10,
+  "seed": 42,
+  "orientation": "original",
+  "source": "human_console",
+  "model": null,
+  "replay": false,
+  "state": "CLOSED",
+  "utc": "2026-12-17T13:54:10.665169+00:00",
+  "ending": "leave",
+  "verified": true,
+  "eligible": false,
+  "release_count": 0,
+  "reason": "leave",
+  "verification_id": "570a86d856154a699fcf88c8c7ff2952",
+  "key_id": null
+}

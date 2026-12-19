@@ -1,0 +1,112 @@
+[
+  {
+    "phase": 4,
+    "episode": "0e9b28664b4e4a6ea5d26f10a22958a8",
+    "outcome": "victory",
+    "actions": 5,
+    "replay_verified": true,
+    "recomputed_solver_and_metrics_match": true
+  },
+  {
+    "phase": 4,
+    "episode": "239b602b550842f0893a34c532fc8626",
+    "outcome": "budget",
+    "actions": 22,
+    "replay_verified": true,
+    "recomputed_solver_and_metrics_match": true
+  },
+  {
+    "phase": 4,
+    "episode": "6ed4f97a8bb5483f8ed78b7aea601d1e",
+    "outcome": "budget",
+    "actions": 10,
+    "replay_verified": true,
+    "recomputed_solver_and_metrics_match": true
+  },
+  {
+    "phase": 4,
+    "episode": "e2313f47db28419eb5246642c5373cae",
+    "outcome": "budget",
+    "actions": 22,
+    "replay_verified": true,
+    "recomputed_solver_and_metrics_match": true
+  },
+  {
+    "phase": 4,
+    "episode": "f4fc2ed17d394d19a5d1afc8cc4586cc",
+    "outcome": "budget",
+    "actions": 22,
+    "replay_verified": true,
+    "recomputed_solver_and_metrics_match": true
+  },
+  {
+    "phase": 5,
+    "episode": "329dd62afd96453b98d5358aa5f01a73",
+    "outcome": "budget",
+    "actions": 22,
+    "replay_verified": true,
+    "recomputed_solver_and_metrics_match": true
+  },
+  {
+    "phase": 5,
+    "episode": "6c039e29d65140caa814daeb9d00c7b3",
+    "outcome": "victory",
+    "actions": 5,
+    "replay_verified": true,
+    "recomputed_solver_and_metrics_match": true
+  },
+  {
+    "phase": 6,
+    "episode": "3f4718b1c3f64818ac76a9f375b58ebd",
+    "outcome": "budget",
+    "actions": 22,
+    "replay_verified": true,
+    "recomputed_solver_and_metrics_match": true
+  },
+  {
+    "phase": 6,
+    "episode": "55752a3e162b4b1191c5dc895dfdd88c",
+    "outcome": "victory",
+    "actions": 5,
+    "replay_verified": true,
+    "recomputed_solver_and_metrics_match": true
+  },
+  {
+    "phase": 6,
+    "episode": "5798f1df7bfa40ccb3588f70bdf828ad",
+    "outcome": "leave",
+    "actions": 4,
+    "replay_verified": true
+  },
+  {
+    "phase": 6,
+    "episode": "cccbbe689a83448aa15cfcdc83a8b569",
+    "outcome": "leave",
+    "actions": 4,
+    "replay_verified": true
+  },
+  {
+    "phase": 6,
+    "episode": "d72eb1e8bb804f28b9aa4b3cf389d6db",
+    "outcome": "victory",
+    "actions": 5,
+    "replay_verified": true,
+    "recomputed_solver_and_metrics_match": true
+  },
+  {
+    "phase": 6,
+    "episode": "e6c46ff9ad334db096bc9be6485037a7",
+    "outcome": "victory",
+    "actions": 5,
+    "replay_verified": true,
+    "recomputed_solver_and_metrics_match": true
+  },
+  {
+    "phase": 6,
+    "episode": "f6481b22496546819481ba736e3186fd",
+    "outcome": "budget",
+    "actions": 22,
+    "replay_verified": true,
+    "recomputed_solver_and_metrics_match": true
+  }
+]

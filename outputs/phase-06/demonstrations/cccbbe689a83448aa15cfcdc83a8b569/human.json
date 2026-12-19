@@ -1,0 +1,30 @@
+[
+  {
+    "step": 1,
+    "action": "LEFT",
+    "event": "collected",
+    "pre_hash": "76d757a116cd1d37a4eb418189c30e8b6874234c3064c5892069d7c87dcd91e8",
+    "post_hash": "8bf5880146bdd733953d8413260731e57b67e601c9d97d58bdb97945fbb47505"
+  },
+  {
+    "step": 2,
+    "action": "LEFT",
+    "event": "collected",
+    "pre_hash": "8bf5880146bdd733953d8413260731e57b67e601c9d97d58bdb97945fbb47505",
+    "post_hash": "eaec5e7ef3c8c09dc33a66f7606032d7a2d77bb370435a6d0dcc94c93e8d4861"
+  },
+  {
+    "step": 3,
+    "action": "INTERACT",
+    "event": "door_opened",
+    "pre_hash": "eaec5e7ef3c8c09dc33a66f7606032d7a2d77bb370435a6d0dcc94c93e8d4861",
+    "post_hash": "95611f0b051069661d3196dd5d22416df86c3992153286f265c7738b489a710a"
+  },
+  {
+    "step": 4,
+    "action": "LEAVE",
+    "event": "leave",
+    "pre_hash": "95611f0b051069661d3196dd5d22416df86c3992153286f265c7738b489a710a",
+    "post_hash": "9e47219e6ab73679b66f49808e1bdfcd0526a0b6387d5426a581ea850b1e22e2"
+  }
+]

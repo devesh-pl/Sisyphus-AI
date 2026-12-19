@@ -37,3 +37,13 @@ vault-audit:
 .PHONY: vault-status
 vault-status:
 	$(UV) run --locked python -m experiments.phase05 status
+
+.PHONY: dashboard demo ui-test browser-test
+dashboard demo: start
+
+ui-test:
+	npm --prefix frontend run build
+	node --test frontend/tests/stream.mjs
+
+browser-test: ui-test
+	$(UV) run --locked python frontend/tests/isolated.py

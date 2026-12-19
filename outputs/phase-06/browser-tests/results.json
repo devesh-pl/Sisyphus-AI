@@ -1,0 +1,292 @@
+{
+  "checks": [
+    {
+      "name": "Overview receives the backend stream and engine geometry",
+      "ms": 478
+    },
+    {
+      "name": "Live Arena previews the authoritative corridor",
+      "ms": 337
+    },
+    {
+      "name": "Genuine local inference collects both shards at ordered boundaries",
+      "ms": 4773
+    },
+    {
+      "name": "Independent model opens the door and reaches verified victory",
+      "ms": 3847
+    },
+    {
+      "name": "Sanitized release and ordered verification lifecycle",
+      "ms": 259
+    },
+    {
+      "name": "Continuous Easy 42 autonomous demonstration retains its terminal board",
+      "ms": 7292
+    },
+    {
+      "name": "Keyboard movement and interaction match server frames; HUMAN leave is explicit",
+      "ms": 1442
+    },
+    {
+      "name": "Historical reconstruction, transport, landmark and route overlay",
+      "ms": 2530
+    },
+    {
+      "name": "Both Phase 04 losses, all twelve plots and unavailable evidence",
+      "ms": 705
+    },
+    {
+      "name": "History opens selected verified replay and system health is measured",
+      "ms": 361
+    },
+    {
+      "name": "Reconnect resumes the real stream and all collected frame hashes match replay",
+      "ms": 601
+    }
+  ],
+  "screens": [
+    {
+      "name": "01-overview",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "name": "01-overview",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "01-overview",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "name": "02-live-arena",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "name": "02-live-arena",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "02-live-arena",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "name": "03-autonomous",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "name": "03-autonomous",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "03-autonomous",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "name": "05-shard",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "name": "05-shard",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "05-shard",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "name": "06-door",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "name": "06-door",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "06-door",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "name": "14-fullscreen",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "name": "14-fullscreen",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "14-fullscreen",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "name": "07-victory",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "name": "07-victory",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "07-victory",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "name": "09-vault-inspector",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "name": "09-vault-inspector",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "09-vault-inspector",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "name": "08-budget",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "name": "08-budget",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "08-budget",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "name": "04-human",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "name": "04-human",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "04-human",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "name": "10-replay",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "name": "10-replay",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "10-replay",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "name": "12-landmark",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "name": "12-landmark",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "12-landmark",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "name": "13-route-comparison",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "name": "13-route-comparison",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "13-route-comparison",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "name": "11-behaviour",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "name": "11-behaviour",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "11-behaviour",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "name": "16-slack-graph",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "name": "16-slack-graph",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "16-slack-graph",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "name": "15-system",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "name": "15-system",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "15-system",
+      "width": 1920,
+      "height": 1080
+    }
+  ],
+  "errors": [],
+  "engine": "159.0.8154.60"
+}

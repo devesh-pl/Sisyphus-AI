@@ -1,0 +1,22 @@
+{
+  "firstConnectedBoardMs": 105,
+  "startToFirstDisplayedDecisionMs": 2898,
+  "runtimeSnapshot": {
+    "epoch": "b0198284833644fb8a925497034dbb2b",
+    "phase": "ended",
+    "active": "5798f1df7bfa40ccb3588f70bdf828ad",
+    "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "installed": true,
+    "runtime": true,
+    "loaded": true,
+    "model_rss_bytes": 1043103744,
+    "last_request_seconds": 0.262834,
+    "digest": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+    "digest_verified": true,
+    "context": 2048,
+    "memory_policy": "last5",
+    "errors": [],
+    "backend_peak_rss_bytes": 56573952
+  },
+  "totalValidationSeconds": 22.725454125
+}

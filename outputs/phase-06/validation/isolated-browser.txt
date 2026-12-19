@@ -1,0 +1,37 @@
+npm --prefix frontend run build
+
+> sisyphus-lab@0.1.0 build
+> tsc --noEmit && vite build
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 2246 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.46 kB │ gzip:  0.30 kB
+dist/assets/index-BDHg8DYe.css   12.23 kB │ gzip:  3.83 kB
+dist/assets/index-DlswDilr.js   268.68 kB │ gzip: 85.55 kB
+✓ built in 834ms
+node --test frontend/tests/stream.mjs
+✔ duplicate deliveries are idempotent (0.855041ms)
+✔ a sequence gap forces resynchronization (0.201833ms)
+✔ a backend restart clears stale frames (0.073333ms)
+✔ a replacement session starts with its own sequence (0.416958ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 116.713375
+.tools/bin/uv run --locked python frontend/tests/isolated.py
+PASS Overview receives the backend stream and engine geometry
+PASS Live Arena previews the authoritative corridor
+PASS All six rectangular viewports match the engine geometry and start coordinates
+PASS Keyboard movement and interaction match server frames; HUMAN leave is explicit
+PASS Historical reconstruction, transport, landmark and route overlay
+PASS Both Phase 04 losses, all twelve plots and unavailable evidence
+PASS History opens selected verified replay and system health is measured
+PASS Reconnect resumes the real stream and all collected frame hashes match replay
+8 browser scenarios passed
