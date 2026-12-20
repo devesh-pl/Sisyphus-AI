@@ -3,7 +3,7 @@ import sqlite3
 from contextlib import closing
 from pathlib import Path
 
-REVISION = 1
+REVISION = 2
 
 
 def migrate(path: Path) -> int:
@@ -18,4 +18,9 @@ def migrate(path: Path) -> int:
             db.execute("CREATE TABLE schema_history (revision INTEGER PRIMARY KEY, applied_at TEXT NOT NULL)")
             db.execute("INSERT INTO schema_history VALUES (1, CURRENT_TIMESTAMP)")
             db.execute("PRAGMA user_version=1")
+        if revision < 2:
+            from backend.research_schema import apply
+            apply(db)
+            db.execute("INSERT INTO schema_history VALUES (2, CURRENT_TIMESTAMP)")
+            db.execute("PRAGMA user_version=2")
         return REVISION

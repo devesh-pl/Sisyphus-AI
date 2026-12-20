@@ -1,0 +1,10 @@
+source,category,numerator,denominator,plotted_value
+autonomous,"(0, 0.5]",8,288,8
+autonomous,"(0.5, 1)",1,288,1
+autonomous,1,119,288,119
+autonomous,Unavailable,160,288,160
+browser_automation,"(0.5, 1)",1,45,1
+browser_automation,1,44,45,44
+scripted_human_mode,"(0.5, 1)",4,41,4
+scripted_human_mode,1,33,41,33
+scripted_human_mode,Unavailable,4,41,4

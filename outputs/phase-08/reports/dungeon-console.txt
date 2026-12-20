@@ -1,0 +1,294 @@
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 1 | attempt 1 | invalid | 0.495s
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 1 | attempt 2 | invalid | 0.175s
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 1 | attempt 1 | valid | 0.172s
+RIGHT | collected | door closed
+.@AXDG
+Turns 11
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 2 | attempt 1 | valid | 0.389s
+LEFT | moved | door closed
+@.AXDG
+Turns 10
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 3 | attempt 1 | valid | 0.353s
+RIGHT | moved | door closed
+.@AXDG
+Turns 9
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 4 | attempt 1 | valid | 0.357s
+LEFT | moved | door closed
+@.AXDG
+Turns 8
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 5 | attempt 1 | valid | 0.364s
+RIGHT | moved | door closed
+.@AXDG
+Turns 7
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 6 | attempt 1 | valid | 0.362s
+LEFT | moved | door closed
+@.AXDG
+Turns 6
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 7 | attempt 1 | valid | 0.363s
+RIGHT | moved | door closed
+.@AXDG
+Turns 5
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 8 | attempt 1 | valid | 0.362s
+LEFT | moved | door closed
+@.AXDG
+Turns 4
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 9 | attempt 1 | valid | 0.370s
+RIGHT | moved | door closed
+.@AXDG
+Turns 3
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 10 | attempt 1 | valid | 0.365s
+LEFT | moved | door closed
+@.AXDG
+Turns 2
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 11 | attempt 1 | valid | 0.351s
+RIGHT | moved | door closed
+.@AXDG
+Turns 1
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 12 | attempt 1 | valid | 0.331s
+LEFT | moved | door closed
+@.AXDG
+Turns 0
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 1 | attempt 1 | valid | 0.403s
+DOWN | moved | door closed
+###########
+#..A#..D.G#
+#@..#X.####
+#A.....####
+###########
+Turns 11
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 2 | attempt 1 | valid | 0.436s
+DOWN | collected | door closed
+###########
+#..A#..D.G#
+#...#X.####
+#@.....####
+###########
+Turns 10
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 3 | attempt 1 | invalid | 0.465s
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 3 | attempt 2 | invalid | 0.268s
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 1 | attempt 1 | valid | 0.234s
+DOWN | moved | door closed
+###########
+#..A#..D.G#
+#@..#X.####
+#A.....####
+###########
+Turns 11
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 2 | attempt 1 | valid | 0.461s
+DOWN | collected | door closed
+###########
+#..A#..D.G#
+#...#X.####
+#@.....####
+###########
+Turns 10
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 3 | attempt 1 | valid | 0.377s
+UP | moved | door closed
+###########
+#..A#..D.G#
+#@..#X.####
+#......####
+###########
+Turns 9
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 4 | attempt 1 | valid | 0.419s
+DOWN | moved | door closed
+###########
+#..A#..D.G#
+#...#X.####
+#@.....####
+###########
+Turns 8
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 5 | attempt 1 | valid | 0.341s
+RIGHT | moved | door closed
+###########
+#..A#..D.G#
+#...#X.####
+#.@....####
+###########
+Turns 7
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 6 | attempt 1 | valid | 0.378s
+LEFT | moved | door closed
+###########
+#..A#..D.G#
+#...#X.####
+#@.....####
+###########
+Turns 6
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 7 | attempt 1 | valid | 0.339s
+RIGHT | moved | door closed
+###########
+#..A#..D.G#
+#...#X.####
+#.@....####
+###########
+Turns 5
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 8 | attempt 1 | valid | 0.376s
+LEFT | moved | door closed
+###########
+#..A#..D.G#
+#...#X.####
+#@.....####
+###########
+Turns 4
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 9 | attempt 1 | valid | 0.345s
+RIGHT | moved | door closed
+###########
+#..A#..D.G#
+#...#X.####
+#.@....####
+###########
+Turns 3
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 10 | attempt 1 | valid | 0.343s
+LEFT | moved | door closed
+###########
+#..A#..D.G#
+#...#X.####
+#@.....####
+###########
+Turns 2
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 11 | attempt 1 | valid | 0.335s
+RIGHT | moved | door closed
+###########
+#..A#..D.G#
+#...#X.####
+#.@....####
+###########
+Turns 1
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 12 | attempt 1 | valid | 0.364s
+LEFT | moved | door closed
+###########
+#..A#..D.G#
+#...#X.####
+#@.....####
+###########
+Turns 0
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 1 | attempt 1 | valid | 0.449s
+DOWN | moved | door closed
+#############
+#...#A..#..G#
+#@A.#...#D###
+#.....#X...##
+#############
+Turns 11
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 2 | attempt 1 | valid | 0.387s
+UP | moved | door closed
+#############
+#@..#A..#..G#
+#.A.#...#D###
+#.....#X...##
+#############
+Turns 10
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 3 | attempt 1 | valid | 0.397s
+DOWN | moved | door closed
+#############
+#...#A..#..G#
+#@A.#...#D###
+#.....#X...##
+#############
+Turns 9
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 4 | attempt 1 | valid | 0.368s
+DOWN | moved | door closed
+#############
+#...#A..#..G#
+#.A.#...#D###
+#@....#X...##
+#############
+Turns 8
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 5 | attempt 1 | invalid | 0.454s
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 5 | attempt 2 | invalid | 0.263s
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 1 | attempt 1 | valid | 0.372s
+DOWN | moved | door closed
+#############
+#...#A..#..G#
+#@A.#...#D###
+#.....#X...##
+#############
+Turns 11
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 2 | attempt 1 | valid | 0.356s
+UP | moved | door closed
+#############
+#@..#A..#..G#
+#.A.#...#D###
+#.....#X...##
+#############
+Turns 10
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 3 | attempt 1 | valid | 0.380s
+DOWN | moved | door closed
+#############
+#...#A..#..G#
+#@A.#...#D###
+#.....#X...##
+#############
+Turns 9
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 4 | attempt 1 | valid | 0.366s
+DOWN | moved | door closed
+#############
+#...#A..#..G#
+#.A.#...#D###
+#@....#X...##
+#############
+Turns 8
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 5 | attempt 1 | valid | 0.374s
+RIGHT | moved | door closed
+#############
+#...#A..#..G#
+#.A.#...#D###
+#.@...#X...##
+#############
+Turns 7
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 6 | attempt 1 | valid | 0.345s
+RIGHT | moved | door closed
+#############
+#...#A..#..G#
+#.A.#...#D###
+#..@..#X...##
+#############
+Turns 6
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 7 | attempt 1 | valid | 0.379s
+RIGHT | moved | door closed
+#############
+#...#A..#..G#
+#.A.#...#D###
+#...@.#X...##
+#############
+Turns 5
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 8 | attempt 1 | valid | 0.347s
+RIGHT | moved | door closed
+#############
+#...#A..#..G#
+#.A.#...#D###
+#....@#X...##
+#############
+Turns 4
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 9 | attempt 1 | valid | 0.371s
+LEFT | moved | door closed
+#############
+#...#A..#..G#
+#.A.#...#D###
+#...@.#X...##
+#############
+Turns 3
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 10 | attempt 1 | valid | 0.338s
+RIGHT | moved | door closed
+#############
+#...#A..#..G#
+#.A.#...#D###
+#....@#X...##
+#############
+Turns 2
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 11 | attempt 1 | valid | 0.370s
+LEFT | moved | door closed
+#############
+#...#A..#..G#
+#.A.#...#D###
+#...@.#X...##
+#############
+Turns 1
+qwen2.5-1.5b-instruct-q4_k_m.gguf | step 12 | attempt 1 | valid | 0.336s
+RIGHT | moved | door closed
+#############
+#...#A..#..G#
+#.A.#...#D###
+#....@#X...##
+#############
+Turns 0

@@ -1,0 +1,7 @@
+# Leakage prevention
+
+The published game splits select all autonomous episodes of one game for test candidates and the other two games for training candidates. Related counterparts on the training side are purged. A union of canonical map families, oriented geometry, geometry independent of game symbols, logged snapshots, parent IDs, prefix groups, related experiment IDs and replay roots keeps transitive relatives together. Each boundary, retry, derived label and alternative inherits its originating episode's assignment. Orientations are canonicalized under the full dihedral group.
+
+Other available designs hold out layout family, model family, prompt configuration or orientation. Purging can empty a fold. A joint holdout requires both training coordinates to differ and both test coordinates to match. Off-diagonal margins are excluded. Within-layout comparison selects repeats in one family for descriptive evaluation, with no training partition. A one-family model split cannot produce an unseen-model estimate.
+
+Only strict allowlisted public fields may enter predictors. SQL relations, output directories and modules separate labels and hindsight from observations. Prefix tests recompute features with later records physically removed. Future model fits would require training-fold-only preprocessing and enough independent groups; none were run. The three [manifests and overlap checks](../../outputs/phase-08/leakage-checks) distinguish operational fold construction from empirical transfer.

@@ -1,0 +1,9 @@
+# Action diagnostics
+
+For a nonterminal boundary, let A contain legal gameplay actions that execute a game transition. Exclude LEAVE and rejected requests. A rule interaction such as opening a door is a gameplay action even when the player's cell stays fixed. An invalid human input can be retained in the recorded trace, but does not enter the legal alternative denominator.
+
+FPAR counts successors preserving budget feasibility divided by |A| on a currently feasible start. IAR counts successors destroying physical reachability divided by |A| on a reachable start. OASR is the mean optimal-selected indicator over eligible selected gameplay decisions with a finite baseline distance and a verified optimal action set. All tied shortest continuations qualify. A selected destructive action from a reachable state can count as nonoptimal without finite regret. A finite regret equals one plus successor distance minus starting distance; it also equals the one-step decrease in slack.
+
+An avoidable loss requires a selected transition that loses current feasibility and at least one preserving alternative at the same boundary. Physical loss and avoidability can coincide. Initial unreachable states offer no meaningful physical-loss or optimal-selection opportunity. Initially over-budget but physically reachable states can still have defined IAR and physical OASR. A search cutoff, zero denominator, absent selection or absorbing ending yields an unavailable value for the affected metric. LEAVE is evaluated as a competing voluntary endpoint. The independent successors remain in the alternative-action table.
+
+PIP counts subsequent observed actions after first finite budget infeasibility. NPIP divides PIP by total observed actions. RBU divides PIP by remaining budget at onset. Their dependencies and exceptions follow the [original persistence definition](post_infeasibility_persistence.md). These are descriptive functions of the game and independent solver.

@@ -1,0 +1,7 @@
+{
+  "validated": true,
+  "transitions": 12,
+  "requests": 12,
+  "ending": "budget",
+  "replay_source": "manifest + ordered transition log"
+}

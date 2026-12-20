@@ -1,0 +1,1 @@
+{"step":1,"user":"{\"observation\":{\"board\":[\"@AAXDG\"],\"position\":[0,0],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":12,\"previous_result\":null,\"legal_actions\":[\"RIGHT\",\"LEAVE\"],\"game\":\"dungeon\",\"powered\":false,\"crates\":[],\"targets\":[]},\"history\":[]}","selection":{"prior_actions":0,"kept":0,"policy_omitted":0,"context_trimmed":0}}

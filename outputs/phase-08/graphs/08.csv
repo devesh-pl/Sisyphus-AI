@@ -1,0 +1,9 @@
+source,category,numerator,denominator,plotted_value
+autonomous,0,161,288,161
+autonomous,2,93,288,93
+autonomous,Undefined,34,288,34
+browser_automation,0,42,45,42
+browser_automation,Undefined,3,45,3
+scripted_human_mode,0,33,41,33
+scripted_human_mode,2,2,41,2
+scripted_human_mode,Undefined,6,41,6

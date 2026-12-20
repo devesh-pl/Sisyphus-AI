@@ -1,0 +1,7 @@
+{
+  "validated": true,
+  "transitions": 0,
+  "requests": 2,
+  "ending": "technical_failure",
+  "replay_source": "manifest + ordered transition log"
+}

@@ -39,6 +39,8 @@ def main():
                     time.sleep(0.1)
             else:
                 raise RuntimeError("Temporary backend unavailable")
+            subprocess.run([sys.executable,"-m","research.dataset","import"],cwd=root,env=env,check=True)
+            subprocess.run(["node","frontend/tests/dataset.mjs"],cwd=root,env=env,check=True)
             subprocess.run(
                 ["node", "frontend/tests/browser.mjs"], cwd=root, env=env, check=True
             )

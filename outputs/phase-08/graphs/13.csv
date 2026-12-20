@@ -1,0 +1,9 @@
+source,category,numerator,denominator,plotted_value
+autonomous,dungeon / Qwen2.5,8,27,8
+autonomous,puzzle / Qwen2.5,1,27,1
+autonomous,vault / Qwen2.5,18,27,18
+browser_automation,dungeon / keyboard,1,6,1
+browser_automation,puzzle / keyboard,1,6,1
+browser_automation,vault / keyboard,4,6,4
+scripted_human_mode,dungeon / keyboard,3,7,3
+scripted_human_mode,puzzle / keyboard,4,7,4

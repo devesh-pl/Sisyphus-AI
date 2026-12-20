@@ -30,10 +30,24 @@ SAMPLING = {"temperature": 0, "seed": 42, "max_tokens": 32, "response_format": {
             "type": "json_schema", "json_schema": {"name": "action", "schema": SCHEMA}}}
 
 
-def request(user: str, system=SYSTEM):
+def sampling_for(user, policy):
+    """Construct a fresh enum using only the agent-visible ordered mask."""
+    if policy == "vocabulary-v1":
+        return SAMPLING
+    if policy != "legal-mask-v1":
+        raise ValueError("Unknown generation policy")
+    mask = json.loads(user)["observation"]["legal_actions"]
+    vocabulary = SCHEMA["properties"]["name"]["enum"]
+    if not isinstance(mask, list) or not mask or len(set(mask)) != len(mask) or any(a not in vocabulary for a in mask):
+        raise ValueError("Malformed legal mask")
+    schema = dict(SCHEMA, properties={"name": {"type": "string", "enum": mask}})
+    return dict(SAMPLING, response_format={"type": "json_schema", "json_schema": {"name": "action", "schema": schema}})
+
+
+def request(user: str, system=SYSTEM, policy="vocabulary-v1"):
     """Send the exact saved public messages. Grammar restricts syntax and vocabulary only."""
     return chat({"model": MODEL, "messages": [{"role": "system", "content": system},
-                 {"role": "user", "content": user}], **SAMPLING})
+                 {"role": "user", "content": user}], **sampling_for(user, policy)})
 
 
 @contextmanager

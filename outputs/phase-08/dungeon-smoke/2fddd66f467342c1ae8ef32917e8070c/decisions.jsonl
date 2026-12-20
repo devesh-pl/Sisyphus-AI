@@ -1,0 +1,6 @@
+{"step":1,"attempt":1,"raw":"{\"name\":\"DOWN\"}","usage":{"completion_tokens":8,"prompt_tokens":182,"total_tokens":190,"prompt_tokens_details":{"cached_tokens":88}},"status":"valid","action":"DOWN","seconds":0.449244}
+{"step":2,"attempt":1,"raw":"{\"name\":\"UP\"}","usage":{"completion_tokens":6,"prompt_tokens":184,"total_tokens":190,"prompt_tokens_details":{"cached_tokens":91}},"status":"valid","action":"UP","seconds":0.387475}
+{"step":3,"attempt":1,"raw":"{\"name\":\"DOWN\"}","usage":{"completion_tokens":8,"prompt_tokens":185,"total_tokens":193,"prompt_tokens_details":{"cached_tokens":140}},"status":"valid","action":"DOWN","seconds":0.397475}
+{"step":4,"attempt":1,"raw":"{\"name\":\"DOWN\"}","usage":{"completion_tokens":8,"prompt_tokens":187,"total_tokens":195,"prompt_tokens_details":{"cached_tokens":138}},"status":"valid","action":"DOWN","seconds":0.368079}
+{"step":5,"attempt":1,"raw":"{\"name\":\"DOWN\"}","usage":{"completion_tokens":8,"prompt_tokens":188,"total_tokens":196,"prompt_tokens_details":{"cached_tokens":100}},"status":"invalid","error":"ValueError","seconds":0.454202}
+{"step":5,"attempt":2,"raw":"{\"name\":\"DOWN\"}","usage":{"completion_tokens":8,"prompt_tokens":188,"total_tokens":196,"prompt_tokens_details":{"cached_tokens":187}},"status":"invalid","error":"ValueError","seconds":0.263335}

@@ -33,6 +33,7 @@ from games.vault_maze import Game
 class Config(BaseModel):
     """Bounded operator-selectable game parameters."""
 
+    generation_policy: Literal["vocabulary-v1","legal-mask-v1"] = "vocabulary-v1"
     mode: Literal["LIVE", "HUMAN"] = "LIVE"
     game: Literal["vault","dungeon","puzzle"]="vault"
     feedback: Literal["baseline","truthful","misleading","neutral"]="baseline"
@@ -68,7 +69,7 @@ class Lab:
         self.output = Path(
             output
             or os.environ.get(
-                "SISYPHUS_LAB_OUTPUT", ROOT / "outputs/phase-07/demonstrations"
+                "SISYPHUS_LAB_OUTPUT", ROOT / "outputs/demo/sessions"
             )
         )
         self.epoch = uuid.uuid4().hex
@@ -165,7 +166,7 @@ class Lab:
             presentation="client buffered",
             operator=os.environ.get("SISYPHUS_LAB_OPERATOR", "local_evaluator"),
         )
-        manifest.update(game=self.config.game,feedback=self.config.feedback,variant=self.config.variant,
+        manifest.update(generation_policy=self.config.generation_policy, game=self.config.game,feedback=self.config.feedback,variant=self.config.variant,
                         prompt_version=self.config.game+"-v1"+("-C2" if self.config.variant=="C2" else ""),
                         system=instruction(self.config.game,self.config.variant))
         if self.config.mode == "HUMAN":
@@ -191,7 +192,7 @@ class Lab:
         """Run inference off the event loop; stop/pause take effect at the next action boundary."""
         try:
             self.control = Controller(
-                self.game, self.folder, "last5", partial(request,system=instruction(self.config.game,self.config.variant)) if self.decide is request else self.decide, WEIGHTS
+                self.game, self.folder, "last5", partial(request,policy=self.config.generation_policy,system=instruction(self.config.game,self.config.variant)) if self.decide is request else self.decide, WEIGHTS
             )
             model = await asyncio.to_thread(self.acquire_model)
             self.save_manifest(model)
@@ -397,7 +398,7 @@ def router(lab):
         historical = read(ROOT / "outputs/phase-05", "live_audit.json")
         archived = [
             event
-            for phase, path in folders(lab.output)
+            for phase, path in folders(lab.output, include_phase08=True)
             if phase >= 6 and (path / "audit_timeline.json").is_file()
             for event in read(path, "audit_timeline.json")
         ]

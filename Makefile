@@ -18,6 +18,12 @@ doctor:
 	npm --version
 	$(UV) run --locked python -c "from backend.config import Settings; print(Settings.from_env())"
 
+.PHONY: dataset-import dataset-validate dataset-export dataset-summary dataset-graphs dataset-test
+dataset-import dataset-validate dataset-export dataset-summary dataset-graphs:
+	$(UV) run --locked python -m research.dataset $(@:dataset-%=%)
+dataset-test:
+	$(UV) run --locked pytest -q tests/test_dataset.py
+
 .PHONY: agent-play
 agent-play:
 	$(UV) run --locked python -m experiments.vault_play $(ARGS)

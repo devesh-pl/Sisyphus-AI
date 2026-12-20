@@ -39,6 +39,8 @@ def create_app(settings: Settings) -> FastAPI:
         """Evaluator-only read endpoint for sanitized local audit events."""
         return audit_rows(ledger_path(settings.database), session)
 
+    from backend.dataset_api import router as dataset_router
+    app.include_router(dataset_router(settings.database.resolve()))
     app.include_router(router(lab))
     app.mount("/", StaticFiles(directory=ROOT / "frontend/dist", html=True, check_dir=False), name="dashboard")
     return app

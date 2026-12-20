@@ -16,10 +16,10 @@ def test_database_and_health(tmp_path):
     path = tmp_path / "db"
     for _ in range(2):
         with TestClient(create_app(Settings(database=path))) as client:
-            assert client.get("/api/health").json() == {"status": "ready", "schema_version": 1}
+            assert client.get("/api/health").json() == {"status": "ready", "schema_version": 2}
     with sqlite3.connect(path) as db:
-        assert db.execute("SELECT revision FROM schema_history").fetchall() == [(1,)]
-        db.execute("PRAGMA user_version=2")
+        assert db.execute("SELECT revision FROM schema_history").fetchall() == [(1,), (2,)]
+        db.execute("PRAGMA user_version=3")
     with pytest.raises(RuntimeError):
         migrate(path)
 

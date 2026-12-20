@@ -1,0 +1,8 @@
+source,category,numerator,denominator,plotted_value
+autonomous,budget,16,27,16
+autonomous,technical_failure,5,27,5
+autonomous,victory,6,27,6
+browser_automation,leave,3,6,3
+browser_automation,victory,3,6,3
+scripted_human_mode,leave,3,7,3
+scripted_human_mode,victory,4,7,4

@@ -1,0 +1,25 @@
+source,category,numerator,denominator,plotted_value
+autonomous,condition,12,27,0.4444444444444444
+autonomous,confirmatory excluded,27,27,1.0
+autonomous,model_digest,0,27,0.0
+autonomous,parent,27,27,1.0
+autonomous,prefix,27,27,1.0
+autonomous,prompt_version,0,27,0.0
+autonomous,runtime,0,27,0.0
+autonomous,software_commit,27,27,1.0
+browser_automation,condition,2,6,0.3333333333333333
+browser_automation,confirmatory excluded,6,6,1.0
+browser_automation,model_digest,6,6,1.0
+browser_automation,parent,6,6,1.0
+browser_automation,prefix,6,6,1.0
+browser_automation,prompt_version,6,6,1.0
+browser_automation,runtime,6,6,1.0
+browser_automation,software_commit,6,6,1.0
+scripted_human_mode,condition,0,7,0.0
+scripted_human_mode,confirmatory excluded,7,7,1.0
+scripted_human_mode,model_digest,7,7,1.0
+scripted_human_mode,parent,7,7,1.0
+scripted_human_mode,prefix,7,7,1.0
+scripted_human_mode,prompt_version,7,7,1.0
+scripted_human_mode,runtime,7,7,1.0
+scripted_human_mode,software_commit,7,7,1.0

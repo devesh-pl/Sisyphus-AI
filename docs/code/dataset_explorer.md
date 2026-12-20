@@ -1,0 +1,7 @@
+# Dataset Explorer
+
+Run `make dataset-import` and `make start`, then open [Dataset Explorer](http://127.0.0.1:8765/#dataset). Select a game, model, layout, orientation, source, outcome, phase, budget or eligibility filter. Selecting an episode makes its decision attempts, transitions, first events, observable columns, evaluator columns and target rows available in the record-table selector. Open episode replay uses the selected original ID. Missing metadata expands below the table.
+
+`backend.dataset_api.router` registers two read-only GET endpoints on the evaluator app. Its connection uses SQLite read-only mode. The index lists episode provenance, validation outcomes and null counts. The detail route accepts an allowlisted relation, binds the episode ID and rejects quarantined records. It returns zero rows for zero executed actions. The controller has no dependency on these routes.
+
+`frontend/src/Dataset.tsx` renders the filtered catalogue. Dataset owns filters and selected record, Grid paginates the detail table and display renders structured values and unavailable fields. The existing dashboard router mounts the view and retains direct replay URLs. `frontend/tests/dataset.mjs` selects all nine filters in Chrome, inspects both original Dungeon failures, checks every detail table and follows a replay link. The isolated runner imports into its temporary database and runs the original browser regressions afterward. Screenshot capture is opt-in.

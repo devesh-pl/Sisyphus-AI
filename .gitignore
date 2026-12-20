@@ -15,3 +15,6 @@ frontend/dist/
 data/*.sqlite3*
 
 data/models/
+outputs/phase-08/**/rows.csv
+outputs/phase-08/**/rows.jsonl
+outputs/phase-08/**/rows.parquet

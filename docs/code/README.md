@@ -49,3 +49,7 @@ The [frontend inventory](frontend.md) lists the source files, controls and brows
 ## Phase 07 · Three-game interface
 
 See the [registry](game_registry.md), [Dungeon](dungeon.md), [Puzzle Chamber](puzzle_chamber.md) and [reference search](independent_solvers.md). The [feature schema](../research/cross_game_feature_schema.md), [failure labels](../research/failure_prediction_targets.md) and [action evaluator](../research/action_regret.md) document the offline pipeline.
+
+## Phase 08 · Research data and replay
+
+The [database inventory](experiment_database.md), [export and testing guide](dataset_export.md) and [explorer implementation](dataset_explorer.md) document the migration, archive importer, estimands, feature boundaries, CLI, figures and UI entry points. [Decision 0009](../decisions/0009-engineering-dataset.md) records the choice of immutable source material and transactional projections.

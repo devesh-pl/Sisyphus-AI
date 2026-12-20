@@ -1,0 +1,7 @@
+source,category,numerator,denominator,plotted_value
+autonomous,Actions,288,27,288
+autonomous,Calls,298,27,298
+browser_automation,Actions,45,6,45
+browser_automation,Calls,0,6,0
+scripted_human_mode,Actions,41,7,41
+scripted_human_mode,Calls,0,7,0

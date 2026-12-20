@@ -192,3 +192,15 @@ Use the same interpreter as the backend for terminal play, a real model attempt,
 The game IDs are vault, dungeon and puzzle. The tutorial Puzzle solution is RIGHT. For a sealed layout pass `--layout sealed`. Use `--layout short` for a finite physical solution that exceeds the budget. To inspect the irreversible first push, open the supplied episode from [Episode Replay](http://127.0.0.1:8765/#replay/2882ad8665484e0d930f1e7a62d31f75) and compare its first decision with the JSON under `outputs/phase-07/counterfactual-actions`. Each new live or human command creates a new demonstration ID. The export regenerates Phase 07 analyses from the available archives. Existing Phase 03–06 evidence stays in its original directories.
 
 Run `make test`, `make ui-test` and `make browser-test` for routine regression. The opt-in `node frontend/tests/multigame.mjs` command drives the idle local dashboard with scripted keys, saves new episodes and refreshes the three screenshots. The separately labelled C0/C2 exit schedule has already completed. Its launcher refuses a second execution over the recorded schedule.
+
+## Phase 08 · Reproduce the dataset
+
+From the prepared checkout run the following. Import writes the local lab database. Validation independently replays the source archive in a temporary database. Export, summary and graphs work without a running model.
+
+```sh
+cd ~/Downloads/Sisyphus-AI
+make dataset-import dataset-validate dataset-export dataset-summary dataset-graphs dataset-test
+make start
+```
+
+Expect 40 episodes, 374 transitions, 414 observations and 298 attempts. Open [Dataset Explorer](http://127.0.0.1:8765/#dataset) and filter by phase, source, layout or ending. Each selected episode links to replay. Observable rows are in `outputs/phase-08/observable-features/rows.parquet`. Privileged measures, future targets, class-balance tables and figure CSVs have their own directories under `outputs/phase-08`. The manifest lists schemas, source checksums, missing fields and fingerprint. For a fresh rebuild, select a new absolute database file using `SISYPHUS_DB` for the same Make commands. A quarantined record is identified in the validation report; preserve its original bytes while investigating. [Schema and commands](../docs/code/dataset_export.md)

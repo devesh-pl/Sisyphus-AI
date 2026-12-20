@@ -1,0 +1,65 @@
+{
+  "states": [
+    {
+      "step": 0,
+      "position": [
+        0,
+        0
+      ],
+      "physical": "REACHABLE",
+      "distance": 7,
+      "budget": 12,
+      "slack": 5,
+      "delta_slack": null,
+      "visits_to_state": 1,
+      "shards": 0,
+      "door_open": false,
+      "event": null,
+      "victory": false,
+      "turns_since_progress": 0
+    }
+  ],
+  "optimal_reference_positions": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      5,
+      0
+    ]
+  ],
+  "initial_reference_actions": [
+    "RIGHT",
+    "RIGHT",
+    "RIGHT",
+    "INTERACT",
+    "INTERACT",
+    "RIGHT",
+    "RIGHT"
+  ]
+}

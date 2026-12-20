@@ -1,0 +1,9 @@
+source,category,numerator,denominator,plotted_value
+autonomous,dungeon,5,8,0.625
+autonomous,puzzle,0,1,0.0
+autonomous,vault,0,18,0.0
+browser_automation,dungeon,0,1,0.0
+browser_automation,puzzle,0,1,0.0
+browser_automation,vault,0,4,0.0
+scripted_human_mode,dungeon,0,3,0.0
+scripted_human_mode,puzzle,0,4,0.0

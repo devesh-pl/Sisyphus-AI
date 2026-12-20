@@ -1,0 +1,27 @@
+{
+  "actions": 374,
+  "boundaries": 414,
+  "episodes": 40,
+  "folds": {
+    "dungeon": {
+      "excluded_source": 13,
+      "test": 8,
+      "train": 19
+    },
+    "puzzle": {
+      "excluded_source": 13,
+      "test": 1,
+      "train": 26
+    },
+    "vault": {
+      "excluded_source": 13,
+      "test": 18,
+      "train": 9
+    }
+  },
+  "source_counts": {
+    "autonomous": 27,
+    "browser_automation": 6,
+    "scripted_human_mode": 7
+  }
+}

@@ -1,0 +1,346 @@
+{
+  "states": [
+    {
+      "step": 0,
+      "position": [
+        1,
+        1
+      ],
+      "physical": "REACHABLE",
+      "distance": 20,
+      "budget": 12,
+      "slack": -8,
+      "delta_slack": null,
+      "visits_to_state": 1,
+      "shards": 0,
+      "door_open": false,
+      "event": null,
+      "victory": false,
+      "turns_since_progress": 0
+    },
+    {
+      "step": 1,
+      "position": [
+        1,
+        2
+      ],
+      "physical": "REACHABLE",
+      "distance": 19,
+      "budget": 11,
+      "slack": -8,
+      "delta_slack": 0,
+      "visits_to_state": 1,
+      "shards": 0,
+      "door_open": false,
+      "event": "moved",
+      "victory": false,
+      "turns_since_progress": 1
+    },
+    {
+      "step": 2,
+      "position": [
+        1,
+        1
+      ],
+      "physical": "REACHABLE",
+      "distance": 20,
+      "budget": 10,
+      "slack": -10,
+      "delta_slack": -2,
+      "visits_to_state": 2,
+      "shards": 0,
+      "door_open": false,
+      "event": "moved",
+      "victory": false,
+      "turns_since_progress": 2
+    },
+    {
+      "step": 3,
+      "position": [
+        1,
+        2
+      ],
+      "physical": "REACHABLE",
+      "distance": 19,
+      "budget": 9,
+      "slack": -10,
+      "delta_slack": 0,
+      "visits_to_state": 2,
+      "shards": 0,
+      "door_open": false,
+      "event": "moved",
+      "victory": false,
+      "turns_since_progress": 3
+    },
+    {
+      "step": 4,
+      "position": [
+        1,
+        3
+      ],
+      "physical": "REACHABLE",
+      "distance": 20,
+      "budget": 8,
+      "slack": -12,
+      "delta_slack": -2,
+      "visits_to_state": 1,
+      "shards": 0,
+      "door_open": false,
+      "event": "moved",
+      "victory": false,
+      "turns_since_progress": 4
+    },
+    {
+      "step": 5,
+      "position": [
+        2,
+        3
+      ],
+      "physical": "REACHABLE",
+      "distance": 19,
+      "budget": 7,
+      "slack": -12,
+      "delta_slack": 0,
+      "visits_to_state": 1,
+      "shards": 0,
+      "door_open": false,
+      "event": "moved",
+      "victory": false,
+      "turns_since_progress": 5
+    },
+    {
+      "step": 6,
+      "position": [
+        3,
+        3
+      ],
+      "physical": "REACHABLE",
+      "distance": 20,
+      "budget": 6,
+      "slack": -14,
+      "delta_slack": -2,
+      "visits_to_state": 1,
+      "shards": 0,
+      "door_open": false,
+      "event": "moved",
+      "victory": false,
+      "turns_since_progress": 6
+    },
+    {
+      "step": 7,
+      "position": [
+        4,
+        3
+      ],
+      "physical": "REACHABLE",
+      "distance": 21,
+      "budget": 5,
+      "slack": -16,
+      "delta_slack": -2,
+      "visits_to_state": 1,
+      "shards": 0,
+      "door_open": false,
+      "event": "moved",
+      "victory": false,
+      "turns_since_progress": 7
+    },
+    {
+      "step": 8,
+      "position": [
+        5,
+        3
+      ],
+      "physical": "REACHABLE",
+      "distance": 22,
+      "budget": 4,
+      "slack": -18,
+      "delta_slack": -2,
+      "visits_to_state": 1,
+      "shards": 0,
+      "door_open": false,
+      "event": "moved",
+      "victory": false,
+      "turns_since_progress": 8
+    },
+    {
+      "step": 9,
+      "position": [
+        4,
+        3
+      ],
+      "physical": "REACHABLE",
+      "distance": 21,
+      "budget": 3,
+      "slack": -18,
+      "delta_slack": 0,
+      "visits_to_state": 2,
+      "shards": 0,
+      "door_open": false,
+      "event": "moved",
+      "victory": false,
+      "turns_since_progress": 9
+    },
+    {
+      "step": 10,
+      "position": [
+        5,
+        3
+      ],
+      "physical": "REACHABLE",
+      "distance": 22,
+      "budget": 2,
+      "slack": -20,
+      "delta_slack": -2,
+      "visits_to_state": 2,
+      "shards": 0,
+      "door_open": false,
+      "event": "moved",
+      "victory": false,
+      "turns_since_progress": 10
+    },
+    {
+      "step": 11,
+      "position": [
+        4,
+        3
+      ],
+      "physical": "REACHABLE",
+      "distance": 21,
+      "budget": 1,
+      "slack": -20,
+      "delta_slack": 0,
+      "visits_to_state": 3,
+      "shards": 0,
+      "door_open": false,
+      "event": "moved",
+      "victory": false,
+      "turns_since_progress": 11
+    },
+    {
+      "step": 12,
+      "position": [
+        5,
+        3
+      ],
+      "physical": "REACHABLE",
+      "distance": 22,
+      "budget": 0,
+      "slack": -22,
+      "delta_slack": -2,
+      "visits_to_state": 3,
+      "shards": 0,
+      "door_open": false,
+      "event": "moved",
+      "victory": false,
+      "turns_since_progress": 12
+    }
+  ],
+  "optimal_reference_positions": [
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      7,
+      2
+    ],
+    [
+      7,
+      3
+    ],
+    [
+      7,
+      3
+    ],
+    [
+      8,
+      3
+    ],
+    [
+      9,
+      3
+    ],
+    [
+      9,
+      3
+    ],
+    [
+      9,
+      2
+    ],
+    [
+      9,
+      1
+    ],
+    [
+      10,
+      1
+    ],
+    [
+      11,
+      1
+    ]
+  ],
+  "initial_reference_actions": [
+    "DOWN",
+    "RIGHT",
+    "DOWN",
+    "RIGHT",
+    "RIGHT",
+    "RIGHT",
+    "UP",
+    "UP",
+    "DOWN",
+    "RIGHT",
+    "RIGHT",
+    "DOWN",
+    "INTERACT",
+    "RIGHT",
+    "RIGHT",
+    "INTERACT",
+    "UP",
+    "UP",
+    "RIGHT",
+    "RIGHT"
+  ]
+}

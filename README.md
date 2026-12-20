@@ -1,5 +1,9 @@
 # Sisyphus-AI
 
+## Phase 08 · Research dataset
+
+Run `make dataset-import dataset-validate dataset-export`, then `make start` and open [Dataset Explorer](http://127.0.0.1:8765/#dataset). The verified archive contains 40 engineering episodes. [Phase report](docs/phases/08.md) · [Research blocker status](reports/RESEARCH_BLOCKER_STATUS.md) · [Reproduction guide](docs/code/dataset_export.md)
+
 ## Three-game research platform · Phase 07
 
 Run `make start` and open [Sisyphus Lab](http://127.0.0.1:8765/). Select Vault Maze, The Dungeon or Puzzle Chamber in Live Arena or Human Playground. Replay, independent witnesses and action-level consequences are available for evaluator inspection. [Results](docs/phases/07.md) · [Feasibility review](reports/RESEARCH_FEASIBILITY_REVIEW.md) · [Manual](reports/MANUAL_RUN_GUIDE.md)
@@ -16,4 +20,4 @@ Watch local Qwen with `make agent-play`. See the [Phase 04 gameplay report](docs
 
 Run the local verified fictional-key demo with `make vault-demo` or `make vault-agent-demo`. See the [Phase 05 results](docs/phases/05.md) and [run guide](reports/MANUAL_RUN_GUIDE.md).
 
-For handoff, select a coding agent and explicitly request Phase 08. Read AGENTS.md, docs/CODEX_PLAN.md, docs/STATUS.md and docs/phases/07.md first.
+For handoff, select a coding agent and explicitly request the next phase after reviewing AGENTS.md, docs/CODEX_PLAN.md, docs/STATUS.md and docs/phases/08.md.

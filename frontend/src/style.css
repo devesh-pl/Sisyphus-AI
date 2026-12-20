@@ -782,6 +782,13 @@ dl > div:last-child {
   top: 5px;
   border-radius: 50%;
 }
+.dataset { display: grid; gap: 1rem; min-width: 0; }
+.dataset .panel { padding: 1rem; min-width: 0; }
+.dataset .table-wrap { overflow: auto; max-height: 22rem; margin: 1rem 0; }
+.dataset-filters { display: flex; gap: .65rem; flex-wrap: wrap; }
+.dataset label { display: inline-grid; gap: .2rem; }
+.dataset th { position: sticky; top: 0; background: #142636; }
+.dataset button[aria-pressed=true] { color: #69ded5; }
 .table-wrap {
   overflow: auto;
 }

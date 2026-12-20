@@ -1,0 +1,24 @@
+> tsc --noEmit && vite build
+✓ built in 975ms
+✔ duplicate deliveries are idempotent (1.264792ms)
+✔ a sequence gap forces resynchronization (0.217375ms)
+✔ a backend restart clears stale frames (0.384834ms)
+✔ a replacement session starts with its own sequence (0.062209ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 117.518583
+PASS dataset explorer: filters, attempts, zero transitions, evaluation, targets and replay
+PASS Overview receives the backend stream and engine geometry
+PASS Live Arena previews the authoritative corridor
+PASS All six rectangular viewports match the engine geometry and start coordinates
+PASS Keyboard movement and interaction match server frames; HUMAN leave is explicit
+PASS Historical reconstruction, transport, landmark and route overlay
+PASS Both Phase 04 losses, all twelve plots and unavailable evidence
+PASS History opens selected verified replay and system health is measured
+PASS Reconnect resumes the real stream and all collected frame hashes match replay
+8 browser scenarios passed

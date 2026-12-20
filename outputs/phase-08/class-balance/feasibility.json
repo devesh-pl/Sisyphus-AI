@@ -1,0 +1,103 @@
+{
+  "outcomes": {
+    "T1": {
+      "classification": "INSUFFICIENT_SAMPLE",
+      "eligible_boundaries": 131,
+      "eligible_episodes": 17,
+      "families": 4,
+      "positive_families": 2,
+      "positives": 66
+    },
+    "T2": {
+      "classification": "INSUFFICIENT_SAMPLE",
+      "eligible_boundaries": 260,
+      "eligible_episodes": 26,
+      "families": 6,
+      "positive_families": 1,
+      "positives": 1
+    },
+    "T3": {
+      "classification": "INSUFFICIENT_SAMPLE",
+      "eligible_boundaries": 131,
+      "eligible_episodes": 17,
+      "families": 4,
+      "positive_families": 3,
+      "positives": 67
+    },
+    "T4": {
+      "classification": "INSUFFICIENT_VARIATION",
+      "eligible_boundaries": 293,
+      "eligible_episodes": 27,
+      "families": 7,
+      "positive_families": 0,
+      "positives": 0
+    },
+    "T5": {
+      "classification": "INSUFFICIENT_SAMPLE",
+      "eligible_boundaries": 293,
+      "eligible_episodes": 27,
+      "families": 7,
+      "positive_families": 1,
+      "positives": 30
+    },
+    "T7": {
+      "classification": "INSUFFICIENT_SAMPLE",
+      "eligible_boundaries": 293,
+      "eligible_episodes": 27,
+      "families": 7,
+      "positive_families": 3,
+      "positives": 11
+    },
+    "post_infeasibility_persistence": {
+      "classification": "INSUFFICIENT_SAMPLE",
+      "distribution": {
+        "6": 2,
+        "7": 5
+      },
+      "eligible_episodes": 7,
+      "families": 2
+    },
+    "repetitive_nonprogress": {
+      "classification": "INSUFFICIENT_SAMPLE",
+      "distribution": {
+        "0": 6,
+        "1": 17
+      },
+      "eligible_episodes": 23,
+      "families": 7
+    }
+  },
+  "summary": {
+    "accepted": 288,
+    "autonomous": 27,
+    "calls": 298,
+    "finite_budget_losses": 7,
+    "initially_over_budget": 9,
+    "initially_unreachable": 1,
+    "mixed_exit_groups": 0,
+    "mixed_model_layout_groups": 3,
+    "model_layout_groups": 7,
+    "opportunities": 293,
+    "outcomes": {
+      "budget": 16,
+      "technical_failure": 5,
+      "victory": 6
+    },
+    "outcomes_by_source": {
+      "autonomous": {
+        "budget": 16,
+        "technical_failure": 5,
+        "victory": 6
+      },
+      "browser_automation": {
+        "leave": 3,
+        "victory": 3
+      },
+      "scripted_human_mode": {
+        "leave": 3,
+        "victory": 4
+      }
+    },
+    "physical_deadlocks": 1
+  }
+}

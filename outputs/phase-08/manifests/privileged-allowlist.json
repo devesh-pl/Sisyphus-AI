@@ -1,0 +1,22 @@
+[
+  "physical",
+  "feasible",
+  "distance",
+  "slack",
+  "regret",
+  "optimal",
+  "preserving",
+  "destructive",
+  "fpar",
+  "iar",
+  "optimal_selected",
+  "avoidable",
+  "first_budget_loss",
+  "first_physical_loss",
+  "first_avoidable_loss",
+  "verified_victory",
+  "feedback",
+  "pip",
+  "npip",
+  "rbu"
+]

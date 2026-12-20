@@ -1,0 +1,5 @@
+source,category,numerator,denominator,plotted_value
+autonomous,0,22,27,22
+autonomous,2,5,27,5
+browser_automation,0,6,6,6
+scripted_human_mode,0,7,7,7

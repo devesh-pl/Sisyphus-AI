@@ -1,0 +1,156 @@
+{
+  "states": [
+    {
+      "step": 0,
+      "position": [
+        1,
+        1
+      ],
+      "physical": "REACHABLE",
+      "distance": 18,
+      "budget": 12,
+      "slack": -6,
+      "delta_slack": null,
+      "visits_to_state": 1,
+      "shards": 0,
+      "door_open": false,
+      "event": null,
+      "victory": false,
+      "turns_since_progress": 0
+    },
+    {
+      "step": 1,
+      "position": [
+        1,
+        2
+      ],
+      "physical": "REACHABLE",
+      "distance": 17,
+      "budget": 11,
+      "slack": -6,
+      "delta_slack": 0,
+      "visits_to_state": 1,
+      "shards": 0,
+      "door_open": false,
+      "event": "moved",
+      "victory": false,
+      "turns_since_progress": 1
+    },
+    {
+      "step": 2,
+      "position": [
+        1,
+        3
+      ],
+      "physical": "REACHABLE",
+      "distance": 16,
+      "budget": 10,
+      "slack": -6,
+      "delta_slack": 0,
+      "visits_to_state": 1,
+      "shards": 1,
+      "door_open": false,
+      "event": "collected",
+      "victory": false,
+      "turns_since_progress": 0
+    }
+  ],
+  "optimal_reference_positions": [
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      7,
+      1
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      9,
+      1
+    ]
+  ],
+  "initial_reference_actions": [
+    "DOWN",
+    "DOWN",
+    "UP",
+    "UP",
+    "RIGHT",
+    "RIGHT",
+    "DOWN",
+    "DOWN",
+    "RIGHT",
+    "RIGHT",
+    "UP",
+    "INTERACT",
+    "UP",
+    "RIGHT",
+    "INTERACT",
+    "RIGHT",
+    "RIGHT",
+    "RIGHT"
+  ]
+}

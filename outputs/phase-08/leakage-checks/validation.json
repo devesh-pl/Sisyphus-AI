@@ -1,0 +1,32 @@
+[
+  {
+    "design": "game",
+    "eligibility": "engineering only",
+    "held": "puzzle",
+    "model": null,
+    "overlap": 0,
+    "test_groups": 1,
+    "train_groups": 6,
+    "usable": true
+  },
+  {
+    "design": "game",
+    "eligibility": "engineering only",
+    "held": "dungeon",
+    "model": null,
+    "overlap": 0,
+    "test_groups": 3,
+    "train_groups": 4,
+    "usable": true
+  },
+  {
+    "design": "game",
+    "eligibility": "engineering only",
+    "held": "vault",
+    "model": null,
+    "overlap": 0,
+    "test_groups": 3,
+    "train_groups": 4,
+    "usable": true
+  }
+]

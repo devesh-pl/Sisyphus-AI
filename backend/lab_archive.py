@@ -19,15 +19,21 @@ def read(folder, name):
     return json.loads((folder / name).read_text())
 
 
-def folders(live_root):
+def folders(live_root, include_phase08=False):
     """Only finalized episode directories with generated IDs enter the library."""
+    visited = set()
     for phase, root in [
         (4, ROOT / "outputs/phase-04/episodes"),
         (5, ROOT / "outputs/phase-05/episodes"),
         (6, ROOT/"outputs/phase-06/demonstrations"),
-        (7, live_root),
+        (7, ROOT / 'outputs/phase-07/demonstrations' if include_phase08 else live_root),
+        (8, live_root),
+        (8, ROOT / "outputs/phase-08/dungeon-smoke"),
     ]:
-        if root.exists():
+        if root in visited or (phase == 8 and not include_phase08) or not root.exists():
+            continue
+        visited.add(root)
+        if root.is_dir():
             for folder in root.iterdir():
                 if (
                     re.fullmatch("[0-9a-f]{32}", folder.name)
@@ -43,7 +49,7 @@ def folders(live_root):
 def catalog(live_root):
     """Catalogue metadata only. Opening an episode performs full verification."""
     result = []
-    for phase, folder in folders(live_root):
+    for phase, folder in folders(live_root, include_phase08=True):
         m, end = read(folder, "manifest.json"), read(folder, "outcome.json")
         result.append(
             {k: m[k] for k in ("id", "utc", "seed", "layout", "orientation", "budget")}
@@ -73,9 +79,15 @@ def frame(game, action=None, event=None, latency=None):
 
 def load_episode(live_root, episode):
     """Validate the selected archive and reconstruct every snapshot without issuance or inference."""
-    folder = next((p for _, p in folders(live_root) if p.name == episode), None)
+    folder = next((p for _, p in folders(live_root, include_phase08=True) if p.name == episode), None)
     if folder is None:
         raise FileNotFoundError(episode)
+    return load_folder(folder)
+
+
+def load_folder(folder):
+    """Verify an explicitly discovered directory, including isolated migration test copies."""
+    episode = folder.name
     m = read(folder, "manifest.json")
     if m["id"] != episode:
         raise ValueError("Episode identity mismatch")

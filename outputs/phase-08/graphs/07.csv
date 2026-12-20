@@ -1,0 +1,6 @@
+source,category,numerator,denominator,plotted_value
+autonomous,1,1,27,1
+autonomous,No observed loss,26,27,26
+browser_automation,No observed loss,6,6,6
+scripted_human_mode,1,1,7,1
+scripted_human_mode,No observed loss,6,7,6

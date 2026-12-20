@@ -51,3 +51,11 @@ Open Human Playground and inspect the Environment selector. The following captur
 ![Puzzle Chamber Easy](../outputs/phase-07/screenshots/puzzle.png)
 
 Compare these demonstrations with the [real Puzzle run](http://127.0.0.1:8765/#replay/2882ad8665484e0d930f1e7a62d31f75). The Qwen Dungeon attempt had no accepted moves. When presenting the figures, identify scripted witnesses, real model traces and counterfactual continuations separately. [Engineering evidence](../docs/phases/07.md)
+
+## Phase 08 · Inspect a technical termination
+
+Run `make dataset-import`, then `make start`. In [Dataset Explorer](http://127.0.0.1:8765/#dataset), choose Dungeon, Tutorial, autonomous, Phase 7 and technical_failure. Select either original episode. Decision attempts shows two LEFT replies at boundary zero. Transitions has zero rows. Open episode replay to inspect the reset board. Select Phase 8 to compare the separate grammar traces. Use Prediction targets to inspect risk-set flags and Privileged evaluation to inspect independent distance and slack.
+
+![Two rejected replies in the dataset explorer](../outputs/phase-08/screenshots/dungeon-attempts.png)
+
+![Engineering target availability](../outputs/phase-08/screenshots/target-availability.png)

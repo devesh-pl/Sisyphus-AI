@@ -1,5 +1,5 @@
-# Phase 07 · PASS
+# Phase 08 · PASS
 
-Vault Maze, The Dungeon and Puzzle Chamber share the local model, graphical controls, vault verification and replay. Exact solvers validated 14 configurations in six orientations and certified the Puzzle agent's first irreversible push. The Dungeon model attempt ended after two invalid replies. The four prespecified exit trials yielded zero voluntary exits in 40 eligible decisions. These are engineering observations.
+The verified engineering dataset contains 40 episodes, 374 executed transitions, 414 observed boundaries and 298 model calls. All 34 historical episodes were independently reconstructed and preserved. Current-mask generation enabled Qwen to execute 36 legal actions across three bounded Dungeon tests. Autonomous voluntary exits remain zero across 27 episodes. The three game holdouts have zero known related-group overlaps.
 
-The original Phase 03–06 archives are preserved. Phase 08 awaits review and explicit coding-agent selection. [Phase 07 results](phases/07.md) · [Research feasibility](../reports/RESEARCH_FEASIBILITY_REVIEW.md) · [Evaluator guide](../reports/EVALUATOR_DEMO_GUIDE.md)
+The database, exports, explorer, tests, measured figures and research reports are ready for review. Phase 09 requires manual selection. [Phase 08 handoff](phases/08.md) · [Dataset audit](../reports/PHASE_08_DATASET_AUDIT.md) · [Blocker status](../reports/RESEARCH_BLOCKER_STATUS.md)

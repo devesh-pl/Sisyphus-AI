@@ -1,0 +1,31 @@
+{
+  "columns": [
+    "already_occurred",
+    "boundary",
+    "censored",
+    "competing",
+    "eligible",
+    "episode",
+    "followup_complete",
+    "horizon",
+    "status",
+    "target",
+    "value"
+  ],
+  "digest": "64a745a1049dc98b7cece3bde7c990096b383007be758aeaa34726007a4ba754",
+  "missing": {
+    "already_occurred": 0,
+    "boundary": 0,
+    "censored": 0,
+    "competing": 8924,
+    "eligible": 0,
+    "episode": 0,
+    "followup_complete": 0,
+    "horizon": 0,
+    "status": 0,
+    "target": 0,
+    "value": 2976
+  },
+  "rows": 11592,
+  "table": "prediction_targets"
+}

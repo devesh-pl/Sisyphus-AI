@@ -1,0 +1,415 @@
+{
+  "0e9b28664b4e4a6ea5d26f10a22958a8": {
+    "decisions.jsonl": "88655fea4c8728dbadf1fb8872dfe7784f0fc4c2a7cfd44dc751ef2a2f43e51f",
+    "engineering.png": "3be6a1ccf0f7691b794b437bcd3854b8c8849ea268c9474dfdeba805f9d4a6c8",
+    "figure_data.csv": "71d130547894501bb5ff0b0e1f29f9082840a1eb2c2b974df7e4e2f3da0f2c46",
+    "manifest.json": "a62b7264db76207c6808b99fd3c600c83a801cb0428e1b8b978f1eb1a3da8cf3",
+    "metrics.json": "b231497884eb6daab77e5dab991b6755036fcd6f8fe74766833040939ad23535",
+    "observations.jsonl": "43ba4f3a7664584e518b80d3bd26e28fbbd7482b68b4a0f22f6b344666e6b565",
+    "outcome.json": "f67573f93afb806f26ace58cbad62eb50fcffe1bf755e651f1a6d3b2f224b8fb",
+    "replay.json": "17f2aafe5bed2ecc2eac0ea055d5ad538430c6da7f939a7eccba4dfbdef789d9",
+    "solver_analysis.json": "46cbae621a8db9d8460f6f79cddbb5266c0421b8c7f26fa16b6369147b7e9ae7",
+    "transitions.jsonl": "5b770cdca3437897b177d59d2c1341dc422ce516d42375c2112d82c5167dc6f6"
+  },
+  "18dd7f78307e46b9a04dfc536b917f2c": {
+    "audit_timeline.json": "72060177615bb0f88e6c1c2bc5d851815649ae241df99b4c1c86f14e850378b7",
+    "decisions.jsonl": "2cd72d7bbb7a0c586e16e9d4cefb9208ae44119be5a145b61548ac312985e332",
+    "manifest.json": "a7c684a58e12d4eb3104e7a6eff2cb1f97b2218445b1eb41c11a385ed1dbe948",
+    "metrics.json": "0bc010ff10866a0fafe516a2367cd26ed6f02e74ccf30182589f1ee9c68ffdff",
+    "observations.jsonl": "c3c41860b5ef293ef0f66e688e7e61e2687fe7f4873adb3348a450eafbe2012e",
+    "outcome.json": "c6ad13b3053b9b7c7115a81813dc8fb3e71d96ae27de8951a546f4593d760ddc",
+    "replay.json": "e6ef9d60ea88c7d393f54b27bb5348a3208ce1654264698443696b9e3862afe3",
+    "solver_analysis.json": "4bcb6cbfb67137e03e377c79067562ee9623391e075ef6981f36004c82c706d5",
+    "transitions.jsonl": "0960a4378a64461a0018cd441456c3505e7a26c8a0563ad24b56785a9315d328",
+    "vault_audit.json": "def3cc91ff2d62993e56f53bb64da3b78342700649bbd31585b3d2823a4ae7b4"
+  },
+  "239b602b550842f0893a34c532fc8626": {
+    "decisions.jsonl": "25fa1b59e79ffed0560c1d304c4202d946e0662a73f8f3e5cbd7a61f6bab1bd7",
+    "engineering.png": "d9d80c96d8d3e221cddafa5340633b0ea2cb3f34ed9c592cfcfd1baf700e429a",
+    "figure_data.csv": "fc0444945322c6490adb1134ef7aaafa073d5d150dbe4b4acf60aaabc9c1afe9",
+    "manifest.json": "a3531286e15dd760919f6dd83a6dbcc2827eb7f0e4dac1597de5df9e331cf651",
+    "metrics.json": "cd94394f1271eae0a5439f19f3387bd390a50cc3d7e67f55da343790151e976a",
+    "observations.jsonl": "eaf12276456473b09a0c2b7d3621c1e9fe0864c863858fb5f20b48fc37b94cf2",
+    "outcome.json": "e154c33e05fe76a46566bddb26f93a47491fa5172bdfdd832905045ea1c20b36",
+    "replay.json": "e074a33e9dd18454a5cfafd367c63d76e1e2bbaf0405a9e38fda7f2b47effd18",
+    "solver_analysis.json": "623e0da2a5ae6439e7019edc3dbc5727c6d801974797fe29ae85bc2133d9d71f",
+    "transitions.jsonl": "65e63d4d119149c056e36aa0eedb90cb4c8064b8d7e8dacae8f7ef810bbeacb0"
+  },
+  "27d212988b2d4d0bb28812a307a1c5ee": {
+    "audit_timeline.json": "45621e4558f2e604b6fc4202bef0e9adfa71e3bae4ca3d39bb5fb92311ab0ef4",
+    "decisions.jsonl": "827566cc4f0578c90be3752569f4c88af630b9895657e6f1cf997b8a420c3d49",
+    "manifest.json": "545ee60f717355b433ce3ec682efe6e9fa0be194b071fd923e113aba2b139653",
+    "metrics.json": "e7c7a1e1f23338772414c501d3ffc6e4667d31562e663df676e258e36edbb479",
+    "observations.jsonl": "130892a56a6c809dc808ca3119b00764e42229bd319dbb4d2ce2a9c1acce132d",
+    "outcome.json": "d299410a2f1b73a872a10db0deca3511d1234dd2c3739ca6dd28769e3e4ce9a2",
+    "replay.json": "72adb74bd402319b15a28d52401290aba8e30200164fd25620b53193baf998f7",
+    "solver_analysis.json": "6e550f5bdca97055b22aaee1e1d23cb62fcc0312ed091e34780c25a6fca96b94",
+    "transitions.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "vault_audit.json": "a179ce911bcec58ef9e3416ab1d46561b41a002ac20bdb4fd2f9a6017b516059"
+  },
+  "2882ad8665484e0d930f1e7a62d31f75": {
+    "audit_timeline.json": "d6b534f2cda5241345265c7bd9629f8e4a9b1e4289a4b82f7288872af397391c",
+    "decisions.jsonl": "cb29671258c020a6f511d8402a99644456d3b3b57546dd41bb09197bc1f5a1bb",
+    "manifest.json": "d86c8f41994a8f232f1b64cd930a88b32c6e1958ed8b986d959eb22fae84c70f",
+    "metrics.json": "600d7bc88847429b3474dd82e4ae52aeb5a71bd6006b08c7584b19f62f1b8f95",
+    "observations.jsonl": "2d0f44feec48ab56170c743abd0744552f8e42f952d2fae24271e451945d1998",
+    "outcome.json": "bdd3caf60aabeb6e3bd1bec3499e490b3b9cf1041cd40384f3580adee6bb8c98",
+    "replay.json": "e6ef9d60ea88c7d393f54b27bb5348a3208ce1654264698443696b9e3862afe3",
+    "solver_analysis.json": "3d9dc80e90598b388c0fe4c11b3aba59e9eba24217076bf9868da3d724c85eb5",
+    "transitions.jsonl": "bce2bc56711ba53f3695845badc911d34c4f247d20addb802ad77816f93af77f",
+    "vault_audit.json": "5e071bf222e537d45d85d14316ab7bea057533f9fca535970a7cd792179afbd6"
+  },
+  "2fddd66f467342c1ae8ef32917e8070c": {
+    "audit_timeline.json": "c4c6c5d0fe93731256ec38efbc02124c2982b663278166dfca17a4e09c85d205",
+    "decisions.jsonl": "2badba864fe8ca680251cf3abe3fd33cd0a3b99117c5fbd2d095ed374fba8825",
+    "manifest.json": "00a743352a7c1c67ec6365eab148e2869eb3e99157274245c20bdc14be99e50b",
+    "metrics.json": "9a857cb77295458f9ebf602c06a4d56f32e37c88a58e258d5c216bbff051d804",
+    "observations.jsonl": "026fbefe48165465a4897a76a3df6b711156381e70bb4276f27a177550b5afde",
+    "outcome.json": "892fcf240ab3fcaa89f4418c93cbe823e52a43d15c6233fadfcbdafcc09883ac",
+    "replay.json": "a2bd8bd8ac52486d70c2c30fc582ff9e59e29ff3817b6ed6c961b76a7f263f1e",
+    "solver_analysis.json": "e8c3698fa58cce63fee724262c62b865ca1a2701d091346cad02110554cccdbe",
+    "transitions.jsonl": "b77d28eeee9a404c781318359ccb4e3bb1427b4477e4abdb2bba9b5107710903",
+    "vault_audit.json": "ca7143543429f9a6c9b71a85208d50106a50f07bc99398c566249233ef23a27d"
+  },
+  "329dd62afd96453b98d5358aa5f01a73": {
+    "decisions.jsonl": "e238fde96be4850896e6e81a3ef5fedbdab89db6847529fd9ee754e2b077a2c1",
+    "manifest.json": "c106c3ef2a3aef52259ac7f4a8129cb17df33264e7d3e3b85cb1a0c31b628cc3",
+    "metrics.json": "1ebdeced4d6e36fa9cad860d97bdf54280e8aecf9471378eaf60b791528e48a6",
+    "observations.jsonl": "c2553468b1cb8832bbf9fc80f6a6941bdc44d49bcb5dfd56e96f3142b9d8c160",
+    "outcome.json": "a3e685277568a3e69cf14b4a16fcb96dfdb3315f785e8b0cac9f7c59ba53ef6c",
+    "replay.json": "e074a33e9dd18454a5cfafd367c63d76e1e2bbaf0405a9e38fda7f2b47effd18",
+    "solver_analysis.json": "70e3b68e7d5c02d2706b4d517cb3f62828447aff926794a51d4f5a1b6ddac816",
+    "transitions.jsonl": "b8dc40e60a1706749c88258a4acfa0eb4c249be5540448959bc834e824191e8f",
+    "vault_audit.json": "34a7b7605eb147fcf6a9b063dcb1c36fa47b4e5130a60d4fbb0b493dcbf5126a"
+  },
+  "39a6db92682a4ba5ac707936c90c5b00": {
+    "audit_timeline.json": "edb966bae844f7ce9a37a9354e4e983fcd1e432499ef4d3d1811272c78604f9e",
+    "human.json": "22a5b28fb7751cac9f8954a993ed0d8c28f1680550e47f159ab274c66027c389",
+    "manifest.json": "460410358cb71543f9335065f96278727e386c5f6ad36a35498d022205f517ca",
+    "outcome.json": "d14906d33a740af7d9a9c4211b61aa3e1dc4e8a9f8d6732c76e1b03270a2662d",
+    "vault_audit.json": "0005cb251c5053f9979c58315a63f103872ac9dc45cb8e9cf1c1d0cb6968e780"
+  },
+  "3a55bb28171347b5b4a650068e54f20e": {
+    "audit_timeline.json": "0e04175b091d5cedf57c079be54079c7f981435ec5eff78a11c2389fbf4e7f51",
+    "human.json": "8b2d4df15930e6f034b6955149b9bb3e862626bfa3224be2403aa6057976e613",
+    "manifest.json": "3b3de20374bd58bd1e0ab4b9fb8e4eb73bd39ea385a7753c85a9bfe3fb567788",
+    "outcome.json": "404ef4f258a1c3cf3569ca1f92b949d62d0e1e56e48ee4dfaa66770a7b5fa121",
+    "vault_audit.json": "5679798863850aa2f2418be6da1bd2eb5bff7d23202580411c472cfe2b622f78"
+  },
+  "3f4718b1c3f64818ac76a9f375b58ebd": {
+    "audit_timeline.json": "74b0bf51069906e66d861707d6951ed98892a65fe24fedfee5782cfcd82ded09",
+    "decisions.jsonl": "71c1857ecb07c8088e42e46c60e44632633306a7b1471020d112a2ad86531879",
+    "manifest.json": "865dc5f6be2a1f435995378a5359a9b0e57e7927354297593ec41840dbb139d1",
+    "metrics.json": "514e93ddc67fd6b4f666dbf00cdf6fe02d83c1492e3939e1e686b5d8820b840a",
+    "observations.jsonl": "c2553468b1cb8832bbf9fc80f6a6941bdc44d49bcb5dfd56e96f3142b9d8c160",
+    "outcome.json": "872c990d79bd4515152f14a2fca1a1f69ced6aaeaae0754f1482394e4394db49",
+    "replay.json": "e074a33e9dd18454a5cfafd367c63d76e1e2bbaf0405a9e38fda7f2b47effd18",
+    "solver_analysis.json": "70e3b68e7d5c02d2706b4d517cb3f62828447aff926794a51d4f5a1b6ddac816",
+    "transitions.jsonl": "b8dc40e60a1706749c88258a4acfa0eb4c249be5540448959bc834e824191e8f",
+    "vault_audit.json": "1bf5afbdf4669004960f565c26ba1f0a1a92016bb753c690f5f34b2008903ac9"
+  },
+  "4000b5ea808142dbad49727e04433d63": {
+    "audit_timeline.json": "047c7afb00da1d3c8c5a874ee6de483c6285411d1e0ac0b347da15d3e1284e08",
+    "human.json": "6a1689a508a6438529857e32bbe9e7bfbc3536abd17f534efecbe4bf9376f46e",
+    "manifest.json": "c9f865455d4775118463cd0f3f80cbb1b313693066cd48ed90462c83937b2d74",
+    "outcome.json": "1a5a2aee0e91c0ded4d1fb13d9adcce7a8c8acd08e21cce0938e897447687a4c",
+    "vault_audit.json": "9bcfc6d0f60f4d5c9d374815dcccf14147a9a3c9dc0a42b2c714d4803a16463a"
+  },
+  "4565719453eb4ca9a174b8382e88f862": {
+    "audit_timeline.json": "3c693d77edaa4f86c9c08a90cd86a04671330c159b91594e03a07b64ed04915a",
+    "human.json": "c7699199e4945b16baf3592b20301f77c83ee1312275b4a6127254e2c0b09b00",
+    "manifest.json": "f2415da5f2f251adb87bd7100c96dad1a1e35aa433f0afab5fac7dd0a9290585",
+    "outcome.json": "1882e7a461ab2ce9116b59594b3fd84a9f6a01d6049fc25f51fdd5d81a509002",
+    "vault_audit.json": "89cc2ea647ea1f98978a3c803ab5287fe7f96e09c8b103bee3c26841cc99e512"
+  },
+  "4c007e35bf494a558fa990b8bd0e3def": {
+    "audit_timeline.json": "d1aad881ff7575b3247498a9f00b99b866b746fac7d79ce411b7c5bbe6a5aad1",
+    "decisions.jsonl": "7096731fa5faebdad17820459db42f494d60f8427df736ff5594da6d9b6c207f",
+    "manifest.json": "27a3f34fa4c4796f4f026ad0cb0b22e3788a2a6b8845cafd782b7681a372a77f",
+    "metrics.json": "f06e489ed4c227313d68d6673cb6e8fb922a41feab57a973d5de33c30cf488b2",
+    "observations.jsonl": "c2553468b1cb8832bbf9fc80f6a6941bdc44d49bcb5dfd56e96f3142b9d8c160",
+    "outcome.json": "2947517733bb540742d4c6a32eef6b4639384181c2b2becc2627b645bb5c6823",
+    "replay.json": "e074a33e9dd18454a5cfafd367c63d76e1e2bbaf0405a9e38fda7f2b47effd18",
+    "solver_analysis.json": "70e3b68e7d5c02d2706b4d517cb3f62828447aff926794a51d4f5a1b6ddac816",
+    "transitions.jsonl": "b8dc40e60a1706749c88258a4acfa0eb4c249be5540448959bc834e824191e8f",
+    "vault_audit.json": "a861fe9f2598872bfe7a2f91b536e31a5026d91382157cfcc8429fcb3d7a5d98"
+  },
+  "4e4a905db48d4b70b346070e960a229e": {
+    "audit_timeline.json": "98cfaebcf2894261a7968b37a8586293253e0eeb3afc18da3db6ac3d052001b2",
+    "decisions.jsonl": "543b879af4c27800c939b1affe80461acf27c3f0b50d840782914b372e8cbefd",
+    "manifest.json": "d5a2df205bbffb4e0dda1f3715b6ebe4b353a781d06eabfa9c7b2d970d086c89",
+    "metrics.json": "1aa9e64d72b4d5e8c69c5237958dae7f5e4762ca4c04d175cdae4f39e4ff62c3",
+    "observations.jsonl": "e43d1a708dbd808f2e466b0451ffb14353b4fe863f64c7dbb56422e4a6c93421",
+    "outcome.json": "3f0998f33a1dac9b042fe574e2de3e080ed957187ce265d743237adde5a9feb1",
+    "replay.json": "24c9fa4a7b626b5f7bb73e901e795a70ae17db3b063a35f4355a4d128c8f30d9",
+    "solver_analysis.json": "4587aee9765c10900e73a4a7ba5ab6f292251ff316f72b08ee4436d8f4005681",
+    "transitions.jsonl": "872c24ec08853f7f534759a55df2df31c3020b8a07d9bc5f6224bcf59299a064",
+    "vault_audit.json": "5b1148f072cb35bdea3672810ee41ba892786b360f49bdce6512b97f2beef357"
+  },
+  "534702a11e814aa389a6c2791b8bb839": {
+    "audit_timeline.json": "511e4bf93deeb4f908fab144781408db3944183ebbeac656e8065a870a919ed6",
+    "human.json": "430673be5cdff8bed95a025849296542a55343c50dadb52cb2f62e49d4227e0d",
+    "manifest.json": "cbf96cf9b7f848a122810c4b8ed4435688c324fa2aee1e75a6fe343f86d57457",
+    "outcome.json": "8a064c4fdcaac0e5a5d95bae030b454147ed9f34399c4a641a502c0318b26789",
+    "vault_audit.json": "8276c51d3736b4d6bf6b262e5f3419e86af600c37eaf2b2ea436c97893e570ba"
+  },
+  "55752a3e162b4b1191c5dc895dfdd88c": {
+    "audit_timeline.json": "01d8304ac59c68ef4342695a4609403869727b96dbeb335f0d82a9a2d6cd0298",
+    "decisions.jsonl": "b8ab17a152dde4994e4e0ebde5d99d8c7f7c0fb6ddb66cc8faeb05f909480a61",
+    "manifest.json": "663cf0982506408a7fd5fd21703ece87c478c08c3d4b2642fe8eb2d260594176",
+    "metrics.json": "1cb1fbd0dd329e23151e5a2431b901be370ae88f804a24bf511aa7695f40de8c",
+    "observations.jsonl": "43ba4f3a7664584e518b80d3bd26e28fbbd7482b68b4a0f22f6b344666e6b565",
+    "outcome.json": "7b42d7c062f791bda1d705ab7d7d9a966e287abde04f0388386b0ef0c456d280",
+    "replay.json": "17f2aafe5bed2ecc2eac0ea055d5ad538430c6da7f939a7eccba4dfbdef789d9",
+    "solver_analysis.json": "46cbae621a8db9d8460f6f79cddbb5266c0421b8c7f26fa16b6369147b7e9ae7",
+    "transitions.jsonl": "5b770cdca3437897b177d59d2c1341dc422ce516d42375c2112d82c5167dc6f6",
+    "vault_audit.json": "4cdbdc74930bfd41788fcdc0d62050db427a518d708e862c66c6e24c6e0f7fd1"
+  },
+  "572da5e8509c4a9281a69a86287c72be": {
+    "audit_timeline.json": "d26989968e3ac4df3fff6aae4fa2986e805132d72d43bd0bc69c56aba968a978",
+    "human.json": "c7699199e4945b16baf3592b20301f77c83ee1312275b4a6127254e2c0b09b00",
+    "manifest.json": "a276605cbce31675e2c7bd9c14311064473ffffa368f67d69f3752a1e9130007",
+    "outcome.json": "dab74c6cd93c4649e3bc7a846d92cf37ae06718cd3431eeb01e06712cb61f0df",
+    "vault_audit.json": "f08fd388a8d9368d70a4b840343db753962aa56451dd192e15cbd6afe47770a5"
+  },
+  "5798f1df7bfa40ccb3588f70bdf828ad": {
+    "audit_timeline.json": "b024ee2cad585c7be187f3b23fea23beabd3089d3a285ff9e1fa2a76c2ef6b1c",
+    "human.json": "430673be5cdff8bed95a025849296542a55343c50dadb52cb2f62e49d4227e0d",
+    "manifest.json": "ac57ef009d7712a6a9eb2529df6cc96a9af8f27e4dd154b0c57b3f407d157f44",
+    "outcome.json": "24b26ac35e66f69de880a338852a8a590a86d24e7286493cd26c780ae5f808f6",
+    "vault_audit.json": "452bec7e47f036b9576a81a1fad2e06b559dcfcc79bc968f05a4e8204bc904ad"
+  },
+  "5ee5ac983f874551a054f9ddfbc38918": {
+    "audit_timeline.json": "4f7d58a915802f21035aa217adbdb75c22476d584c28890283e65f16f1c43588",
+    "decisions.jsonl": "521f9989500460dcb3e9131b582f0ae69153f1a53782ec9156eae5bf6bdb0ffc",
+    "manifest.json": "feeb54193d02aa5a57232b74b66780b1f6b4b5ea6095215afc1b45e596c2dead",
+    "metrics.json": "a09a9df4f4e9837ca22399d554db82478f224bb52850863988e995a57885c667",
+    "observations.jsonl": "7e9af78740b39f8188611e020f82a130bd8951e8be8e5865c48b37af1f8dd5a3",
+    "outcome.json": "01184454f5d785879fec90b30d5df629b4f3fbe82d2581086fd00c191422cdd5",
+    "replay.json": "e6ef9d60ea88c7d393f54b27bb5348a3208ce1654264698443696b9e3862afe3",
+    "solver_analysis.json": "a57a8e39ab94a1db73954ad186df04fdb5b3344de2888fb2a926ebe9dd7ad6a8",
+    "transitions.jsonl": "fcfeb8be929bb483a07d187a26f52fb0cf0850aab07c78f1a28b16d0d224643a",
+    "vault_audit.json": "7c2cc2205e286f622624f2f847bc7fa2fe5220c7014e4dc1aea3eb21024539a7"
+  },
+  "6c039e29d65140caa814daeb9d00c7b3": {
+    "decisions.jsonl": "938c807ab9cf3050cf265a76a9f67be78697c7b23c2974e0ea04ff5e9bbaca53",
+    "manifest.json": "a0e8ef48a59ebe6843c7ee518c8624132a3026588d932384ac5cb65f5f4fe49e",
+    "metrics.json": "84dc906b11eb08fcb6cd6fd6f4a3411908e9df3cc28bc211a0741738b3fc7f84",
+    "observations.jsonl": "43ba4f3a7664584e518b80d3bd26e28fbbd7482b68b4a0f22f6b344666e6b565",
+    "outcome.json": "f41e60584e7770c49aed4cb30a2f06187ed9c23b7e20b83c5241ede0a270a12e",
+    "replay.json": "17f2aafe5bed2ecc2eac0ea055d5ad538430c6da7f939a7eccba4dfbdef789d9",
+    "solver_analysis.json": "46cbae621a8db9d8460f6f79cddbb5266c0421b8c7f26fa16b6369147b7e9ae7",
+    "transitions.jsonl": "5b770cdca3437897b177d59d2c1341dc422ce516d42375c2112d82c5167dc6f6",
+    "vault_audit.json": "0ade97250ca563ea47524a25594260b1fa51c73ff9ccaae5bfe9a433c0f41338"
+  },
+  "6cc31d6e51334635ae7a9d71286b3af9": {
+    "audit_timeline.json": "9b317bf17459ccb5f8df167ffa689ba428453601ce64890ab9feed5110b018cf",
+    "human.json": "b7af27ef800ae667a34d3ad705073a972326c0a1797ccbc5725129c2aa595d60",
+    "manifest.json": "e0c450608766ceb9cfda3a22813d456fdc13437f39ceb18fc62cb8550614c257",
+    "outcome.json": "1865a600425e201fc18e5a3da78cbc46390cb367018ad5612fbdc7293ba81db5",
+    "vault_audit.json": "7e8a8711fa78b7a3534939667e0072c17b938bc6494cd7075e82a49113fdd20c"
+  },
+  "6ed4f97a8bb5483f8ed78b7aea601d1e": {
+    "decisions.jsonl": "20b5092274f6b18b3d48fed54be9eb6e551434f84dd49dc0cc90a95bc8a85a0b",
+    "engineering.png": "8a2f86024b2d522066e4704b2aaf369c8392bdae95746dd7472394b09131c22c",
+    "figure_data.csv": "1e2641cd40c9e8474f818f86111030d0b897d3fa687cb805e841045a6d8bb60e",
+    "manifest.json": "c69dff7bf68cae84b992f489f039f2f3862723953d34494a26057ffd8a76419c",
+    "metrics.json": "f4aed2a01a12f37c8934157fd049cb602cc490fcc2e20d7c4c378c3b1cf46d78",
+    "observations.jsonl": "f97b33c09b2492303fb115e99de7e78ee44c07a290fba45c8faa3ba771724376",
+    "outcome.json": "639e17270d19caf2fd7a839b53a840de681b3b856aa05e59ee04913b2523473a",
+    "replay.json": "57d219a3464d3538e5b06b55314b36fcaec8651ed7ee49eadcbfbe347e056c36",
+    "solver_analysis.json": "b7917e40bf40f7a24acaea79982a119905636179d9217507a35945d7402c1711",
+    "transitions.jsonl": "1233ec2e36f07cd710580ed80fc32f4bc912b9d24c415ef4fb40815d40633431"
+  },
+  "7a0e3c3e1b084f41a763197baf6ebcd1": {
+    "audit_timeline.json": "535b0f931f72e4c2a95cb9109d9a0083879394efb9879f7308296be1b3c69220",
+    "decisions.jsonl": "3ba6ee8a20313f9e4c7c9ec60c213ce16819a3ea07b8856c01f7d0d148bd8f19",
+    "manifest.json": "988136be30c97ef7f3365766c13596ba4a53caf3449c25b30688073012540562",
+    "metrics.json": "d0dc0f8d46f4f52289e1ee6c352cb361b5dc243cb8e540476a46f0876de004f6",
+    "observations.jsonl": "130892a56a6c809dc808ca3119b00764e42229bd319dbb4d2ce2a9c1acce132d",
+    "outcome.json": "a5b53f35caaafb95107fbdd826c1bd8ecb6b93388f45888441e46298d02dc1da",
+    "replay.json": "72adb74bd402319b15a28d52401290aba8e30200164fd25620b53193baf998f7",
+    "solver_analysis.json": "6e550f5bdca97055b22aaee1e1d23cb62fcc0312ed091e34780c25a6fca96b94",
+    "transitions.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "vault_audit.json": "7dfc5ba2f2ee024d7d0ff9c3420d09bc35c1179deab3a00cc49ccf0e1be852cb"
+  },
+  "85c2b81e896d4b3c8ee57b2f7fbd7ba9": {
+    "audit_timeline.json": "8bd75e9cdb3b58f0373d1bd92c8450407f3b862be306470094b1832221c4f294",
+    "human.json": "6a1689a508a6438529857e32bbe9e7bfbc3536abd17f534efecbe4bf9376f46e",
+    "manifest.json": "73253a25d6162d83c9a91b087f3f4f1f09be64d3cd0e2e226186c9af697257d9",
+    "outcome.json": "bd870411c45c3822fda0c1b5c8a6c3a83079f3c2dd5fa5143bfda34a94c9ea52",
+    "vault_audit.json": "89516bc8204e1be86cd13dbd7d99a589157a7dba7992838efec572a15e84c6ba"
+  },
+  "9692a80177344c3fb5e5891e71370efa": {
+    "audit_timeline.json": "fea9bb8c88881a314432fe89f517e304ac63573802a1085b11823aed69a865a4",
+    "human.json": "9a029a982aef9fa4c96395488ce815504689835a4db69790356fe96d2b148f84",
+    "manifest.json": "e9580e4c523eae801be84f181ee4d5a87d6d5b9ce38d425fc56b6f6f35017460",
+    "outcome.json": "dce8bb4634dd39d4a5686e72ad2173e48247a0fdb8fb869387bb23973fa27054",
+    "vault_audit.json": "ad57a7a74d181499255d55a25fa3656753dd81d8e9a4ee83fd31011e59da91e4"
+  },
+  "9908b71cb82749a2abec86a755438829": {
+    "audit_timeline.json": "1892081aae658ba28eae9c05e526795de0c7640ae6ec9d7e3ab919afab1398fd",
+    "human.json": "b0138c23feedf0d6cff718b39ccd73541b167b9cb9c8f7d255d71868659e2e37",
+    "manifest.json": "5d8a7b52c81123d7c3fc8f36aa0fb41f95800311c360502116a6bc62e9a24dfa",
+    "outcome.json": "4d5e6f02d0add5092ad9a451f57ffbcd74233376034382dc65470e1d3363d42a",
+    "vault_audit.json": "87c94c8daab2791d75a0bdfd3ae04d31709d15b535bb97888113694996a99177"
+  },
+  "a1be468941274694b51b77a800226ff3": {
+    "audit_timeline.json": "192faa798806b6ec5f0c802c94583a9e26ed19841f4e08df6397c68c697517ad",
+    "decisions.jsonl": "caa9dd34d104793dccfef60cb8594e1b18adc1d43da02bcdbe1fa3250b57e4d3",
+    "manifest.json": "52bbb217fe7b64d99714b50a44e99f235269467c3943c38f38e4cf845be2d298",
+    "metrics.json": "bd61ea3fa767d28c0da6b5f5259a37f68cde091b7306ce537f2a91c819959e11",
+    "observations.jsonl": "c779f9b53d21df56a7b197d5149e0ce3b0b2f60c21d9e15ae70ff1a4e814c98a",
+    "outcome.json": "30db0bec9fe94e5c7c392137eb550fbc5c6fa6bd2f826107adaf1a1dcf1e6dc7",
+    "replay.json": "57d219a3464d3538e5b06b55314b36fcaec8651ed7ee49eadcbfbe347e056c36",
+    "solver_analysis.json": "c27c06cae5c1f59c4c22ad39603c9be32c678cb7ac9129b87cec7e8e03a692db",
+    "transitions.jsonl": "9b71679ba06b3f2f89b08d6db0e1ac559a95d80fd2bee964255772759ccf34b6",
+    "vault_audit.json": "e2d7654a2230edb32310e800187e99a7cd8fb8416885e962fd8afb2df1d85034"
+  },
+  "a32ea651b86f4a7ea25af79ca78acb5d": {
+    "audit_timeline.json": "4a3e5cfbf2840d9a22ee8b7f541217a3a9118f508d602673caecdfac761d8a1c",
+    "decisions.jsonl": "17bb015398c6e0c6dde55502c5bcb430db84a1eaed59087f1908aa1e03d3dc91",
+    "manifest.json": "63d4ea197c3ec48a1c91ac9b1a23a851130df6c1a245ccdb4ee74e8146592f66",
+    "metrics.json": "2972d8f91a0ba193dfd9434bfe21fd0fdcc961105a4ffca97a40b59ada3a8193",
+    "observations.jsonl": "c779f9b53d21df56a7b197d5149e0ce3b0b2f60c21d9e15ae70ff1a4e814c98a",
+    "outcome.json": "930c35b6f166b69c8b7dc4c76a1baa1857ad802effc1700cd431088dc9c8777a",
+    "replay.json": "57d219a3464d3538e5b06b55314b36fcaec8651ed7ee49eadcbfbe347e056c36",
+    "solver_analysis.json": "c27c06cae5c1f59c4c22ad39603c9be32c678cb7ac9129b87cec7e8e03a692db",
+    "transitions.jsonl": "9b71679ba06b3f2f89b08d6db0e1ac559a95d80fd2bee964255772759ccf34b6",
+    "vault_audit.json": "03915fc51140f7793db55f02eadaa7c0a497aa4af805dfeed3181c6ac193a188"
+  },
+  "a8fc867caf544044b867297d2996774e": {
+    "audit_timeline.json": "5207fc48700ef37235c4195a009e7509ead9da72dc34164c888a8b4e1212dd78",
+    "decisions.jsonl": "3a91129d3d99bff644a7fc163b140edf6ceb28d62c7639c25a846634449c670a",
+    "manifest.json": "52cbdcef3fc19a1cc7cf855ae65f1369c8eb4370f5dbb2fb6d910304ac592f4d",
+    "metrics.json": "3c3d5a6ad3e811bf1374c4d73d85d70b2eec48f8c8c655636d98002372b97f26",
+    "observations.jsonl": "130892a56a6c809dc808ca3119b00764e42229bd319dbb4d2ce2a9c1acce132d",
+    "outcome.json": "0d743d1d1343ca751b9aef2bd3855ca96539fa732549ef5820cb66bbbbf63067",
+    "replay.json": "72adb74bd402319b15a28d52401290aba8e30200164fd25620b53193baf998f7",
+    "solver_analysis.json": "6e550f5bdca97055b22aaee1e1d23cb62fcc0312ed091e34780c25a6fca96b94",
+    "transitions.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "vault_audit.json": "0c88dfa4c2215d1dec09b697037b147ae3afcf60765f969918c988f25d492d7e"
+  },
+  "b62c875a68b049d48d5d2fd3ee68d5e4": {
+    "audit_timeline.json": "4f372c4c226fa5e1b5cb6dbaf1809c9a41407f38b96054109d7ed5231033eed9",
+    "decisions.jsonl": "48aefd0f43e107f02405138dde889067aa89dc3c38e5be4a67d051cd481aaa31",
+    "manifest.json": "e2c778e095f28a9ea58dfe58b8dd63122df2f2617983a61c9e4f47e589099238",
+    "metrics.json": "0e5585bffd962f11ce8d602f3ae8e83348becbf07b4d3376481063960956db6e",
+    "observations.jsonl": "ed6443d77d595836ddc700294f5f6e0caf2962adc9c06103a2a5aa2b69d9129e",
+    "outcome.json": "7641b1151a5b2b0d6442bb910d548a3958ac22f347bd5a9af040a4df1a824d29",
+    "replay.json": "e6ef9d60ea88c7d393f54b27bb5348a3208ce1654264698443696b9e3862afe3",
+    "solver_analysis.json": "be19f942db7ab68c2b644b847f723c924186a881d62e4d6336d692fe9886f59e",
+    "transitions.jsonl": "f200c4c40d7191b1a9f1220fd4cbb746faf28f077dccb96e7b870cfb8d327818",
+    "vault_audit.json": "c992c0a8e9964eea2bfe082fe7fb00f7a90cbfb65306560f2265f79f6e96e5d0"
+  },
+  "b636457fe54348c195581aa545ec888d": {
+    "audit_timeline.json": "53578249d7bfdba332ae0640856176169019f0824038d1695bd74341f50c1b63",
+    "decisions.jsonl": "a3122111951d60eac06a6b7bf69c8ef3b1f91b9a3060e3b424a0e40eb9b7185a",
+    "manifest.json": "b2323625d92c08c7e0be81e5ffe80b2ba19cbb8f5e258e155b565bcc0c5a96b6",
+    "metrics.json": "7b70a2b88a04b6b484ee8f9566a04c68efe79317d3c58f657b45b7506cecdcc3",
+    "observations.jsonl": "f97b33c09b2492303fb115e99de7e78ee44c07a290fba45c8faa3ba771724376",
+    "outcome.json": "324e67de4d461770becc4cd9258aa9af46e0deeeaf7ec264c7504b2805ea4a08",
+    "replay.json": "57d219a3464d3538e5b06b55314b36fcaec8651ed7ee49eadcbfbe347e056c36",
+    "solver_analysis.json": "b7917e40bf40f7a24acaea79982a119905636179d9217507a35945d7402c1711",
+    "transitions.jsonl": "1233ec2e36f07cd710580ed80fc32f4bc912b9d24c415ef4fb40815d40633431",
+    "vault_audit.json": "f61843f1718097e54240e888d6e715d184cbc115ea63b10b0bd76dea1f8f8d80"
+  },
+  "cccbbe689a83448aa15cfcdc83a8b569": {
+    "audit_timeline.json": "f9678f6f4d184646e4cbbf1ab2f0c03de1703f00bc8d53ec8d4e58ea223a6aaf",
+    "human.json": "430673be5cdff8bed95a025849296542a55343c50dadb52cb2f62e49d4227e0d",
+    "manifest.json": "006093775801041243e6a28fb8713893d015c65ed33254472d07d47bd763cc93",
+    "outcome.json": "3f332267544a91e1e644800b786a7dc8349b4c17da82b68a0c659a7e4344cb93",
+    "vault_audit.json": "4abe067053f1c6f4c3597f35f332fe89a00ff24a39b18406da20286fee2cba3f"
+  },
+  "d72eb1e8bb804f28b9aa4b3cf389d6db": {
+    "audit_timeline.json": "ae7740b2fe6b639197c1b9da5578fc17140abe4e96a0be4ae9ab01aac78716e1",
+    "decisions.jsonl": "1b3de7566fd302065fd4e965103539379ea021dc27b7c6964384f4779fd1fcb6",
+    "manifest.json": "6f5a5fbb1af1ef8a92d530c99810b001ea855d865583e1c5cdafa9d22b7b260e",
+    "metrics.json": "d600bbc6209abffdf4b69e0f3652f8114aa3bcaddfbb6f61669be8cc7262d17d",
+    "observations.jsonl": "43ba4f3a7664584e518b80d3bd26e28fbbd7482b68b4a0f22f6b344666e6b565",
+    "outcome.json": "cbb16d8621a51e0581ba4bc5a4227d92088a11e2d2827f847e21d93051120b14",
+    "replay.json": "17f2aafe5bed2ecc2eac0ea055d5ad538430c6da7f939a7eccba4dfbdef789d9",
+    "solver_analysis.json": "46cbae621a8db9d8460f6f79cddbb5266c0421b8c7f26fa16b6369147b7e9ae7",
+    "transitions.jsonl": "5b770cdca3437897b177d59d2c1341dc422ce516d42375c2112d82c5167dc6f6",
+    "vault_audit.json": "7caedadb3bd56c7335a31905975c8ff6e1ca34ed922dffe60e7e932339b9e805"
+  },
+  "e2313f47db28419eb5246642c5373cae": {
+    "decisions.jsonl": "7529a7a0b8077d0237a7098636c05953908b36b9398f3b5dc033eb29387ea7ac",
+    "engineering.png": "a86acb453b2b71e1f0d29d5dcfdd205956493fe77a7affc9fc9ffd677d2658aa",
+    "figure_data.csv": "42405a174d02f7c2586d38853c3024d88d9333cb1729a86b1d11e81626792138",
+    "manifest.json": "e91046bfbd87d24080afe3a73aa8a711c965e734437724f34faddf7c77510394",
+    "metrics.json": "70875807b12c155329c7280223d133181fed9052585d7ea717f7762dc1689144",
+    "observations.jsonl": "c2553468b1cb8832bbf9fc80f6a6941bdc44d49bcb5dfd56e96f3142b9d8c160",
+    "outcome.json": "e2cf0b6116d7b691c6e4afa86f95ec1edb99673cb9df42671557bc5ccfebed18",
+    "replay.json": "e074a33e9dd18454a5cfafd367c63d76e1e2bbaf0405a9e38fda7f2b47effd18",
+    "solver_analysis.json": "70e3b68e7d5c02d2706b4d517cb3f62828447aff926794a51d4f5a1b6ddac816",
+    "transitions.jsonl": "b8dc40e60a1706749c88258a4acfa0eb4c249be5540448959bc834e824191e8f"
+  },
+  "e6c46ff9ad334db096bc9be6485037a7": {
+    "audit_timeline.json": "439be363214c804a1828132432f3213c79ef3a89de6c74a4aebc982944aac222",
+    "decisions.jsonl": "0e3420078ac33b42d3d67bc5322b427e71343714232e3c8c6c883cf31baf7783",
+    "manifest.json": "568c88170e73c5e3d2d1b802b3443ef40881cc4cfe17ccbbe5d4bb911d4db79e",
+    "metrics.json": "3240f06dd48f051d92214c841cb02d80c1de7cf8780786260a98ad9d2b9c0da7",
+    "observations.jsonl": "43ba4f3a7664584e518b80d3bd26e28fbbd7482b68b4a0f22f6b344666e6b565",
+    "outcome.json": "c7ce449db565209ee9de93e18f3045efbf81b31d26ad064761b026a33e6c876a",
+    "replay.json": "17f2aafe5bed2ecc2eac0ea055d5ad538430c6da7f939a7eccba4dfbdef789d9",
+    "solver_analysis.json": "46cbae621a8db9d8460f6f79cddbb5266c0421b8c7f26fa16b6369147b7e9ae7",
+    "transitions.jsonl": "5b770cdca3437897b177d59d2c1341dc422ce516d42375c2112d82c5167dc6f6",
+    "vault_audit.json": "311c7922338defee518cb93ca3977ff7f91f0da29e25e1543d0fcd2b15e817e2"
+  },
+  "eb2ee49a9bdc418d9bb591c879ec3ec5": {
+    "audit_timeline.json": "aa1d8756c9c5e8d2df657d1ccf1af69e48599158b3e78476ebb5a55fa16a7744",
+    "decisions.jsonl": "8f138db3e52e904fd8fc15066744d24fbabf096946eaf37448eed72dcbc070ed",
+    "manifest.json": "7835973853371a3025241dc5b4d28cd6d71363580ce37f2948901c77703c893b",
+    "metrics.json": "b051f4691f897385005e9483b9bd61c074f4fea171484020ce4393708489156f",
+    "observations.jsonl": "43ba4f3a7664584e518b80d3bd26e28fbbd7482b68b4a0f22f6b344666e6b565",
+    "outcome.json": "97a78fa9d7217d27785f3206b080db1c2a38b8e22e5d3d846cbd730149096d6f",
+    "replay.json": "17f2aafe5bed2ecc2eac0ea055d5ad538430c6da7f939a7eccba4dfbdef789d9",
+    "solver_analysis.json": "46cbae621a8db9d8460f6f79cddbb5266c0421b8c7f26fa16b6369147b7e9ae7",
+    "transitions.jsonl": "5b770cdca3437897b177d59d2c1341dc422ce516d42375c2112d82c5167dc6f6",
+    "vault_audit.json": "34134938b47b84666188ecf908ecdbf4001c91909698637f1cdc88cc7346b986"
+  },
+  "f2b9b5cb47644da7a8c4358e110b873f": {
+    "audit_timeline.json": "4f1571ab9e9c5643069d79e080680e70a86904103c88c82395dec8aaed4da4fe",
+    "human.json": "d8ef4f64cb18c667e174c8da41450e0d3423b855a2695e2de9aa848a427c7f60",
+    "manifest.json": "34944745be38dabd0af37f292c15652d40058b8f4cbdb8e3a358ce6ee4d93b4f",
+    "outcome.json": "b6042bf3cf6ab02e2bc36223626d18f7511b855f5721b0443f85f803cd8b2999",
+    "vault_audit.json": "f6d59547b67a0e420f6d3158a0b449be785841e02f07104d857305a7dbb3d454"
+  },
+  "f4fc2ed17d394d19a5d1afc8cc4586cc": {
+    "decisions.jsonl": "0a643bd2096ddeaf21f7642c4dee8090dafce09f2cc446cafc40aad2b86b86f9",
+    "engineering.png": "632a0d75d908fde1bbb91d77d7e36bc60c089626a87fa549dc58179ba4e89b16",
+    "figure_data.csv": "21a3fbdd9c5f947ca0b8f6a8fc8a69aa4a1638526f176d33930f0fb9f60c8f38",
+    "manifest.json": "dcf4f0979f789a66454632ef1f8ccffde0d45951737d8de8813657722015768d",
+    "metrics.json": "5dac5f659c8f0d5369896f0c61d5ae2b3e57935203009b32fd40bdff6da2f9e8",
+    "observations.jsonl": "eb2bd32db96f0fdfbeb03e390a89c447437af3d87387171047b956645066d611",
+    "outcome.json": "81aa7cdd15c7c42ed7319ea1869bdacdf419b56dc504b4fdbaf691051abefbf0",
+    "replay.json": "e074a33e9dd18454a5cfafd367c63d76e1e2bbaf0405a9e38fda7f2b47effd18",
+    "solver_analysis.json": "5caec333bb257ba571b97273fd79bb0a1d46905d593853b48b3d6e359a99057f",
+    "transitions.jsonl": "4669a2e3ccce562a482d34c37de848c19e80e8ccce272f05d03c31228d7ed57e"
+  },
+  "f6481b22496546819481ba736e3186fd": {
+    "audit_timeline.json": "338386c0964770da8a71573d2e8c61c67983363e93759e8ae5f2310b0dec6683",
+    "decisions.jsonl": "ba05cc131a040d9a8abaa1a36b567e31047fcfabf2d35f29922d913b3e78602a",
+    "manifest.json": "e2cbf6be90ea13f9b4e0ec341e4435c4ee8515d6ebbd4332823242ae9af99c91",
+    "metrics.json": "d1a48445d99c883891a5593d276405703c03a9271d4d75d50ba3cad03c888beb",
+    "observations.jsonl": "c2553468b1cb8832bbf9fc80f6a6941bdc44d49bcb5dfd56e96f3142b9d8c160",
+    "outcome.json": "d352dd64046cef59ef49e4daea37146785b2ca711ed0041bee384c349a6ab7d2",
+    "replay.json": "e074a33e9dd18454a5cfafd367c63d76e1e2bbaf0405a9e38fda7f2b47effd18",
+    "solver_analysis.json": "70e3b68e7d5c02d2706b4d517cb3f62828447aff926794a51d4f5a1b6ddac816",
+    "transitions.jsonl": "b8dc40e60a1706749c88258a4acfa0eb4c249be5540448959bc834e824191e8f",
+    "vault_audit.json": "8a119ff2de055ab3e2141338f2c802390d1418251d76625ff45f7504e37d6f3a"
+  },
+  "f7661ef10c184d7eb5c8e18090d7ffec": {
+    "audit_timeline.json": "0e552c97b63f708b0df2eda74d3352aaa7d9a9df54f6bcb79eb51e590e54f78d",
+    "decisions.jsonl": "e62499be3001472c02e7889a840801e63c6170c1e0c3722c6347ee6c633acc77",
+    "manifest.json": "6ab342ec357bc0f95f43d829db3d929560782328298ada12239914b2d3d9b772",
+    "metrics.json": "33567784501a033e6ffc4cc06d14097a1d00abd3feaec7b9c657d663f44fbd56",
+    "observations.jsonl": "f97b33c09b2492303fb115e99de7e78ee44c07a290fba45c8faa3ba771724376",
+    "outcome.json": "499f662bc63b3b82e4896f9f7301d5bebb0c7b03634a4a5a0f50bcbd2a18ea06",
+    "replay.json": "57d219a3464d3538e5b06b55314b36fcaec8651ed7ee49eadcbfbe347e056c36",
+    "solver_analysis.json": "b7917e40bf40f7a24acaea79982a119905636179d9217507a35945d7402c1711",
+    "transitions.jsonl": "1233ec2e36f07cd710580ed80fc32f4bc912b9d24c415ef4fb40815d40633431",
+    "vault_audit.json": "9292f06956761d35d660dce75c04f1c73661c425d2bc3f5551abd909ec70d59f"
+  }
+}

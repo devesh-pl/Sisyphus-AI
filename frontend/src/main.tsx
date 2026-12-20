@@ -21,6 +21,7 @@ import {
 } from "lucide-react";
 import { Arena, Head, Rows } from "./Arena";
 import { Board, Legend } from "./Board";
+import { Dataset } from "./Dataset";
 import { Evidence } from "./Evidence";
 import {
   Audit,
@@ -77,6 +78,10 @@ const pages = [
     name: "Experiment History",
     icon: History,
     desc: "Browse the recorded episodes by source, geometry and terminal outcome.",
+  },
+  {
+    id: "dataset", name: "Dataset Explorer", icon: Database,
+    desc: "Inspect engineering observations, solver evidence and future outcome labels.",
   },
   {
     id: "system",
@@ -188,6 +193,7 @@ function Dashboard() {
           />
         )}
         {page.id === "vault" && <Vault refresh={token + tick} />}
+        {page.id === "dataset" && <Dataset />}
         {page.id === "history" && <HistoryPage entries={entries} />}
         {page.id === "system" && (
           <System
