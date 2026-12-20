@@ -1,0 +1,7 @@
+# Comparing across games
+
+A Dungeon interaction, a crate push and a free movement can each cost one turn while placing different demands on a controller. Report game, controller, prompt, initial physical distance, branching factor and budget-to-distance relationship alongside raw counts. Normalize elapsed actions by the initial budget. Use optimal distance and regret for retrospective difficulty adjustment only. Treat impossible starts and censored endings separately.
+
+A held-out layout evaluation keeps every orientation and replay sibling in one partition. A held-out game evaluation separates complete game families. A held-out model evaluation separates complete model families. The simultaneous design requires disjoint model families and disjoint games in train and test. Within-layout comparisons require independently obtained trajectories with different outcomes on a held-out layout. Shared prefixes and independent layout families set the unit of uncertainty. The current exporter assigns all rows to engineering and performs no statistical fit or test-set evaluation.
+
+One local model and a small set of handmade geometries cannot measure unseen-model transfer. Seed parity in the two new games creates coordinate siblings. It does not generate independent family-level replications. Scripted witnesses, conditional feedback fixtures and real decisions retain their own provenance. [Feature definitions](cross_game_feature_schema.md)

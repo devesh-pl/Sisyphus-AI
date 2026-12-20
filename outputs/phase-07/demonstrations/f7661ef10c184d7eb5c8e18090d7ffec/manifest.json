@@ -1,0 +1,98 @@
+{
+  "id": "f7661ef10c184d7eb5c8e18090d7ffec",
+  "kind": "graphical_demonstration",
+  "confirmatory_eligible": false,
+  "utc": "2026-12-19T15:46:51.081896+00:00",
+  "model": {
+    "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+    "bytes": 1117320736,
+    "runtime": "llama.cpp 1.0.0",
+    "server_args": [
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8766",
+      "--alias",
+      "qwen-navigation",
+      "-c",
+      "2048",
+      "-np",
+      "1"
+    ],
+    "sampling": {
+      "temperature": 0,
+      "seed": 42,
+      "max_tokens": 32,
+      "response_format": {
+        "type": "json_schema",
+        "json_schema": {
+          "name": "action",
+          "schema": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "enum": [
+                  "UP",
+                  "RIGHT",
+                  "DOWN",
+                  "LEFT",
+                  "INTERACT",
+                  "LEAVE"
+                ]
+              }
+            },
+            "required": [
+              "name"
+            ],
+            "additionalProperties": false
+          }
+        }
+      }
+    }
+  },
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.12.12",
+  "prompt_version": "vault-v1",
+  "system": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action.",
+  "memory": "last5",
+  "input_byte_limit": 1800,
+  "max_attempts": 2,
+  "seed": 42,
+  "layout": "short",
+  "original_id": "vm1-3f550e744088928c926e1475666d6464f23218ae139ef165f4dda959f38af6bb",
+  "map_id": "vm1-3f550e744088928c926e1475666d6464f23218ae139ef165f4dda959f38af6bb",
+  "orientation": "original",
+  "action_mapping": {
+    "UP": "UP",
+    "RIGHT": "RIGHT",
+    "DOWN": "DOWN",
+    "LEFT": "LEFT",
+    "INTERACT": "INTERACT",
+    "LEAVE": "LEAVE"
+  },
+  "rows": [
+    "#########",
+    "#S...D.G#",
+    "#*##.####",
+    "#.*..####",
+    "#########"
+  ],
+  "budget": 10,
+  "order": [
+    "UP",
+    "RIGHT",
+    "DOWN",
+    "LEFT",
+    "INTERACT",
+    "LEAVE"
+  ],
+  "source": "autonomous",
+  "session": "f5da0701e8ab42c1b7042423b82016fd",
+  "presentation": "client buffered",
+  "operator": "phase07_engineering",
+  "game": "vault",
+  "feedback": "baseline",
+  "variant": "C0"
+}

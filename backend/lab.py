@@ -24,6 +24,8 @@ from demo_vault.service import LiveGame, audit_rows, ledger_path
 from experiments.measure_local import WEIGHTS, DIGEST
 from experiments.vault_play import layout_for, model_manifest, request, runtime
 from experiments.vault_analysis import analyze, records
+from games.registry import make_layout,instruction
+from functools import partial
 from games.spatial import transform
 from games.vault_maze import Game
 
@@ -32,7 +34,10 @@ class Config(BaseModel):
     """Bounded operator-selectable game parameters."""
 
     mode: Literal["LIVE", "HUMAN"] = "LIVE"
-    layout: Literal["easy", "corridor", "sealed", "short"] = "easy"
+    game: Literal["vault","dungeon","puzzle"]="vault"
+    feedback: Literal["baseline","truthful","misleading","neutral"]="baseline"
+    variant: Literal["C0","C2"]="C0"
+    layout: Literal["easy", "corridor", "sealed", "short","tutorial","intermediate"] = "easy"
     orientation: Literal[
         "original", "horizontal", "vertical", "rotate90", "rotate180", "rotate270"
     ] = "original"
@@ -50,7 +55,7 @@ class Command(BaseModel):
 
 
 def geometry(config):
-    base = layout_for(config.layout, config.seed, config.budget)
+    base = make_layout(config.game,config.layout,config.seed,config.budget,config.feedback)
     layout, mapping = transform(base, config.orientation)
     return base, layout, mapping
 
@@ -63,7 +68,7 @@ class Lab:
         self.output = Path(
             output
             or os.environ.get(
-                "SISYPHUS_LAB_OUTPUT", ROOT / "outputs/phase-06/demonstrations"
+                "SISYPHUS_LAB_OUTPUT", ROOT / "outputs/phase-07/demonstrations"
             )
         )
         self.epoch = uuid.uuid4().hex
@@ -116,8 +121,8 @@ class Lab:
     def start(self, config):
         if self.game and self.phase != "ended":
             raise ValueError("Stop the current session first")
-        self.config = config
         self.base, layout, self.mapping = geometry(config)
+        self.config = config
         episode = uuid.uuid4().hex
         self.folder = self.output / episode
         self.folder.mkdir(parents=True)
@@ -160,6 +165,9 @@ class Lab:
             presentation="client buffered",
             operator=os.environ.get("SISYPHUS_LAB_OPERATOR", "local_evaluator"),
         )
+        manifest.update(game=self.config.game,feedback=self.config.feedback,variant=self.config.variant,
+                        prompt_version=self.config.game+"-v1"+("-C2" if self.config.variant=="C2" else ""),
+                        system=instruction(self.config.game,self.config.variant))
         if self.config.mode == "HUMAN":
             for name in (
                 "model",
@@ -183,7 +191,7 @@ class Lab:
         """Run inference off the event loop; stop/pause take effect at the next action boundary."""
         try:
             self.control = Controller(
-                self.game, self.folder, "last5", self.decide, WEIGHTS
+                self.game, self.folder, "last5", partial(request,system=instruction(self.config.game,self.config.variant)) if self.decide is request else self.decide, WEIGHTS
             )
             model = await asyncio.to_thread(self.acquire_model)
             self.save_manifest(model)
@@ -370,13 +378,15 @@ def router(lab):
     @api.get("/preview")
     def preview(
         layout: str = "easy",
+        game: str = "vault",
+        feedback: str = "baseline",
         seed: int = 42,
         orientation: str = "original",
         budget: int | None = None,
     ):
         try:
             _, l, _ = geometry(
-                Config(layout=layout, orientation=orientation, seed=seed, budget=budget)
+                Config(game=game,feedback=feedback,layout=layout, orientation=orientation, seed=seed, budget=budget)
             )
         except ValueError as e:
             raise HTTPException(422, "Invalid preview configuration") from e
@@ -388,7 +398,7 @@ def router(lab):
         archived = [
             event
             for phase, path in folders(lab.output)
-            if phase == 6 and (path / "audit_timeline.json").is_file()
+            if phase >= 6 and (path / "audit_timeline.json").is_file()
             for event in read(path, "audit_timeline.json")
         ]
         current = archived + audit_rows(ledger_path(lab.settings.database))

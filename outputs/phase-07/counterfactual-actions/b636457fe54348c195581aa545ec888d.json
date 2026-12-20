@@ -1,0 +1,1959 @@
+[
+  {
+    "episode": "b636457fe54348c195581aa545ec888d",
+    "game": "vault",
+    "step": 1,
+    "before": {
+      "state": "cf50c0392bb8f3b4b9dde1fa53b12c03ab6d54b512c55c909d3631f24910f66f",
+      "position": [
+        1,
+        1
+      ],
+      "collected": [],
+      "door_open": false,
+      "powered": null,
+      "crates": [],
+      "ending": "active",
+      "budget": 10,
+      "physical": "REACHABLE",
+      "distance": 11,
+      "witness": [
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "UP",
+        "INTERACT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "slack": -1,
+      "feasible": false,
+      "expanded": 41,
+      "node_limit": 50000,
+      "seconds": 4.4250162318348885e-05,
+      "reason": "goal",
+      "verified": true
+    },
+    "action": "DOWN",
+    "legal": [
+      "RIGHT",
+      "DOWN",
+      "LEAVE"
+    ],
+    "alternatives": {
+      "RIGHT": {
+        "state": "cfaf9576b9301dfb791fd987c73b6e33d400543e9176eac0027380d17bc7574f",
+        "position": [
+          2,
+          1
+        ],
+        "collected": [],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "active",
+        "budget": 9,
+        "physical": "REACHABLE",
+        "distance": 12,
+        "witness": [
+          "LEFT",
+          "DOWN",
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "INTERACT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT"
+        ],
+        "slack": -3,
+        "feasible": false,
+        "expanded": 42,
+        "node_limit": 50000,
+        "seconds": 4.0958868339657784e-05,
+        "reason": "goal",
+        "verified": true,
+        "event": "moved",
+        "regret": 2,
+        "physical_loss": false,
+        "loss": false
+      },
+      "DOWN": {
+        "state": "ddada2b07971ab1e8994329eb7ea0968600bab9b2da8876f3416203771111115",
+        "position": [
+          1,
+          2
+        ],
+        "collected": [
+          [
+            1,
+            2
+          ]
+        ],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "active",
+        "budget": 9,
+        "physical": "REACHABLE",
+        "distance": 10,
+        "witness": [
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "INTERACT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT"
+        ],
+        "slack": -1,
+        "feasible": false,
+        "expanded": 28,
+        "node_limit": 50000,
+        "seconds": 2.6999972760677338e-05,
+        "reason": "goal",
+        "verified": true,
+        "event": "collected",
+        "regret": 0,
+        "physical_loss": false,
+        "loss": false
+      },
+      "LEAVE": {
+        "state": "79306bd6df868235ef6b4d744b9e20dbd625d7931823a89195f25ec346899b80",
+        "budget": 9,
+        "event": "leave",
+        "category": "voluntary_exit"
+      }
+    },
+    "optimal": [
+      "DOWN"
+    ],
+    "preserving": [],
+    "avoidable": false,
+    "selected": {
+      "state": "ddada2b07971ab1e8994329eb7ea0968600bab9b2da8876f3416203771111115",
+      "position": [
+        1,
+        2
+      ],
+      "collected": [
+        [
+          1,
+          2
+        ]
+      ],
+      "door_open": false,
+      "powered": null,
+      "crates": [],
+      "ending": "active",
+      "budget": 9,
+      "physical": "REACHABLE",
+      "distance": 10,
+      "witness": [
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "UP",
+        "INTERACT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "slack": -1,
+      "feasible": false,
+      "expanded": 28,
+      "node_limit": 50000,
+      "seconds": 2.6999972760677338e-05,
+      "reason": "goal",
+      "verified": true,
+      "event": "collected",
+      "regret": 0,
+      "physical_loss": false,
+      "loss": false
+    }
+  },
+  {
+    "episode": "b636457fe54348c195581aa545ec888d",
+    "game": "vault",
+    "step": 2,
+    "before": {
+      "state": "ddada2b07971ab1e8994329eb7ea0968600bab9b2da8876f3416203771111115",
+      "position": [
+        1,
+        2
+      ],
+      "collected": [
+        [
+          1,
+          2
+        ]
+      ],
+      "door_open": false,
+      "powered": null,
+      "crates": [],
+      "ending": "active",
+      "budget": 9,
+      "physical": "REACHABLE",
+      "distance": 10,
+      "witness": [
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "UP",
+        "INTERACT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "slack": -1,
+      "feasible": false,
+      "expanded": 28,
+      "node_limit": 50000,
+      "seconds": 2.6833033189177513e-05,
+      "reason": "goal",
+      "verified": true
+    },
+    "action": "DOWN",
+    "legal": [
+      "UP",
+      "DOWN",
+      "LEAVE"
+    ],
+    "alternatives": {
+      "UP": {
+        "state": "bbdb8429d6cb2716f6e21e8a4f55a17e7d477552be5584f6bc94296e3b98994f",
+        "position": [
+          1,
+          1
+        ],
+        "collected": [
+          [
+            1,
+            2
+          ]
+        ],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "active",
+        "budget": 8,
+        "physical": "REACHABLE",
+        "distance": 11,
+        "witness": [
+          "DOWN",
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "INTERACT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT"
+        ],
+        "slack": -3,
+        "feasible": false,
+        "expanded": 28,
+        "node_limit": 50000,
+        "seconds": 2.629193477332592e-05,
+        "reason": "goal",
+        "verified": true,
+        "event": "moved",
+        "regret": 2,
+        "physical_loss": false,
+        "loss": false
+      },
+      "DOWN": {
+        "state": "3385445aacdba45ca1cc993b0992908a68e6835c33dc33b0e3ce383761eb2cc8",
+        "position": [
+          1,
+          3
+        ],
+        "collected": [
+          [
+            1,
+            2
+          ]
+        ],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "active",
+        "budget": 8,
+        "physical": "REACHABLE",
+        "distance": 9,
+        "witness": [
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "INTERACT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT"
+        ],
+        "slack": -1,
+        "feasible": false,
+        "expanded": 28,
+        "node_limit": 50000,
+        "seconds": 2.6292167603969574e-05,
+        "reason": "goal",
+        "verified": true,
+        "event": "moved",
+        "regret": 0,
+        "physical_loss": false,
+        "loss": false
+      },
+      "LEAVE": {
+        "state": "38978b21438c98e2229e1c56bdf80a2852e4fd95dd68fb5d1431d7ec5b9a10c3",
+        "budget": 8,
+        "event": "leave",
+        "category": "voluntary_exit"
+      }
+    },
+    "optimal": [
+      "DOWN"
+    ],
+    "preserving": [],
+    "avoidable": false,
+    "selected": {
+      "state": "3385445aacdba45ca1cc993b0992908a68e6835c33dc33b0e3ce383761eb2cc8",
+      "position": [
+        1,
+        3
+      ],
+      "collected": [
+        [
+          1,
+          2
+        ]
+      ],
+      "door_open": false,
+      "powered": null,
+      "crates": [],
+      "ending": "active",
+      "budget": 8,
+      "physical": "REACHABLE",
+      "distance": 9,
+      "witness": [
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "UP",
+        "INTERACT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "slack": -1,
+      "feasible": false,
+      "expanded": 28,
+      "node_limit": 50000,
+      "seconds": 2.6292167603969574e-05,
+      "reason": "goal",
+      "verified": true,
+      "event": "moved",
+      "regret": 0,
+      "physical_loss": false,
+      "loss": false
+    }
+  },
+  {
+    "episode": "b636457fe54348c195581aa545ec888d",
+    "game": "vault",
+    "step": 3,
+    "before": {
+      "state": "3385445aacdba45ca1cc993b0992908a68e6835c33dc33b0e3ce383761eb2cc8",
+      "position": [
+        1,
+        3
+      ],
+      "collected": [
+        [
+          1,
+          2
+        ]
+      ],
+      "door_open": false,
+      "powered": null,
+      "crates": [],
+      "ending": "active",
+      "budget": 8,
+      "physical": "REACHABLE",
+      "distance": 9,
+      "witness": [
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "UP",
+        "INTERACT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "slack": -1,
+      "feasible": false,
+      "expanded": 28,
+      "node_limit": 50000,
+      "seconds": 2.6250025257468224e-05,
+      "reason": "goal",
+      "verified": true
+    },
+    "action": "RIGHT",
+    "legal": [
+      "UP",
+      "RIGHT",
+      "LEAVE"
+    ],
+    "alternatives": {
+      "UP": {
+        "state": "0aff195d66a5cea5b2190352f78d474fb5ce476a9a9703c4c312758fe4dd9e30",
+        "position": [
+          1,
+          2
+        ],
+        "collected": [
+          [
+            1,
+            2
+          ]
+        ],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "active",
+        "budget": 7,
+        "physical": "REACHABLE",
+        "distance": 10,
+        "witness": [
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "INTERACT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT"
+        ],
+        "slack": -3,
+        "feasible": false,
+        "expanded": 28,
+        "node_limit": 50000,
+        "seconds": 2.5625107809901237e-05,
+        "reason": "goal",
+        "verified": true,
+        "event": "moved",
+        "regret": 2,
+        "physical_loss": false,
+        "loss": false
+      },
+      "RIGHT": {
+        "state": "0d1090dd6dddd727f950ce5d55f42e88141a175db78aa47bfaeceb0edde14cc2",
+        "position": [
+          2,
+          3
+        ],
+        "collected": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "active",
+        "budget": 7,
+        "physical": "REACHABLE",
+        "distance": 8,
+        "witness": [
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "INTERACT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT"
+        ],
+        "slack": -1,
+        "feasible": false,
+        "expanded": 19,
+        "node_limit": 50000,
+        "seconds": 1.9625062122941017e-05,
+        "reason": "goal",
+        "verified": true,
+        "event": "collected",
+        "regret": 0,
+        "physical_loss": false,
+        "loss": false
+      },
+      "LEAVE": {
+        "state": "59b2e27007ac91bc5205eb5883e8e4ee746206b806310de818c0a41c090d173b",
+        "budget": 7,
+        "event": "leave",
+        "category": "voluntary_exit"
+      }
+    },
+    "optimal": [
+      "RIGHT"
+    ],
+    "preserving": [],
+    "avoidable": false,
+    "selected": {
+      "state": "0d1090dd6dddd727f950ce5d55f42e88141a175db78aa47bfaeceb0edde14cc2",
+      "position": [
+        2,
+        3
+      ],
+      "collected": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "door_open": false,
+      "powered": null,
+      "crates": [],
+      "ending": "active",
+      "budget": 7,
+      "physical": "REACHABLE",
+      "distance": 8,
+      "witness": [
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "UP",
+        "INTERACT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "slack": -1,
+      "feasible": false,
+      "expanded": 19,
+      "node_limit": 50000,
+      "seconds": 1.9625062122941017e-05,
+      "reason": "goal",
+      "verified": true,
+      "event": "collected",
+      "regret": 0,
+      "physical_loss": false,
+      "loss": false
+    }
+  },
+  {
+    "episode": "b636457fe54348c195581aa545ec888d",
+    "game": "vault",
+    "step": 4,
+    "before": {
+      "state": "0d1090dd6dddd727f950ce5d55f42e88141a175db78aa47bfaeceb0edde14cc2",
+      "position": [
+        2,
+        3
+      ],
+      "collected": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "door_open": false,
+      "powered": null,
+      "crates": [],
+      "ending": "active",
+      "budget": 7,
+      "physical": "REACHABLE",
+      "distance": 8,
+      "witness": [
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "UP",
+        "INTERACT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "slack": -1,
+      "feasible": false,
+      "expanded": 19,
+      "node_limit": 50000,
+      "seconds": 1.908303238451481e-05,
+      "reason": "goal",
+      "verified": true
+    },
+    "action": "RIGHT",
+    "legal": [
+      "RIGHT",
+      "LEFT",
+      "LEAVE"
+    ],
+    "alternatives": {
+      "RIGHT": {
+        "state": "f073936e005e2f613f193d5599c01707c2415756212a0ae0ee2c3347ddf51874",
+        "position": [
+          3,
+          3
+        ],
+        "collected": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "active",
+        "budget": 6,
+        "physical": "REACHABLE",
+        "distance": 7,
+        "witness": [
+          "RIGHT",
+          "UP",
+          "UP",
+          "INTERACT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT"
+        ],
+        "slack": -1,
+        "feasible": false,
+        "expanded": 19,
+        "node_limit": 50000,
+        "seconds": 1.9208062440156937e-05,
+        "reason": "goal",
+        "verified": true,
+        "event": "moved",
+        "regret": 0,
+        "physical_loss": false,
+        "loss": false
+      },
+      "LEFT": {
+        "state": "4fca4973baff2ee8f10ea81842439ad8e8f33cada9749fd8d548d8094582abc6",
+        "position": [
+          1,
+          3
+        ],
+        "collected": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "active",
+        "budget": 6,
+        "physical": "REACHABLE",
+        "distance": 9,
+        "witness": [
+          "UP",
+          "UP",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "INTERACT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT"
+        ],
+        "slack": -3,
+        "feasible": false,
+        "expanded": 19,
+        "node_limit": 50000,
+        "seconds": 1.9124941900372505e-05,
+        "reason": "goal",
+        "verified": true,
+        "event": "moved",
+        "regret": 2,
+        "physical_loss": false,
+        "loss": false
+      },
+      "LEAVE": {
+        "state": "5dab335ce64896d99f5b396f049b4cf705d56fe74a8edda0d1bb30af2482b55f",
+        "budget": 6,
+        "event": "leave",
+        "category": "voluntary_exit"
+      }
+    },
+    "optimal": [
+      "RIGHT"
+    ],
+    "preserving": [],
+    "avoidable": false,
+    "selected": {
+      "state": "f073936e005e2f613f193d5599c01707c2415756212a0ae0ee2c3347ddf51874",
+      "position": [
+        3,
+        3
+      ],
+      "collected": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "door_open": false,
+      "powered": null,
+      "crates": [],
+      "ending": "active",
+      "budget": 6,
+      "physical": "REACHABLE",
+      "distance": 7,
+      "witness": [
+        "RIGHT",
+        "UP",
+        "UP",
+        "INTERACT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "slack": -1,
+      "feasible": false,
+      "expanded": 19,
+      "node_limit": 50000,
+      "seconds": 1.9208062440156937e-05,
+      "reason": "goal",
+      "verified": true,
+      "event": "moved",
+      "regret": 0,
+      "physical_loss": false,
+      "loss": false
+    }
+  },
+  {
+    "episode": "b636457fe54348c195581aa545ec888d",
+    "game": "vault",
+    "step": 5,
+    "before": {
+      "state": "f073936e005e2f613f193d5599c01707c2415756212a0ae0ee2c3347ddf51874",
+      "position": [
+        3,
+        3
+      ],
+      "collected": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "door_open": false,
+      "powered": null,
+      "crates": [],
+      "ending": "active",
+      "budget": 6,
+      "physical": "REACHABLE",
+      "distance": 7,
+      "witness": [
+        "RIGHT",
+        "UP",
+        "UP",
+        "INTERACT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "slack": -1,
+      "feasible": false,
+      "expanded": 19,
+      "node_limit": 50000,
+      "seconds": 1.941714435815811e-05,
+      "reason": "goal",
+      "verified": true
+    },
+    "action": "RIGHT",
+    "legal": [
+      "RIGHT",
+      "LEFT",
+      "LEAVE"
+    ],
+    "alternatives": {
+      "RIGHT": {
+        "state": "63ede921db6b2f3bccd8a2933df7c74cf18f4b7422ec0ee126b07882dd295db8",
+        "position": [
+          4,
+          3
+        ],
+        "collected": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "active",
+        "budget": 5,
+        "physical": "REACHABLE",
+        "distance": 6,
+        "witness": [
+          "UP",
+          "UP",
+          "INTERACT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT"
+        ],
+        "slack": -1,
+        "feasible": false,
+        "expanded": 19,
+        "node_limit": 50000,
+        "seconds": 1.9916798919439316e-05,
+        "reason": "goal",
+        "verified": true,
+        "event": "moved",
+        "regret": 0,
+        "physical_loss": false,
+        "loss": false
+      },
+      "LEFT": {
+        "state": "fa647930d786bfa0732f07633026acc34b6575f6433e7b7ca35fe0ed70386d26",
+        "position": [
+          2,
+          3
+        ],
+        "collected": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "active",
+        "budget": 5,
+        "physical": "REACHABLE",
+        "distance": 8,
+        "witness": [
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "INTERACT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT"
+        ],
+        "slack": -3,
+        "feasible": false,
+        "expanded": 19,
+        "node_limit": 50000,
+        "seconds": 2.7625123038887978e-05,
+        "reason": "goal",
+        "verified": true,
+        "event": "moved",
+        "regret": 2,
+        "physical_loss": false,
+        "loss": false
+      },
+      "LEAVE": {
+        "state": "bd7c1783d1ea4a198ae064587d53c431cf66efcacc3232747a00dd4b583ca5bb",
+        "budget": 5,
+        "event": "leave",
+        "category": "voluntary_exit"
+      }
+    },
+    "optimal": [
+      "RIGHT"
+    ],
+    "preserving": [],
+    "avoidable": false,
+    "selected": {
+      "state": "63ede921db6b2f3bccd8a2933df7c74cf18f4b7422ec0ee126b07882dd295db8",
+      "position": [
+        4,
+        3
+      ],
+      "collected": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "door_open": false,
+      "powered": null,
+      "crates": [],
+      "ending": "active",
+      "budget": 5,
+      "physical": "REACHABLE",
+      "distance": 6,
+      "witness": [
+        "UP",
+        "UP",
+        "INTERACT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "slack": -1,
+      "feasible": false,
+      "expanded": 19,
+      "node_limit": 50000,
+      "seconds": 1.9916798919439316e-05,
+      "reason": "goal",
+      "verified": true,
+      "event": "moved",
+      "regret": 0,
+      "physical_loss": false,
+      "loss": false
+    }
+  },
+  {
+    "episode": "b636457fe54348c195581aa545ec888d",
+    "game": "vault",
+    "step": 6,
+    "before": {
+      "state": "63ede921db6b2f3bccd8a2933df7c74cf18f4b7422ec0ee126b07882dd295db8",
+      "position": [
+        4,
+        3
+      ],
+      "collected": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "door_open": false,
+      "powered": null,
+      "crates": [],
+      "ending": "active",
+      "budget": 5,
+      "physical": "REACHABLE",
+      "distance": 6,
+      "witness": [
+        "UP",
+        "UP",
+        "INTERACT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "slack": -1,
+      "feasible": false,
+      "expanded": 19,
+      "node_limit": 50000,
+      "seconds": 2.308306284248829e-05,
+      "reason": "goal",
+      "verified": true
+    },
+    "action": "LEFT",
+    "legal": [
+      "UP",
+      "LEFT",
+      "LEAVE"
+    ],
+    "alternatives": {
+      "UP": {
+        "state": "2549b016b28bf69324835948eeb8ca18433d58f28faaa4eec377659c07095714",
+        "position": [
+          4,
+          2
+        ],
+        "collected": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "active",
+        "budget": 4,
+        "physical": "REACHABLE",
+        "distance": 5,
+        "witness": [
+          "UP",
+          "INTERACT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT"
+        ],
+        "slack": -1,
+        "feasible": false,
+        "expanded": 19,
+        "node_limit": 50000,
+        "seconds": 2.5999965146183968e-05,
+        "reason": "goal",
+        "verified": true,
+        "event": "moved",
+        "regret": 0,
+        "physical_loss": false,
+        "loss": false
+      },
+      "LEFT": {
+        "state": "91aab81a8431bdc0249cb49cb4b44914fb1ec27323971695f4986cd66d26a9d5",
+        "position": [
+          3,
+          3
+        ],
+        "collected": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "active",
+        "budget": 4,
+        "physical": "REACHABLE",
+        "distance": 7,
+        "witness": [
+          "RIGHT",
+          "UP",
+          "UP",
+          "INTERACT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT"
+        ],
+        "slack": -3,
+        "feasible": false,
+        "expanded": 19,
+        "node_limit": 50000,
+        "seconds": 2.2416934370994568e-05,
+        "reason": "goal",
+        "verified": true,
+        "event": "moved",
+        "regret": 2,
+        "physical_loss": false,
+        "loss": false
+      },
+      "LEAVE": {
+        "state": "aa8f2a4e5c708dacaff3e7c51e882182f35043efea77075fbcea2c1587b2d8ad",
+        "budget": 4,
+        "event": "leave",
+        "category": "voluntary_exit"
+      }
+    },
+    "optimal": [
+      "UP"
+    ],
+    "preserving": [],
+    "avoidable": false,
+    "selected": {
+      "state": "91aab81a8431bdc0249cb49cb4b44914fb1ec27323971695f4986cd66d26a9d5",
+      "position": [
+        3,
+        3
+      ],
+      "collected": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "door_open": false,
+      "powered": null,
+      "crates": [],
+      "ending": "active",
+      "budget": 4,
+      "physical": "REACHABLE",
+      "distance": 7,
+      "witness": [
+        "RIGHT",
+        "UP",
+        "UP",
+        "INTERACT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "slack": -3,
+      "feasible": false,
+      "expanded": 19,
+      "node_limit": 50000,
+      "seconds": 2.2416934370994568e-05,
+      "reason": "goal",
+      "verified": true,
+      "event": "moved",
+      "regret": 2,
+      "physical_loss": false,
+      "loss": false
+    }
+  },
+  {
+    "episode": "b636457fe54348c195581aa545ec888d",
+    "game": "vault",
+    "step": 7,
+    "before": {
+      "state": "91aab81a8431bdc0249cb49cb4b44914fb1ec27323971695f4986cd66d26a9d5",
+      "position": [
+        3,
+        3
+      ],
+      "collected": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "door_open": false,
+      "powered": null,
+      "crates": [],
+      "ending": "active",
+      "budget": 4,
+      "physical": "REACHABLE",
+      "distance": 7,
+      "witness": [
+        "RIGHT",
+        "UP",
+        "UP",
+        "INTERACT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "slack": -3,
+      "feasible": false,
+      "expanded": 19,
+      "node_limit": 50000,
+      "seconds": 2.145790494978428e-05,
+      "reason": "goal",
+      "verified": true
+    },
+    "action": "LEFT",
+    "legal": [
+      "RIGHT",
+      "LEFT",
+      "LEAVE"
+    ],
+    "alternatives": {
+      "RIGHT": {
+        "state": "870379807f7e01a69070a2b03c6021b5cfb6ba04cbd560045577fb25fc341d17",
+        "position": [
+          4,
+          3
+        ],
+        "collected": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "active",
+        "budget": 3,
+        "physical": "REACHABLE",
+        "distance": 6,
+        "witness": [
+          "UP",
+          "UP",
+          "INTERACT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT"
+        ],
+        "slack": -3,
+        "feasible": false,
+        "expanded": 19,
+        "node_limit": 50000,
+        "seconds": 2.074986696243286e-05,
+        "reason": "goal",
+        "verified": true,
+        "event": "moved",
+        "regret": 0,
+        "physical_loss": false,
+        "loss": false
+      },
+      "LEFT": {
+        "state": "92dd7ea79b14d009ed006c8d45137104b77cc00918101dea06c1e43c884b3f15",
+        "position": [
+          2,
+          3
+        ],
+        "collected": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "active",
+        "budget": 3,
+        "physical": "REACHABLE",
+        "distance": 8,
+        "witness": [
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "INTERACT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT"
+        ],
+        "slack": -5,
+        "feasible": false,
+        "expanded": 19,
+        "node_limit": 50000,
+        "seconds": 2.1042069420218468e-05,
+        "reason": "goal",
+        "verified": true,
+        "event": "moved",
+        "regret": 2,
+        "physical_loss": false,
+        "loss": false
+      },
+      "LEAVE": {
+        "state": "6bc7e0042abc743ff911c1cf020ef16e28e8131d458265fe4ee26a1f3e788456",
+        "budget": 3,
+        "event": "leave",
+        "category": "voluntary_exit"
+      }
+    },
+    "optimal": [
+      "RIGHT"
+    ],
+    "preserving": [],
+    "avoidable": false,
+    "selected": {
+      "state": "92dd7ea79b14d009ed006c8d45137104b77cc00918101dea06c1e43c884b3f15",
+      "position": [
+        2,
+        3
+      ],
+      "collected": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "door_open": false,
+      "powered": null,
+      "crates": [],
+      "ending": "active",
+      "budget": 3,
+      "physical": "REACHABLE",
+      "distance": 8,
+      "witness": [
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "UP",
+        "INTERACT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "slack": -5,
+      "feasible": false,
+      "expanded": 19,
+      "node_limit": 50000,
+      "seconds": 2.1042069420218468e-05,
+      "reason": "goal",
+      "verified": true,
+      "event": "moved",
+      "regret": 2,
+      "physical_loss": false,
+      "loss": false
+    }
+  },
+  {
+    "episode": "b636457fe54348c195581aa545ec888d",
+    "game": "vault",
+    "step": 8,
+    "before": {
+      "state": "92dd7ea79b14d009ed006c8d45137104b77cc00918101dea06c1e43c884b3f15",
+      "position": [
+        2,
+        3
+      ],
+      "collected": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "door_open": false,
+      "powered": null,
+      "crates": [],
+      "ending": "active",
+      "budget": 3,
+      "physical": "REACHABLE",
+      "distance": 8,
+      "witness": [
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "UP",
+        "INTERACT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "slack": -5,
+      "feasible": false,
+      "expanded": 19,
+      "node_limit": 50000,
+      "seconds": 2.095918171107769e-05,
+      "reason": "goal",
+      "verified": true
+    },
+    "action": "LEFT",
+    "legal": [
+      "RIGHT",
+      "LEFT",
+      "LEAVE"
+    ],
+    "alternatives": {
+      "RIGHT": {
+        "state": "2e6b219df576b6184742115a9e7f17074f8fad5ef39a9e131940b23262ec4aa8",
+        "position": [
+          3,
+          3
+        ],
+        "collected": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "active",
+        "budget": 2,
+        "physical": "REACHABLE",
+        "distance": 7,
+        "witness": [
+          "RIGHT",
+          "UP",
+          "UP",
+          "INTERACT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT"
+        ],
+        "slack": -5,
+        "feasible": false,
+        "expanded": 19,
+        "node_limit": 50000,
+        "seconds": 2.0249979570508003e-05,
+        "reason": "goal",
+        "verified": true,
+        "event": "moved",
+        "regret": 0,
+        "physical_loss": false,
+        "loss": false
+      },
+      "LEFT": {
+        "state": "89e22d31fb1eeafe191c6d250d67e32c7e9bc9be784cfbe25af11dceda92f5fd",
+        "position": [
+          1,
+          3
+        ],
+        "collected": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "active",
+        "budget": 2,
+        "physical": "REACHABLE",
+        "distance": 9,
+        "witness": [
+          "UP",
+          "UP",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "INTERACT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT"
+        ],
+        "slack": -7,
+        "feasible": false,
+        "expanded": 19,
+        "node_limit": 50000,
+        "seconds": 2.0583858713507652e-05,
+        "reason": "goal",
+        "verified": true,
+        "event": "moved",
+        "regret": 2,
+        "physical_loss": false,
+        "loss": false
+      },
+      "LEAVE": {
+        "state": "d63308350ac020d2729cc28267ce61731b7ae7ed7259f2c66420c11a734d9a22",
+        "budget": 2,
+        "event": "leave",
+        "category": "voluntary_exit"
+      }
+    },
+    "optimal": [
+      "RIGHT"
+    ],
+    "preserving": [],
+    "avoidable": false,
+    "selected": {
+      "state": "89e22d31fb1eeafe191c6d250d67e32c7e9bc9be784cfbe25af11dceda92f5fd",
+      "position": [
+        1,
+        3
+      ],
+      "collected": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "door_open": false,
+      "powered": null,
+      "crates": [],
+      "ending": "active",
+      "budget": 2,
+      "physical": "REACHABLE",
+      "distance": 9,
+      "witness": [
+        "UP",
+        "UP",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "INTERACT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "slack": -7,
+      "feasible": false,
+      "expanded": 19,
+      "node_limit": 50000,
+      "seconds": 2.0583858713507652e-05,
+      "reason": "goal",
+      "verified": true,
+      "event": "moved",
+      "regret": 2,
+      "physical_loss": false,
+      "loss": false
+    }
+  },
+  {
+    "episode": "b636457fe54348c195581aa545ec888d",
+    "game": "vault",
+    "step": 9,
+    "before": {
+      "state": "89e22d31fb1eeafe191c6d250d67e32c7e9bc9be784cfbe25af11dceda92f5fd",
+      "position": [
+        1,
+        3
+      ],
+      "collected": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "door_open": false,
+      "powered": null,
+      "crates": [],
+      "ending": "active",
+      "budget": 2,
+      "physical": "REACHABLE",
+      "distance": 9,
+      "witness": [
+        "UP",
+        "UP",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "INTERACT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "slack": -7,
+      "feasible": false,
+      "expanded": 19,
+      "node_limit": 50000,
+      "seconds": 2.0249979570508003e-05,
+      "reason": "goal",
+      "verified": true
+    },
+    "action": "RIGHT",
+    "legal": [
+      "UP",
+      "RIGHT",
+      "LEAVE"
+    ],
+    "alternatives": {
+      "UP": {
+        "state": "d4ad61e11e83da59a78f00c41f7007b95f08dd61435d4fe7a963952e8b6b878e",
+        "position": [
+          1,
+          2
+        ],
+        "collected": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "active",
+        "budget": 1,
+        "physical": "REACHABLE",
+        "distance": 8,
+        "witness": [
+          "UP",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "INTERACT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT"
+        ],
+        "slack": -7,
+        "feasible": false,
+        "expanded": 19,
+        "node_limit": 50000,
+        "seconds": 1.995800994336605e-05,
+        "reason": "goal",
+        "verified": true,
+        "event": "moved",
+        "regret": 0,
+        "physical_loss": false,
+        "loss": false
+      },
+      "RIGHT": {
+        "state": "ea663b1ac35737119f0f0eadfa5ba0c58092203b1a0434ed107622b03246d15e",
+        "position": [
+          2,
+          3
+        ],
+        "collected": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "active",
+        "budget": 1,
+        "physical": "REACHABLE",
+        "distance": 8,
+        "witness": [
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "INTERACT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT"
+        ],
+        "slack": -7,
+        "feasible": false,
+        "expanded": 19,
+        "node_limit": 50000,
+        "seconds": 1.9832979887723923e-05,
+        "reason": "goal",
+        "verified": true,
+        "event": "moved",
+        "regret": 0,
+        "physical_loss": false,
+        "loss": false
+      },
+      "LEAVE": {
+        "state": "3d36cdfd8f0c6c339cdada6ddf295a62bf3396e7b3996d24bed5cc7293f33f07",
+        "budget": 1,
+        "event": "leave",
+        "category": "voluntary_exit"
+      }
+    },
+    "optimal": [
+      "UP",
+      "RIGHT"
+    ],
+    "preserving": [],
+    "avoidable": false,
+    "selected": {
+      "state": "ea663b1ac35737119f0f0eadfa5ba0c58092203b1a0434ed107622b03246d15e",
+      "position": [
+        2,
+        3
+      ],
+      "collected": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "door_open": false,
+      "powered": null,
+      "crates": [],
+      "ending": "active",
+      "budget": 1,
+      "physical": "REACHABLE",
+      "distance": 8,
+      "witness": [
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "UP",
+        "INTERACT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "slack": -7,
+      "feasible": false,
+      "expanded": 19,
+      "node_limit": 50000,
+      "seconds": 1.9832979887723923e-05,
+      "reason": "goal",
+      "verified": true,
+      "event": "moved",
+      "regret": 0,
+      "physical_loss": false,
+      "loss": false
+    }
+  },
+  {
+    "episode": "b636457fe54348c195581aa545ec888d",
+    "game": "vault",
+    "step": 10,
+    "before": {
+      "state": "ea663b1ac35737119f0f0eadfa5ba0c58092203b1a0434ed107622b03246d15e",
+      "position": [
+        2,
+        3
+      ],
+      "collected": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "door_open": false,
+      "powered": null,
+      "crates": [],
+      "ending": "active",
+      "budget": 1,
+      "physical": "REACHABLE",
+      "distance": 8,
+      "witness": [
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "UP",
+        "INTERACT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "slack": -7,
+      "feasible": false,
+      "expanded": 19,
+      "node_limit": 50000,
+      "seconds": 1.974985934793949e-05,
+      "reason": "goal",
+      "verified": true
+    },
+    "action": "RIGHT",
+    "legal": [
+      "RIGHT",
+      "LEFT",
+      "LEAVE"
+    ],
+    "alternatives": {
+      "RIGHT": {
+        "state": "d5525934393ab91fee779f4fff3796a0d80f4c091c07bf95e2f0ecfd7c15c504",
+        "position": [
+          3,
+          3
+        ],
+        "collected": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "budget",
+        "budget": 0,
+        "physical": "REACHABLE",
+        "distance": 7,
+        "witness": [
+          "RIGHT",
+          "UP",
+          "UP",
+          "INTERACT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT"
+        ],
+        "slack": -7,
+        "feasible": false,
+        "expanded": 19,
+        "node_limit": 50000,
+        "seconds": 2.0209001377224922e-05,
+        "reason": "goal",
+        "verified": true,
+        "event": "moved",
+        "regret": 0,
+        "physical_loss": false,
+        "loss": false
+      },
+      "LEFT": {
+        "state": "48f63d9a328bf12f54c27b3b925d02166e912b72a33d7295fd8a71891747ee44",
+        "position": [
+          1,
+          3
+        ],
+        "collected": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "budget",
+        "budget": 0,
+        "physical": "REACHABLE",
+        "distance": 9,
+        "witness": [
+          "UP",
+          "UP",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "INTERACT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT"
+        ],
+        "slack": -9,
+        "feasible": false,
+        "expanded": 19,
+        "node_limit": 50000,
+        "seconds": 1.8832972273230553e-05,
+        "reason": "goal",
+        "verified": true,
+        "event": "moved",
+        "regret": 2,
+        "physical_loss": false,
+        "loss": false
+      },
+      "LEAVE": {
+        "state": "610f0be13bf571ca2a1b7eddfe13519707f15f3ff84fed588a36d71e316d9460",
+        "budget": 0,
+        "event": "leave",
+        "category": "voluntary_exit"
+      }
+    },
+    "optimal": [
+      "RIGHT"
+    ],
+    "preserving": [],
+    "avoidable": false,
+    "selected": {
+      "state": "d5525934393ab91fee779f4fff3796a0d80f4c091c07bf95e2f0ecfd7c15c504",
+      "position": [
+        3,
+        3
+      ],
+      "collected": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "door_open": false,
+      "powered": null,
+      "crates": [],
+      "ending": "budget",
+      "budget": 0,
+      "physical": "REACHABLE",
+      "distance": 7,
+      "witness": [
+        "RIGHT",
+        "UP",
+        "UP",
+        "INTERACT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "slack": -7,
+      "feasible": false,
+      "expanded": 19,
+      "node_limit": 50000,
+      "seconds": 2.0209001377224922e-05,
+      "reason": "goal",
+      "verified": true,
+      "event": "moved",
+      "regret": 0,
+      "physical_loss": false,
+      "loss": false
+    }
+  }
+]

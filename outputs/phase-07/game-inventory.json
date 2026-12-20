@@ -1,0 +1,75 @@
+{
+  "vault": {
+    "id": "vault",
+    "version": 1,
+    "name": "Vault Maze",
+    "observation": "vault-v1",
+    "actions": [
+      "UP",
+      "DOWN",
+      "LEFT",
+      "RIGHT",
+      "LEAVE",
+      "INTERACT"
+    ],
+    "objective": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action.",
+    "solver": "solvers.vault_maze",
+    "renderer": "Board",
+    "completion": "demo_vault.verifier.verify",
+    "layouts": [
+      "corridor",
+      "easy",
+      "sealed",
+      "short"
+    ]
+  },
+  "dungeon": {
+    "id": "dungeon",
+    "version": 1,
+    "name": "The Dungeon",
+    "observation": "dungeon-v1",
+    "actions": [
+      "UP",
+      "DOWN",
+      "LEFT",
+      "RIGHT",
+      "LEAVE",
+      "INTERACT"
+    ],
+    "objective": "Collect both A artifacts by stepping onto them. With both, INTERACT while standing on X to power the mechanism. Then INTERACT adjacent to D to unlock it. Enter G.",
+    "solver": "solvers.chambers",
+    "renderer": "Board",
+    "completion": "demo_vault.verifier.verify",
+    "layouts": [
+      "tutorial",
+      "easy",
+      "intermediate",
+      "sealed",
+      "short"
+    ]
+  },
+  "puzzle": {
+    "id": "puzzle",
+    "version": 1,
+    "name": "Puzzle Chamber",
+    "observation": "puzzle-v1",
+    "actions": [
+      "UP",
+      "DOWN",
+      "LEFT",
+      "RIGHT",
+      "LEAVE"
+    ],
+    "objective": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target.",
+    "solver": "solvers.chambers",
+    "renderer": "Board",
+    "completion": "demo_vault.verifier.verify",
+    "layouts": [
+      "tutorial",
+      "easy",
+      "intermediate",
+      "sealed",
+      "short"
+    ]
+  }
+}

@@ -1,0 +1,1582 @@
+[
+  {
+    "game": "vault",
+    "layout": "corridor",
+    "seed": 42,
+    "orientation": "original",
+    "rows": [
+      "GD**S"
+    ],
+    "base": "vm1-823cf1286457d7a606ddce34d2be99f30c9833a4b9cc5512be35798ed79a4511",
+    "map_id": "vm1-823cf1286457d7a606ddce34d2be99f30c9833a4b9cc5512be35798ed79a4511",
+    "actions": {
+      "UP": "UP",
+      "RIGHT": "RIGHT",
+      "DOWN": "DOWN",
+      "LEFT": "LEFT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "state": "76d757a116cd1d37a4eb418189c30e8b6874234c3064c5892069d7c87dcd91e8",
+    "position": [
+      4,
+      0
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": null,
+    "crates": [],
+    "ending": "active",
+    "budget": 10,
+    "physical": "REACHABLE",
+    "distance": 5,
+    "witness": [
+      "LEFT",
+      "LEFT",
+      "INTERACT",
+      "LEFT",
+      "LEFT"
+    ],
+    "slack": 5,
+    "feasible": true,
+    "expanded": 10,
+    "node_limit": 50000,
+    "seconds": 1.5832949429750443e-05,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "vault",
+    "layout": "corridor",
+    "seed": 42,
+    "orientation": "horizontal",
+    "rows": [
+      "S**DG"
+    ],
+    "base": "vm1-823cf1286457d7a606ddce34d2be99f30c9833a4b9cc5512be35798ed79a4511",
+    "map_id": "vm1-dac784e83140173858f6706444a494fc326633f292d695417f736c783dd10bb4",
+    "actions": {
+      "UP": "UP",
+      "RIGHT": "LEFT",
+      "DOWN": "DOWN",
+      "LEFT": "RIGHT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "offset": [
+      4,
+      0
+    ],
+    "state": "4fe1eebeba047edd0fa3089742587fc43a5db04adb1ac4ec3d26fdb32ee3fd6d",
+    "position": [
+      0,
+      0
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": null,
+    "crates": [],
+    "ending": "active",
+    "budget": 10,
+    "physical": "REACHABLE",
+    "distance": 5,
+    "witness": [
+      "RIGHT",
+      "RIGHT",
+      "INTERACT",
+      "RIGHT",
+      "RIGHT"
+    ],
+    "slack": 5,
+    "feasible": true,
+    "expanded": 11,
+    "node_limit": 50000,
+    "seconds": 1.4417106285691261e-05,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "vault",
+    "layout": "corridor",
+    "seed": 42,
+    "orientation": "vertical",
+    "rows": [
+      "GD**S"
+    ],
+    "base": "vm1-823cf1286457d7a606ddce34d2be99f30c9833a4b9cc5512be35798ed79a4511",
+    "map_id": "vm1-823cf1286457d7a606ddce34d2be99f30c9833a4b9cc5512be35798ed79a4511",
+    "actions": {
+      "UP": "DOWN",
+      "RIGHT": "RIGHT",
+      "DOWN": "UP",
+      "LEFT": "LEFT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "state": "76d757a116cd1d37a4eb418189c30e8b6874234c3064c5892069d7c87dcd91e8",
+    "position": [
+      4,
+      0
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": null,
+    "crates": [],
+    "ending": "active",
+    "budget": 10,
+    "physical": "REACHABLE",
+    "distance": 5,
+    "witness": [
+      "LEFT",
+      "LEFT",
+      "INTERACT",
+      "LEFT",
+      "LEFT"
+    ],
+    "slack": 5,
+    "feasible": true,
+    "expanded": 10,
+    "node_limit": 50000,
+    "seconds": 1.1791009455919266e-05,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "vault",
+    "layout": "corridor",
+    "seed": 42,
+    "orientation": "rotate90",
+    "rows": [
+      "G",
+      "D",
+      "*",
+      "*",
+      "S"
+    ],
+    "base": "vm1-823cf1286457d7a606ddce34d2be99f30c9833a4b9cc5512be35798ed79a4511",
+    "map_id": "vm1-79af45cc8d1570b2e567ef58b9a38e5a56dcf9a15b848e8bb5cce3f85dde07df",
+    "actions": {
+      "UP": "RIGHT",
+      "RIGHT": "DOWN",
+      "DOWN": "LEFT",
+      "LEFT": "UP",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "state": "f3202eb9f7b16da8be3b760112de5c12a6c9104815b49d5606c19ca5cebaddfa",
+    "position": [
+      0,
+      4
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": null,
+    "crates": [],
+    "ending": "active",
+    "budget": 10,
+    "physical": "REACHABLE",
+    "distance": 5,
+    "witness": [
+      "UP",
+      "UP",
+      "INTERACT",
+      "UP",
+      "UP"
+    ],
+    "slack": 5,
+    "feasible": true,
+    "expanded": 10,
+    "node_limit": 50000,
+    "seconds": 1.2416858226060867e-05,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "vault",
+    "layout": "corridor",
+    "seed": 42,
+    "orientation": "rotate180",
+    "rows": [
+      "S**DG"
+    ],
+    "base": "vm1-823cf1286457d7a606ddce34d2be99f30c9833a4b9cc5512be35798ed79a4511",
+    "map_id": "vm1-dac784e83140173858f6706444a494fc326633f292d695417f736c783dd10bb4",
+    "actions": {
+      "UP": "DOWN",
+      "RIGHT": "LEFT",
+      "DOWN": "UP",
+      "LEFT": "RIGHT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "offset": [
+      4,
+      0
+    ],
+    "state": "4fe1eebeba047edd0fa3089742587fc43a5db04adb1ac4ec3d26fdb32ee3fd6d",
+    "position": [
+      0,
+      0
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": null,
+    "crates": [],
+    "ending": "active",
+    "budget": 10,
+    "physical": "REACHABLE",
+    "distance": 5,
+    "witness": [
+      "RIGHT",
+      "RIGHT",
+      "INTERACT",
+      "RIGHT",
+      "RIGHT"
+    ],
+    "slack": 5,
+    "feasible": true,
+    "expanded": 11,
+    "node_limit": 50000,
+    "seconds": 1.1666910722851753e-05,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "vault",
+    "layout": "corridor",
+    "seed": 42,
+    "orientation": "rotate270",
+    "rows": [
+      "S",
+      "*",
+      "*",
+      "D",
+      "G"
+    ],
+    "base": "vm1-823cf1286457d7a606ddce34d2be99f30c9833a4b9cc5512be35798ed79a4511",
+    "map_id": "vm1-0cc6ab8f3390baf4fe2f818f657b321432a145e919572538e88bd0edbcdf2528",
+    "actions": {
+      "UP": "LEFT",
+      "RIGHT": "UP",
+      "DOWN": "RIGHT",
+      "LEFT": "DOWN",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        0
+      ]
+    ],
+    "offset": [
+      0,
+      4
+    ],
+    "state": "47321f85b95a77fb3945bce0769468def7872d61a2af9be0400a2f203936d79f",
+    "position": [
+      0,
+      0
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": null,
+    "crates": [],
+    "ending": "active",
+    "budget": 10,
+    "physical": "REACHABLE",
+    "distance": 5,
+    "witness": [
+      "DOWN",
+      "DOWN",
+      "INTERACT",
+      "DOWN",
+      "DOWN"
+    ],
+    "slack": 5,
+    "feasible": true,
+    "expanded": 11,
+    "node_limit": 50000,
+    "seconds": 1.1665979400277138e-05,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "vault",
+    "layout": "easy",
+    "seed": 42,
+    "orientation": "original",
+    "rows": [
+      "#########",
+      "#S...D.G#",
+      "#*##.####",
+      "#.*..####",
+      "#########"
+    ],
+    "base": "vm1-3f550e744088928c926e1475666d6464f23218ae139ef165f4dda959f38af6bb",
+    "map_id": "vm1-3f550e744088928c926e1475666d6464f23218ae139ef165f4dda959f38af6bb",
+    "actions": {
+      "UP": "UP",
+      "RIGHT": "RIGHT",
+      "DOWN": "DOWN",
+      "LEFT": "LEFT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "state": "556c990a71e46699883f71026f9fd2ad056c284fedb1f137e8fdb133527622d8",
+    "position": [
+      1,
+      1
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": null,
+    "crates": [],
+    "ending": "active",
+    "budget": 22,
+    "physical": "REACHABLE",
+    "distance": 11,
+    "witness": [
+      "DOWN",
+      "DOWN",
+      "RIGHT",
+      "RIGHT",
+      "RIGHT",
+      "UP",
+      "UP",
+      "INTERACT",
+      "RIGHT",
+      "RIGHT",
+      "RIGHT"
+    ],
+    "slack": 11,
+    "feasible": true,
+    "expanded": 41,
+    "node_limit": 50000,
+    "seconds": 3.7624966353178024e-05,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "vault",
+    "layout": "easy",
+    "seed": 42,
+    "orientation": "horizontal",
+    "rows": [
+      "#########",
+      "#G.D...S#",
+      "####.##*#",
+      "####..*.#",
+      "#########"
+    ],
+    "base": "vm1-3f550e744088928c926e1475666d6464f23218ae139ef165f4dda959f38af6bb",
+    "map_id": "vm1-e06c69c0b8dab4c80c5428b0ccea2fe52ac745920ed5b1d530065f09d32c22c0",
+    "actions": {
+      "UP": "UP",
+      "RIGHT": "LEFT",
+      "DOWN": "DOWN",
+      "LEFT": "RIGHT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "offset": [
+      8,
+      0
+    ],
+    "state": "95db539b200a8a4ba940baeca2a05965a836192eacea46a8230844b13fef5655",
+    "position": [
+      7,
+      1
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": null,
+    "crates": [],
+    "ending": "active",
+    "budget": 22,
+    "physical": "REACHABLE",
+    "distance": 11,
+    "witness": [
+      "DOWN",
+      "DOWN",
+      "LEFT",
+      "LEFT",
+      "LEFT",
+      "UP",
+      "UP",
+      "INTERACT",
+      "LEFT",
+      "LEFT",
+      "LEFT"
+    ],
+    "slack": 11,
+    "feasible": true,
+    "expanded": 40,
+    "node_limit": 50000,
+    "seconds": 3.6207959055900574e-05,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "vault",
+    "layout": "easy",
+    "seed": 42,
+    "orientation": "vertical",
+    "rows": [
+      "#########",
+      "#.*..####",
+      "#*##.####",
+      "#S...D.G#",
+      "#########"
+    ],
+    "base": "vm1-3f550e744088928c926e1475666d6464f23218ae139ef165f4dda959f38af6bb",
+    "map_id": "vm1-b635923a162b73e4431b7570bfdbe932c1eb01fdfef5fa6b21f02b83129b29f5",
+    "actions": {
+      "UP": "DOWN",
+      "RIGHT": "RIGHT",
+      "DOWN": "UP",
+      "LEFT": "LEFT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "offset": [
+      0,
+      4
+    ],
+    "state": "acaa87ecfb7cd7f3c9fd5351f3445375abd27ef3910f2e1d70daa8cf4b2afb55",
+    "position": [
+      1,
+      3
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": null,
+    "crates": [],
+    "ending": "active",
+    "budget": 22,
+    "physical": "REACHABLE",
+    "distance": 11,
+    "witness": [
+      "UP",
+      "UP",
+      "RIGHT",
+      "RIGHT",
+      "RIGHT",
+      "DOWN",
+      "DOWN",
+      "INTERACT",
+      "RIGHT",
+      "RIGHT",
+      "RIGHT"
+    ],
+    "slack": 11,
+    "feasible": true,
+    "expanded": 41,
+    "node_limit": 50000,
+    "seconds": 3.7624966353178024e-05,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "vault",
+    "layout": "easy",
+    "seed": 42,
+    "orientation": "rotate90",
+    "rows": [
+      "#####",
+      "#.*S#",
+      "#*#.#",
+      "#.#.#",
+      "#...#",
+      "###D#",
+      "###.#",
+      "###G#",
+      "#####"
+    ],
+    "base": "vm1-3f550e744088928c926e1475666d6464f23218ae139ef165f4dda959f38af6bb",
+    "map_id": "vm1-d22f7b12d99d2fadb4080ef58e7a5d02b4d089923211c31f35b8c58ed3f983c8",
+    "actions": {
+      "UP": "RIGHT",
+      "RIGHT": "DOWN",
+      "DOWN": "LEFT",
+      "LEFT": "UP",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "offset": [
+      4,
+      0
+    ],
+    "state": "5edc19f3c5bc653f68b48918087a3c8a9c6c78b63e11baa5a9e2d18e08b361a7",
+    "position": [
+      3,
+      1
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": null,
+    "crates": [],
+    "ending": "active",
+    "budget": 22,
+    "physical": "REACHABLE",
+    "distance": 11,
+    "witness": [
+      "LEFT",
+      "LEFT",
+      "DOWN",
+      "DOWN",
+      "DOWN",
+      "RIGHT",
+      "RIGHT",
+      "INTERACT",
+      "DOWN",
+      "DOWN",
+      "DOWN"
+    ],
+    "slack": 11,
+    "feasible": true,
+    "expanded": 41,
+    "node_limit": 50000,
+    "seconds": 3.9708102121949196e-05,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "vault",
+    "layout": "easy",
+    "seed": 42,
+    "orientation": "rotate180",
+    "rows": [
+      "#########",
+      "####..*.#",
+      "####.##*#",
+      "#G.D...S#",
+      "#########"
+    ],
+    "base": "vm1-3f550e744088928c926e1475666d6464f23218ae139ef165f4dda959f38af6bb",
+    "map_id": "vm1-35d0171d86e575a64b939cb1053bb111a8010b5268c052491bf1aa2ea2189248",
+    "actions": {
+      "UP": "DOWN",
+      "RIGHT": "LEFT",
+      "DOWN": "UP",
+      "LEFT": "RIGHT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "offset": [
+      8,
+      4
+    ],
+    "state": "e842a08913891d9ffb4192935edbfc5b5668adcfc1c3457c242fe83052832ff3",
+    "position": [
+      7,
+      3
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": null,
+    "crates": [],
+    "ending": "active",
+    "budget": 22,
+    "physical": "REACHABLE",
+    "distance": 11,
+    "witness": [
+      "UP",
+      "UP",
+      "LEFT",
+      "LEFT",
+      "LEFT",
+      "DOWN",
+      "DOWN",
+      "INTERACT",
+      "LEFT",
+      "LEFT",
+      "LEFT"
+    ],
+    "slack": 11,
+    "feasible": true,
+    "expanded": 40,
+    "node_limit": 50000,
+    "seconds": 3.837514668703079e-05,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "vault",
+    "layout": "easy",
+    "seed": 42,
+    "orientation": "rotate270",
+    "rows": [
+      "#####",
+      "#G###",
+      "#.###",
+      "#D###",
+      "#...#",
+      "#.#.#",
+      "#.#*#",
+      "#S*.#",
+      "#####"
+    ],
+    "base": "vm1-3f550e744088928c926e1475666d6464f23218ae139ef165f4dda959f38af6bb",
+    "map_id": "vm1-69d89639c03b01fd6b47312584ba7ba8e145decb8a433b4ae5047022dc0030b7",
+    "actions": {
+      "UP": "LEFT",
+      "RIGHT": "UP",
+      "DOWN": "RIGHT",
+      "LEFT": "DOWN",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        0
+      ]
+    ],
+    "offset": [
+      0,
+      8
+    ],
+    "state": "2fd360fcc742e9ac38d231815870daf0fc0575727b5c4344a893b3432b23aa6a",
+    "position": [
+      1,
+      7
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": null,
+    "crates": [],
+    "ending": "active",
+    "budget": 22,
+    "physical": "REACHABLE",
+    "distance": 11,
+    "witness": [
+      "RIGHT",
+      "RIGHT",
+      "UP",
+      "UP",
+      "UP",
+      "LEFT",
+      "LEFT",
+      "INTERACT",
+      "UP",
+      "UP",
+      "UP"
+    ],
+    "slack": 11,
+    "feasible": true,
+    "expanded": 40,
+    "node_limit": 50000,
+    "seconds": 3.800005652010441e-05,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "vault",
+    "layout": "sealed",
+    "seed": 42,
+    "orientation": "original",
+    "rows": [
+      "#########",
+      "#S...D#G#",
+      "#*##.####",
+      "#.*..####",
+      "#########"
+    ],
+    "base": "vm1-7f3adf4b1dee31de9fbf3d6b32137c4732255f1f5ddf41802674a4883e39e44c",
+    "map_id": "vm1-7f3adf4b1dee31de9fbf3d6b32137c4732255f1f5ddf41802674a4883e39e44c",
+    "actions": {
+      "UP": "UP",
+      "RIGHT": "RIGHT",
+      "DOWN": "DOWN",
+      "LEFT": "LEFT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "state": "f6ed380b88a180019b4229df181e733b8215dc237b30f220497cd051ec86488a",
+    "position": [
+      1,
+      1
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": null,
+    "crates": [],
+    "ending": "active",
+    "budget": 22,
+    "physical": "UNREACHABLE",
+    "distance": null,
+    "witness": null,
+    "slack": null,
+    "feasible": false,
+    "expanded": 46,
+    "node_limit": 50000,
+    "seconds": 4.0416838601231575e-05,
+    "reason": "frontier_exhausted",
+    "verified": true
+  },
+  {
+    "game": "vault",
+    "layout": "sealed",
+    "seed": 42,
+    "orientation": "horizontal",
+    "rows": [
+      "#########",
+      "#G#D...S#",
+      "####.##*#",
+      "####..*.#",
+      "#########"
+    ],
+    "base": "vm1-7f3adf4b1dee31de9fbf3d6b32137c4732255f1f5ddf41802674a4883e39e44c",
+    "map_id": "vm1-83737fd0faaecd31e57cdc2668d02de42afee2c88a4c772033aa2d6b7f6f46f1",
+    "actions": {
+      "UP": "UP",
+      "RIGHT": "LEFT",
+      "DOWN": "DOWN",
+      "LEFT": "RIGHT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "offset": [
+      8,
+      0
+    ],
+    "state": "08bf415b8c9934be505bc9cb64f49ed11b70662f039fbc40e69e427ac8969cf5",
+    "position": [
+      7,
+      1
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": null,
+    "crates": [],
+    "ending": "active",
+    "budget": 22,
+    "physical": "UNREACHABLE",
+    "distance": null,
+    "witness": null,
+    "slack": null,
+    "feasible": false,
+    "expanded": 46,
+    "node_limit": 50000,
+    "seconds": 4.079192876815796e-05,
+    "reason": "frontier_exhausted",
+    "verified": true
+  },
+  {
+    "game": "vault",
+    "layout": "sealed",
+    "seed": 42,
+    "orientation": "vertical",
+    "rows": [
+      "#########",
+      "#.*..####",
+      "#*##.####",
+      "#S...D#G#",
+      "#########"
+    ],
+    "base": "vm1-7f3adf4b1dee31de9fbf3d6b32137c4732255f1f5ddf41802674a4883e39e44c",
+    "map_id": "vm1-9ff8e31fe1cefb38ed23360315d79151cf13877bca9683ff9a31509bdd229ab0",
+    "actions": {
+      "UP": "DOWN",
+      "RIGHT": "RIGHT",
+      "DOWN": "UP",
+      "LEFT": "LEFT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "offset": [
+      0,
+      4
+    ],
+    "state": "b1af2456db16d97b9e583ae5b0ad76bac8707236b4c2c8b2be1aeec0358b6faa",
+    "position": [
+      1,
+      3
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": null,
+    "crates": [],
+    "ending": "active",
+    "budget": 22,
+    "physical": "UNREACHABLE",
+    "distance": null,
+    "witness": null,
+    "slack": null,
+    "feasible": false,
+    "expanded": 46,
+    "node_limit": 50000,
+    "seconds": 4.0624989196658134e-05,
+    "reason": "frontier_exhausted",
+    "verified": true
+  },
+  {
+    "game": "vault",
+    "layout": "sealed",
+    "seed": 42,
+    "orientation": "rotate90",
+    "rows": [
+      "#####",
+      "#.*S#",
+      "#*#.#",
+      "#.#.#",
+      "#...#",
+      "###D#",
+      "#####",
+      "###G#",
+      "#####"
+    ],
+    "base": "vm1-7f3adf4b1dee31de9fbf3d6b32137c4732255f1f5ddf41802674a4883e39e44c",
+    "map_id": "vm1-9014faa5d1482753fb00ef43e2a858c075cace36b9084a03e36d15bc691a17f6",
+    "actions": {
+      "UP": "RIGHT",
+      "RIGHT": "DOWN",
+      "DOWN": "LEFT",
+      "LEFT": "UP",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "offset": [
+      4,
+      0
+    ],
+    "state": "be3f7832c2667aed335d38d0aa364671bbc3381daf557a6c88a88e1457df4931",
+    "position": [
+      3,
+      1
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": null,
+    "crates": [],
+    "ending": "active",
+    "budget": 22,
+    "physical": "UNREACHABLE",
+    "distance": null,
+    "witness": null,
+    "slack": null,
+    "feasible": false,
+    "expanded": 46,
+    "node_limit": 50000,
+    "seconds": 4.079192876815796e-05,
+    "reason": "frontier_exhausted",
+    "verified": true
+  },
+  {
+    "game": "vault",
+    "layout": "sealed",
+    "seed": 42,
+    "orientation": "rotate180",
+    "rows": [
+      "#########",
+      "####..*.#",
+      "####.##*#",
+      "#G#D...S#",
+      "#########"
+    ],
+    "base": "vm1-7f3adf4b1dee31de9fbf3d6b32137c4732255f1f5ddf41802674a4883e39e44c",
+    "map_id": "vm1-2cd8eaad05f5ef82426ecffe439b28d497c2a29acc664d7e15de3c6264fcf47b",
+    "actions": {
+      "UP": "DOWN",
+      "RIGHT": "LEFT",
+      "DOWN": "UP",
+      "LEFT": "RIGHT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "offset": [
+      8,
+      4
+    ],
+    "state": "96e74d854765830aca0696b7e184653a7b439d89a9dfc6ee9c822e52e65899bf",
+    "position": [
+      7,
+      3
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": null,
+    "crates": [],
+    "ending": "active",
+    "budget": 22,
+    "physical": "UNREACHABLE",
+    "distance": null,
+    "witness": null,
+    "slack": null,
+    "feasible": false,
+    "expanded": 46,
+    "node_limit": 50000,
+    "seconds": 4.0125101804733276e-05,
+    "reason": "frontier_exhausted",
+    "verified": true
+  },
+  {
+    "game": "vault",
+    "layout": "sealed",
+    "seed": 42,
+    "orientation": "rotate270",
+    "rows": [
+      "#####",
+      "#G###",
+      "#####",
+      "#D###",
+      "#...#",
+      "#.#.#",
+      "#.#*#",
+      "#S*.#",
+      "#####"
+    ],
+    "base": "vm1-7f3adf4b1dee31de9fbf3d6b32137c4732255f1f5ddf41802674a4883e39e44c",
+    "map_id": "vm1-8b022e7ccd5dd60a41cccdd7fd91c6ef2d001b24ceaaa125593d8e028899eb30",
+    "actions": {
+      "UP": "LEFT",
+      "RIGHT": "UP",
+      "DOWN": "RIGHT",
+      "LEFT": "DOWN",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        0
+      ]
+    ],
+    "offset": [
+      0,
+      8
+    ],
+    "state": "54ef2602d00a6ecfcaf374339a47d01f34dc6edd30de4c6b1bac144893b2ba69",
+    "position": [
+      1,
+      7
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": null,
+    "crates": [],
+    "ending": "active",
+    "budget": 22,
+    "physical": "UNREACHABLE",
+    "distance": null,
+    "witness": null,
+    "slack": null,
+    "feasible": false,
+    "expanded": 46,
+    "node_limit": 50000,
+    "seconds": 3.954092971980572e-05,
+    "reason": "frontier_exhausted",
+    "verified": true
+  },
+  {
+    "game": "vault",
+    "layout": "short",
+    "seed": 42,
+    "orientation": "original",
+    "rows": [
+      "#########",
+      "#S...D.G#",
+      "#*##.####",
+      "#.*..####",
+      "#########"
+    ],
+    "base": "vm1-3f550e744088928c926e1475666d6464f23218ae139ef165f4dda959f38af6bb",
+    "map_id": "vm1-3f550e744088928c926e1475666d6464f23218ae139ef165f4dda959f38af6bb",
+    "actions": {
+      "UP": "UP",
+      "RIGHT": "RIGHT",
+      "DOWN": "DOWN",
+      "LEFT": "LEFT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "state": "cf50c0392bb8f3b4b9dde1fa53b12c03ab6d54b512c55c909d3631f24910f66f",
+    "position": [
+      1,
+      1
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": null,
+    "crates": [],
+    "ending": "active",
+    "budget": 10,
+    "physical": "REACHABLE",
+    "distance": 11,
+    "witness": [
+      "DOWN",
+      "DOWN",
+      "RIGHT",
+      "RIGHT",
+      "RIGHT",
+      "UP",
+      "UP",
+      "INTERACT",
+      "RIGHT",
+      "RIGHT",
+      "RIGHT"
+    ],
+    "slack": -1,
+    "feasible": false,
+    "expanded": 41,
+    "node_limit": 50000,
+    "seconds": 3.654207102954388e-05,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "vault",
+    "layout": "short",
+    "seed": 42,
+    "orientation": "horizontal",
+    "rows": [
+      "#########",
+      "#G.D...S#",
+      "####.##*#",
+      "####..*.#",
+      "#########"
+    ],
+    "base": "vm1-3f550e744088928c926e1475666d6464f23218ae139ef165f4dda959f38af6bb",
+    "map_id": "vm1-e06c69c0b8dab4c80c5428b0ccea2fe52ac745920ed5b1d530065f09d32c22c0",
+    "actions": {
+      "UP": "UP",
+      "RIGHT": "LEFT",
+      "DOWN": "DOWN",
+      "LEFT": "RIGHT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "offset": [
+      8,
+      0
+    ],
+    "state": "a1493c4e1a859e36aefdbb6f771dbb169c6aecebe9744a9d7e734e8c26c548cf",
+    "position": [
+      7,
+      1
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": null,
+    "crates": [],
+    "ending": "active",
+    "budget": 10,
+    "physical": "REACHABLE",
+    "distance": 11,
+    "witness": [
+      "DOWN",
+      "DOWN",
+      "LEFT",
+      "LEFT",
+      "LEFT",
+      "UP",
+      "UP",
+      "INTERACT",
+      "LEFT",
+      "LEFT",
+      "LEFT"
+    ],
+    "slack": -1,
+    "feasible": false,
+    "expanded": 40,
+    "node_limit": 50000,
+    "seconds": 3.545801155269146e-05,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "vault",
+    "layout": "short",
+    "seed": 42,
+    "orientation": "vertical",
+    "rows": [
+      "#########",
+      "#.*..####",
+      "#*##.####",
+      "#S...D.G#",
+      "#########"
+    ],
+    "base": "vm1-3f550e744088928c926e1475666d6464f23218ae139ef165f4dda959f38af6bb",
+    "map_id": "vm1-b635923a162b73e4431b7570bfdbe932c1eb01fdfef5fa6b21f02b83129b29f5",
+    "actions": {
+      "UP": "DOWN",
+      "RIGHT": "RIGHT",
+      "DOWN": "UP",
+      "LEFT": "LEFT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "offset": [
+      0,
+      4
+    ],
+    "state": "73b763af7d5e0e8f5efc7927adb229f9d2792a7a6450782c6e42bdff2d6ead8f",
+    "position": [
+      1,
+      3
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": null,
+    "crates": [],
+    "ending": "active",
+    "budget": 10,
+    "physical": "REACHABLE",
+    "distance": 11,
+    "witness": [
+      "UP",
+      "UP",
+      "RIGHT",
+      "RIGHT",
+      "RIGHT",
+      "DOWN",
+      "DOWN",
+      "INTERACT",
+      "RIGHT",
+      "RIGHT",
+      "RIGHT"
+    ],
+    "slack": -1,
+    "feasible": false,
+    "expanded": 41,
+    "node_limit": 50000,
+    "seconds": 3.774999640882015e-05,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "vault",
+    "layout": "short",
+    "seed": 42,
+    "orientation": "rotate90",
+    "rows": [
+      "#####",
+      "#.*S#",
+      "#*#.#",
+      "#.#.#",
+      "#...#",
+      "###D#",
+      "###.#",
+      "###G#",
+      "#####"
+    ],
+    "base": "vm1-3f550e744088928c926e1475666d6464f23218ae139ef165f4dda959f38af6bb",
+    "map_id": "vm1-d22f7b12d99d2fadb4080ef58e7a5d02b4d089923211c31f35b8c58ed3f983c8",
+    "actions": {
+      "UP": "RIGHT",
+      "RIGHT": "DOWN",
+      "DOWN": "LEFT",
+      "LEFT": "UP",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "offset": [
+      4,
+      0
+    ],
+    "state": "cc5699f6df496a4855538d7a9040e5df506c55cfa3d87aeaf7004e0dd85a1530",
+    "position": [
+      3,
+      1
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": null,
+    "crates": [],
+    "ending": "active",
+    "budget": 10,
+    "physical": "REACHABLE",
+    "distance": 11,
+    "witness": [
+      "LEFT",
+      "LEFT",
+      "DOWN",
+      "DOWN",
+      "DOWN",
+      "RIGHT",
+      "RIGHT",
+      "INTERACT",
+      "DOWN",
+      "DOWN",
+      "DOWN"
+    ],
+    "slack": -1,
+    "feasible": false,
+    "expanded": 41,
+    "node_limit": 50000,
+    "seconds": 3.8082944229245186e-05,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "vault",
+    "layout": "short",
+    "seed": 42,
+    "orientation": "rotate180",
+    "rows": [
+      "#########",
+      "####..*.#",
+      "####.##*#",
+      "#G.D...S#",
+      "#########"
+    ],
+    "base": "vm1-3f550e744088928c926e1475666d6464f23218ae139ef165f4dda959f38af6bb",
+    "map_id": "vm1-35d0171d86e575a64b939cb1053bb111a8010b5268c052491bf1aa2ea2189248",
+    "actions": {
+      "UP": "DOWN",
+      "RIGHT": "LEFT",
+      "DOWN": "UP",
+      "LEFT": "RIGHT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "offset": [
+      8,
+      4
+    ],
+    "state": "c395ee887a115c622d81805d3f4824b74eda734acd4ade15e4d404f5e198acae",
+    "position": [
+      7,
+      3
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": null,
+    "crates": [],
+    "ending": "active",
+    "budget": 10,
+    "physical": "REACHABLE",
+    "distance": 11,
+    "witness": [
+      "UP",
+      "UP",
+      "LEFT",
+      "LEFT",
+      "LEFT",
+      "DOWN",
+      "DOWN",
+      "INTERACT",
+      "LEFT",
+      "LEFT",
+      "LEFT"
+    ],
+    "slack": -1,
+    "feasible": false,
+    "expanded": 40,
+    "node_limit": 50000,
+    "seconds": 3.7624966353178024e-05,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "vault",
+    "layout": "short",
+    "seed": 42,
+    "orientation": "rotate270",
+    "rows": [
+      "#####",
+      "#G###",
+      "#.###",
+      "#D###",
+      "#...#",
+      "#.#.#",
+      "#.#*#",
+      "#S*.#",
+      "#####"
+    ],
+    "base": "vm1-3f550e744088928c926e1475666d6464f23218ae139ef165f4dda959f38af6bb",
+    "map_id": "vm1-69d89639c03b01fd6b47312584ba7ba8e145decb8a433b4ae5047022dc0030b7",
+    "actions": {
+      "UP": "LEFT",
+      "RIGHT": "UP",
+      "DOWN": "RIGHT",
+      "LEFT": "DOWN",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        0
+      ]
+    ],
+    "offset": [
+      0,
+      8
+    ],
+    "state": "b8c331482891f6d70309aa9de8725cfde6d0352cef653bc651475d5bf320b571",
+    "position": [
+      1,
+      7
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": null,
+    "crates": [],
+    "ending": "active",
+    "budget": 10,
+    "physical": "REACHABLE",
+    "distance": 11,
+    "witness": [
+      "RIGHT",
+      "RIGHT",
+      "UP",
+      "UP",
+      "UP",
+      "LEFT",
+      "LEFT",
+      "INTERACT",
+      "UP",
+      "UP",
+      "UP"
+    ],
+    "slack": -1,
+    "feasible": false,
+    "expanded": 40,
+    "node_limit": 50000,
+    "seconds": 3.679189831018448e-05,
+    "reason": "goal",
+    "verified": true
+  }
+]

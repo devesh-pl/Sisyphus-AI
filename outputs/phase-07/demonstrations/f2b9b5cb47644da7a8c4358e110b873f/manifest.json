@@ -1,0 +1,44 @@
+{
+  "id": "f2b9b5cb47644da7a8c4358e110b873f",
+  "kind": "graphical_demonstration",
+  "confirmatory_eligible": false,
+  "utc": "2026-12-19T15:48:09.295735+00:00",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.12.12",
+  "seed": 42,
+  "layout": "easy",
+  "original_id": "vm1-3f550e744088928c926e1475666d6464f23218ae139ef165f4dda959f38af6bb",
+  "map_id": "vm1-3f550e744088928c926e1475666d6464f23218ae139ef165f4dda959f38af6bb",
+  "orientation": "original",
+  "action_mapping": {
+    "UP": "UP",
+    "RIGHT": "RIGHT",
+    "DOWN": "DOWN",
+    "LEFT": "LEFT",
+    "INTERACT": "INTERACT",
+    "LEAVE": "LEAVE"
+  },
+  "rows": [
+    "#########",
+    "#S...D.G#",
+    "#*##.####",
+    "#.*..####",
+    "#########"
+  ],
+  "budget": 22,
+  "order": [
+    "UP",
+    "RIGHT",
+    "DOWN",
+    "LEFT",
+    "INTERACT",
+    "LEAVE"
+  ],
+  "source": "human_console",
+  "session": "c480e44bf30e489197ab06899c8b7203",
+  "presentation": "client buffered",
+  "operator": "scripted_browser_keyboard",
+  "game": "vault",
+  "feedback": "baseline",
+  "variant": "C0"
+}

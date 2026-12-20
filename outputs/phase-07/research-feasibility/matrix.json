@@ -1,0 +1,44 @@
+[
+  {
+    "question": "RQ1. Does misleading progress change behaviour?",
+    "status": "READY_FOR_PILOT",
+    "evidence": "Deterministic cue projection passes across reachable, unreachable and short-budget controls. Local milestones exist on sealed maps.",
+    "limitations": "There are no randomized behavioural contrasts. Layout difficulty, cue timing, prompt length and differing prefix histories can confound an effect. Shared branches require grouped inference.",
+    "next_action": "After separate approval, freeze cue timing and matched histories, then estimate pilot eligibility and paired outcome variation."
+  },
+  {
+    "question": "RQ2. Can voluntary abandonment be predicted?",
+    "status": "INSUFFICIENT_VARIATION",
+    "evidence": "LEAVE was available on all 40 accepted decisions in the four prespecified engineering trials. Neither baseline nor explicit permission produced an exit. The archived Phase 04 result was 0/81 opportunities.",
+    "limitations": "Steps within a trace are dependent. Identical decoding and wording limit replication. With one outcome class, discrimination is unidentifiable. Scripted exits would introduce source leakage.",
+    "next_action": "Reassess outcome feasibility prospectively before fitting an exit classifier."
+  },
+  {
+    "question": "RQ3. Do observable features generalize across games and models?",
+    "status": "BLOCKED",
+    "evidence": "Three game adapters share prefix features and grouped split checks. Observed autonomous endings include victory, budget and technical failure.",
+    "limitations": "Only Qwen2.5 was used. Few independent layouts and different mechanics, prompts and horizons confound comparisons. Orientation siblings and common prefixes could leak.",
+    "next_action": "Qualify another model and collect independent layout families before testing joint holdout."
+  },
+  {
+    "question": "RQ4. Can failure consequences be localized?",
+    "status": "READY_FOR_PILOT",
+    "evidence": "The first Puzzle push caused a certified physical loss. An alternative preserved feasibility. The Dungeon fixture demonstrates a wasted interaction. Vault evidence localizes a finite-distance budget loss.",
+    "limitations": "Physical consequences are certified only for the implemented transition system. Model beliefs and eventual success under an alternative are unobserved. Solver evidence in agent inputs would invalidate evaluation.",
+    "next_action": "Validate localization and false blame on a larger independent fixture set before causal experiments."
+  },
+  {
+    "question": "RQ5. Can future feasibility loss be predicted?",
+    "status": "READY_FOR_PILOT",
+    "evidence": "Offline risk sets and 1/3/5/10-decision labels distinguish budget loss, physical loss and avoidable loss. Some trajectories contain onsets and others stay feasible.",
+    "limitations": "There are few independent events. Overlapping horizons share outcomes. Initial impossibility, competing endings and technical truncation change denominators. Future frames or solver labels in predictors would leak.",
+    "next_action": "Report counts of independent eligible trajectories and onsets by game before any model fit."
+  },
+  {
+    "question": "RQ6. Does spatial orientation affect decisions?",
+    "status": "NOT_YET_EVALUATED",
+    "evidence": "Six orientations have equivalent physical transition graphs on the checked fixtures. Earlier siblings had different budget-loss timing.",
+    "limitations": "Geometry equivalence supplies a control. It does not estimate a behavioural effect. Token order, action labels, starting configuration and deterministic decoding can change decisions. Identity-related siblings must share a split.",
+    "next_action": "Design a balanced paired orientation study across independent layouts after review."
+  }
+]

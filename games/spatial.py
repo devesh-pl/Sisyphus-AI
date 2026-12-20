@@ -30,7 +30,8 @@ class Mapping:
 
     def state(self, state: State) -> State:
         """Map all dynamic positions, preserving remaining turns, ending and door status."""
-        return replace(state, player=self.point(state.player),
+        extras = {"crates": frozenset(self.point(p) for p in state.crates)} if hasattr(state, "crates") else {}
+        return replace(state, player=self.point(state.player), **extras,
                        collected=frozenset(self.point(p) for p in state.collected))
 
 

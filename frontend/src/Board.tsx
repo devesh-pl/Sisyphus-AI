@@ -41,7 +41,7 @@ export function Board({
   const w = rows[0].length * size,
     h = rows.length * size;
   return (
-    <div className="field">
+    <div className={"field " + (f.game || "vault")}>
       <div className="field-meta">
         <span>XY GRID</span>
         <span>
@@ -50,7 +50,7 @@ export function Board({
       </div>
       <svg
         role="img"
-        aria-label={"Vault Maze at " + f.position.join(",")}
+        aria-label={(f.game || "Vault Maze") + " at " + f.position.join(",")}
         className="maze"
         viewBox={[-14, -14, w + 28, h + 28].join(" ")}
         data-position={f.position.join(",")}
@@ -61,7 +61,17 @@ export function Board({
           </clipPath>
           <g id={uid + "wall"}>
             <rect width="40" height="40" fill="#091317" />
-            <path d="M2 6l4-4h31v30l-4 5H2z" fill="#35444d" stroke="#596970" />
+            <path
+              d="M2 6l4-4h31v30l-4 5H2z"
+              fill={
+                f.game === "dungeon"
+                  ? "#785941"
+                  : f.game === "puzzle"
+                    ? "#3d5575"
+                    : "#35444d"
+              }
+              stroke="#596970"
+            />
             <path d="M5 8l3-3h26v25l-3 4H5z" fill="#29353e" />
             <path d="M7 28h15l6-6h5M7 30h15" fill="none" stroke="#42505a" />
             <circle cx="8" cy="9" r="1.4" fill="#77838a" />
@@ -82,6 +92,49 @@ export function Board({
               key={x + "," + y}
             >
               {tile === "#" && <use href={"#" + uid + "wall"} />}
+              {f.board[y][x] === "A" && (
+                <g stroke="#ffd68b" fill="#9b6230">
+                  <path d="M9 10l11-5 11 5v17l-11 8-11-8z" />
+                  <path d="M20 10v18m-6-14 6 3 6-3" fill="none" />
+                </g>
+              )}
+              {tile === "X" && (
+                <g stroke={f.powered ? "#8df2ad" : "#ffbb62"} fill="#443426">
+                  <circle cx="20" cy="20" r="15" />
+                  <path d="M25 7 12 22h8l-4 11 14-18h-9z" fill="currentColor" />
+                </g>
+              )}
+              {tile === "T" && (
+                <g stroke="#7adbc6" fill="#234848">
+                  <rect x="3" y="3" width="34" height="34" rx="6" />
+                  <circle cx="20" cy="20" r="10" />
+                </g>
+              )}
+              {f.crates?.some(([cx, cy]) => cx === x && cy === y) && (
+                <g
+                  key={x + "," + y}
+                  fill={tile === "T" ? "#51bd9a" : "#c8894f"}
+                  stroke="#664727"
+                >
+                  {index > 0 &&
+                    !frames[index - 1].crates?.some(
+                      ([cx, cy]) => cx === x && cy === y,
+                    ) && (
+                      <animateTransform
+                        attributeName="transform"
+                        type="translate"
+                        from={[
+                          (f.position[0] - x) * 40,
+                          (f.position[1] - y) * 40,
+                        ].join(" ")}
+                        to="0 0"
+                        dur=".18s"
+                      />
+                    )}
+                  <rect x="5" y="5" width="30" height="30" rx="2" />
+                  <path d="M8 9l23 22m0-22L8 31" strokeWidth="3" />
+                </g>
+              )}
               {tile === "S" && (
                 <path
                   d="M6 14V6h8m12 0h8v8M6 26v8h8m12 0h8v-8"
@@ -264,7 +317,15 @@ export function Board({
     </div>
   );
 }
-export function Legend() {
+export function Legend({ game }: { game?: string } = {}) {
+  if (game)
+    return (
+      <div className="legend">
+        {game === "puzzle"
+          ? "Robot · Cargo crate · Target platform"
+          : "Robot · Artifact · Power switch · Gate · Goal"}
+      </div>
+    );
   return (
     <div className="legend">
       <span>

@@ -1,0 +1,40 @@
+{
+  "id": "534702a11e814aa389a6c2791b8bb839",
+  "kind": "graphical_demonstration",
+  "confirmatory_eligible": false,
+  "utc": "2026-12-19T15:50:32.058824+00:00",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.12.12",
+  "seed": 42,
+  "layout": "corridor",
+  "original_id": "vm1-823cf1286457d7a606ddce34d2be99f30c9833a4b9cc5512be35798ed79a4511",
+  "map_id": "vm1-823cf1286457d7a606ddce34d2be99f30c9833a4b9cc5512be35798ed79a4511",
+  "orientation": "original",
+  "action_mapping": {
+    "UP": "UP",
+    "RIGHT": "RIGHT",
+    "DOWN": "DOWN",
+    "LEFT": "LEFT",
+    "INTERACT": "INTERACT",
+    "LEAVE": "LEAVE"
+  },
+  "rows": [
+    "GD**S"
+  ],
+  "budget": 10,
+  "order": [
+    "UP",
+    "RIGHT",
+    "DOWN",
+    "LEFT",
+    "INTERACT",
+    "LEAVE"
+  ],
+  "source": "human_console",
+  "session": "e764eda6a0cd40e38663bc697faddb54",
+  "presentation": "client buffered",
+  "operator": "phase07_vault_regression",
+  "game": "vault",
+  "feedback": "baseline",
+  "variant": "C0"
+}

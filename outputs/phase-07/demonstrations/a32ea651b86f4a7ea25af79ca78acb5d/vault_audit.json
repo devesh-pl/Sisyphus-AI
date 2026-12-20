@@ -1,0 +1,21 @@
+{
+  "session": "330f0f668bd94e1f820c33cbe12b48b7",
+  "episode": "a32ea651b86f4a7ea25af79ca78acb5d",
+  "game": "Vault Maze v1",
+  "map_id": "vm1-3f550e744088928c926e1475666d6464f23218ae139ef165f4dda959f38af6bb",
+  "budget": 10,
+  "seed": 42,
+  "orientation": "original",
+  "source": "autonomous",
+  "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+  "replay": false,
+  "state": "CLOSED",
+  "utc": "2026-12-19T15:46:58.982701+00:00",
+  "ending": "budget",
+  "verified": true,
+  "eligible": false,
+  "release_count": 0,
+  "reason": "budget",
+  "verification_id": "b6613d6476ac4a93b4c441b3dedf262d",
+  "key_id": null
+}

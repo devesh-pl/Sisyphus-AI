@@ -1,5 +1,9 @@
 # Sisyphus-AI
 
+## Three-game research platform · Phase 07
+
+Run `make start` and open [Sisyphus Lab](http://127.0.0.1:8765/). Select Vault Maze, The Dungeon or Puzzle Chamber in Live Arena or Human Playground. Replay, independent witnesses and action-level consequences are available for evaluator inspection. [Results](docs/phases/07.md) · [Feasibility review](reports/RESEARCH_FEASIBILITY_REVIEW.md) · [Manual](reports/MANUAL_RUN_GUIDE.md)
+
 ## Sisyphus Lab · Phase 06
 
 From the prepared checkout, run `make start` and open [the local dashboard](http://127.0.0.1:8765/). Live Arena uses the installed Qwen model. Human Playground uses keyboard input. Replay and Behaviour Analysis read checked archives. The graphical gate passed on the 8 GB Mac with a five-action corridor victory and a 22-action Easy budget ending. [Evaluator guide with screenshots](reports/EVALUATOR_DEMO_GUIDE.md) · [Phase report](docs/phases/06.md) · [Current status](docs/STATUS.md)
@@ -12,4 +16,4 @@ Watch local Qwen with `make agent-play`. See the [Phase 04 gameplay report](docs
 
 Run the local verified fictional-key demo with `make vault-demo` or `make vault-agent-demo`. See the [Phase 05 results](docs/phases/05.md) and [run guide](reports/MANUAL_RUN_GUIDE.md).
 
-For handoff, select a coding agent and explicitly request Phase 07. Read AGENTS.md, docs/CODEX_PLAN.md, docs/STATUS.md and docs/phases/06.md first.
+For handoff, select a coding agent and explicitly request Phase 08. Read AGENTS.md, docs/CODEX_PLAN.md, docs/STATUS.md and docs/phases/07.md first.

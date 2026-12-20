@@ -5,7 +5,7 @@ import { performance } from "node:perf_hooks";
 
 const base = process.env.LAB_URL || "http://127.0.0.1:8765";
 const evidence = process.env.LAB_CAPTURE === "1";
-const out = resolve("outputs/phase-06");
+const out = resolve("outputs/phase-07/regression-capture");
 const chrome =
   process.env.CHROME_PATH ||
   "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";

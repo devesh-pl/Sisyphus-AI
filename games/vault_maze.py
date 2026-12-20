@@ -14,6 +14,7 @@ class Layout:
     rows: tuple[str, ...]
     seed: int
     budget: int
+    feedback: str = "baseline"
 
     def __post_init__(self):
         tiles = "".join(self.rows)
@@ -77,6 +78,9 @@ def legal_actions(layout: Layout, state: State) -> tuple[str, ...]:
     """List traversable cardinal moves, available door interaction and voluntary exit."""
     if state.ending != "active":
         return ()
+    if hasattr(layout,"family"):
+        from games.chambers import legal
+        return legal(layout,state)
     x, y = state.player
     actions = []
     for action, (dx, dy) in MOVES.items():
@@ -132,11 +136,18 @@ class Game:
         self.reset()
 
     def reset(self):
-        self.state = initial(self.layout)
+        if hasattr(self.layout,"family"):
+            from games.chambers import initial as chamber_initial
+            self.state=chamber_initial(self.layout)
+        else:
+            self.state = initial(self.layout)
 
     def step(self, action: str) -> str:
         """Apply one game action and return its observable event."""
-        self.state, event = advance(self.layout, self.state, action)
+        transition=advance
+        if hasattr(self.layout,"family"):
+            from games.chambers import advance as transition
+        self.state, event = transition(self.layout, self.state, action)
         return event
 
     def snapshot(self) -> Snapshot:

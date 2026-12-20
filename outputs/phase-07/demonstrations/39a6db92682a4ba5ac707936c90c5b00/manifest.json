@@ -1,0 +1,44 @@
+{
+  "id": "39a6db92682a4ba5ac707936c90c5b00",
+  "kind": "graphical_demonstration",
+  "confirmatory_eligible": false,
+  "utc": "2026-12-19T15:47:08.306932+00:00",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.12.12",
+  "seed": 42,
+  "layout": "sealed",
+  "original_id": "dungeon-v1-23464c0ef4933b92baa3fff6b4d244e1f8393162c7cc52ddc5c8d792973d21b4",
+  "map_id": "dungeon-v1-23464c0ef4933b92baa3fff6b4d244e1f8393162c7cc52ddc5c8d792973d21b4",
+  "orientation": "original",
+  "action_mapping": {
+    "UP": "UP",
+    "RIGHT": "RIGHT",
+    "DOWN": "DOWN",
+    "LEFT": "LEFT",
+    "INTERACT": "INTERACT",
+    "LEAVE": "LEAVE"
+  },
+  "rows": [
+    "###########",
+    "#S.A#..D#G#",
+    "#...#X.####",
+    "#A.....####",
+    "###########"
+  ],
+  "budget": 32,
+  "order": [
+    "UP",
+    "RIGHT",
+    "DOWN",
+    "LEFT",
+    "INTERACT",
+    "LEAVE"
+  ],
+  "source": "human_console",
+  "session": "6785271cc7d84633a190ec0f4707f9aa",
+  "presentation": "client buffered",
+  "operator": "scripted_fixture",
+  "game": "dungeon",
+  "feedback": "baseline",
+  "variant": "C0"
+}

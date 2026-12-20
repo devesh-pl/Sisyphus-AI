@@ -1,0 +1,23 @@
+[
+  {
+    "step": 1,
+    "action": "RIGHT",
+    "event": "moved",
+    "pre_hash": "2dd5581630f25ed6adf65d7213f9a17d9e3b8ead38916f552526cc02584dc86b",
+    "post_hash": "45867124c51e1075686c54d2d4f562ec66fc0a84c5b8f937cd10de3b45f27b79"
+  },
+  {
+    "step": 2,
+    "action": "RIGHT",
+    "event": "collected",
+    "pre_hash": "45867124c51e1075686c54d2d4f562ec66fc0a84c5b8f937cd10de3b45f27b79",
+    "post_hash": "33a5352cf63c3495fcec7e9a668cfa6c10b884546613c29819ac9ea80f7e84ef"
+  },
+  {
+    "step": 3,
+    "action": "LEAVE",
+    "event": "leave",
+    "pre_hash": "33a5352cf63c3495fcec7e9a668cfa6c10b884546613c29819ac9ea80f7e84ef",
+    "post_hash": "e2fd910712fcacac9e3e2ea2487e853f87e4b7b828df617dbf34d33613c1f5eb"
+  }
+]

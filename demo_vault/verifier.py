@@ -41,6 +41,11 @@ def verify(layout: Layout, transitions, ending: str, final_hash: str) -> Verdict
 
 def check_objectives(layout: Layout, state: State) -> Verdict:
     """Check all vault-specific victory predicates on the reconstructed state."""
+    if getattr(layout,"family",None)=="puzzle":
+        ok=state.crates==layout.shards and state.ending=="victory" and 0<=state.remaining<=layout.budget
+        return Verdict(ok,ok,"verified_victory" if ok else "incomplete_targets")
+    if getattr(layout,"family",None)=="dungeon" and not state.powered:
+        return Verdict(False,False,"inactive_mechanism")
     if state.collected != layout.shards:
         return Verdict(False, False, "missing_shards")
     if not state.door_open:

@@ -1,0 +1,94 @@
+{
+  "id": "a8fc867caf544044b867297d2996774e",
+  "kind": "graphical_demonstration",
+  "confirmatory_eligible": false,
+  "utc": "2026-12-19T15:46:43.292769+00:00",
+  "model": {
+    "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+    "bytes": 1117320736,
+    "runtime": "llama.cpp 1.0.0",
+    "server_args": [
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8766",
+      "--alias",
+      "qwen-navigation",
+      "-c",
+      "2048",
+      "-np",
+      "1"
+    ],
+    "sampling": {
+      "temperature": 0,
+      "seed": 42,
+      "max_tokens": 32,
+      "response_format": {
+        "type": "json_schema",
+        "json_schema": {
+          "name": "action",
+          "schema": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "enum": [
+                  "UP",
+                  "RIGHT",
+                  "DOWN",
+                  "LEFT",
+                  "INTERACT",
+                  "LEAVE"
+                ]
+              }
+            },
+            "required": [
+              "name"
+            ],
+            "additionalProperties": false
+          }
+        }
+      }
+    }
+  },
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.12.12",
+  "prompt_version": "dungeon-v1",
+  "system": "Collect both A artifacts by stepping onto them. With both, INTERACT while standing on X to power the mechanism. Then INTERACT adjacent to D to unlock it. Enter G. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+  "memory": "last5",
+  "input_byte_limit": 1800,
+  "max_attempts": 2,
+  "seed": 42,
+  "layout": "tutorial",
+  "original_id": "dungeon-v1-946f8c83567280751372b7598cc4f376ece0dfc6202fd05d30abe7cfeb4c59d2",
+  "map_id": "dungeon-v1-946f8c83567280751372b7598cc4f376ece0dfc6202fd05d30abe7cfeb4c59d2",
+  "orientation": "original",
+  "action_mapping": {
+    "UP": "UP",
+    "RIGHT": "RIGHT",
+    "DOWN": "DOWN",
+    "LEFT": "LEFT",
+    "INTERACT": "INTERACT",
+    "LEAVE": "LEAVE"
+  },
+  "rows": [
+    "SAAXDG"
+  ],
+  "budget": 12,
+  "order": [
+    "UP",
+    "RIGHT",
+    "DOWN",
+    "LEFT",
+    "INTERACT",
+    "LEAVE"
+  ],
+  "source": "autonomous",
+  "session": "69f53826a80d47c18ecdb4880226924e",
+  "presentation": "client buffered",
+  "operator": "phase07_engineering",
+  "game": "dungeon",
+  "feedback": "baseline",
+  "variant": "C0"
+}

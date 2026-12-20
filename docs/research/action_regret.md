@@ -1,0 +1,7 @@
+# Unit-cost action regret
+
+For finite physical distances define regret as one plus the successor distance minus the original distance. Each spent action reduces budget by one. Substituting slack equal to budget minus distance gives exactly the same difference between old and new slack. The evaluator checks this equality for every finite alternative. Every zero-regret legal action belongs to an optimal route, including alternatives absent from the displayed witness.
+
+A positive finite value measures extra required work and can still preserve budget feasibility. A necessary detour can move away from a platform while having zero regret. A transition to a certified unreachable state receives its own physical-loss category. LEAVE has its own exit outcome. UNKNOWN and absent distances stay outside arithmetic.
+
+Each alternative restores the identical snapshot, executes one action and obtains an independent continuation certificate. A feasibility loss is avoidable at that boundary when another available non-exit action preserves feasibility. For an initially feasible unit-cost state the first action of a valid budget-fitting witness necessarily preserves feasibility. An initially short budget can leave no preserving choice. A continuation establishes an opportunity. It gives no guarantee about later autonomous choices. [Comparison records](../../outputs/phase-07/counterfactual-actions)

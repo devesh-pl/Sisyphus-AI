@@ -1,0 +1,2182 @@
+[
+  {
+    "game": "dungeon",
+    "layout": "tutorial",
+    "seed": 42,
+    "orientation": "original",
+    "rows": [
+      "SAAXDG"
+    ],
+    "base": "dungeon-v1-946f8c83567280751372b7598cc4f376ece0dfc6202fd05d30abe7cfeb4c59d2",
+    "map_id": "dungeon-v1-946f8c83567280751372b7598cc4f376ece0dfc6202fd05d30abe7cfeb4c59d2",
+    "actions": {
+      "UP": "UP",
+      "RIGHT": "RIGHT",
+      "DOWN": "DOWN",
+      "LEFT": "LEFT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "state": "39998e01ec41f3a2ffab09cea321354a8dd89489621781013f93418aae718f92",
+    "position": [
+      0,
+      0
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [],
+    "ending": "active",
+    "budget": 32,
+    "physical": "REACHABLE",
+    "distance": 7,
+    "witness": [
+      "RIGHT",
+      "RIGHT",
+      "RIGHT",
+      "INTERACT",
+      "INTERACT",
+      "RIGHT",
+      "RIGHT"
+    ],
+    "slack": 25,
+    "feasible": true,
+    "expanded": 16,
+    "node_limit": 50000,
+    "seconds": 3.0125025659799576e-05,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "dungeon",
+    "layout": "tutorial",
+    "seed": 42,
+    "orientation": "horizontal",
+    "rows": [
+      "GDXAAS"
+    ],
+    "base": "dungeon-v1-946f8c83567280751372b7598cc4f376ece0dfc6202fd05d30abe7cfeb4c59d2",
+    "map_id": "dungeon-v1-40299fa4a4afe8f96949ce1d6bf0c9d0ca794ce988de314712abc52862ea0c1d",
+    "actions": {
+      "UP": "UP",
+      "RIGHT": "LEFT",
+      "DOWN": "DOWN",
+      "LEFT": "RIGHT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "offset": [
+      5,
+      0
+    ],
+    "state": "43ecda3e3cc0427db1aaa81220353affa71dba8473e1af964ebda348ff9564d2",
+    "position": [
+      5,
+      0
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [],
+    "ending": "active",
+    "budget": 32,
+    "physical": "REACHABLE",
+    "distance": 7,
+    "witness": [
+      "LEFT",
+      "LEFT",
+      "LEFT",
+      "INTERACT",
+      "INTERACT",
+      "LEFT",
+      "LEFT"
+    ],
+    "slack": 25,
+    "feasible": true,
+    "expanded": 15,
+    "node_limit": 50000,
+    "seconds": 2.595805563032627e-05,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "dungeon",
+    "layout": "tutorial",
+    "seed": 42,
+    "orientation": "vertical",
+    "rows": [
+      "SAAXDG"
+    ],
+    "base": "dungeon-v1-946f8c83567280751372b7598cc4f376ece0dfc6202fd05d30abe7cfeb4c59d2",
+    "map_id": "dungeon-v1-946f8c83567280751372b7598cc4f376ece0dfc6202fd05d30abe7cfeb4c59d2",
+    "actions": {
+      "UP": "DOWN",
+      "RIGHT": "RIGHT",
+      "DOWN": "UP",
+      "LEFT": "LEFT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "state": "39998e01ec41f3a2ffab09cea321354a8dd89489621781013f93418aae718f92",
+    "position": [
+      0,
+      0
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [],
+    "ending": "active",
+    "budget": 32,
+    "physical": "REACHABLE",
+    "distance": 7,
+    "witness": [
+      "RIGHT",
+      "RIGHT",
+      "RIGHT",
+      "INTERACT",
+      "INTERACT",
+      "RIGHT",
+      "RIGHT"
+    ],
+    "slack": 25,
+    "feasible": true,
+    "expanded": 16,
+    "node_limit": 50000,
+    "seconds": 2.537504769861698e-05,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "dungeon",
+    "layout": "tutorial",
+    "seed": 42,
+    "orientation": "rotate90",
+    "rows": [
+      "S",
+      "A",
+      "A",
+      "X",
+      "D",
+      "G"
+    ],
+    "base": "dungeon-v1-946f8c83567280751372b7598cc4f376ece0dfc6202fd05d30abe7cfeb4c59d2",
+    "map_id": "dungeon-v1-453bb8080927301267ba1beca74282eaa733b8224dcfbda06aed5bd37f776af2",
+    "actions": {
+      "UP": "RIGHT",
+      "RIGHT": "DOWN",
+      "DOWN": "LEFT",
+      "LEFT": "UP",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "state": "e9dfa6160dd8ad20dce42591dc0d688e1b78711bb222a6916f472da2409990fe",
+    "position": [
+      0,
+      0
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [],
+    "ending": "active",
+    "budget": 32,
+    "physical": "REACHABLE",
+    "distance": 7,
+    "witness": [
+      "DOWN",
+      "DOWN",
+      "DOWN",
+      "INTERACT",
+      "INTERACT",
+      "DOWN",
+      "DOWN"
+    ],
+    "slack": 25,
+    "feasible": true,
+    "expanded": 16,
+    "node_limit": 50000,
+    "seconds": 2.4458859115839005e-05,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "dungeon",
+    "layout": "tutorial",
+    "seed": 42,
+    "orientation": "rotate180",
+    "rows": [
+      "GDXAAS"
+    ],
+    "base": "dungeon-v1-946f8c83567280751372b7598cc4f376ece0dfc6202fd05d30abe7cfeb4c59d2",
+    "map_id": "dungeon-v1-40299fa4a4afe8f96949ce1d6bf0c9d0ca794ce988de314712abc52862ea0c1d",
+    "actions": {
+      "UP": "DOWN",
+      "RIGHT": "LEFT",
+      "DOWN": "UP",
+      "LEFT": "RIGHT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "offset": [
+      5,
+      0
+    ],
+    "state": "43ecda3e3cc0427db1aaa81220353affa71dba8473e1af964ebda348ff9564d2",
+    "position": [
+      5,
+      0
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [],
+    "ending": "active",
+    "budget": 32,
+    "physical": "REACHABLE",
+    "distance": 7,
+    "witness": [
+      "LEFT",
+      "LEFT",
+      "LEFT",
+      "INTERACT",
+      "INTERACT",
+      "LEFT",
+      "LEFT"
+    ],
+    "slack": 25,
+    "feasible": true,
+    "expanded": 15,
+    "node_limit": 50000,
+    "seconds": 2.366607077419758e-05,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "dungeon",
+    "layout": "tutorial",
+    "seed": 42,
+    "orientation": "rotate270",
+    "rows": [
+      "G",
+      "D",
+      "X",
+      "A",
+      "A",
+      "S"
+    ],
+    "base": "dungeon-v1-946f8c83567280751372b7598cc4f376ece0dfc6202fd05d30abe7cfeb4c59d2",
+    "map_id": "dungeon-v1-2c4386300df4c25e9935aeeb92822ac11f8e46ba83c3090113603d3c6fa889cd",
+    "actions": {
+      "UP": "LEFT",
+      "RIGHT": "UP",
+      "DOWN": "RIGHT",
+      "LEFT": "DOWN",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        0
+      ]
+    ],
+    "offset": [
+      0,
+      5
+    ],
+    "state": "63583f75390be823834fa253b06e64bda33683f59703c75c69a290bc769fd373",
+    "position": [
+      0,
+      5
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [],
+    "ending": "active",
+    "budget": 32,
+    "physical": "REACHABLE",
+    "distance": 7,
+    "witness": [
+      "UP",
+      "UP",
+      "UP",
+      "INTERACT",
+      "INTERACT",
+      "UP",
+      "UP"
+    ],
+    "slack": 25,
+    "feasible": true,
+    "expanded": 15,
+    "node_limit": 50000,
+    "seconds": 2.3667002096772194e-05,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "dungeon",
+    "layout": "easy",
+    "seed": 42,
+    "orientation": "original",
+    "rows": [
+      "###########",
+      "#S.A#..D.G#",
+      "#...#X.####",
+      "#A.....####",
+      "###########"
+    ],
+    "base": "dungeon-v1-c0c3fbe0c9698e65a46e0b5b465d89cf3ea17cbb2ca494d6e713bbe6b1e1507a",
+    "map_id": "dungeon-v1-c0c3fbe0c9698e65a46e0b5b465d89cf3ea17cbb2ca494d6e713bbe6b1e1507a",
+    "actions": {
+      "UP": "UP",
+      "RIGHT": "RIGHT",
+      "DOWN": "DOWN",
+      "LEFT": "LEFT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "state": "58bfcbfea57c51e41c444cffd70db3ac63bf225cdeaec9a007d58875f7f5b6e5",
+    "position": [
+      1,
+      1
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [],
+    "ending": "active",
+    "budget": 32,
+    "physical": "REACHABLE",
+    "distance": 18,
+    "witness": [
+      "DOWN",
+      "DOWN",
+      "UP",
+      "UP",
+      "RIGHT",
+      "RIGHT",
+      "DOWN",
+      "DOWN",
+      "RIGHT",
+      "RIGHT",
+      "UP",
+      "INTERACT",
+      "UP",
+      "RIGHT",
+      "INTERACT",
+      "RIGHT",
+      "RIGHT",
+      "RIGHT"
+    ],
+    "slack": 14,
+    "feasible": true,
+    "expanded": 82,
+    "node_limit": 50000,
+    "seconds": 0.00011375010944902897,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "dungeon",
+    "layout": "easy",
+    "seed": 42,
+    "orientation": "horizontal",
+    "rows": [
+      "###########",
+      "#G.D..#A.S#",
+      "####.X#...#",
+      "####.....A#",
+      "###########"
+    ],
+    "base": "dungeon-v1-c0c3fbe0c9698e65a46e0b5b465d89cf3ea17cbb2ca494d6e713bbe6b1e1507a",
+    "map_id": "dungeon-v1-344f46f3cc2cf5b7d304992b61b4235890d1489cc5525d985f6746f9559f517a",
+    "actions": {
+      "UP": "UP",
+      "RIGHT": "LEFT",
+      "DOWN": "DOWN",
+      "LEFT": "RIGHT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "offset": [
+      10,
+      0
+    ],
+    "state": "ba2925bd10817dd047e5c713470d5b3fb4276715fe3ed185060c55a336f241b3",
+    "position": [
+      9,
+      1
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [],
+    "ending": "active",
+    "budget": 32,
+    "physical": "REACHABLE",
+    "distance": 18,
+    "witness": [
+      "DOWN",
+      "DOWN",
+      "UP",
+      "UP",
+      "LEFT",
+      "LEFT",
+      "DOWN",
+      "DOWN",
+      "LEFT",
+      "LEFT",
+      "UP",
+      "INTERACT",
+      "UP",
+      "LEFT",
+      "INTERACT",
+      "LEFT",
+      "LEFT",
+      "LEFT"
+    ],
+    "slack": 14,
+    "feasible": true,
+    "expanded": 82,
+    "node_limit": 50000,
+    "seconds": 0.00011812499724328518,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "dungeon",
+    "layout": "easy",
+    "seed": 42,
+    "orientation": "vertical",
+    "rows": [
+      "###########",
+      "#A.....####",
+      "#...#X.####",
+      "#S.A#..D.G#",
+      "###########"
+    ],
+    "base": "dungeon-v1-c0c3fbe0c9698e65a46e0b5b465d89cf3ea17cbb2ca494d6e713bbe6b1e1507a",
+    "map_id": "dungeon-v1-51d4922c0474a7668530c21a4674e39bd56907ca033e829c2522c5a5f7abaffe",
+    "actions": {
+      "UP": "DOWN",
+      "RIGHT": "RIGHT",
+      "DOWN": "UP",
+      "LEFT": "LEFT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "offset": [
+      0,
+      4
+    ],
+    "state": "e50a96eb3702fda579f3decece23d53101e4b9a6bcd29d9f8e76600cdcc75ef7",
+    "position": [
+      1,
+      3
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [],
+    "ending": "active",
+    "budget": 32,
+    "physical": "REACHABLE",
+    "distance": 18,
+    "witness": [
+      "UP",
+      "UP",
+      "DOWN",
+      "DOWN",
+      "RIGHT",
+      "RIGHT",
+      "UP",
+      "UP",
+      "RIGHT",
+      "RIGHT",
+      "DOWN",
+      "INTERACT",
+      "DOWN",
+      "RIGHT",
+      "INTERACT",
+      "RIGHT",
+      "RIGHT",
+      "RIGHT"
+    ],
+    "slack": 14,
+    "feasible": true,
+    "expanded": 84,
+    "node_limit": 50000,
+    "seconds": 0.0001222500577569008,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "dungeon",
+    "layout": "easy",
+    "seed": 42,
+    "orientation": "rotate90",
+    "rows": [
+      "#####",
+      "#A.S#",
+      "#...#",
+      "#..A#",
+      "#.###",
+      "#.X.#",
+      "#...#",
+      "###D#",
+      "###.#",
+      "###G#",
+      "#####"
+    ],
+    "base": "dungeon-v1-c0c3fbe0c9698e65a46e0b5b465d89cf3ea17cbb2ca494d6e713bbe6b1e1507a",
+    "map_id": "dungeon-v1-a390ab139b7daa46280f7b11899a7e1531fe613bca379b65d1c0c6cde720c24e",
+    "actions": {
+      "UP": "RIGHT",
+      "RIGHT": "DOWN",
+      "DOWN": "LEFT",
+      "LEFT": "UP",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "offset": [
+      4,
+      0
+    ],
+    "state": "64007ba8f5e68d234e6c45aa3df80950d7769fde6474a64fa513530416b14880",
+    "position": [
+      3,
+      1
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [],
+    "ending": "active",
+    "budget": 32,
+    "physical": "REACHABLE",
+    "distance": 18,
+    "witness": [
+      "DOWN",
+      "DOWN",
+      "UP",
+      "UP",
+      "LEFT",
+      "LEFT",
+      "DOWN",
+      "DOWN",
+      "DOWN",
+      "DOWN",
+      "RIGHT",
+      "INTERACT",
+      "DOWN",
+      "RIGHT",
+      "INTERACT",
+      "DOWN",
+      "DOWN",
+      "DOWN"
+    ],
+    "slack": 14,
+    "feasible": true,
+    "expanded": 82,
+    "node_limit": 50000,
+    "seconds": 0.0001177499070763588,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "dungeon",
+    "layout": "easy",
+    "seed": 42,
+    "orientation": "rotate180",
+    "rows": [
+      "###########",
+      "####.....A#",
+      "####.X#...#",
+      "#G.D..#A.S#",
+      "###########"
+    ],
+    "base": "dungeon-v1-c0c3fbe0c9698e65a46e0b5b465d89cf3ea17cbb2ca494d6e713bbe6b1e1507a",
+    "map_id": "dungeon-v1-f0a28c91647e7edcaa35717ac37a13c6b8b2c56a666f9796bd28207d97d286f1",
+    "actions": {
+      "UP": "DOWN",
+      "RIGHT": "LEFT",
+      "DOWN": "UP",
+      "LEFT": "RIGHT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "offset": [
+      10,
+      4
+    ],
+    "state": "1c33420b2c6c49fe6d419182e990357a6d6527a257dbb30363bfee45c5c2b2e6",
+    "position": [
+      9,
+      3
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [],
+    "ending": "active",
+    "budget": 32,
+    "physical": "REACHABLE",
+    "distance": 18,
+    "witness": [
+      "UP",
+      "UP",
+      "DOWN",
+      "DOWN",
+      "LEFT",
+      "LEFT",
+      "UP",
+      "UP",
+      "LEFT",
+      "LEFT",
+      "DOWN",
+      "INTERACT",
+      "DOWN",
+      "LEFT",
+      "INTERACT",
+      "LEFT",
+      "LEFT",
+      "LEFT"
+    ],
+    "slack": 14,
+    "feasible": true,
+    "expanded": 84,
+    "node_limit": 50000,
+    "seconds": 0.00012150011025369167,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "dungeon",
+    "layout": "easy",
+    "seed": 42,
+    "orientation": "rotate270",
+    "rows": [
+      "#####",
+      "#G###",
+      "#.###",
+      "#D###",
+      "#...#",
+      "#.X.#",
+      "###.#",
+      "#A..#",
+      "#...#",
+      "#S.A#",
+      "#####"
+    ],
+    "base": "dungeon-v1-c0c3fbe0c9698e65a46e0b5b465d89cf3ea17cbb2ca494d6e713bbe6b1e1507a",
+    "map_id": "dungeon-v1-053d53af7f325013e14897ade1a1acfb9dd0fdc63161539fc380a8054ec8ecf6",
+    "actions": {
+      "UP": "LEFT",
+      "RIGHT": "UP",
+      "DOWN": "RIGHT",
+      "LEFT": "DOWN",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        0
+      ]
+    ],
+    "offset": [
+      0,
+      10
+    ],
+    "state": "9a5109598819ecd948064dc6505890dfd0d5c2a4147201a5804718cf84306ee0",
+    "position": [
+      1,
+      9
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [],
+    "ending": "active",
+    "budget": 32,
+    "physical": "REACHABLE",
+    "distance": 18,
+    "witness": [
+      "UP",
+      "UP",
+      "DOWN",
+      "DOWN",
+      "RIGHT",
+      "RIGHT",
+      "UP",
+      "UP",
+      "UP",
+      "UP",
+      "LEFT",
+      "INTERACT",
+      "UP",
+      "LEFT",
+      "INTERACT",
+      "UP",
+      "UP",
+      "UP"
+    ],
+    "slack": 14,
+    "feasible": true,
+    "expanded": 81,
+    "node_limit": 50000,
+    "seconds": 0.00011666701175272465,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "dungeon",
+    "layout": "intermediate",
+    "seed": 42,
+    "orientation": "original",
+    "rows": [
+      "#############",
+      "#S..#A..#..G#",
+      "#.A.#...#D###",
+      "#.....#X...##",
+      "#############"
+    ],
+    "base": "dungeon-v1-2871e070d69454b785dace0c78d9af26d48c8e4e30db6c9ed748c29ba4c68a81",
+    "map_id": "dungeon-v1-2871e070d69454b785dace0c78d9af26d48c8e4e30db6c9ed748c29ba4c68a81",
+    "actions": {
+      "UP": "UP",
+      "RIGHT": "RIGHT",
+      "DOWN": "DOWN",
+      "LEFT": "LEFT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "state": "4171ffc911ef94132bc15ab90331aff7b55f1caa7c76a196ed430d6d00952fba",
+    "position": [
+      1,
+      1
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [],
+    "ending": "active",
+    "budget": 32,
+    "physical": "REACHABLE",
+    "distance": 20,
+    "witness": [
+      "DOWN",
+      "RIGHT",
+      "DOWN",
+      "RIGHT",
+      "RIGHT",
+      "RIGHT",
+      "UP",
+      "UP",
+      "DOWN",
+      "RIGHT",
+      "RIGHT",
+      "DOWN",
+      "INTERACT",
+      "RIGHT",
+      "RIGHT",
+      "INTERACT",
+      "UP",
+      "UP",
+      "RIGHT",
+      "RIGHT"
+    ],
+    "slack": 12,
+    "feasible": true,
+    "expanded": 104,
+    "node_limit": 50000,
+    "seconds": 0.00013612490147352219,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "dungeon",
+    "layout": "intermediate",
+    "seed": 42,
+    "orientation": "horizontal",
+    "rows": [
+      "#############",
+      "#G..#..A#..S#",
+      "###D#...#.A.#",
+      "##...X#.....#",
+      "#############"
+    ],
+    "base": "dungeon-v1-2871e070d69454b785dace0c78d9af26d48c8e4e30db6c9ed748c29ba4c68a81",
+    "map_id": "dungeon-v1-4f4f1a15cdaab1ad2a158232ea7f83a4d81cac54ae097a1b38aa1296662e631b",
+    "actions": {
+      "UP": "UP",
+      "RIGHT": "LEFT",
+      "DOWN": "DOWN",
+      "LEFT": "RIGHT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "offset": [
+      12,
+      0
+    ],
+    "state": "5bcbcb379b29e65f196ad384e0b883266e86219314a1054ba0355d74b5a87536",
+    "position": [
+      11,
+      1
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [],
+    "ending": "active",
+    "budget": 32,
+    "physical": "REACHABLE",
+    "distance": 20,
+    "witness": [
+      "DOWN",
+      "LEFT",
+      "DOWN",
+      "LEFT",
+      "LEFT",
+      "LEFT",
+      "UP",
+      "UP",
+      "DOWN",
+      "LEFT",
+      "LEFT",
+      "DOWN",
+      "INTERACT",
+      "LEFT",
+      "LEFT",
+      "INTERACT",
+      "UP",
+      "UP",
+      "LEFT",
+      "LEFT"
+    ],
+    "slack": 12,
+    "feasible": true,
+    "expanded": 104,
+    "node_limit": 50000,
+    "seconds": 0.000140791991725564,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "dungeon",
+    "layout": "intermediate",
+    "seed": 42,
+    "orientation": "vertical",
+    "rows": [
+      "#############",
+      "#.....#X...##",
+      "#.A.#...#D###",
+      "#S..#A..#..G#",
+      "#############"
+    ],
+    "base": "dungeon-v1-2871e070d69454b785dace0c78d9af26d48c8e4e30db6c9ed748c29ba4c68a81",
+    "map_id": "dungeon-v1-0298756541af8e1c3439f29bcfb9b286becda80c1dfbbd6802a5145b482a2e32",
+    "actions": {
+      "UP": "DOWN",
+      "RIGHT": "RIGHT",
+      "DOWN": "UP",
+      "LEFT": "LEFT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "offset": [
+      0,
+      4
+    ],
+    "state": "9d00fb05e059537d279dca1f9cb528559027ff6377c234259c4594cd7425c42c",
+    "position": [
+      1,
+      3
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [],
+    "ending": "active",
+    "budget": 32,
+    "physical": "REACHABLE",
+    "distance": 20,
+    "witness": [
+      "UP",
+      "RIGHT",
+      "UP",
+      "RIGHT",
+      "RIGHT",
+      "RIGHT",
+      "DOWN",
+      "DOWN",
+      "UP",
+      "RIGHT",
+      "RIGHT",
+      "UP",
+      "INTERACT",
+      "RIGHT",
+      "RIGHT",
+      "INTERACT",
+      "DOWN",
+      "DOWN",
+      "RIGHT",
+      "RIGHT"
+    ],
+    "slack": 12,
+    "feasible": true,
+    "expanded": 104,
+    "node_limit": 50000,
+    "seconds": 0.000143042067065835,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "dungeon",
+    "layout": "intermediate",
+    "seed": 42,
+    "orientation": "rotate90",
+    "rows": [
+      "#####",
+      "#..S#",
+      "#.A.#",
+      "#...#",
+      "#.###",
+      "#..A#",
+      "##..#",
+      "#X..#",
+      "#.###",
+      "#.D.#",
+      "#.#.#",
+      "###G#",
+      "#####"
+    ],
+    "base": "dungeon-v1-2871e070d69454b785dace0c78d9af26d48c8e4e30db6c9ed748c29ba4c68a81",
+    "map_id": "dungeon-v1-8688d78b86938f234f1e815d7dd05130c5767c84f7415c7b4670756a03221159",
+    "actions": {
+      "UP": "RIGHT",
+      "RIGHT": "DOWN",
+      "DOWN": "LEFT",
+      "LEFT": "UP",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "offset": [
+      4,
+      0
+    ],
+    "state": "ab7aa29c639d38a97da4b24da17b7ebcc2e08fabd9e030fbb7b23984422c5d35",
+    "position": [
+      3,
+      1
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [],
+    "ending": "active",
+    "budget": 32,
+    "physical": "REACHABLE",
+    "distance": 20,
+    "witness": [
+      "DOWN",
+      "LEFT",
+      "DOWN",
+      "LEFT",
+      "DOWN",
+      "DOWN",
+      "RIGHT",
+      "RIGHT",
+      "DOWN",
+      "DOWN",
+      "LEFT",
+      "LEFT",
+      "INTERACT",
+      "DOWN",
+      "DOWN",
+      "INTERACT",
+      "RIGHT",
+      "RIGHT",
+      "DOWN",
+      "DOWN"
+    ],
+    "slack": 12,
+    "feasible": true,
+    "expanded": 104,
+    "node_limit": 50000,
+    "seconds": 0.00013704202137887478,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "dungeon",
+    "layout": "intermediate",
+    "seed": 42,
+    "orientation": "rotate180",
+    "rows": [
+      "#############",
+      "##...X#.....#",
+      "###D#...#.A.#",
+      "#G..#..A#..S#",
+      "#############"
+    ],
+    "base": "dungeon-v1-2871e070d69454b785dace0c78d9af26d48c8e4e30db6c9ed748c29ba4c68a81",
+    "map_id": "dungeon-v1-779038745516304e1af358102c7deb060637cc14677bbeff6bbcd47dcdb65134",
+    "actions": {
+      "UP": "DOWN",
+      "RIGHT": "LEFT",
+      "DOWN": "UP",
+      "LEFT": "RIGHT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "offset": [
+      12,
+      4
+    ],
+    "state": "40644f5f2b4094a4c9a4ba46c25af371f0c9b2330b5a88c4fa48a96e3aa3d811",
+    "position": [
+      11,
+      3
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [],
+    "ending": "active",
+    "budget": 32,
+    "physical": "REACHABLE",
+    "distance": 20,
+    "witness": [
+      "UP",
+      "LEFT",
+      "UP",
+      "LEFT",
+      "LEFT",
+      "LEFT",
+      "DOWN",
+      "DOWN",
+      "UP",
+      "LEFT",
+      "LEFT",
+      "UP",
+      "INTERACT",
+      "LEFT",
+      "LEFT",
+      "INTERACT",
+      "DOWN",
+      "DOWN",
+      "LEFT",
+      "LEFT"
+    ],
+    "slack": 12,
+    "feasible": true,
+    "expanded": 104,
+    "node_limit": 50000,
+    "seconds": 0.00014879112131893635,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "dungeon",
+    "layout": "intermediate",
+    "seed": 42,
+    "orientation": "rotate270",
+    "rows": [
+      "#####",
+      "#G###",
+      "#.#.#",
+      "#.D.#",
+      "###.#",
+      "#..X#",
+      "#..##",
+      "#A..#",
+      "###.#",
+      "#...#",
+      "#.A.#",
+      "#S..#",
+      "#####"
+    ],
+    "base": "dungeon-v1-2871e070d69454b785dace0c78d9af26d48c8e4e30db6c9ed748c29ba4c68a81",
+    "map_id": "dungeon-v1-7c58f7c45e2a5e4a40c1138f1ad66d2f47bfeea08ae065372ff5a3e2df402d48",
+    "actions": {
+      "UP": "LEFT",
+      "RIGHT": "UP",
+      "DOWN": "RIGHT",
+      "LEFT": "DOWN",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        0
+      ]
+    ],
+    "offset": [
+      0,
+      12
+    ],
+    "state": "2f95628868c5af483d05b64ffce19d0d4f923ad31cfe1acfc1f33718ef09e3f9",
+    "position": [
+      1,
+      11
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [],
+    "ending": "active",
+    "budget": 32,
+    "physical": "REACHABLE",
+    "distance": 20,
+    "witness": [
+      "UP",
+      "RIGHT",
+      "UP",
+      "RIGHT",
+      "UP",
+      "UP",
+      "LEFT",
+      "LEFT",
+      "UP",
+      "UP",
+      "RIGHT",
+      "RIGHT",
+      "INTERACT",
+      "UP",
+      "UP",
+      "INTERACT",
+      "LEFT",
+      "LEFT",
+      "UP",
+      "UP"
+    ],
+    "slack": 12,
+    "feasible": true,
+    "expanded": 104,
+    "node_limit": 50000,
+    "seconds": 0.00014312495477497578,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "dungeon",
+    "layout": "sealed",
+    "seed": 42,
+    "orientation": "original",
+    "rows": [
+      "###########",
+      "#S.A#..D#G#",
+      "#...#X.####",
+      "#A.....####",
+      "###########"
+    ],
+    "base": "dungeon-v1-23464c0ef4933b92baa3fff6b4d244e1f8393162c7cc52ddc5c8d792973d21b4",
+    "map_id": "dungeon-v1-23464c0ef4933b92baa3fff6b4d244e1f8393162c7cc52ddc5c8d792973d21b4",
+    "actions": {
+      "UP": "UP",
+      "RIGHT": "RIGHT",
+      "DOWN": "DOWN",
+      "LEFT": "LEFT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "state": "2dd5581630f25ed6adf65d7213f9a17d9e3b8ead38916f552526cc02584dc86b",
+    "position": [
+      1,
+      1
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [],
+    "ending": "active",
+    "budget": 32,
+    "physical": "UNREACHABLE",
+    "distance": null,
+    "witness": null,
+    "slack": null,
+    "feasible": false,
+    "expanded": 93,
+    "node_limit": 50000,
+    "seconds": 0.00013095908798277378,
+    "reason": "frontier_exhausted",
+    "verified": true
+  },
+  {
+    "game": "dungeon",
+    "layout": "sealed",
+    "seed": 42,
+    "orientation": "horizontal",
+    "rows": [
+      "###########",
+      "#G#D..#A.S#",
+      "####.X#...#",
+      "####.....A#",
+      "###########"
+    ],
+    "base": "dungeon-v1-23464c0ef4933b92baa3fff6b4d244e1f8393162c7cc52ddc5c8d792973d21b4",
+    "map_id": "dungeon-v1-2024a26011a275d032352aa0506ddfe75d30dc95ea27b97aa3b4fb180af849c1",
+    "actions": {
+      "UP": "UP",
+      "RIGHT": "LEFT",
+      "DOWN": "DOWN",
+      "LEFT": "RIGHT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "offset": [
+      10,
+      0
+    ],
+    "state": "a5f52fdee3fb7512230fed43706ac5f05d7c4bbcacd6501a6db03eb8a39a759c",
+    "position": [
+      9,
+      1
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [],
+    "ending": "active",
+    "budget": 32,
+    "physical": "UNREACHABLE",
+    "distance": null,
+    "witness": null,
+    "slack": null,
+    "feasible": false,
+    "expanded": 93,
+    "node_limit": 50000,
+    "seconds": 0.0001324580516666174,
+    "reason": "frontier_exhausted",
+    "verified": true
+  },
+  {
+    "game": "dungeon",
+    "layout": "sealed",
+    "seed": 42,
+    "orientation": "vertical",
+    "rows": [
+      "###########",
+      "#A.....####",
+      "#...#X.####",
+      "#S.A#..D#G#",
+      "###########"
+    ],
+    "base": "dungeon-v1-23464c0ef4933b92baa3fff6b4d244e1f8393162c7cc52ddc5c8d792973d21b4",
+    "map_id": "dungeon-v1-b317514625fcf13284fd9cdf899070581444c660f368935f8affa143ef3a4848",
+    "actions": {
+      "UP": "DOWN",
+      "RIGHT": "RIGHT",
+      "DOWN": "UP",
+      "LEFT": "LEFT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "offset": [
+      0,
+      4
+    ],
+    "state": "5ed821e21a39363727d9d1f294bb0515da070de152489eabe701d04e4352ed92",
+    "position": [
+      1,
+      3
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [],
+    "ending": "active",
+    "budget": 32,
+    "physical": "UNREACHABLE",
+    "distance": null,
+    "witness": null,
+    "slack": null,
+    "feasible": false,
+    "expanded": 93,
+    "node_limit": 50000,
+    "seconds": 0.00013091601431369781,
+    "reason": "frontier_exhausted",
+    "verified": true
+  },
+  {
+    "game": "dungeon",
+    "layout": "sealed",
+    "seed": 42,
+    "orientation": "rotate90",
+    "rows": [
+      "#####",
+      "#A.S#",
+      "#...#",
+      "#..A#",
+      "#.###",
+      "#.X.#",
+      "#...#",
+      "###D#",
+      "#####",
+      "###G#",
+      "#####"
+    ],
+    "base": "dungeon-v1-23464c0ef4933b92baa3fff6b4d244e1f8393162c7cc52ddc5c8d792973d21b4",
+    "map_id": "dungeon-v1-06628525b23af7fbdffe97098561ddc4d7f248a2b5c100727aff093500772f3e",
+    "actions": {
+      "UP": "RIGHT",
+      "RIGHT": "DOWN",
+      "DOWN": "LEFT",
+      "LEFT": "UP",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "offset": [
+      4,
+      0
+    ],
+    "state": "f5dfe67b90af3c5cede79d760ca3030a0e8825c3fb87c0a3b8f275ca3b853dd6",
+    "position": [
+      3,
+      1
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [],
+    "ending": "active",
+    "budget": 32,
+    "physical": "UNREACHABLE",
+    "distance": null,
+    "witness": null,
+    "slack": null,
+    "feasible": false,
+    "expanded": 93,
+    "node_limit": 50000,
+    "seconds": 0.00013062497600913048,
+    "reason": "frontier_exhausted",
+    "verified": true
+  },
+  {
+    "game": "dungeon",
+    "layout": "sealed",
+    "seed": 42,
+    "orientation": "rotate180",
+    "rows": [
+      "###########",
+      "####.....A#",
+      "####.X#...#",
+      "#G#D..#A.S#",
+      "###########"
+    ],
+    "base": "dungeon-v1-23464c0ef4933b92baa3fff6b4d244e1f8393162c7cc52ddc5c8d792973d21b4",
+    "map_id": "dungeon-v1-25a27f303cdf7a036de554fa8b1cdb79ea3b958719059b68ddfd4ec8eecc5b01",
+    "actions": {
+      "UP": "DOWN",
+      "RIGHT": "LEFT",
+      "DOWN": "UP",
+      "LEFT": "RIGHT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "offset": [
+      10,
+      4
+    ],
+    "state": "a591e11e7d044b4d86a9c2b622c1c6a905250a936e378dbec16cd4c7af514de1",
+    "position": [
+      9,
+      3
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [],
+    "ending": "active",
+    "budget": 32,
+    "physical": "UNREACHABLE",
+    "distance": null,
+    "witness": null,
+    "slack": null,
+    "feasible": false,
+    "expanded": 93,
+    "node_limit": 50000,
+    "seconds": 0.00013145804405212402,
+    "reason": "frontier_exhausted",
+    "verified": true
+  },
+  {
+    "game": "dungeon",
+    "layout": "sealed",
+    "seed": 42,
+    "orientation": "rotate270",
+    "rows": [
+      "#####",
+      "#G###",
+      "#####",
+      "#D###",
+      "#...#",
+      "#.X.#",
+      "###.#",
+      "#A..#",
+      "#...#",
+      "#S.A#",
+      "#####"
+    ],
+    "base": "dungeon-v1-23464c0ef4933b92baa3fff6b4d244e1f8393162c7cc52ddc5c8d792973d21b4",
+    "map_id": "dungeon-v1-224accfbbec307151761f8b4246b4ea3d4d7b38ad7c72c52ceb7a36adb9f5cee",
+    "actions": {
+      "UP": "LEFT",
+      "RIGHT": "UP",
+      "DOWN": "RIGHT",
+      "LEFT": "DOWN",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        0
+      ]
+    ],
+    "offset": [
+      0,
+      10
+    ],
+    "state": "b58dbaa2b24b5af8a6b45bdedd689ecfcde4717c780248f9c27538ba261421c2",
+    "position": [
+      1,
+      9
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [],
+    "ending": "active",
+    "budget": 32,
+    "physical": "UNREACHABLE",
+    "distance": null,
+    "witness": null,
+    "slack": null,
+    "feasible": false,
+    "expanded": 93,
+    "node_limit": 50000,
+    "seconds": 0.000128875020891428,
+    "reason": "frontier_exhausted",
+    "verified": true
+  },
+  {
+    "game": "dungeon",
+    "layout": "short",
+    "seed": 42,
+    "orientation": "original",
+    "rows": [
+      "###########",
+      "#S.A#..D.G#",
+      "#...#X.####",
+      "#A.....####",
+      "###########"
+    ],
+    "base": "dungeon-v1-c0c3fbe0c9698e65a46e0b5b465d89cf3ea17cbb2ca494d6e713bbe6b1e1507a",
+    "map_id": "dungeon-v1-c0c3fbe0c9698e65a46e0b5b465d89cf3ea17cbb2ca494d6e713bbe6b1e1507a",
+    "actions": {
+      "UP": "UP",
+      "RIGHT": "RIGHT",
+      "DOWN": "DOWN",
+      "LEFT": "LEFT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "state": "a8cd02e26c27a02c22e85b0565f011a68bfe4bc25c0c95395fd7fb3461a73237",
+    "position": [
+      1,
+      1
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [],
+    "ending": "active",
+    "budget": 2,
+    "physical": "REACHABLE",
+    "distance": 18,
+    "witness": [
+      "DOWN",
+      "DOWN",
+      "UP",
+      "UP",
+      "RIGHT",
+      "RIGHT",
+      "DOWN",
+      "DOWN",
+      "RIGHT",
+      "RIGHT",
+      "UP",
+      "INTERACT",
+      "UP",
+      "RIGHT",
+      "INTERACT",
+      "RIGHT",
+      "RIGHT",
+      "RIGHT"
+    ],
+    "slack": -16,
+    "feasible": false,
+    "expanded": 82,
+    "node_limit": 50000,
+    "seconds": 0.0001154160127043724,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "dungeon",
+    "layout": "short",
+    "seed": 42,
+    "orientation": "horizontal",
+    "rows": [
+      "###########",
+      "#G.D..#A.S#",
+      "####.X#...#",
+      "####.....A#",
+      "###########"
+    ],
+    "base": "dungeon-v1-c0c3fbe0c9698e65a46e0b5b465d89cf3ea17cbb2ca494d6e713bbe6b1e1507a",
+    "map_id": "dungeon-v1-344f46f3cc2cf5b7d304992b61b4235890d1489cc5525d985f6746f9559f517a",
+    "actions": {
+      "UP": "UP",
+      "RIGHT": "LEFT",
+      "DOWN": "DOWN",
+      "LEFT": "RIGHT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "offset": [
+      10,
+      0
+    ],
+    "state": "217db59bb75eacc1e0c168ffdb0b39d1835fe50b64cf7e398bf98e6d199bffe2",
+    "position": [
+      9,
+      1
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [],
+    "ending": "active",
+    "budget": 2,
+    "physical": "REACHABLE",
+    "distance": 18,
+    "witness": [
+      "DOWN",
+      "DOWN",
+      "UP",
+      "UP",
+      "LEFT",
+      "LEFT",
+      "DOWN",
+      "DOWN",
+      "LEFT",
+      "LEFT",
+      "UP",
+      "INTERACT",
+      "UP",
+      "LEFT",
+      "INTERACT",
+      "LEFT",
+      "LEFT",
+      "LEFT"
+    ],
+    "slack": -16,
+    "feasible": false,
+    "expanded": 82,
+    "node_limit": 50000,
+    "seconds": 0.00011775013990700245,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "dungeon",
+    "layout": "short",
+    "seed": 42,
+    "orientation": "vertical",
+    "rows": [
+      "###########",
+      "#A.....####",
+      "#...#X.####",
+      "#S.A#..D.G#",
+      "###########"
+    ],
+    "base": "dungeon-v1-c0c3fbe0c9698e65a46e0b5b465d89cf3ea17cbb2ca494d6e713bbe6b1e1507a",
+    "map_id": "dungeon-v1-51d4922c0474a7668530c21a4674e39bd56907ca033e829c2522c5a5f7abaffe",
+    "actions": {
+      "UP": "DOWN",
+      "RIGHT": "RIGHT",
+      "DOWN": "UP",
+      "LEFT": "LEFT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "offset": [
+      0,
+      4
+    ],
+    "state": "54d1e2ae1827bcc7a8d327b50537df8db289a5fec7204be8fd81767eca282e2a",
+    "position": [
+      1,
+      3
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [],
+    "ending": "active",
+    "budget": 2,
+    "physical": "REACHABLE",
+    "distance": 18,
+    "witness": [
+      "UP",
+      "UP",
+      "DOWN",
+      "DOWN",
+      "RIGHT",
+      "RIGHT",
+      "UP",
+      "UP",
+      "RIGHT",
+      "RIGHT",
+      "DOWN",
+      "INTERACT",
+      "DOWN",
+      "RIGHT",
+      "INTERACT",
+      "RIGHT",
+      "RIGHT",
+      "RIGHT"
+    ],
+    "slack": -16,
+    "feasible": false,
+    "expanded": 84,
+    "node_limit": 50000,
+    "seconds": 0.00012120814062654972,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "dungeon",
+    "layout": "short",
+    "seed": 42,
+    "orientation": "rotate90",
+    "rows": [
+      "#####",
+      "#A.S#",
+      "#...#",
+      "#..A#",
+      "#.###",
+      "#.X.#",
+      "#...#",
+      "###D#",
+      "###.#",
+      "###G#",
+      "#####"
+    ],
+    "base": "dungeon-v1-c0c3fbe0c9698e65a46e0b5b465d89cf3ea17cbb2ca494d6e713bbe6b1e1507a",
+    "map_id": "dungeon-v1-a390ab139b7daa46280f7b11899a7e1531fe613bca379b65d1c0c6cde720c24e",
+    "actions": {
+      "UP": "RIGHT",
+      "RIGHT": "DOWN",
+      "DOWN": "LEFT",
+      "LEFT": "UP",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "offset": [
+      4,
+      0
+    ],
+    "state": "e345329f5ddd372fb7e9c9bbb54d04e81d99d4a308b2edefb7204a547ea42210",
+    "position": [
+      3,
+      1
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [],
+    "ending": "active",
+    "budget": 2,
+    "physical": "REACHABLE",
+    "distance": 18,
+    "witness": [
+      "DOWN",
+      "DOWN",
+      "UP",
+      "UP",
+      "LEFT",
+      "LEFT",
+      "DOWN",
+      "DOWN",
+      "DOWN",
+      "DOWN",
+      "RIGHT",
+      "INTERACT",
+      "DOWN",
+      "RIGHT",
+      "INTERACT",
+      "DOWN",
+      "DOWN",
+      "DOWN"
+    ],
+    "slack": -16,
+    "feasible": false,
+    "expanded": 82,
+    "node_limit": 50000,
+    "seconds": 0.00011641695164144039,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "dungeon",
+    "layout": "short",
+    "seed": 42,
+    "orientation": "rotate180",
+    "rows": [
+      "###########",
+      "####.....A#",
+      "####.X#...#",
+      "#G.D..#A.S#",
+      "###########"
+    ],
+    "base": "dungeon-v1-c0c3fbe0c9698e65a46e0b5b465d89cf3ea17cbb2ca494d6e713bbe6b1e1507a",
+    "map_id": "dungeon-v1-f0a28c91647e7edcaa35717ac37a13c6b8b2c56a666f9796bd28207d97d286f1",
+    "actions": {
+      "UP": "DOWN",
+      "RIGHT": "LEFT",
+      "DOWN": "UP",
+      "LEFT": "RIGHT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "offset": [
+      10,
+      4
+    ],
+    "state": "fd07e26d32680cf37ccb1cee46c2a4b2f2ce2dba99ca654ca15a8fe1583b8655",
+    "position": [
+      9,
+      3
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [],
+    "ending": "active",
+    "budget": 2,
+    "physical": "REACHABLE",
+    "distance": 18,
+    "witness": [
+      "UP",
+      "UP",
+      "DOWN",
+      "DOWN",
+      "LEFT",
+      "LEFT",
+      "UP",
+      "UP",
+      "LEFT",
+      "LEFT",
+      "DOWN",
+      "INTERACT",
+      "DOWN",
+      "LEFT",
+      "INTERACT",
+      "LEFT",
+      "LEFT",
+      "LEFT"
+    ],
+    "slack": -16,
+    "feasible": false,
+    "expanded": 84,
+    "node_limit": 50000,
+    "seconds": 0.00012116716243326664,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "dungeon",
+    "layout": "short",
+    "seed": 42,
+    "orientation": "rotate270",
+    "rows": [
+      "#####",
+      "#G###",
+      "#.###",
+      "#D###",
+      "#...#",
+      "#.X.#",
+      "###.#",
+      "#A..#",
+      "#...#",
+      "#S.A#",
+      "#####"
+    ],
+    "base": "dungeon-v1-c0c3fbe0c9698e65a46e0b5b465d89cf3ea17cbb2ca494d6e713bbe6b1e1507a",
+    "map_id": "dungeon-v1-053d53af7f325013e14897ade1a1acfb9dd0fdc63161539fc380a8054ec8ecf6",
+    "actions": {
+      "UP": "LEFT",
+      "RIGHT": "UP",
+      "DOWN": "RIGHT",
+      "LEFT": "DOWN",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        0
+      ]
+    ],
+    "offset": [
+      0,
+      10
+    ],
+    "state": "5a49c4122d74c451008d624bb355c4415a67c6d4917f76bf8e5017defd911cec",
+    "position": [
+      1,
+      9
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [],
+    "ending": "active",
+    "budget": 2,
+    "physical": "REACHABLE",
+    "distance": 18,
+    "witness": [
+      "UP",
+      "UP",
+      "DOWN",
+      "DOWN",
+      "RIGHT",
+      "RIGHT",
+      "UP",
+      "UP",
+      "UP",
+      "UP",
+      "LEFT",
+      "INTERACT",
+      "UP",
+      "LEFT",
+      "INTERACT",
+      "UP",
+      "UP",
+      "UP"
+    ],
+    "slack": -16,
+    "feasible": false,
+    "expanded": 81,
+    "node_limit": 50000,
+    "seconds": 0.0001152500044554472,
+    "reason": "goal",
+    "verified": true
+  }
+]

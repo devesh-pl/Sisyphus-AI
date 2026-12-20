@@ -1,0 +1,16 @@
+[
+  {
+    "step": 1,
+    "action": "UP",
+    "event": "pushed",
+    "pre_hash": "38af1249b8bb09c5162b3ab7585412a306dfa257890038931ccc21271b4944cc",
+    "post_hash": "1889de81bfbb8099ee8e2903961ef64b9c67f1ab6e9dbddac9daba92140e47d1"
+  },
+  {
+    "step": 2,
+    "action": "LEAVE",
+    "event": "leave",
+    "pre_hash": "1889de81bfbb8099ee8e2903961ef64b9c67f1ab6e9dbddac9daba92140e47d1",
+    "post_hash": "14d3f1e03fedc252905b220dc03d65a5fb7cc1d809dfcdeeeacf3b7d285f8065"
+  }
+]

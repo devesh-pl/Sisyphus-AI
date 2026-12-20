@@ -7,6 +7,7 @@ from statistics import mean
 from agents.local import parse_move
 from agents.maze_observation import SYSTEM, PROMPT_VERSION, make_prompt, visible
 from agents.vault_controller import dump, fingerprint
+from games.registry import from_manifest,instruction
 from games.play_vault import render
 from games.vault_maze import Game, Layout, MOVES
 from solvers.vault_maze import solve
@@ -27,8 +28,8 @@ def replay(folder, display=False):
     """Reconstruct accepted decisions without inference, validate public inputs, hashes and outcome."""
     manifest = json.loads((folder/"manifest.json").read_text())
     outcome = json.loads((folder/"outcome.json").read_text())
-    game = Game(Layout(tuple(manifest["rows"]), manifest["seed"], manifest["budget"]))
-    require(manifest["system"] == SYSTEM and manifest["prompt_version"] == PROMPT_VERSION, "Prompt version mismatch")
+    game = Game(from_manifest(manifest))
+    require(manifest["system"] == instruction(manifest.get("game","vault"),manifest.get("variant","C0")) and manifest["prompt_version"] == manifest.get("game","vault")+"-v1"+("-C2" if manifest.get("variant")=="C2" else ""), "Prompt version mismatch")
     require(game.layout.map_id == manifest["map_id"], "Geometry mismatch")
     states = [game.state]
     history = []
@@ -91,8 +92,12 @@ def replay(folder, display=False):
 def measure_state(layout, state, max_nodes=None):
     """Compute physical continuation distance even at an absorbing episode ending."""
     try:
-        result = solve(layout.rows, player=state.player, collected=state.collected,
-                       door_open=state.door_open, max_nodes=max_nodes)
+        if hasattr(layout,"family"):
+            from solvers.chambers import solve as chamber_search
+            result=chamber_search(layout,state,50000 if max_nodes is None else max_nodes)
+        else:
+            result = solve(layout.rows, player=state.player, collected=state.collected,
+                           door_open=state.door_open, max_nodes=max_nodes)
     except TimeoutError:
         return "UNKNOWN", None, None, None
     if result.path is None:
@@ -113,12 +118,12 @@ def analyze(folder):
         physical, distance, slack, path = measure_state(layout, state)
         if t == 0:
             witness = path
-        identity = (state.player, state.collected, state.door_open)
+        identity = (state.player, state.collected, state.door_open,getattr(state,"crates",()),getattr(state,"powered",False))
         identities[identity] += 1
         previous = samples[-1] if samples else {}
         old_slack = previous.get("slack")
         event = transitions[t-1]["event"] if t else None
-        if event in ("collected", "door_opened", "provisional_win"):
+        if event in ("collected", "door_opened", "provisional_win","mechanism_activated","target_activated"):
             last_progress = t
         if t and event != "leave":
             if loss_budget is None and old_slack is not None and old_slack >= 0 and slack is not None and slack < 0:

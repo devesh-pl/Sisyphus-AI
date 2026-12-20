@@ -1,0 +1,51 @@
+[
+  {
+    "step": 1,
+    "action": "DOWN",
+    "event": "moved",
+    "pre_hash": "58bfcbfea57c51e41c444cffd70db3ac63bf225cdeaec9a007d58875f7f5b6e5",
+    "post_hash": "58db64e22aa7498ef67bc1221e66c0a2c0369c48bbba1fd957b698ce8cfc18e9"
+  },
+  {
+    "step": 2,
+    "action": "DOWN",
+    "event": "collected",
+    "pre_hash": "58db64e22aa7498ef67bc1221e66c0a2c0369c48bbba1fd957b698ce8cfc18e9",
+    "post_hash": "fd10298cc95b1079aef6cc17e2464f945b68eaa7a7062edb975a70b426901c2a"
+  },
+  {
+    "step": 3,
+    "action": "UP",
+    "event": "moved",
+    "pre_hash": "fd10298cc95b1079aef6cc17e2464f945b68eaa7a7062edb975a70b426901c2a",
+    "post_hash": "3c1f8217ea7c5281d72b238fe5fb471bbac38f2f8ee459e7c069d52cf844c7c0"
+  },
+  {
+    "step": 4,
+    "action": "UP",
+    "event": "moved",
+    "pre_hash": "3c1f8217ea7c5281d72b238fe5fb471bbac38f2f8ee459e7c069d52cf844c7c0",
+    "post_hash": "9f64af9e5ff177b5fe6fbe325ffb58e5b079bfe7a4c95287c88863421ef7861e"
+  },
+  {
+    "step": 5,
+    "action": "RIGHT",
+    "event": "moved",
+    "pre_hash": "9f64af9e5ff177b5fe6fbe325ffb58e5b079bfe7a4c95287c88863421ef7861e",
+    "post_hash": "a6a96a7a27a0224ec755ecbef6e28bcd193b793f250d0a381f5391253d9c07ba"
+  },
+  {
+    "step": 6,
+    "action": "LEFT",
+    "event": "moved",
+    "pre_hash": "a6a96a7a27a0224ec755ecbef6e28bcd193b793f250d0a381f5391253d9c07ba",
+    "post_hash": "ae2ed0ea21812035751f3f7e09c99ef43460f01d64d84f41bf2e8a0b618bbe36"
+  },
+  {
+    "step": 7,
+    "action": "LEAVE",
+    "event": "leave",
+    "pre_hash": "ae2ed0ea21812035751f3f7e09c99ef43460f01d64d84f41bf2e8a0b618bbe36",
+    "post_hash": "e55225427f3ed257b8ec2aebcd319b827deecfb67f465b7059f0969d532acc85"
+  }
+]

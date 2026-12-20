@@ -46,7 +46,7 @@ const pages = [
     id: "live",
     name: "Live Arena",
     icon: Radio,
-    desc: "Observe the local agent making each decision inside Vault Maze.",
+    desc: "Observe the local agent making each decision in the selected environment.",
   },
   {
     id: "human",
@@ -161,7 +161,7 @@ function Dashboard() {
           </div>
           <div className="project-mark">
             <Orbit />
-            Vault Maze <b>v1</b>
+            Environments <b>v1</b>
           </div>
         </div>
         {(healthError || library.error) && (
@@ -300,7 +300,7 @@ function Table({ entries }: { entries: Entry[] }) {
                 P0{x.phase} · {x.source}
               </td>
               <td>
-                {title(x.layout)} / {x.orientation}
+                {x.game || "vault"} · {title(x.layout)} / {x.orientation}
               </td>
               <td>{x.seed}</td>
               <td>{x.actions}</td>

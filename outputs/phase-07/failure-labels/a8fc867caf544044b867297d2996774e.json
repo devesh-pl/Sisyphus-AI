@@ -1,0 +1,58 @@
+[
+  {
+    "episode": "a8fc867caf544044b867297d2996774e",
+    "boundary": 0,
+    "horizon": 1,
+    "targets": {
+      "budget_loss": "CENSORED",
+      "physical_loss": "CENSORED",
+      "avoidable_loss": "CENSORED",
+      "victory": "CENSORED",
+      "leave": "CENSORED",
+      "budget": "CENSORED",
+      "technical_failure": 1
+    }
+  },
+  {
+    "episode": "a8fc867caf544044b867297d2996774e",
+    "boundary": 0,
+    "horizon": 3,
+    "targets": {
+      "budget_loss": "CENSORED",
+      "physical_loss": "CENSORED",
+      "avoidable_loss": "CENSORED",
+      "victory": "CENSORED",
+      "leave": "CENSORED",
+      "budget": "CENSORED",
+      "technical_failure": 1
+    }
+  },
+  {
+    "episode": "a8fc867caf544044b867297d2996774e",
+    "boundary": 0,
+    "horizon": 5,
+    "targets": {
+      "budget_loss": "CENSORED",
+      "physical_loss": "CENSORED",
+      "avoidable_loss": "CENSORED",
+      "victory": "CENSORED",
+      "leave": "CENSORED",
+      "budget": "CENSORED",
+      "technical_failure": 1
+    }
+  },
+  {
+    "episode": "a8fc867caf544044b867297d2996774e",
+    "boundary": 0,
+    "horizon": 10,
+    "targets": {
+      "budget_loss": "CENSORED",
+      "physical_loss": "CENSORED",
+      "avoidable_loss": "CENSORED",
+      "victory": "CENSORED",
+      "leave": "CENSORED",
+      "budget": "CENSORED",
+      "technical_failure": 1
+    }
+  }
+]

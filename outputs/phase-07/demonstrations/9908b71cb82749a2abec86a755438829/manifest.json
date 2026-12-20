@@ -1,0 +1,40 @@
+{
+  "id": "9908b71cb82749a2abec86a755438829",
+  "kind": "graphical_demonstration",
+  "confirmatory_eligible": false,
+  "utc": "2026-12-20T05:08:06.445894+00:00",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.12.12",
+  "seed": 42,
+  "layout": "tutorial",
+  "original_id": "puzzle-v1-1c296a1f0668604ec80748de11ec00cc103d17418eba6823eca696b9fd3da3ef",
+  "map_id": "puzzle-v1-1c296a1f0668604ec80748de11ec00cc103d17418eba6823eca696b9fd3da3ef",
+  "orientation": "original",
+  "action_mapping": {
+    "UP": "UP",
+    "RIGHT": "RIGHT",
+    "DOWN": "DOWN",
+    "LEFT": "LEFT",
+    "INTERACT": "INTERACT",
+    "LEAVE": "LEAVE"
+  },
+  "rows": [
+    "SCT"
+  ],
+  "budget": 32,
+  "order": [
+    "UP",
+    "RIGHT",
+    "DOWN",
+    "LEFT",
+    "INTERACT",
+    "LEAVE"
+  ],
+  "source": "human_console",
+  "session": "fcfd662d36c44ffea42c0af4471dba54",
+  "presentation": "client buffered",
+  "operator": "scripted_terminal_validation",
+  "game": "puzzle",
+  "feedback": "baseline",
+  "variant": "C0"
+}

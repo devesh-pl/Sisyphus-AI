@@ -65,7 +65,7 @@ class LiveGame(Game):
         self.session = uuid.uuid4().hex
         self.episode = episode
         self.path = path or ledger_path()
-        self.metadata = {"session":self.session, "episode":episode, "game":"Vault Maze v1",
+        self.metadata = {"session":self.session, "episode":episode, "game":{"dungeon":"The Dungeon v1","puzzle":"Puzzle Chamber v1"}.get(getattr(layout,"family","vault"),"Vault Maze v1"),
                          "map_id":layout.map_id, "budget":layout.budget, "seed":layout.seed,
                          "orientation":orientation, "source":source, "model":model, "replay":False}
         initialize(self.path)

@@ -1,0 +1,9 @@
+[
+  {
+    "step": 1,
+    "action": "RIGHT",
+    "event": "provisional_win",
+    "pre_hash": "dcc6e853c05a5d7b7d66bb1714e5cd75f40db3a5dc8ec9f018485ee1c742ab09",
+    "post_hash": "889c3afd522e0b7e0e56c36c7c2c87c0db58198a7ac66542ec4e359d971d972f"
+  }
+]

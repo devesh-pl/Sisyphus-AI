@@ -1,0 +1,44 @@
+{
+  "id": "4565719453eb4ca9a174b8382e88f862",
+  "kind": "graphical_demonstration",
+  "confirmatory_eligible": false,
+  "utc": "2026-12-19T15:48:16.140532+00:00",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.12.12",
+  "seed": 42,
+  "layout": "easy",
+  "original_id": "puzzle-v1-337ac85c1487cd690eec91fe73a7cc6c91ac9ec4fbb54bf5dee8fff8b32d5b2a",
+  "map_id": "puzzle-v1-337ac85c1487cd690eec91fe73a7cc6c91ac9ec4fbb54bf5dee8fff8b32d5b2a",
+  "orientation": "original",
+  "action_mapping": {
+    "UP": "UP",
+    "RIGHT": "RIGHT",
+    "DOWN": "DOWN",
+    "LEFT": "LEFT",
+    "INTERACT": "INTERACT",
+    "LEAVE": "LEAVE"
+  },
+  "rows": [
+    "######",
+    "#....#",
+    "#.C.T#",
+    "#.S..#",
+    "######"
+  ],
+  "budget": 32,
+  "order": [
+    "UP",
+    "RIGHT",
+    "DOWN",
+    "LEFT",
+    "INTERACT",
+    "LEAVE"
+  ],
+  "source": "human_console",
+  "session": "2fdd2909df0947a4a6eecb08787dd505",
+  "presentation": "client buffered",
+  "operator": "scripted_browser_keyboard",
+  "game": "puzzle",
+  "feedback": "baseline",
+  "variant": "C0"
+}

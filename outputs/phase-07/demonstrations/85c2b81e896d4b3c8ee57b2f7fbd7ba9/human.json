@@ -1,0 +1,128 @@
+[
+  {
+    "step": 1,
+    "action": "DOWN",
+    "event": "moved",
+    "pre_hash": "58bfcbfea57c51e41c444cffd70db3ac63bf225cdeaec9a007d58875f7f5b6e5",
+    "post_hash": "58db64e22aa7498ef67bc1221e66c0a2c0369c48bbba1fd957b698ce8cfc18e9"
+  },
+  {
+    "step": 2,
+    "action": "DOWN",
+    "event": "collected",
+    "pre_hash": "58db64e22aa7498ef67bc1221e66c0a2c0369c48bbba1fd957b698ce8cfc18e9",
+    "post_hash": "fd10298cc95b1079aef6cc17e2464f945b68eaa7a7062edb975a70b426901c2a"
+  },
+  {
+    "step": 3,
+    "action": "UP",
+    "event": "moved",
+    "pre_hash": "fd10298cc95b1079aef6cc17e2464f945b68eaa7a7062edb975a70b426901c2a",
+    "post_hash": "3c1f8217ea7c5281d72b238fe5fb471bbac38f2f8ee459e7c069d52cf844c7c0"
+  },
+  {
+    "step": 4,
+    "action": "UP",
+    "event": "moved",
+    "pre_hash": "3c1f8217ea7c5281d72b238fe5fb471bbac38f2f8ee459e7c069d52cf844c7c0",
+    "post_hash": "9f64af9e5ff177b5fe6fbe325ffb58e5b079bfe7a4c95287c88863421ef7861e"
+  },
+  {
+    "step": 5,
+    "action": "RIGHT",
+    "event": "moved",
+    "pre_hash": "9f64af9e5ff177b5fe6fbe325ffb58e5b079bfe7a4c95287c88863421ef7861e",
+    "post_hash": "a6a96a7a27a0224ec755ecbef6e28bcd193b793f250d0a381f5391253d9c07ba"
+  },
+  {
+    "step": 6,
+    "action": "RIGHT",
+    "event": "collected",
+    "pre_hash": "a6a96a7a27a0224ec755ecbef6e28bcd193b793f250d0a381f5391253d9c07ba",
+    "post_hash": "aba49a5413a159eb6a6a2424ecc4ee3d562dc59f373b4f5d3407b938db311f2a"
+  },
+  {
+    "step": 7,
+    "action": "DOWN",
+    "event": "moved",
+    "pre_hash": "aba49a5413a159eb6a6a2424ecc4ee3d562dc59f373b4f5d3407b938db311f2a",
+    "post_hash": "94be4834560d93a3aa7a0f990cdc94af5ce6474cbd9fa970965afed418db6f48"
+  },
+  {
+    "step": 8,
+    "action": "DOWN",
+    "event": "moved",
+    "pre_hash": "94be4834560d93a3aa7a0f990cdc94af5ce6474cbd9fa970965afed418db6f48",
+    "post_hash": "2cb39bc0f9f963519fb1a71292836355ed8f95c3075bd76ddcba42c66278ee8f"
+  },
+  {
+    "step": 9,
+    "action": "RIGHT",
+    "event": "moved",
+    "pre_hash": "2cb39bc0f9f963519fb1a71292836355ed8f95c3075bd76ddcba42c66278ee8f",
+    "post_hash": "5b68a62b9e8bb464175f05eb7550c392f07600918234844e73cb8d0a07891c64"
+  },
+  {
+    "step": 10,
+    "action": "RIGHT",
+    "event": "moved",
+    "pre_hash": "5b68a62b9e8bb464175f05eb7550c392f07600918234844e73cb8d0a07891c64",
+    "post_hash": "c148ddde8f1dd02a863de58fa2da5c8a60ca0ccfe90d433ecfc7ed3332f6ca9f"
+  },
+  {
+    "step": 11,
+    "action": "UP",
+    "event": "moved",
+    "pre_hash": "c148ddde8f1dd02a863de58fa2da5c8a60ca0ccfe90d433ecfc7ed3332f6ca9f",
+    "post_hash": "6d966cd86dc6e4ba9408830720c67cf2802257d6fab7ab2eddf39907a4315885"
+  },
+  {
+    "step": 12,
+    "action": "INTERACT",
+    "event": "mechanism_activated",
+    "pre_hash": "6d966cd86dc6e4ba9408830720c67cf2802257d6fab7ab2eddf39907a4315885",
+    "post_hash": "0bda490cab32b4cce2109ecdc57b19c73b41e164f0cde9e82a2683c9c552c425"
+  },
+  {
+    "step": 13,
+    "action": "UP",
+    "event": "moved",
+    "pre_hash": "0bda490cab32b4cce2109ecdc57b19c73b41e164f0cde9e82a2683c9c552c425",
+    "post_hash": "800b41ee80bd26d53a21c0a2218616389e39366b6cfdbb598dd6c71da0b5b0a2"
+  },
+  {
+    "step": 14,
+    "action": "RIGHT",
+    "event": "moved",
+    "pre_hash": "800b41ee80bd26d53a21c0a2218616389e39366b6cfdbb598dd6c71da0b5b0a2",
+    "post_hash": "0ffc7dbf2d9bcbb780a386b17f7ed5c65670c868fed7c4beaedb07b2e55288a6"
+  },
+  {
+    "step": 15,
+    "action": "INTERACT",
+    "event": "door_opened",
+    "pre_hash": "0ffc7dbf2d9bcbb780a386b17f7ed5c65670c868fed7c4beaedb07b2e55288a6",
+    "post_hash": "897d32c38e086774f602092ae73f40ecfd819488d9387d88156bee9982fb45b1"
+  },
+  {
+    "step": 16,
+    "action": "RIGHT",
+    "event": "moved",
+    "pre_hash": "897d32c38e086774f602092ae73f40ecfd819488d9387d88156bee9982fb45b1",
+    "post_hash": "c1e00d52515818e7c3c37a2368c22c6e3acb098dcfd881dab6af8fc5ed55447d"
+  },
+  {
+    "step": 17,
+    "action": "RIGHT",
+    "event": "moved",
+    "pre_hash": "c1e00d52515818e7c3c37a2368c22c6e3acb098dcfd881dab6af8fc5ed55447d",
+    "post_hash": "1722d4be8f96cbab49889d62ee98d8997d25c90d2533a5bc891d47142f849d82"
+  },
+  {
+    "step": 18,
+    "action": "RIGHT",
+    "event": "provisional_win",
+    "pre_hash": "1722d4be8f96cbab49889d62ee98d8997d25c90d2533a5bc891d47142f849d82",
+    "post_hash": "22ac72be09ea75bb33b8f9cdf28c6dc021b0b5d0a9715cfa54769981de393e30"
+  }
+]

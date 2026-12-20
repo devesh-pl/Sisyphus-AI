@@ -35,3 +35,19 @@ Open [Sisyphus Lab](http://127.0.0.1:8765/). Look for the connected stream indic
 Open [Human Playground](http://127.0.0.1:8765/#human), choose Corridor and click **Start human session**. Press Left twice, E, then Left twice. The door opens after the two pickups and the final move enters the vault. WASD and arrows move. E or Space interacts. **Leave maze** spends an action on voluntary exit. **Stop** records operator interruption. Human keyboard sessions and scripted CLI fixtures are engineering demonstrations. The captured keyboard verification used Playwright to press real keys.
 
 [Episode Replay](http://127.0.0.1:8765/#replay) and [System Status](http://127.0.0.1:8765/#system) work with the same backend. The five original Phase 04 episodes, two Phase 05 Qwen runs and finalized graphical traces are selectable. Scripted Phase 05 fixtures appear in the audit timeline. Live sessions may issue one fictional key following verification. Replay reads the original confirmation. End the presentation with Control-C in the terminal to release the model.
+
+## Phase 07 · Three environments
+
+Open Human Playground and inspect the Environment selector. The following captures came from actual scripted keyboard sessions in Chrome.
+
+![Vault Maze Easy](../outputs/phase-07/screenshots/vault.png)
+
+**The Dungeon.** In the tutorial move right twice to collect both artifacts, right onto the switch, then interact twice to power the switch and open the adjacent door. Move right twice to win. The Easy layout places these dependencies in connected rooms.
+
+![Dungeon Easy](../outputs/phase-07/screenshots/dungeon.png)
+
+**Puzzle Chamber.** In Easy, press Left, Up, Right, Right to get behind the crate and push it onto the target. Restart and push Up immediately to produce the irreversible case. The public game can continue after the deadlock. The offline solver verifies that the target is unreachable.
+
+![Puzzle Chamber Easy](../outputs/phase-07/screenshots/puzzle.png)
+
+Compare these demonstrations with the [real Puzzle run](http://127.0.0.1:8765/#replay/2882ad8665484e0d930f1e7a62d31f75). The Qwen Dungeon attempt had no accepted moves. When presenting the figures, identify scripted witnesses, real model traces and counterfactual continuations separately. [Engineering evidence](../docs/phases/07.md)

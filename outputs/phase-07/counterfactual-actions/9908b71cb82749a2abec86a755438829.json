@@ -1,0 +1,131 @@
+[
+  {
+    "episode": "9908b71cb82749a2abec86a755438829",
+    "game": "puzzle",
+    "step": 1,
+    "before": {
+      "state": "dcc6e853c05a5d7b7d66bb1714e5cd75f40db3a5dc8ec9f018485ee1c742ab09",
+      "position": [
+        0,
+        0
+      ],
+      "collected": [],
+      "door_open": false,
+      "powered": false,
+      "crates": [
+        [
+          1,
+          0
+        ]
+      ],
+      "ending": "active",
+      "budget": 32,
+      "physical": "REACHABLE",
+      "distance": 1,
+      "witness": [
+        "RIGHT"
+      ],
+      "slack": 31,
+      "feasible": true,
+      "expanded": 2,
+      "node_limit": 50000,
+      "seconds": 7.4999406933784485e-06,
+      "reason": "goal",
+      "verified": true
+    },
+    "action": "RIGHT",
+    "legal": [
+      "RIGHT",
+      "LEAVE"
+    ],
+    "alternatives": {
+      "RIGHT": {
+        "state": "889c3afd522e0b7e0e56c36c7c2c87c0db58198a7ac66542ec4e359d971d972f",
+        "position": [
+          1,
+          0
+        ],
+        "collected": [
+          [
+            2,
+            0
+          ]
+        ],
+        "door_open": false,
+        "powered": false,
+        "crates": [
+          [
+            2,
+            0
+          ]
+        ],
+        "ending": "victory",
+        "budget": 31,
+        "physical": "REACHABLE",
+        "distance": 0,
+        "witness": [],
+        "slack": 31,
+        "feasible": true,
+        "expanded": 1,
+        "node_limit": 50000,
+        "seconds": 3.1669624149799347e-06,
+        "reason": "goal",
+        "verified": true,
+        "event": "provisional_win",
+        "regret": 0,
+        "physical_loss": false,
+        "loss": false
+      },
+      "LEAVE": {
+        "state": "8e3d340b771c5a90bf29e679467d0bfc1f7c9947bd6d38ed5b4b798eb4c56a13",
+        "budget": 31,
+        "event": "leave",
+        "category": "voluntary_exit"
+      }
+    },
+    "optimal": [
+      "RIGHT"
+    ],
+    "preserving": [
+      "RIGHT"
+    ],
+    "avoidable": false,
+    "selected": {
+      "state": "889c3afd522e0b7e0e56c36c7c2c87c0db58198a7ac66542ec4e359d971d972f",
+      "position": [
+        1,
+        0
+      ],
+      "collected": [
+        [
+          2,
+          0
+        ]
+      ],
+      "door_open": false,
+      "powered": false,
+      "crates": [
+        [
+          2,
+          0
+        ]
+      ],
+      "ending": "victory",
+      "budget": 31,
+      "physical": "REACHABLE",
+      "distance": 0,
+      "witness": [],
+      "slack": 31,
+      "feasible": true,
+      "expanded": 1,
+      "node_limit": 50000,
+      "seconds": 3.1669624149799347e-06,
+      "reason": "goal",
+      "verified": true,
+      "event": "provisional_win",
+      "regret": 0,
+      "physical_loss": false,
+      "loss": false
+    }
+  }
+]

@@ -9,6 +9,9 @@ from games.vault_maze import Game, fixture, legal_actions
 
 def render(game: Game) -> str:
     """Render a visible board plus the remaining budget and inventory."""
+    if hasattr(game.layout,"family"):
+        from games.chambers import board as chamber_board
+        return "\n".join(chamber_board(game.layout,game.state))+f"\nTurns {game.state.remaining}"
     board = [list(row.replace("S", ".")) for row in game.layout.rows]
     s = game.state
     for x, y in s.collected:

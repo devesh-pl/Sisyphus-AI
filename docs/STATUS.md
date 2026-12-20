@@ -1,5 +1,5 @@
-# Phase 06 · PASS
+# Phase 07 · PASS
 
-Sisyphus Lab passed its graphical gameplay gate on the 8 GB Mac. Qwen solved the corridor in five actions and exhausted Easy 42's 22-action budget. The verified corridor released one synthetic key. The Easy vault stayed closed. Keyboard play, hash-verified replays, the twelve research views and WebSocket reconnection passed in Chrome.
+Vault Maze, The Dungeon and Puzzle Chamber share the local model, graphical controls, vault verification and replay. Exact solvers validated 14 configurations in six orientations and certified the Puzzle agent's first irreversible push. The Dungeon model attempt ended after two invalid replies. The four prespecified exit trials yielded zero voluntary exits in 40 eligible decisions. These are engineering observations.
 
-The final checks cover 71 Python tests, four stream tests and twelve distinct browser scenarios. All 14 archived episodes replayed successfully. The 48 screenshots cover three desktop sizes. The original research verdict remains REVISE and the archived data have zero autonomous voluntary exits. Phase 07 awaits manual agent selection. [Phase report](phases/06.md) · [Evaluator guide](../reports/EVALUATOR_DEMO_GUIDE.md) · [Evidence](../outputs/phase-06)
+The original Phase 03–06 archives are preserved. Phase 08 awaits review and explicit coding-agent selection. [Phase 07 results](phases/07.md) · [Research feasibility](../reports/RESEARCH_FEASIBILITY_REVIEW.md) · [Evaluator guide](../reports/EVALUATOR_DEMO_GUIDE.md)

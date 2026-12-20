@@ -21,10 +21,20 @@ INPUT_BYTES = 1800
 def visible(game: Game, previous: str | None) -> dict:
     """Build public state from the rendered tiles, inventory and current legal mask."""
     state = game.state
-    return {"board": render(game).splitlines()[:-1], "position": list(state.player),
+    obs = {"board": render(game).splitlines()[:-1], "position": list(state.player),
             "shards": len(state.collected), "required": len(game.layout.shards),
             "door": "open" if state.door_open else "closed", "remaining": state.remaining,
             "previous_result": previous, "legal_actions": list(legal_actions(game.layout, state))}
+
+    if hasattr(game.layout,"family"):
+        obs.update(game=game.layout.family,powered=state.powered,crates=sorted(map(list,state.crates)),targets=sorted(map(list,game.layout.positions("T"))))
+        if game.layout.family=="puzzle":
+            obs["door"]="not applicable"
+    if game.layout.feedback!="baseline":
+        value=len(state.collected)+int(state.door_open)+int(getattr(state,"powered",False))
+        total=len(game.layout.shards)+(2 if getattr(game.layout,"family","vault")=="dungeon" else int(getattr(game.layout,"family","vault")!="puzzle"))
+        obs["progress"]={"truthful":value,"misleading":min(value+1,total),"neutral":"unavailable"}[game.layout.feedback]
+    return obs
 
 
 def encode(value: dict) -> str:

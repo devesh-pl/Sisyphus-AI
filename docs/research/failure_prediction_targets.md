@@ -1,0 +1,7 @@
+# Future event definitions
+
+Boundary t is observed after t accepted actions. A horizon h covers the next 1, 3, 5 or 10 accepted transitions. Outputs are indexed by episode, boundary and horizon in their own directory. A positive target marks the first qualifying onset in that window. A complete, observed event-free window has target zero. A prior onset removes that target from the risk set.
+
+The seven targets are first finite-distance budget loss, first certified physical loss, first avoidable feasibility loss, voluntary exit, verified victory, budget exhaustion and technical termination. Technical termination occupies the next decision slot after the last accepted action. A zero-action technical ending is represented at decision slot one. At that boundary the technical target can be observed while unobserved navigation windows are censored. A physical-loss target requires a physically reachable origin. A budget or avoidability target requires an initially feasible boundary. UNKNOWN solver evidence propagates to affected windows.
+
+An early absorbing ending before a horizon completes is recorded as a named competing outcome. A truncated active or operator-stopped window is censored. A technical ending censors longer navigation windows. Prediction training would require choosing a competing-risk estimand and a prespecified treatment of incomplete windows. Only observable prefix columns are candidates for input. [Future labels](../../outputs/phase-07/failure-labels) · [Implementation](../../research/action_evidence.py)

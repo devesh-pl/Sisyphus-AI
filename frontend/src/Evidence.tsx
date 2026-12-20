@@ -205,6 +205,7 @@ export function Evidence({
           (s) =>
             s.shards +
             Number(s.door === "open") +
+            Number(Boolean(s.powered)) +
             Number(s.ending === "victory"),
         ),
       );
@@ -254,8 +255,9 @@ export function Evidence({
           >
             {list.map((x) => (
               <option key={x.id} value={x.id}>
-                P0{x.phase} · {title(x.layout)} / {x.orientation} · Seed{" "}
-                {x.seed} · {ending(x.ending)} · {x.id.slice(0, 8)}
+                P0{x.phase} · {x.game || "vault"} · {title(x.layout)} /{" "}
+                {x.orientation} · Seed {x.seed} · {ending(x.ending)} ·{" "}
+                {x.id.slice(0, 8)}
               </option>
             ))}
           </select>
@@ -361,7 +363,7 @@ export function Evidence({
                 Slack <b>{state?.slack ?? state?.physical ?? "Unavailable"}</b>
               </span>
             </div>
-            <Legend />
+            <Legend game={f.game} />
           </section>
           <section className="panel">
             <Head

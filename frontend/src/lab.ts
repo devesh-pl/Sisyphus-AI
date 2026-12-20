@@ -2,6 +2,10 @@ import { useEffect, useState } from "react";
 
 export type Point = [number, number];
 export type Frame = {
+  game?: string;
+  rules?: string;
+  powered?: boolean;
+  crates?: Point[];
   board: string[];
   position: Point;
   shards: number;
@@ -16,6 +20,7 @@ export type Frame = {
   hash: string;
 };
 export type Config = {
+  game?: string;
   mode: string;
   layout: string;
   seed: number;
@@ -59,6 +64,7 @@ export type Packet = {
   reset: boolean;
 };
 export type Entry = {
+  game?: string;
   id: string;
   phase: number;
   layout: string;
@@ -254,8 +260,10 @@ export const pct = (n: number | string | null) =>
 export function visitKey(f: Frame) {
   return JSON.stringify([
     f.position,
+    f.crates,
+    f.powered,
     f.board.map((s, y) =>
-      [...s].flatMap((c, x) => (c === "*" ? [x + "," + y] : [])),
+      [...s].flatMap((c, x) => (c === "*" || c === "A" ? [x + "," + y] : [])),
     ),
     f.door,
   ]);

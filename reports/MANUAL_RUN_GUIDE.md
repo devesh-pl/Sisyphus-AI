@@ -165,3 +165,30 @@ Open [Human Playground](http://127.0.0.1:8765/#human) for keyboard controls, [Va
 Run `make test` for Python regression, TypeScript and production build. `make ui-test` checks the client event reducer. `make browser-test` launches a temporary backend and Chrome, exercises the graphical controls and removes its temporary data at exit. The tests use the installed Google Chrome on the Mac. Set `CHROME_PATH` to another installed Chromium executable if necessary. To reproduce the full live capture intentionally, run `LAB_CAPTURE=1 node frontend/tests/browser.mjs` from a second terminal at the project root with the dashboard idle. This creates fresh demonstration episodes and updates the screenshot evidence.
 
 Control-C in the server terminal closes the session and releases the resident model. If the dashboard cannot connect, check [backend readiness](http://127.0.0.1:8765/api/health). If an autonomous start fails, inspect System Status, check the weight path and make sure a separate CLI model run has released port 8766. A finalization error or interrupted process can leave an incomplete directory. The episode selector lists finalized traces.
+
+## Phase 07 · Choose an environment
+
+From the prepared checkout, run the following.
+
+```sh
+cd ~/Downloads/Sisyphus-AI
+make start
+```
+
+Open [Human Playground](http://127.0.0.1:8765/#human) or [Live Arena](http://127.0.0.1:8765/#live). Choose an Environment, layout and orientation. Start a human session to use arrows/WASD and E, or start the agent to load the local model. The program holds one inference server. Close the graphical backend with Control-C before running a separate headless model session. A rejected model response is retried once. A second rejection is a technical ending.
+
+Use the same interpreter as the backend for terminal play, a real model attempt, exact search, verification, export and read-only replay.
+
+```sh
+.venv/bin/python -m experiments.multigame human --game puzzle --layout tutorial
+.venv/bin/python -m experiments.multigame live --game dungeon --layout tutorial --budget 12
+.venv/bin/python -m experiments.multigame solve --game dungeon --layout intermediate
+.venv/bin/python -m experiments.transition_check
+.venv/bin/python -m experiments.multigame export
+.venv/bin/python -m experiments.multigame replay --episode 2882ad8665484e0d930f1e7a62d31f75
+.venv/bin/python -m json.tool outputs/phase-07/certificates/controlled-fixtures.json
+```
+
+The game IDs are vault, dungeon and puzzle. The tutorial Puzzle solution is RIGHT. For a sealed layout pass `--layout sealed`. Use `--layout short` for a finite physical solution that exceeds the budget. To inspect the irreversible first push, open the supplied episode from [Episode Replay](http://127.0.0.1:8765/#replay/2882ad8665484e0d930f1e7a62d31f75) and compare its first decision with the JSON under `outputs/phase-07/counterfactual-actions`. Each new live or human command creates a new demonstration ID. The export regenerates Phase 07 analyses from the available archives. Existing Phase 03–06 evidence stays in its original directories.
+
+Run `make test`, `make ui-test` and `make browser-test` for routine regression. The opt-in `node frontend/tests/multigame.mjs` command drives the idle local dashboard with scripted keys, saves new episodes and refreshes the three screenshots. The separately labelled C0/C2 exit schedule has already completed. Its launcher refuses a second execution over the recorded schedule.

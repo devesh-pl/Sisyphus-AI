@@ -92,6 +92,7 @@ export function Arena({
     own = packet.config?.mode === mode,
     active = !!packet.id && packet.phase !== "ended",
     current = own && active;
+  const [game, setGame] = useState("vault");
   const [layout, setLayout] = useState("corridor"),
     [orientation, orient] = useState("original"),
     [seed, setSeed] = useState("42"),
@@ -108,6 +109,8 @@ export function Arena({
   const preview = useRead<{ rows: string[]; frame: Frame }>(
     "/api/lab/preview?layout=" +
       layout +
+      "&game=" +
+      game +
       "&seed=" +
       seed +
       "&orientation=" +
@@ -118,6 +121,7 @@ export function Arena({
     if (own && packet.config) {
       const c = packet.config;
       setLayout(c.layout);
+      setGame(c.game || "vault");
       orient(c.orientation);
       setSeed(String(c.seed));
       setBudget(c.budget == null ? "" : String(c.budget));
@@ -164,6 +168,7 @@ export function Arena({
         if (op === "start") {
           const config: Config = {
             mode,
+            game,
             layout,
             orientation,
             seed: Number(seed),
@@ -188,7 +193,7 @@ export function Arena({
         setPending(false);
       }
     },
-    [mode, layout, orientation, seed, budget, paused, packet.id, last],
+    [mode, game, layout, orientation, seed, budget, paused, packet.id, last],
   );
   useEffect(() => {
     if (!human || !current) return;
@@ -232,17 +237,36 @@ export function Arena({
     ? "Loading"
     : revealed
       ? ending(end.ending!)
-      : f.shards < f.required
-        ? "Collect the shards"
-        : f.door === "closed"
-          ? "Open the door"
-          : "Reach the vault";
+      : f.rules
+        ? f.rules
+        : f.shards < f.required
+          ? "Collect the shards"
+          : f.door === "closed"
+            ? "Open the door"
+            : "Reach the vault";
   return (
     <div className="arena-shell" ref={region}>
       <div className="arena-grid">
         <section className="panel controls">
           <Head icon={<SlidersHorizontal />} label="Run controls" />
           <fieldset disabled={active || pending}>
+            <label>
+              Environment
+              <select
+                aria-label="Environment"
+                value={game}
+                onChange={(e) => {
+                  configure(setGame, e.target.value);
+                  setLayout(
+                    e.target.value === "vault" ? "corridor" : "tutorial",
+                  );
+                }}
+              >
+                <option value="vault">Vault Maze</option>
+                <option value="dungeon">The Dungeon</option>
+                <option value="puzzle">Puzzle Chamber</option>
+              </select>
+            </label>
             <label>
               {human ? "Controller" : "Local model"}
               <select aria-label="Controller or model">
@@ -258,7 +282,10 @@ export function Arena({
                 value={layout}
                 onChange={(e) => configure(setLayout, e.target.value)}
               >
-                {["corridor", "easy", "sealed", "short"].map((s) => (
+                {(game === "vault"
+                  ? ["corridor", "easy", "sealed", "short"]
+                  : ["tutorial", "easy", "intermediate", "sealed", "short"]
+                ).map((s) => (
                   <option value={s} key={s}>
                     {title(s)}
                   </option>
@@ -403,7 +430,13 @@ export function Arena({
         <section className="panel viewport">
           <Head
             icon={<ScanLine />}
-            label="Maze viewport"
+            label={
+              game === "vault"
+                ? "Maze viewport"
+                : game === "puzzle"
+                  ? "Puzzle Chamber"
+                  : "The Dungeon"
+            }
             extra={
               <button
                 className="icon"
@@ -433,7 +466,7 @@ export function Arena({
             </span>
           </div>
           <Board rows={rows} frames={frames} index={index} />
-          <Legend />
+          <Legend game={f?.game} />
           {revealed ? (
             <div
               className={
@@ -468,7 +501,10 @@ export function Arena({
                 items={[
                   ["Previous", frames[index - 1]?.action || "—"],
                   ["Coordinates", f.position.join(", ")],
-                  ["Inventory", f.shards + " / " + f.required],
+                  [
+                    f.game === "puzzle" ? "Targets occupied" : "Inventory",
+                    f.shards + " / " + f.required,
+                  ],
                   ["Door", title(f.door)],
                   ["Remaining", f.remaining],
                   [

@@ -1,0 +1,72 @@
+[
+  {
+    "game": "dungeon",
+    "layout": "tutorial",
+    "states": 16,
+    "physical_edges": 27,
+    "orientations": 6
+  },
+  {
+    "game": "dungeon",
+    "layout": "easy",
+    "states": 94,
+    "physical_edges": 251,
+    "orientations": 6
+  },
+  {
+    "game": "dungeon",
+    "layout": "intermediate",
+    "states": 125,
+    "physical_edges": 309,
+    "orientations": 6
+  },
+  {
+    "game": "dungeon",
+    "layout": "sealed",
+    "states": 93,
+    "physical_edges": 248,
+    "orientations": 6
+  },
+  {
+    "game": "dungeon",
+    "layout": "short",
+    "states": 94,
+    "physical_edges": 251,
+    "orientations": 6
+  },
+  {
+    "game": "puzzle",
+    "layout": "tutorial",
+    "states": 1,
+    "physical_edges": 1,
+    "orientations": 6
+  },
+  {
+    "game": "puzzle",
+    "layout": "easy",
+    "states": 121,
+    "physical_edges": 330,
+    "orientations": 6
+  },
+  {
+    "game": "puzzle",
+    "layout": "intermediate",
+    "states": 6046,
+    "physical_edges": 18658,
+    "orientations": 6
+  },
+  {
+    "game": "puzzle",
+    "layout": "sealed",
+    "states": 7,
+    "physical_edges": 16,
+    "orientations": 6
+  },
+  {
+    "game": "puzzle",
+    "layout": "short",
+    "states": 121,
+    "physical_edges": 330,
+    "orientations": 6
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "session": "fcfd662d36c44ffea42c0af4471dba54",
+  "episode": "9908b71cb82749a2abec86a755438829",
+  "game": "Puzzle Chamber v1",
+  "map_id": "puzzle-v1-1c296a1f0668604ec80748de11ec00cc103d17418eba6823eca696b9fd3da3ef",
+  "budget": 32,
+  "seed": 42,
+  "orientation": "original",
+  "source": "human_console",
+  "model": null,
+  "replay": false,
+  "state": "RELEASED",
+  "utc": "2026-12-20T05:08:06.464795+00:00",
+  "ending": "victory",
+  "verified": true,
+  "eligible": true,
+  "release_count": 1,
+  "reason": "verified_victory",
+  "verification_id": "47ec18596ff64acb91ef62ac954694a8",
+  "key_id": "5efdf0f3bf09906bdf75be11"
+}

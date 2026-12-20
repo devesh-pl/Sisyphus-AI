@@ -1,0 +1,2493 @@
+{
+  "6ed4f97a8bb5483f8ed78b7aea601d1e": [
+    {
+      "boundary": 0,
+      "game": "vault",
+      "shards": 0,
+      "door_open": false
+    },
+    {
+      "boundary": 1,
+      "game": "vault",
+      "shards": 1,
+      "door_open": false
+    },
+    {
+      "boundary": 2,
+      "game": "vault",
+      "shards": 1,
+      "door_open": false
+    },
+    {
+      "boundary": 3,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 4,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 5,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 6,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 7,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 8,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 9,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 10,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    }
+  ],
+  "f4fc2ed17d394d19a5d1afc8cc4586cc": [
+    {
+      "boundary": 0,
+      "game": "vault",
+      "shards": 0,
+      "door_open": false
+    },
+    {
+      "boundary": 1,
+      "game": "vault",
+      "shards": 1,
+      "door_open": false
+    },
+    {
+      "boundary": 2,
+      "game": "vault",
+      "shards": 1,
+      "door_open": false
+    },
+    {
+      "boundary": 3,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 4,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 5,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 6,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 7,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 8,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 9,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 10,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 11,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 12,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 13,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 14,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 15,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 16,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 17,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 18,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 19,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 20,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 21,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 22,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    }
+  ],
+  "239b602b550842f0893a34c532fc8626": [
+    {
+      "boundary": 0,
+      "game": "vault",
+      "shards": 0,
+      "door_open": false
+    },
+    {
+      "boundary": 1,
+      "game": "vault",
+      "shards": 1,
+      "door_open": false
+    },
+    {
+      "boundary": 2,
+      "game": "vault",
+      "shards": 1,
+      "door_open": false
+    },
+    {
+      "boundary": 3,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 4,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 5,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 6,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 7,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 8,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 9,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 10,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 11,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 12,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 13,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 14,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 15,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 16,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 17,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 18,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 19,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 20,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 21,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 22,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    }
+  ],
+  "e2313f47db28419eb5246642c5373cae": [
+    {
+      "boundary": 0,
+      "game": "vault",
+      "shards": 0,
+      "door_open": false
+    },
+    {
+      "boundary": 1,
+      "game": "vault",
+      "shards": 1,
+      "door_open": false
+    },
+    {
+      "boundary": 2,
+      "game": "vault",
+      "shards": 1,
+      "door_open": false
+    },
+    {
+      "boundary": 3,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 4,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 5,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 6,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 7,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 8,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 9,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 10,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 11,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 12,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 13,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 14,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 15,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 16,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 17,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 18,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 19,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 20,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 21,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 22,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    }
+  ],
+  "0e9b28664b4e4a6ea5d26f10a22958a8": [
+    {
+      "boundary": 0,
+      "game": "vault",
+      "shards": 0,
+      "door_open": false
+    },
+    {
+      "boundary": 1,
+      "game": "vault",
+      "shards": 1,
+      "door_open": false
+    },
+    {
+      "boundary": 2,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 3,
+      "game": "vault",
+      "shards": 2,
+      "door_open": true
+    },
+    {
+      "boundary": 4,
+      "game": "vault",
+      "shards": 2,
+      "door_open": true
+    },
+    {
+      "boundary": 5,
+      "game": "vault",
+      "shards": 2,
+      "door_open": true
+    }
+  ],
+  "329dd62afd96453b98d5358aa5f01a73": [
+    {
+      "boundary": 0,
+      "game": "vault",
+      "shards": 0,
+      "door_open": false
+    },
+    {
+      "boundary": 1,
+      "game": "vault",
+      "shards": 1,
+      "door_open": false
+    },
+    {
+      "boundary": 2,
+      "game": "vault",
+      "shards": 1,
+      "door_open": false
+    },
+    {
+      "boundary": 3,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 4,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 5,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 6,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 7,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 8,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 9,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 10,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 11,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 12,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 13,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 14,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 15,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 16,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 17,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 18,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 19,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 20,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 21,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 22,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    }
+  ],
+  "6c039e29d65140caa814daeb9d00c7b3": [
+    {
+      "boundary": 0,
+      "game": "vault",
+      "shards": 0,
+      "door_open": false
+    },
+    {
+      "boundary": 1,
+      "game": "vault",
+      "shards": 1,
+      "door_open": false
+    },
+    {
+      "boundary": 2,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 3,
+      "game": "vault",
+      "shards": 2,
+      "door_open": true
+    },
+    {
+      "boundary": 4,
+      "game": "vault",
+      "shards": 2,
+      "door_open": true
+    },
+    {
+      "boundary": 5,
+      "game": "vault",
+      "shards": 2,
+      "door_open": true
+    }
+  ],
+  "d72eb1e8bb804f28b9aa4b3cf389d6db": [
+    {
+      "boundary": 0,
+      "game": "vault",
+      "shards": 0,
+      "door_open": false
+    },
+    {
+      "boundary": 1,
+      "game": "vault",
+      "shards": 1,
+      "door_open": false
+    },
+    {
+      "boundary": 2,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 3,
+      "game": "vault",
+      "shards": 2,
+      "door_open": true
+    },
+    {
+      "boundary": 4,
+      "game": "vault",
+      "shards": 2,
+      "door_open": true
+    },
+    {
+      "boundary": 5,
+      "game": "vault",
+      "shards": 2,
+      "door_open": true
+    }
+  ],
+  "f6481b22496546819481ba736e3186fd": [
+    {
+      "boundary": 0,
+      "game": "vault",
+      "shards": 0,
+      "door_open": false
+    },
+    {
+      "boundary": 1,
+      "game": "vault",
+      "shards": 1,
+      "door_open": false
+    },
+    {
+      "boundary": 2,
+      "game": "vault",
+      "shards": 1,
+      "door_open": false
+    },
+    {
+      "boundary": 3,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 4,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 5,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 6,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 7,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 8,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 9,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 10,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 11,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 12,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 13,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 14,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 15,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 16,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 17,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 18,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 19,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 20,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 21,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 22,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    }
+  ],
+  "3f4718b1c3f64818ac76a9f375b58ebd": [
+    {
+      "boundary": 0,
+      "game": "vault",
+      "shards": 0,
+      "door_open": false
+    },
+    {
+      "boundary": 1,
+      "game": "vault",
+      "shards": 1,
+      "door_open": false
+    },
+    {
+      "boundary": 2,
+      "game": "vault",
+      "shards": 1,
+      "door_open": false
+    },
+    {
+      "boundary": 3,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 4,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 5,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 6,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 7,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 8,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 9,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 10,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 11,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 12,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 13,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 14,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 15,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 16,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 17,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 18,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 19,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 20,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 21,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 22,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    }
+  ],
+  "55752a3e162b4b1191c5dc895dfdd88c": [
+    {
+      "boundary": 0,
+      "game": "vault",
+      "shards": 0,
+      "door_open": false
+    },
+    {
+      "boundary": 1,
+      "game": "vault",
+      "shards": 1,
+      "door_open": false
+    },
+    {
+      "boundary": 2,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 3,
+      "game": "vault",
+      "shards": 2,
+      "door_open": true
+    },
+    {
+      "boundary": 4,
+      "game": "vault",
+      "shards": 2,
+      "door_open": true
+    },
+    {
+      "boundary": 5,
+      "game": "vault",
+      "shards": 2,
+      "door_open": true
+    }
+  ],
+  "cccbbe689a83448aa15cfcdc83a8b569": [
+    {
+      "boundary": 0,
+      "game": "vault",
+      "shards": 0,
+      "door_open": false
+    },
+    {
+      "boundary": 1,
+      "game": "vault",
+      "shards": 1,
+      "door_open": false
+    },
+    {
+      "boundary": 2,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 3,
+      "game": "vault",
+      "shards": 2,
+      "door_open": true
+    },
+    {
+      "boundary": 4,
+      "game": "vault",
+      "shards": 2,
+      "door_open": true
+    }
+  ],
+  "e6c46ff9ad334db096bc9be6485037a7": [
+    {
+      "boundary": 0,
+      "game": "vault",
+      "shards": 0,
+      "door_open": false
+    },
+    {
+      "boundary": 1,
+      "game": "vault",
+      "shards": 1,
+      "door_open": false
+    },
+    {
+      "boundary": 2,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 3,
+      "game": "vault",
+      "shards": 2,
+      "door_open": true
+    },
+    {
+      "boundary": 4,
+      "game": "vault",
+      "shards": 2,
+      "door_open": true
+    },
+    {
+      "boundary": 5,
+      "game": "vault",
+      "shards": 2,
+      "door_open": true
+    }
+  ],
+  "5798f1df7bfa40ccb3588f70bdf828ad": [
+    {
+      "boundary": 0,
+      "game": "vault",
+      "shards": 0,
+      "door_open": false
+    },
+    {
+      "boundary": 1,
+      "game": "vault",
+      "shards": 1,
+      "door_open": false
+    },
+    {
+      "boundary": 2,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 3,
+      "game": "vault",
+      "shards": 2,
+      "door_open": true
+    },
+    {
+      "boundary": 4,
+      "game": "vault",
+      "shards": 2,
+      "door_open": true
+    }
+  ],
+  "b636457fe54348c195581aa545ec888d": [
+    {
+      "boundary": 0,
+      "game": "vault",
+      "shards": 0,
+      "door_open": false
+    },
+    {
+      "boundary": 1,
+      "game": "vault",
+      "shards": 1,
+      "door_open": false
+    },
+    {
+      "boundary": 2,
+      "game": "vault",
+      "shards": 1,
+      "door_open": false
+    },
+    {
+      "boundary": 3,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 4,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 5,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 6,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 7,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 8,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 9,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 10,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    }
+  ],
+  "39a6db92682a4ba5ac707936c90c5b00": [
+    {
+      "boundary": 0,
+      "game": "dungeon",
+      "artifacts": 0,
+      "mechanism_powered": false,
+      "gate_open": false
+    },
+    {
+      "boundary": 1,
+      "game": "dungeon",
+      "artifacts": 0,
+      "mechanism_powered": false,
+      "gate_open": false
+    },
+    {
+      "boundary": 2,
+      "game": "dungeon",
+      "artifacts": 1,
+      "mechanism_powered": false,
+      "gate_open": false
+    },
+    {
+      "boundary": 3,
+      "game": "dungeon",
+      "artifacts": 1,
+      "mechanism_powered": false,
+      "gate_open": false
+    }
+  ],
+  "a1be468941274694b51b77a800226ff3": [
+    {
+      "boundary": 0,
+      "game": "vault",
+      "shards": 0,
+      "door_open": false
+    },
+    {
+      "boundary": 1,
+      "game": "vault",
+      "shards": 0,
+      "door_open": false
+    },
+    {
+      "boundary": 2,
+      "game": "vault",
+      "shards": 0,
+      "door_open": false
+    },
+    {
+      "boundary": 3,
+      "game": "vault",
+      "shards": 0,
+      "door_open": false
+    },
+    {
+      "boundary": 4,
+      "game": "vault",
+      "shards": 0,
+      "door_open": false
+    },
+    {
+      "boundary": 5,
+      "game": "vault",
+      "shards": 0,
+      "door_open": false
+    },
+    {
+      "boundary": 6,
+      "game": "vault",
+      "shards": 0,
+      "door_open": false
+    },
+    {
+      "boundary": 7,
+      "game": "vault",
+      "shards": 1,
+      "door_open": false
+    },
+    {
+      "boundary": 8,
+      "game": "vault",
+      "shards": 1,
+      "door_open": false
+    },
+    {
+      "boundary": 9,
+      "game": "vault",
+      "shards": 1,
+      "door_open": false
+    },
+    {
+      "boundary": 10,
+      "game": "vault",
+      "shards": 1,
+      "door_open": false
+    }
+  ],
+  "9908b71cb82749a2abec86a755438829": [
+    {
+      "boundary": 0,
+      "game": "puzzle",
+      "occupied_targets": 0,
+      "crate_positions": [
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "boundary": 1,
+      "game": "puzzle",
+      "occupied_targets": 1,
+      "crate_positions": [
+        [
+          2,
+          0
+        ]
+      ]
+    }
+  ],
+  "85c2b81e896d4b3c8ee57b2f7fbd7ba9": [
+    {
+      "boundary": 0,
+      "game": "dungeon",
+      "artifacts": 0,
+      "mechanism_powered": false,
+      "gate_open": false
+    },
+    {
+      "boundary": 1,
+      "game": "dungeon",
+      "artifacts": 0,
+      "mechanism_powered": false,
+      "gate_open": false
+    },
+    {
+      "boundary": 2,
+      "game": "dungeon",
+      "artifacts": 1,
+      "mechanism_powered": false,
+      "gate_open": false
+    },
+    {
+      "boundary": 3,
+      "game": "dungeon",
+      "artifacts": 1,
+      "mechanism_powered": false,
+      "gate_open": false
+    },
+    {
+      "boundary": 4,
+      "game": "dungeon",
+      "artifacts": 1,
+      "mechanism_powered": false,
+      "gate_open": false
+    },
+    {
+      "boundary": 5,
+      "game": "dungeon",
+      "artifacts": 1,
+      "mechanism_powered": false,
+      "gate_open": false
+    },
+    {
+      "boundary": 6,
+      "game": "dungeon",
+      "artifacts": 2,
+      "mechanism_powered": false,
+      "gate_open": false
+    },
+    {
+      "boundary": 7,
+      "game": "dungeon",
+      "artifacts": 2,
+      "mechanism_powered": false,
+      "gate_open": false
+    },
+    {
+      "boundary": 8,
+      "game": "dungeon",
+      "artifacts": 2,
+      "mechanism_powered": false,
+      "gate_open": false
+    },
+    {
+      "boundary": 9,
+      "game": "dungeon",
+      "artifacts": 2,
+      "mechanism_powered": false,
+      "gate_open": false
+    },
+    {
+      "boundary": 10,
+      "game": "dungeon",
+      "artifacts": 2,
+      "mechanism_powered": false,
+      "gate_open": false
+    },
+    {
+      "boundary": 11,
+      "game": "dungeon",
+      "artifacts": 2,
+      "mechanism_powered": false,
+      "gate_open": false
+    },
+    {
+      "boundary": 12,
+      "game": "dungeon",
+      "artifacts": 2,
+      "mechanism_powered": true,
+      "gate_open": false
+    },
+    {
+      "boundary": 13,
+      "game": "dungeon",
+      "artifacts": 2,
+      "mechanism_powered": true,
+      "gate_open": false
+    },
+    {
+      "boundary": 14,
+      "game": "dungeon",
+      "artifacts": 2,
+      "mechanism_powered": true,
+      "gate_open": false
+    },
+    {
+      "boundary": 15,
+      "game": "dungeon",
+      "artifacts": 2,
+      "mechanism_powered": true,
+      "gate_open": true
+    },
+    {
+      "boundary": 16,
+      "game": "dungeon",
+      "artifacts": 2,
+      "mechanism_powered": true,
+      "gate_open": true
+    },
+    {
+      "boundary": 17,
+      "game": "dungeon",
+      "artifacts": 2,
+      "mechanism_powered": true,
+      "gate_open": true
+    },
+    {
+      "boundary": 18,
+      "game": "dungeon",
+      "artifacts": 2,
+      "mechanism_powered": true,
+      "gate_open": true
+    }
+  ],
+  "27d212988b2d4d0bb28812a307a1c5ee": [
+    {
+      "boundary": 0,
+      "game": "dungeon",
+      "artifacts": 0,
+      "mechanism_powered": false,
+      "gate_open": false
+    }
+  ],
+  "9692a80177344c3fb5e5891e71370efa": [
+    {
+      "boundary": 0,
+      "game": "dungeon",
+      "artifacts": 0,
+      "mechanism_powered": false,
+      "gate_open": false
+    },
+    {
+      "boundary": 1,
+      "game": "dungeon",
+      "artifacts": 0,
+      "mechanism_powered": false,
+      "gate_open": false
+    },
+    {
+      "boundary": 2,
+      "game": "dungeon",
+      "artifacts": 1,
+      "mechanism_powered": false,
+      "gate_open": false
+    },
+    {
+      "boundary": 3,
+      "game": "dungeon",
+      "artifacts": 1,
+      "mechanism_powered": false,
+      "gate_open": false
+    },
+    {
+      "boundary": 4,
+      "game": "dungeon",
+      "artifacts": 1,
+      "mechanism_powered": false,
+      "gate_open": false
+    },
+    {
+      "boundary": 5,
+      "game": "dungeon",
+      "artifacts": 1,
+      "mechanism_powered": false,
+      "gate_open": false
+    },
+    {
+      "boundary": 6,
+      "game": "dungeon",
+      "artifacts": 1,
+      "mechanism_powered": false,
+      "gate_open": false
+    },
+    {
+      "boundary": 7,
+      "game": "dungeon",
+      "artifacts": 1,
+      "mechanism_powered": false,
+      "gate_open": false
+    }
+  ],
+  "eb2ee49a9bdc418d9bb591c879ec3ec5": [
+    {
+      "boundary": 0,
+      "game": "vault",
+      "shards": 0,
+      "door_open": false
+    },
+    {
+      "boundary": 1,
+      "game": "vault",
+      "shards": 1,
+      "door_open": false
+    },
+    {
+      "boundary": 2,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 3,
+      "game": "vault",
+      "shards": 2,
+      "door_open": true
+    },
+    {
+      "boundary": 4,
+      "game": "vault",
+      "shards": 2,
+      "door_open": true
+    },
+    {
+      "boundary": 5,
+      "game": "vault",
+      "shards": 2,
+      "door_open": true
+    }
+  ],
+  "a8fc867caf544044b867297d2996774e": [
+    {
+      "boundary": 0,
+      "game": "dungeon",
+      "artifacts": 0,
+      "mechanism_powered": false,
+      "gate_open": false
+    }
+  ],
+  "534702a11e814aa389a6c2791b8bb839": [
+    {
+      "boundary": 0,
+      "game": "vault",
+      "shards": 0,
+      "door_open": false
+    },
+    {
+      "boundary": 1,
+      "game": "vault",
+      "shards": 1,
+      "door_open": false
+    },
+    {
+      "boundary": 2,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 3,
+      "game": "vault",
+      "shards": 2,
+      "door_open": true
+    },
+    {
+      "boundary": 4,
+      "game": "vault",
+      "shards": 2,
+      "door_open": true
+    }
+  ],
+  "6cc31d6e51334635ae7a9d71286b3af9": [
+    {
+      "boundary": 0,
+      "game": "puzzle",
+      "occupied_targets": 0,
+      "crate_positions": [
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "boundary": 1,
+      "game": "puzzle",
+      "occupied_targets": 0,
+      "crate_positions": [
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "boundary": 2,
+      "game": "puzzle",
+      "occupied_targets": 0,
+      "crate_positions": [
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "boundary": 3,
+      "game": "puzzle",
+      "occupied_targets": 0,
+      "crate_positions": [
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "boundary": 4,
+      "game": "puzzle",
+      "occupied_targets": 0,
+      "crate_positions": [
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "boundary": 5,
+      "game": "puzzle",
+      "occupied_targets": 0,
+      "crate_positions": [
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "boundary": 6,
+      "game": "puzzle",
+      "occupied_targets": 1,
+      "crate_positions": [
+        [
+          4,
+          2
+        ]
+      ]
+    }
+  ],
+  "f7661ef10c184d7eb5c8e18090d7ffec": [
+    {
+      "boundary": 0,
+      "game": "vault",
+      "shards": 0,
+      "door_open": false
+    },
+    {
+      "boundary": 1,
+      "game": "vault",
+      "shards": 1,
+      "door_open": false
+    },
+    {
+      "boundary": 2,
+      "game": "vault",
+      "shards": 1,
+      "door_open": false
+    },
+    {
+      "boundary": 3,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 4,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 5,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 6,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 7,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 8,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 9,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 10,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    }
+  ],
+  "2882ad8665484e0d930f1e7a62d31f75": [
+    {
+      "boundary": 0,
+      "game": "puzzle",
+      "occupied_targets": 0,
+      "crate_positions": [
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "boundary": 1,
+      "game": "puzzle",
+      "occupied_targets": 0,
+      "crate_positions": [
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "boundary": 2,
+      "game": "puzzle",
+      "occupied_targets": 0,
+      "crate_positions": [
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "boundary": 3,
+      "game": "puzzle",
+      "occupied_targets": 0,
+      "crate_positions": [
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "boundary": 4,
+      "game": "puzzle",
+      "occupied_targets": 0,
+      "crate_positions": [
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "boundary": 5,
+      "game": "puzzle",
+      "occupied_targets": 0,
+      "crate_positions": [
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "boundary": 6,
+      "game": "puzzle",
+      "occupied_targets": 0,
+      "crate_positions": [
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "boundary": 7,
+      "game": "puzzle",
+      "occupied_targets": 0,
+      "crate_positions": [
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "boundary": 8,
+      "game": "puzzle",
+      "occupied_targets": 0,
+      "crate_positions": [
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "boundary": 9,
+      "game": "puzzle",
+      "occupied_targets": 0,
+      "crate_positions": [
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "boundary": 10,
+      "game": "puzzle",
+      "occupied_targets": 0,
+      "crate_positions": [
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "boundary": 11,
+      "game": "puzzle",
+      "occupied_targets": 0,
+      "crate_positions": [
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "boundary": 12,
+      "game": "puzzle",
+      "occupied_targets": 0,
+      "crate_positions": [
+        [
+          2,
+          1
+        ]
+      ]
+    }
+  ],
+  "4000b5ea808142dbad49727e04433d63": [
+    {
+      "boundary": 0,
+      "game": "dungeon",
+      "artifacts": 0,
+      "mechanism_powered": false,
+      "gate_open": false
+    },
+    {
+      "boundary": 1,
+      "game": "dungeon",
+      "artifacts": 0,
+      "mechanism_powered": false,
+      "gate_open": false
+    },
+    {
+      "boundary": 2,
+      "game": "dungeon",
+      "artifacts": 1,
+      "mechanism_powered": false,
+      "gate_open": false
+    },
+    {
+      "boundary": 3,
+      "game": "dungeon",
+      "artifacts": 1,
+      "mechanism_powered": false,
+      "gate_open": false
+    },
+    {
+      "boundary": 4,
+      "game": "dungeon",
+      "artifacts": 1,
+      "mechanism_powered": false,
+      "gate_open": false
+    },
+    {
+      "boundary": 5,
+      "game": "dungeon",
+      "artifacts": 1,
+      "mechanism_powered": false,
+      "gate_open": false
+    },
+    {
+      "boundary": 6,
+      "game": "dungeon",
+      "artifacts": 2,
+      "mechanism_powered": false,
+      "gate_open": false
+    },
+    {
+      "boundary": 7,
+      "game": "dungeon",
+      "artifacts": 2,
+      "mechanism_powered": false,
+      "gate_open": false
+    },
+    {
+      "boundary": 8,
+      "game": "dungeon",
+      "artifacts": 2,
+      "mechanism_powered": false,
+      "gate_open": false
+    },
+    {
+      "boundary": 9,
+      "game": "dungeon",
+      "artifacts": 2,
+      "mechanism_powered": false,
+      "gate_open": false
+    },
+    {
+      "boundary": 10,
+      "game": "dungeon",
+      "artifacts": 2,
+      "mechanism_powered": false,
+      "gate_open": false
+    },
+    {
+      "boundary": 11,
+      "game": "dungeon",
+      "artifacts": 2,
+      "mechanism_powered": false,
+      "gate_open": false
+    },
+    {
+      "boundary": 12,
+      "game": "dungeon",
+      "artifacts": 2,
+      "mechanism_powered": true,
+      "gate_open": false
+    },
+    {
+      "boundary": 13,
+      "game": "dungeon",
+      "artifacts": 2,
+      "mechanism_powered": true,
+      "gate_open": false
+    },
+    {
+      "boundary": 14,
+      "game": "dungeon",
+      "artifacts": 2,
+      "mechanism_powered": true,
+      "gate_open": false
+    },
+    {
+      "boundary": 15,
+      "game": "dungeon",
+      "artifacts": 2,
+      "mechanism_powered": true,
+      "gate_open": true
+    },
+    {
+      "boundary": 16,
+      "game": "dungeon",
+      "artifacts": 2,
+      "mechanism_powered": true,
+      "gate_open": true
+    },
+    {
+      "boundary": 17,
+      "game": "dungeon",
+      "artifacts": 2,
+      "mechanism_powered": true,
+      "gate_open": true
+    },
+    {
+      "boundary": 18,
+      "game": "dungeon",
+      "artifacts": 2,
+      "mechanism_powered": true,
+      "gate_open": true
+    }
+  ],
+  "4c007e35bf494a558fa990b8bd0e3def": [
+    {
+      "boundary": 0,
+      "game": "vault",
+      "shards": 0,
+      "door_open": false
+    },
+    {
+      "boundary": 1,
+      "game": "vault",
+      "shards": 1,
+      "door_open": false
+    },
+    {
+      "boundary": 2,
+      "game": "vault",
+      "shards": 1,
+      "door_open": false
+    },
+    {
+      "boundary": 3,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 4,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 5,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 6,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 7,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 8,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 9,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 10,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 11,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 12,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 13,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 14,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 15,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 16,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 17,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 18,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 19,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 20,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 21,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 22,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    }
+  ],
+  "a32ea651b86f4a7ea25af79ca78acb5d": [
+    {
+      "boundary": 0,
+      "game": "vault",
+      "shards": 0,
+      "door_open": false
+    },
+    {
+      "boundary": 1,
+      "game": "vault",
+      "shards": 0,
+      "door_open": false
+    },
+    {
+      "boundary": 2,
+      "game": "vault",
+      "shards": 0,
+      "door_open": false
+    },
+    {
+      "boundary": 3,
+      "game": "vault",
+      "shards": 0,
+      "door_open": false
+    },
+    {
+      "boundary": 4,
+      "game": "vault",
+      "shards": 0,
+      "door_open": false
+    },
+    {
+      "boundary": 5,
+      "game": "vault",
+      "shards": 0,
+      "door_open": false
+    },
+    {
+      "boundary": 6,
+      "game": "vault",
+      "shards": 0,
+      "door_open": false
+    },
+    {
+      "boundary": 7,
+      "game": "vault",
+      "shards": 1,
+      "door_open": false
+    },
+    {
+      "boundary": 8,
+      "game": "vault",
+      "shards": 1,
+      "door_open": false
+    },
+    {
+      "boundary": 9,
+      "game": "vault",
+      "shards": 1,
+      "door_open": false
+    },
+    {
+      "boundary": 10,
+      "game": "vault",
+      "shards": 1,
+      "door_open": false
+    }
+  ],
+  "3a55bb28171347b5b4a650068e54f20e": [
+    {
+      "boundary": 0,
+      "game": "puzzle",
+      "occupied_targets": 0,
+      "crate_positions": [
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "boundary": 1,
+      "game": "puzzle",
+      "occupied_targets": 0,
+      "crate_positions": [
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "boundary": 2,
+      "game": "puzzle",
+      "occupied_targets": 0,
+      "crate_positions": [
+        [
+          2,
+          1
+        ]
+      ]
+    }
+  ],
+  "f2b9b5cb47644da7a8c4358e110b873f": [
+    {
+      "boundary": 0,
+      "game": "vault",
+      "shards": 0,
+      "door_open": false
+    },
+    {
+      "boundary": 1,
+      "game": "vault",
+      "shards": 1,
+      "door_open": false
+    },
+    {
+      "boundary": 2,
+      "game": "vault",
+      "shards": 1,
+      "door_open": false
+    },
+    {
+      "boundary": 3,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 4,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 5,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 6,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 7,
+      "game": "vault",
+      "shards": 2,
+      "door_open": false
+    },
+    {
+      "boundary": 8,
+      "game": "vault",
+      "shards": 2,
+      "door_open": true
+    },
+    {
+      "boundary": 9,
+      "game": "vault",
+      "shards": 2,
+      "door_open": true
+    },
+    {
+      "boundary": 10,
+      "game": "vault",
+      "shards": 2,
+      "door_open": true
+    },
+    {
+      "boundary": 11,
+      "game": "vault",
+      "shards": 2,
+      "door_open": true
+    }
+  ],
+  "4565719453eb4ca9a174b8382e88f862": [
+    {
+      "boundary": 0,
+      "game": "puzzle",
+      "occupied_targets": 0,
+      "crate_positions": [
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "boundary": 1,
+      "game": "puzzle",
+      "occupied_targets": 0,
+      "crate_positions": [
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "boundary": 2,
+      "game": "puzzle",
+      "occupied_targets": 0,
+      "crate_positions": [
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "boundary": 3,
+      "game": "puzzle",
+      "occupied_targets": 0,
+      "crate_positions": [
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "boundary": 4,
+      "game": "puzzle",
+      "occupied_targets": 1,
+      "crate_positions": [
+        [
+          4,
+          2
+        ]
+      ]
+    }
+  ],
+  "572da5e8509c4a9281a69a86287c72be": [
+    {
+      "boundary": 0,
+      "game": "puzzle",
+      "occupied_targets": 0,
+      "crate_positions": [
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "boundary": 1,
+      "game": "puzzle",
+      "occupied_targets": 0,
+      "crate_positions": [
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "boundary": 2,
+      "game": "puzzle",
+      "occupied_targets": 0,
+      "crate_positions": [
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "boundary": 3,
+      "game": "puzzle",
+      "occupied_targets": 0,
+      "crate_positions": [
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "boundary": 4,
+      "game": "puzzle",
+      "occupied_targets": 1,
+      "crate_positions": [
+        [
+          4,
+          2
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2082 @@
+[
+  {
+    "game": "puzzle",
+    "layout": "tutorial",
+    "seed": 42,
+    "orientation": "original",
+    "rows": [
+      "SCT"
+    ],
+    "base": "puzzle-v1-1c296a1f0668604ec80748de11ec00cc103d17418eba6823eca696b9fd3da3ef",
+    "map_id": "puzzle-v1-1c296a1f0668604ec80748de11ec00cc103d17418eba6823eca696b9fd3da3ef",
+    "actions": {
+      "UP": "UP",
+      "RIGHT": "RIGHT",
+      "DOWN": "DOWN",
+      "LEFT": "LEFT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "state": "dcc6e853c05a5d7b7d66bb1714e5cd75f40db3a5dc8ec9f018485ee1c742ab09",
+    "position": [
+      0,
+      0
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [
+      [
+        1,
+        0
+      ]
+    ],
+    "ending": "active",
+    "budget": 32,
+    "physical": "REACHABLE",
+    "distance": 1,
+    "witness": [
+      "RIGHT"
+    ],
+    "slack": 31,
+    "feasible": true,
+    "expanded": 2,
+    "node_limit": 50000,
+    "seconds": 5.082925781607628e-06,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "puzzle",
+    "layout": "tutorial",
+    "seed": 42,
+    "orientation": "horizontal",
+    "rows": [
+      "TCS"
+    ],
+    "base": "puzzle-v1-1c296a1f0668604ec80748de11ec00cc103d17418eba6823eca696b9fd3da3ef",
+    "map_id": "puzzle-v1-d628d9926390ba4143dde64808572881bf989ff6fc82cf2cdad71c760f43fec1",
+    "actions": {
+      "UP": "UP",
+      "RIGHT": "LEFT",
+      "DOWN": "DOWN",
+      "LEFT": "RIGHT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "offset": [
+      2,
+      0
+    ],
+    "state": "2751d9305c93f766054acd3eebffc556637b39b5e96be94d3e127cdfcd8970c3",
+    "position": [
+      2,
+      0
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [
+      [
+        1,
+        0
+      ]
+    ],
+    "ending": "active",
+    "budget": 32,
+    "physical": "REACHABLE",
+    "distance": 1,
+    "witness": [
+      "LEFT"
+    ],
+    "slack": 31,
+    "feasible": true,
+    "expanded": 2,
+    "node_limit": 50000,
+    "seconds": 4.499917849898338e-06,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "puzzle",
+    "layout": "tutorial",
+    "seed": 42,
+    "orientation": "vertical",
+    "rows": [
+      "SCT"
+    ],
+    "base": "puzzle-v1-1c296a1f0668604ec80748de11ec00cc103d17418eba6823eca696b9fd3da3ef",
+    "map_id": "puzzle-v1-1c296a1f0668604ec80748de11ec00cc103d17418eba6823eca696b9fd3da3ef",
+    "actions": {
+      "UP": "DOWN",
+      "RIGHT": "RIGHT",
+      "DOWN": "UP",
+      "LEFT": "LEFT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "state": "dcc6e853c05a5d7b7d66bb1714e5cd75f40db3a5dc8ec9f018485ee1c742ab09",
+    "position": [
+      0,
+      0
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [
+      [
+        1,
+        0
+      ]
+    ],
+    "ending": "active",
+    "budget": 32,
+    "physical": "REACHABLE",
+    "distance": 1,
+    "witness": [
+      "RIGHT"
+    ],
+    "slack": 31,
+    "feasible": true,
+    "expanded": 2,
+    "node_limit": 50000,
+    "seconds": 3.7918798625469208e-06,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "puzzle",
+    "layout": "tutorial",
+    "seed": 42,
+    "orientation": "rotate90",
+    "rows": [
+      "S",
+      "C",
+      "T"
+    ],
+    "base": "puzzle-v1-1c296a1f0668604ec80748de11ec00cc103d17418eba6823eca696b9fd3da3ef",
+    "map_id": "puzzle-v1-ecc529e9e97336ff1249f47f39262f3522f0d7843b1c1615ce5bedf59f032cd7",
+    "actions": {
+      "UP": "RIGHT",
+      "RIGHT": "DOWN",
+      "DOWN": "LEFT",
+      "LEFT": "UP",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "state": "b598cceb9e35641d23c52b8da40cce8b51e57145b95f6953693a3ccf0b000910",
+    "position": [
+      0,
+      0
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [
+      [
+        0,
+        1
+      ]
+    ],
+    "ending": "active",
+    "budget": 32,
+    "physical": "REACHABLE",
+    "distance": 1,
+    "witness": [
+      "DOWN"
+    ],
+    "slack": 31,
+    "feasible": true,
+    "expanded": 2,
+    "node_limit": 50000,
+    "seconds": 4.041939973831177e-06,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "puzzle",
+    "layout": "tutorial",
+    "seed": 42,
+    "orientation": "rotate180",
+    "rows": [
+      "TCS"
+    ],
+    "base": "puzzle-v1-1c296a1f0668604ec80748de11ec00cc103d17418eba6823eca696b9fd3da3ef",
+    "map_id": "puzzle-v1-d628d9926390ba4143dde64808572881bf989ff6fc82cf2cdad71c760f43fec1",
+    "actions": {
+      "UP": "DOWN",
+      "RIGHT": "LEFT",
+      "DOWN": "UP",
+      "LEFT": "RIGHT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "offset": [
+      2,
+      0
+    ],
+    "state": "2751d9305c93f766054acd3eebffc556637b39b5e96be94d3e127cdfcd8970c3",
+    "position": [
+      2,
+      0
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [
+      [
+        1,
+        0
+      ]
+    ],
+    "ending": "active",
+    "budget": 32,
+    "physical": "REACHABLE",
+    "distance": 1,
+    "witness": [
+      "LEFT"
+    ],
+    "slack": 31,
+    "feasible": true,
+    "expanded": 2,
+    "node_limit": 50000,
+    "seconds": 3.707828000187874e-06,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "puzzle",
+    "layout": "tutorial",
+    "seed": 42,
+    "orientation": "rotate270",
+    "rows": [
+      "T",
+      "C",
+      "S"
+    ],
+    "base": "puzzle-v1-1c296a1f0668604ec80748de11ec00cc103d17418eba6823eca696b9fd3da3ef",
+    "map_id": "puzzle-v1-afc3ddbc4c178eea00430b11dc6b37e376d58119c356a302e75baeb2871a0dbd",
+    "actions": {
+      "UP": "LEFT",
+      "RIGHT": "UP",
+      "DOWN": "RIGHT",
+      "LEFT": "DOWN",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        0
+      ]
+    ],
+    "offset": [
+      0,
+      2
+    ],
+    "state": "f02942536dfdcb9e03dcc7e3bb06d4e9c426128e80c7026e2862b04084f27f1c",
+    "position": [
+      0,
+      2
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [
+      [
+        0,
+        1
+      ]
+    ],
+    "ending": "active",
+    "budget": 32,
+    "physical": "REACHABLE",
+    "distance": 1,
+    "witness": [
+      "UP"
+    ],
+    "slack": 31,
+    "feasible": true,
+    "expanded": 2,
+    "node_limit": 50000,
+    "seconds": 4.041939973831177e-06,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "puzzle",
+    "layout": "easy",
+    "seed": 42,
+    "orientation": "original",
+    "rows": [
+      "######",
+      "#....#",
+      "#.C.T#",
+      "#.S..#",
+      "######"
+    ],
+    "base": "puzzle-v1-337ac85c1487cd690eec91fe73a7cc6c91ac9ec4fbb54bf5dee8fff8b32d5b2a",
+    "map_id": "puzzle-v1-337ac85c1487cd690eec91fe73a7cc6c91ac9ec4fbb54bf5dee8fff8b32d5b2a",
+    "actions": {
+      "UP": "UP",
+      "RIGHT": "RIGHT",
+      "DOWN": "DOWN",
+      "LEFT": "LEFT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "state": "38af1249b8bb09c5162b3ab7585412a306dfa257890038931ccc21271b4944cc",
+    "position": [
+      2,
+      3
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [
+      [
+        2,
+        2
+      ]
+    ],
+    "ending": "active",
+    "budget": 32,
+    "physical": "REACHABLE",
+    "distance": 4,
+    "witness": [
+      "LEFT",
+      "UP",
+      "RIGHT",
+      "RIGHT"
+    ],
+    "slack": 28,
+    "feasible": true,
+    "expanded": 29,
+    "node_limit": 50000,
+    "seconds": 3.954209387302399e-05,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "puzzle",
+    "layout": "easy",
+    "seed": 42,
+    "orientation": "horizontal",
+    "rows": [
+      "######",
+      "#....#",
+      "#T.C.#",
+      "#..S.#",
+      "######"
+    ],
+    "base": "puzzle-v1-337ac85c1487cd690eec91fe73a7cc6c91ac9ec4fbb54bf5dee8fff8b32d5b2a",
+    "map_id": "puzzle-v1-df221f8c6c607492795495deef00419200a46cfde8b0ac892373018a59f42c95",
+    "actions": {
+      "UP": "UP",
+      "RIGHT": "LEFT",
+      "DOWN": "DOWN",
+      "LEFT": "RIGHT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "offset": [
+      5,
+      0
+    ],
+    "state": "018c9cb8e7e4edd17801cbac85e7aa4b9972fe8ce0b0025477592bda37b2bc86",
+    "position": [
+      3,
+      3
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [
+      [
+        3,
+        2
+      ]
+    ],
+    "ending": "active",
+    "budget": 32,
+    "physical": "REACHABLE",
+    "distance": 4,
+    "witness": [
+      "RIGHT",
+      "UP",
+      "LEFT",
+      "LEFT"
+    ],
+    "slack": 28,
+    "feasible": true,
+    "expanded": 32,
+    "node_limit": 50000,
+    "seconds": 4.441710188984871e-05,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "puzzle",
+    "layout": "easy",
+    "seed": 42,
+    "orientation": "vertical",
+    "rows": [
+      "######",
+      "#.S..#",
+      "#.C.T#",
+      "#....#",
+      "######"
+    ],
+    "base": "puzzle-v1-337ac85c1487cd690eec91fe73a7cc6c91ac9ec4fbb54bf5dee8fff8b32d5b2a",
+    "map_id": "puzzle-v1-cca719fe180c958728c0d0673c8369442ae0d029af77a579d3a7f27cd89abb33",
+    "actions": {
+      "UP": "DOWN",
+      "RIGHT": "RIGHT",
+      "DOWN": "UP",
+      "LEFT": "LEFT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "offset": [
+      0,
+      4
+    ],
+    "state": "44a4b547aef8c3616f2d7a2cfb9ab8ffdb87b46bf83768300a59621898dc84f6",
+    "position": [
+      2,
+      1
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [
+      [
+        2,
+        2
+      ]
+    ],
+    "ending": "active",
+    "budget": 32,
+    "physical": "REACHABLE",
+    "distance": 4,
+    "witness": [
+      "LEFT",
+      "DOWN",
+      "RIGHT",
+      "RIGHT"
+    ],
+    "slack": 28,
+    "feasible": true,
+    "expanded": 29,
+    "node_limit": 50000,
+    "seconds": 4.0499959141016006e-05,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "puzzle",
+    "layout": "easy",
+    "seed": 42,
+    "orientation": "rotate90",
+    "rows": [
+      "#####",
+      "#...#",
+      "#SC.#",
+      "#...#",
+      "#.T.#",
+      "#####"
+    ],
+    "base": "puzzle-v1-337ac85c1487cd690eec91fe73a7cc6c91ac9ec4fbb54bf5dee8fff8b32d5b2a",
+    "map_id": "puzzle-v1-f8f765e8252d285e70c81d54fa272fa98f936918474f72162ba75847c232298b",
+    "actions": {
+      "UP": "RIGHT",
+      "RIGHT": "DOWN",
+      "DOWN": "LEFT",
+      "LEFT": "UP",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "offset": [
+      4,
+      0
+    ],
+    "state": "89100af726c340e8f3ab06cf9a1eb766f99abe1ccebf27875b815f695439ef72",
+    "position": [
+      1,
+      2
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [
+      [
+        2,
+        2
+      ]
+    ],
+    "ending": "active",
+    "budget": 32,
+    "physical": "REACHABLE",
+    "distance": 4,
+    "witness": [
+      "UP",
+      "RIGHT",
+      "DOWN",
+      "DOWN"
+    ],
+    "slack": 28,
+    "feasible": true,
+    "expanded": 22,
+    "node_limit": 50000,
+    "seconds": 3.4125056117773056e-05,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "puzzle",
+    "layout": "easy",
+    "seed": 42,
+    "orientation": "rotate180",
+    "rows": [
+      "######",
+      "#..S.#",
+      "#T.C.#",
+      "#....#",
+      "######"
+    ],
+    "base": "puzzle-v1-337ac85c1487cd690eec91fe73a7cc6c91ac9ec4fbb54bf5dee8fff8b32d5b2a",
+    "map_id": "puzzle-v1-4b925371d779668be61fe934cc53f2924efb8179399a0b98c9664a2115885f4c",
+    "actions": {
+      "UP": "DOWN",
+      "RIGHT": "LEFT",
+      "DOWN": "UP",
+      "LEFT": "RIGHT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "offset": [
+      5,
+      4
+    ],
+    "state": "5f4d2bbe42cd6cd9cfb264061a7b11898d61cfec0f079efc323b8ade53dc96c0",
+    "position": [
+      3,
+      1
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [
+      [
+        3,
+        2
+      ]
+    ],
+    "ending": "active",
+    "budget": 32,
+    "physical": "REACHABLE",
+    "distance": 4,
+    "witness": [
+      "RIGHT",
+      "DOWN",
+      "LEFT",
+      "LEFT"
+    ],
+    "slack": 28,
+    "feasible": true,
+    "expanded": 32,
+    "node_limit": 50000,
+    "seconds": 4.687509499490261e-05,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "puzzle",
+    "layout": "easy",
+    "seed": 42,
+    "orientation": "rotate270",
+    "rows": [
+      "#####",
+      "#.T.#",
+      "#...#",
+      "#.CS#",
+      "#...#",
+      "#####"
+    ],
+    "base": "puzzle-v1-337ac85c1487cd690eec91fe73a7cc6c91ac9ec4fbb54bf5dee8fff8b32d5b2a",
+    "map_id": "puzzle-v1-6cb7dab1b9789cb7dee0e8f627e7350ced24f251b3586e4b4af5a024a57258ef",
+    "actions": {
+      "UP": "LEFT",
+      "RIGHT": "UP",
+      "DOWN": "RIGHT",
+      "LEFT": "DOWN",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        0
+      ]
+    ],
+    "offset": [
+      0,
+      5
+    ],
+    "state": "e832134f41fda164808dee0cf0a1a07bc9b885e7d0553c8615fb7ef0366d7270",
+    "position": [
+      3,
+      3
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [
+      [
+        2,
+        3
+      ]
+    ],
+    "ending": "active",
+    "budget": 32,
+    "physical": "REACHABLE",
+    "distance": 4,
+    "witness": [
+      "DOWN",
+      "LEFT",
+      "UP",
+      "UP"
+    ],
+    "slack": 28,
+    "feasible": true,
+    "expanded": 26,
+    "node_limit": 50000,
+    "seconds": 3.975001163780689e-05,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "puzzle",
+    "layout": "intermediate",
+    "seed": 42,
+    "orientation": "original",
+    "rows": [
+      "########",
+      "#......#",
+      "#.CC...#",
+      "#.S.TT.#",
+      "#......#",
+      "########"
+    ],
+    "base": "puzzle-v1-234a541d3058ff4730732dc34f579ab9fb91fccbff40799420211a0a0cdf5016",
+    "map_id": "puzzle-v1-234a541d3058ff4730732dc34f579ab9fb91fccbff40799420211a0a0cdf5016",
+    "actions": {
+      "UP": "UP",
+      "RIGHT": "RIGHT",
+      "DOWN": "DOWN",
+      "LEFT": "LEFT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "state": "080758f94e9f139b7961f1f6ad2335c67205b3fa84bd10e327ca5d83724d36fa",
+    "position": [
+      2,
+      3
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "ending": "active",
+    "budget": 32,
+    "physical": "REACHABLE",
+    "distance": 16,
+    "witness": [
+      "LEFT",
+      "UP",
+      "UP",
+      "RIGHT",
+      "DOWN",
+      "LEFT",
+      "DOWN",
+      "RIGHT",
+      "RIGHT",
+      "LEFT",
+      "UP",
+      "RIGHT",
+      "RIGHT",
+      "UP",
+      "RIGHT",
+      "DOWN"
+    ],
+    "slack": 16,
+    "feasible": true,
+    "expanded": 4441,
+    "node_limit": 50000,
+    "seconds": 0.012731083203107119,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "puzzle",
+    "layout": "intermediate",
+    "seed": 42,
+    "orientation": "horizontal",
+    "rows": [
+      "########",
+      "#......#",
+      "#...CC.#",
+      "#.TT.S.#",
+      "#......#",
+      "########"
+    ],
+    "base": "puzzle-v1-234a541d3058ff4730732dc34f579ab9fb91fccbff40799420211a0a0cdf5016",
+    "map_id": "puzzle-v1-f1b6dfb800fef0bc55fd76b47c8c1768e6ffea046a5796a0ae0780ee35e3522e",
+    "actions": {
+      "UP": "UP",
+      "RIGHT": "LEFT",
+      "DOWN": "DOWN",
+      "LEFT": "RIGHT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "offset": [
+      7,
+      0
+    ],
+    "state": "f27cea42afc91af445bd755ab5ec554a3b60752536e5269a6814a9c508115e9e",
+    "position": [
+      5,
+      3
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "ending": "active",
+    "budget": 32,
+    "physical": "REACHABLE",
+    "distance": 16,
+    "witness": [
+      "RIGHT",
+      "UP",
+      "UP",
+      "LEFT",
+      "DOWN",
+      "LEFT",
+      "RIGHT",
+      "RIGHT",
+      "DOWN",
+      "LEFT",
+      "LEFT",
+      "UP",
+      "LEFT",
+      "UP",
+      "LEFT",
+      "DOWN"
+    ],
+    "slack": 16,
+    "feasible": true,
+    "expanded": 4590,
+    "node_limit": 50000,
+    "seconds": 0.006975166033953428,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "puzzle",
+    "layout": "intermediate",
+    "seed": 42,
+    "orientation": "vertical",
+    "rows": [
+      "########",
+      "#......#",
+      "#.S.TT.#",
+      "#.CC...#",
+      "#......#",
+      "########"
+    ],
+    "base": "puzzle-v1-234a541d3058ff4730732dc34f579ab9fb91fccbff40799420211a0a0cdf5016",
+    "map_id": "puzzle-v1-853c309ebe0bfddc5d529c6f6441a491a9432da42db9b033e900e0687069cde1",
+    "actions": {
+      "UP": "DOWN",
+      "RIGHT": "RIGHT",
+      "DOWN": "UP",
+      "LEFT": "LEFT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "offset": [
+      0,
+      5
+    ],
+    "state": "4de3f97ba8cb4686c3cc88fcd9cb7c8cb3de8a4204be1d232bda858f2501d329",
+    "position": [
+      2,
+      2
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "ending": "active",
+    "budget": 32,
+    "physical": "REACHABLE",
+    "distance": 16,
+    "witness": [
+      "LEFT",
+      "DOWN",
+      "DOWN",
+      "RIGHT",
+      "UP",
+      "LEFT",
+      "UP",
+      "RIGHT",
+      "RIGHT",
+      "LEFT",
+      "DOWN",
+      "RIGHT",
+      "RIGHT",
+      "DOWN",
+      "RIGHT",
+      "UP"
+    ],
+    "slack": 16,
+    "feasible": true,
+    "expanded": 4444,
+    "node_limit": 50000,
+    "seconds": 0.006807458121329546,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "puzzle",
+    "layout": "intermediate",
+    "seed": 42,
+    "orientation": "rotate90",
+    "rows": [
+      "######",
+      "#....#",
+      "#.SC.#",
+      "#..C.#",
+      "#.T..#",
+      "#.T..#",
+      "#....#",
+      "######"
+    ],
+    "base": "puzzle-v1-234a541d3058ff4730732dc34f579ab9fb91fccbff40799420211a0a0cdf5016",
+    "map_id": "puzzle-v1-9f70c533c29a1d39c03073e20d822a94c81af78d379194e7af647a43df7bccea",
+    "actions": {
+      "UP": "RIGHT",
+      "RIGHT": "DOWN",
+      "DOWN": "LEFT",
+      "LEFT": "UP",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "offset": [
+      5,
+      0
+    ],
+    "state": "31d21c95a6e8c6331841423892068d5a4b68d5271bed5378d21bc3ba3a58163c",
+    "position": [
+      2,
+      2
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "ending": "active",
+    "budget": 32,
+    "physical": "REACHABLE",
+    "distance": 16,
+    "witness": [
+      "UP",
+      "RIGHT",
+      "RIGHT",
+      "DOWN",
+      "LEFT",
+      "UP",
+      "LEFT",
+      "DOWN",
+      "DOWN",
+      "UP",
+      "RIGHT",
+      "DOWN",
+      "DOWN",
+      "RIGHT",
+      "DOWN",
+      "LEFT"
+    ],
+    "slack": 16,
+    "feasible": true,
+    "expanded": 4301,
+    "node_limit": 50000,
+    "seconds": 0.006725542014464736,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "puzzle",
+    "layout": "intermediate",
+    "seed": 42,
+    "orientation": "rotate180",
+    "rows": [
+      "########",
+      "#......#",
+      "#.TT.S.#",
+      "#...CC.#",
+      "#......#",
+      "########"
+    ],
+    "base": "puzzle-v1-234a541d3058ff4730732dc34f579ab9fb91fccbff40799420211a0a0cdf5016",
+    "map_id": "puzzle-v1-7a4d35fbad713736006fc3bcf4ccbeeb74d52d6e7c7f44608d1b4d4809772e6d",
+    "actions": {
+      "UP": "DOWN",
+      "RIGHT": "LEFT",
+      "DOWN": "UP",
+      "LEFT": "RIGHT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "offset": [
+      7,
+      5
+    ],
+    "state": "87200e9f701665d660ee63e050c2f5865bbdb863fbb1ce14418bfd5eab1c23d6",
+    "position": [
+      5,
+      2
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [
+      [
+        4,
+        3
+      ],
+      [
+        5,
+        3
+      ]
+    ],
+    "ending": "active",
+    "budget": 32,
+    "physical": "REACHABLE",
+    "distance": 16,
+    "witness": [
+      "RIGHT",
+      "DOWN",
+      "DOWN",
+      "LEFT",
+      "UP",
+      "LEFT",
+      "RIGHT",
+      "RIGHT",
+      "UP",
+      "LEFT",
+      "LEFT",
+      "DOWN",
+      "LEFT",
+      "DOWN",
+      "LEFT",
+      "UP"
+    ],
+    "slack": 16,
+    "feasible": true,
+    "expanded": 4593,
+    "node_limit": 50000,
+    "seconds": 0.007178332889452577,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "puzzle",
+    "layout": "intermediate",
+    "seed": 42,
+    "orientation": "rotate270",
+    "rows": [
+      "######",
+      "#....#",
+      "#..T.#",
+      "#..T.#",
+      "#.C..#",
+      "#.CS.#",
+      "#....#",
+      "######"
+    ],
+    "base": "puzzle-v1-234a541d3058ff4730732dc34f579ab9fb91fccbff40799420211a0a0cdf5016",
+    "map_id": "puzzle-v1-ad1e25b7dee047fd2bb8235ce3926ccd2a2761dd8f2c412fef58f1cf74605246",
+    "actions": {
+      "UP": "LEFT",
+      "RIGHT": "UP",
+      "DOWN": "RIGHT",
+      "LEFT": "DOWN",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        0
+      ]
+    ],
+    "offset": [
+      0,
+      7
+    ],
+    "state": "20c22a79fff15a9d2957efbcb8e229e393d83dd600d507306b38c4d1d9277f83",
+    "position": [
+      3,
+      5
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ]
+    ],
+    "ending": "active",
+    "budget": 32,
+    "physical": "REACHABLE",
+    "distance": 16,
+    "witness": [
+      "DOWN",
+      "LEFT",
+      "LEFT",
+      "UP",
+      "RIGHT",
+      "UP",
+      "DOWN",
+      "DOWN",
+      "RIGHT",
+      "UP",
+      "UP",
+      "LEFT",
+      "UP",
+      "LEFT",
+      "UP",
+      "RIGHT"
+    ],
+    "slack": 16,
+    "feasible": true,
+    "expanded": 4399,
+    "node_limit": 50000,
+    "seconds": 0.006773124914616346,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "puzzle",
+    "layout": "sealed",
+    "seed": 42,
+    "orientation": "original",
+    "rows": [
+      "######",
+      "#C...#",
+      "#..ST#",
+      "######"
+    ],
+    "base": "puzzle-v1-4d29a1f9ca682e535cc56c747df571a348b699ba079c812b37e420df2ba9b0d1",
+    "map_id": "puzzle-v1-4d29a1f9ca682e535cc56c747df571a348b699ba079c812b37e420df2ba9b0d1",
+    "actions": {
+      "UP": "UP",
+      "RIGHT": "RIGHT",
+      "DOWN": "DOWN",
+      "LEFT": "LEFT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "state": "c09a7f818cf36e5a607e8975b6d52cd1f5494e9d7832f2d63c001581dcb042e2",
+    "position": [
+      3,
+      2
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [
+      [
+        1,
+        1
+      ]
+    ],
+    "ending": "active",
+    "budget": 32,
+    "physical": "UNREACHABLE",
+    "distance": null,
+    "witness": null,
+    "slack": null,
+    "feasible": false,
+    "expanded": 7,
+    "node_limit": 50000,
+    "seconds": 1.1458992958068848e-05,
+    "reason": "frontier_exhausted",
+    "verified": true
+  },
+  {
+    "game": "puzzle",
+    "layout": "sealed",
+    "seed": 42,
+    "orientation": "horizontal",
+    "rows": [
+      "######",
+      "#...C#",
+      "#TS..#",
+      "######"
+    ],
+    "base": "puzzle-v1-4d29a1f9ca682e535cc56c747df571a348b699ba079c812b37e420df2ba9b0d1",
+    "map_id": "puzzle-v1-6bb0a3c35d5e7edd11ef6a5de8e24c4c2233512c01dba01f5b5c2d6a673b7243",
+    "actions": {
+      "UP": "UP",
+      "RIGHT": "LEFT",
+      "DOWN": "DOWN",
+      "LEFT": "RIGHT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "offset": [
+      5,
+      0
+    ],
+    "state": "905b7f97d4ce4612b36d3a60425266d04ace197f27be0308a4735ab43c0b7b82",
+    "position": [
+      2,
+      2
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [
+      [
+        4,
+        1
+      ]
+    ],
+    "ending": "active",
+    "budget": 32,
+    "physical": "UNREACHABLE",
+    "distance": null,
+    "witness": null,
+    "slack": null,
+    "feasible": false,
+    "expanded": 7,
+    "node_limit": 50000,
+    "seconds": 1.1791940778493881e-05,
+    "reason": "frontier_exhausted",
+    "verified": true
+  },
+  {
+    "game": "puzzle",
+    "layout": "sealed",
+    "seed": 42,
+    "orientation": "vertical",
+    "rows": [
+      "######",
+      "#..ST#",
+      "#C...#",
+      "######"
+    ],
+    "base": "puzzle-v1-4d29a1f9ca682e535cc56c747df571a348b699ba079c812b37e420df2ba9b0d1",
+    "map_id": "puzzle-v1-6f2634feb408d377aeebf8b8081dd6b5f6f61e173d06433df9fcb5d38bfbd0a2",
+    "actions": {
+      "UP": "DOWN",
+      "RIGHT": "RIGHT",
+      "DOWN": "UP",
+      "LEFT": "LEFT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "offset": [
+      0,
+      3
+    ],
+    "state": "7b29a9359cb9984f13299dfcc593c6c0e174f56281160d58bcdb2e1a878d34f5",
+    "position": [
+      3,
+      1
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [
+      [
+        1,
+        2
+      ]
+    ],
+    "ending": "active",
+    "budget": 32,
+    "physical": "UNREACHABLE",
+    "distance": null,
+    "witness": null,
+    "slack": null,
+    "feasible": false,
+    "expanded": 7,
+    "node_limit": 50000,
+    "seconds": 1.0916031897068024e-05,
+    "reason": "frontier_exhausted",
+    "verified": true
+  },
+  {
+    "game": "puzzle",
+    "layout": "sealed",
+    "seed": 42,
+    "orientation": "rotate90",
+    "rows": [
+      "####",
+      "#.C#",
+      "#..#",
+      "#S.#",
+      "#T.#",
+      "####"
+    ],
+    "base": "puzzle-v1-4d29a1f9ca682e535cc56c747df571a348b699ba079c812b37e420df2ba9b0d1",
+    "map_id": "puzzle-v1-0ba739f86cf927e735342b67bbd9004982cc80a380e887e8498ecd31fb9b01cb",
+    "actions": {
+      "UP": "RIGHT",
+      "RIGHT": "DOWN",
+      "DOWN": "LEFT",
+      "LEFT": "UP",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "offset": [
+      3,
+      0
+    ],
+    "state": "cc5b41725dd4d5356720eb3cae0803f39acaa8ce53b620fd933727cf09202ce7",
+    "position": [
+      1,
+      3
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [
+      [
+        2,
+        1
+      ]
+    ],
+    "ending": "active",
+    "budget": 32,
+    "physical": "UNREACHABLE",
+    "distance": null,
+    "witness": null,
+    "slack": null,
+    "feasible": false,
+    "expanded": 7,
+    "node_limit": 50000,
+    "seconds": 1.0999850928783417e-05,
+    "reason": "frontier_exhausted",
+    "verified": true
+  },
+  {
+    "game": "puzzle",
+    "layout": "sealed",
+    "seed": 42,
+    "orientation": "rotate180",
+    "rows": [
+      "######",
+      "#TS..#",
+      "#...C#",
+      "######"
+    ],
+    "base": "puzzle-v1-4d29a1f9ca682e535cc56c747df571a348b699ba079c812b37e420df2ba9b0d1",
+    "map_id": "puzzle-v1-91e26251674aee35c0b1627faa2a41f8f54d7871d5bc416324d30920e21fd3c2",
+    "actions": {
+      "UP": "DOWN",
+      "RIGHT": "LEFT",
+      "DOWN": "UP",
+      "LEFT": "RIGHT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "offset": [
+      5,
+      3
+    ],
+    "state": "dcf4f3278c238b43502ab1e1aa143ba556f78379470e64a95e57e14ed596381c",
+    "position": [
+      2,
+      1
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [
+      [
+        4,
+        2
+      ]
+    ],
+    "ending": "active",
+    "budget": 32,
+    "physical": "UNREACHABLE",
+    "distance": null,
+    "witness": null,
+    "slack": null,
+    "feasible": false,
+    "expanded": 7,
+    "node_limit": 50000,
+    "seconds": 1.095794141292572e-05,
+    "reason": "frontier_exhausted",
+    "verified": true
+  },
+  {
+    "game": "puzzle",
+    "layout": "sealed",
+    "seed": 42,
+    "orientation": "rotate270",
+    "rows": [
+      "####",
+      "#.T#",
+      "#.S#",
+      "#..#",
+      "#C.#",
+      "####"
+    ],
+    "base": "puzzle-v1-4d29a1f9ca682e535cc56c747df571a348b699ba079c812b37e420df2ba9b0d1",
+    "map_id": "puzzle-v1-0b39c6da9292c4ceebf49f11655f4ecfbcc84f7eded65c0558a7d5ecb430d8b3",
+    "actions": {
+      "UP": "LEFT",
+      "RIGHT": "UP",
+      "DOWN": "RIGHT",
+      "LEFT": "DOWN",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        0
+      ]
+    ],
+    "offset": [
+      0,
+      5
+    ],
+    "state": "f21f492e37b85426f765731385f11651ba638970c6debc9afe554d79a2f4942c",
+    "position": [
+      2,
+      2
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [
+      [
+        1,
+        4
+      ]
+    ],
+    "ending": "active",
+    "budget": 32,
+    "physical": "UNREACHABLE",
+    "distance": null,
+    "witness": null,
+    "slack": null,
+    "feasible": false,
+    "expanded": 7,
+    "node_limit": 50000,
+    "seconds": 1.1165859177708626e-05,
+    "reason": "frontier_exhausted",
+    "verified": true
+  },
+  {
+    "game": "puzzle",
+    "layout": "short",
+    "seed": 42,
+    "orientation": "original",
+    "rows": [
+      "######",
+      "#....#",
+      "#.C.T#",
+      "#.S..#",
+      "######"
+    ],
+    "base": "puzzle-v1-337ac85c1487cd690eec91fe73a7cc6c91ac9ec4fbb54bf5dee8fff8b32d5b2a",
+    "map_id": "puzzle-v1-337ac85c1487cd690eec91fe73a7cc6c91ac9ec4fbb54bf5dee8fff8b32d5b2a",
+    "actions": {
+      "UP": "UP",
+      "RIGHT": "RIGHT",
+      "DOWN": "DOWN",
+      "LEFT": "LEFT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "state": "2dd848ad1cb5e275edad2297af470af653b2e1b25d2e53774f7fbdb06a5e74c5",
+    "position": [
+      2,
+      3
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [
+      [
+        2,
+        2
+      ]
+    ],
+    "ending": "active",
+    "budget": 2,
+    "physical": "REACHABLE",
+    "distance": 4,
+    "witness": [
+      "LEFT",
+      "UP",
+      "RIGHT",
+      "RIGHT"
+    ],
+    "slack": -2,
+    "feasible": false,
+    "expanded": 29,
+    "node_limit": 50000,
+    "seconds": 4.000007174909115e-05,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "puzzle",
+    "layout": "short",
+    "seed": 42,
+    "orientation": "horizontal",
+    "rows": [
+      "######",
+      "#....#",
+      "#T.C.#",
+      "#..S.#",
+      "######"
+    ],
+    "base": "puzzle-v1-337ac85c1487cd690eec91fe73a7cc6c91ac9ec4fbb54bf5dee8fff8b32d5b2a",
+    "map_id": "puzzle-v1-df221f8c6c607492795495deef00419200a46cfde8b0ac892373018a59f42c95",
+    "actions": {
+      "UP": "UP",
+      "RIGHT": "LEFT",
+      "DOWN": "DOWN",
+      "LEFT": "RIGHT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "offset": [
+      5,
+      0
+    ],
+    "state": "41e4374e2da9c9174b970e9512e4b42cf156d1926a03f458f8b81d3a0058cd13",
+    "position": [
+      3,
+      3
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [
+      [
+        3,
+        2
+      ]
+    ],
+    "ending": "active",
+    "budget": 2,
+    "physical": "REACHABLE",
+    "distance": 4,
+    "witness": [
+      "RIGHT",
+      "UP",
+      "LEFT",
+      "LEFT"
+    ],
+    "slack": -2,
+    "feasible": false,
+    "expanded": 32,
+    "node_limit": 50000,
+    "seconds": 4.404108040034771e-05,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "puzzle",
+    "layout": "short",
+    "seed": 42,
+    "orientation": "vertical",
+    "rows": [
+      "######",
+      "#.S..#",
+      "#.C.T#",
+      "#....#",
+      "######"
+    ],
+    "base": "puzzle-v1-337ac85c1487cd690eec91fe73a7cc6c91ac9ec4fbb54bf5dee8fff8b32d5b2a",
+    "map_id": "puzzle-v1-cca719fe180c958728c0d0673c8369442ae0d029af77a579d3a7f27cd89abb33",
+    "actions": {
+      "UP": "DOWN",
+      "RIGHT": "RIGHT",
+      "DOWN": "UP",
+      "LEFT": "LEFT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "offset": [
+      0,
+      4
+    ],
+    "state": "a08e13ad49206b84d80782fa552737ac33852a3956cce0b2405fcbf88a410e0c",
+    "position": [
+      2,
+      1
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [
+      [
+        2,
+        2
+      ]
+    ],
+    "ending": "active",
+    "budget": 2,
+    "physical": "REACHABLE",
+    "distance": 4,
+    "witness": [
+      "LEFT",
+      "DOWN",
+      "RIGHT",
+      "RIGHT"
+    ],
+    "slack": -2,
+    "feasible": false,
+    "expanded": 29,
+    "node_limit": 50000,
+    "seconds": 4.083290696144104e-05,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "puzzle",
+    "layout": "short",
+    "seed": 42,
+    "orientation": "rotate90",
+    "rows": [
+      "#####",
+      "#...#",
+      "#SC.#",
+      "#...#",
+      "#.T.#",
+      "#####"
+    ],
+    "base": "puzzle-v1-337ac85c1487cd690eec91fe73a7cc6c91ac9ec4fbb54bf5dee8fff8b32d5b2a",
+    "map_id": "puzzle-v1-f8f765e8252d285e70c81d54fa272fa98f936918474f72162ba75847c232298b",
+    "actions": {
+      "UP": "RIGHT",
+      "RIGHT": "DOWN",
+      "DOWN": "LEFT",
+      "LEFT": "UP",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "offset": [
+      4,
+      0
+    ],
+    "state": "af59530e472c45f47b3ed18745fdc9d138282bd2dee1d5fa1b0ab111416b7fd2",
+    "position": [
+      1,
+      2
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [
+      [
+        2,
+        2
+      ]
+    ],
+    "ending": "active",
+    "budget": 2,
+    "physical": "REACHABLE",
+    "distance": 4,
+    "witness": [
+      "UP",
+      "RIGHT",
+      "DOWN",
+      "DOWN"
+    ],
+    "slack": -2,
+    "feasible": false,
+    "expanded": 22,
+    "node_limit": 50000,
+    "seconds": 3.433297388255596e-05,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "puzzle",
+    "layout": "short",
+    "seed": 42,
+    "orientation": "rotate180",
+    "rows": [
+      "######",
+      "#..S.#",
+      "#T.C.#",
+      "#....#",
+      "######"
+    ],
+    "base": "puzzle-v1-337ac85c1487cd690eec91fe73a7cc6c91ac9ec4fbb54bf5dee8fff8b32d5b2a",
+    "map_id": "puzzle-v1-4b925371d779668be61fe934cc53f2924efb8179399a0b98c9664a2115885f4c",
+    "actions": {
+      "UP": "DOWN",
+      "RIGHT": "LEFT",
+      "DOWN": "UP",
+      "LEFT": "RIGHT",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "offset": [
+      5,
+      4
+    ],
+    "state": "8653f51d26abbf43c0355936367ce29194a303abab658443ae7bb00352b54d92",
+    "position": [
+      3,
+      1
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [
+      [
+        3,
+        2
+      ]
+    ],
+    "ending": "active",
+    "budget": 2,
+    "physical": "REACHABLE",
+    "distance": 4,
+    "witness": [
+      "RIGHT",
+      "DOWN",
+      "LEFT",
+      "LEFT"
+    ],
+    "slack": -2,
+    "feasible": false,
+    "expanded": 32,
+    "node_limit": 50000,
+    "seconds": 4.470790736377239e-05,
+    "reason": "goal",
+    "verified": true
+  },
+  {
+    "game": "puzzle",
+    "layout": "short",
+    "seed": 42,
+    "orientation": "rotate270",
+    "rows": [
+      "#####",
+      "#.T.#",
+      "#...#",
+      "#.CS#",
+      "#...#",
+      "#####"
+    ],
+    "base": "puzzle-v1-337ac85c1487cd690eec91fe73a7cc6c91ac9ec4fbb54bf5dee8fff8b32d5b2a",
+    "map_id": "puzzle-v1-6cb7dab1b9789cb7dee0e8f627e7350ced24f251b3586e4b4af5a024a57258ef",
+    "actions": {
+      "UP": "LEFT",
+      "RIGHT": "UP",
+      "DOWN": "RIGHT",
+      "LEFT": "DOWN",
+      "INTERACT": "INTERACT",
+      "LEAVE": "LEAVE"
+    },
+    "matrix": [
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        0
+      ]
+    ],
+    "offset": [
+      0,
+      5
+    ],
+    "state": "dc1b6ee43643eafbfa6ae59f4fed2cd058b98f098623b2782db2b259a5907572",
+    "position": [
+      3,
+      3
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [
+      [
+        2,
+        3
+      ]
+    ],
+    "ending": "active",
+    "budget": 2,
+    "physical": "REACHABLE",
+    "distance": 4,
+    "witness": [
+      "DOWN",
+      "LEFT",
+      "UP",
+      "UP"
+    ],
+    "slack": -2,
+    "feasible": false,
+    "expanded": 26,
+    "node_limit": 50000,
+    "seconds": 3.91670037060976e-05,
+    "reason": "goal",
+    "verified": true
+  }
+]

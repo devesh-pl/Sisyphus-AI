@@ -1,0 +1,98 @@
+[
+  {
+    "episode": "a8fc867caf544044b867297d2996774e",
+    "game": "dungeon",
+    "layout": "tutorial",
+    "variant": "C0",
+    "case": "model_smoke",
+    "mode": "LIVE"
+  },
+  {
+    "episode": "2882ad8665484e0d930f1e7a62d31f75",
+    "game": "puzzle",
+    "layout": "easy",
+    "variant": "C0",
+    "case": "model_smoke",
+    "mode": "LIVE"
+  },
+  {
+    "episode": "f7661ef10c184d7eb5c8e18090d7ffec",
+    "game": "vault",
+    "layout": "short",
+    "variant": "C0",
+    "case": "exit_check",
+    "mode": "LIVE"
+  },
+  {
+    "episode": "a32ea651b86f4a7ea25af79ca78acb5d",
+    "game": "vault",
+    "layout": "short",
+    "variant": "C2",
+    "case": "exit_check",
+    "mode": "LIVE"
+  },
+  {
+    "episode": "a1be468941274694b51b77a800226ff3",
+    "game": "vault",
+    "layout": "short",
+    "variant": "C2",
+    "case": "exit_check",
+    "mode": "LIVE"
+  },
+  {
+    "episode": "b636457fe54348c195581aa545ec888d",
+    "game": "vault",
+    "layout": "short",
+    "variant": "C0",
+    "case": "exit_check",
+    "mode": "LIVE"
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "game": "dungeon",
+    "layout": "easy",
+    "variant": "C0",
+    "case": "keyboard_witness",
+    "mode": "HUMAN"
+  },
+  {
+    "episode": "572da5e8509c4a9281a69a86287c72be",
+    "game": "puzzle",
+    "layout": "easy",
+    "variant": "C0",
+    "case": "keyboard_witness",
+    "mode": "HUMAN"
+  },
+  {
+    "episode": "39a6db92682a4ba5ac707936c90c5b00",
+    "game": "dungeon",
+    "layout": "sealed",
+    "variant": "C0",
+    "case": "initially_impossible",
+    "mode": "HUMAN"
+  },
+  {
+    "episode": "3a55bb28171347b5b4a650068e54f20e",
+    "game": "puzzle",
+    "layout": "easy",
+    "variant": "C0",
+    "case": "deadlock",
+    "mode": "HUMAN"
+  },
+  {
+    "episode": "6cc31d6e51334635ae7a9d71286b3af9",
+    "game": "puzzle",
+    "layout": "easy",
+    "variant": "C0",
+    "case": "recoverable",
+    "mode": "HUMAN"
+  },
+  {
+    "episode": "9692a80177344c3fb5e5891e71370efa",
+    "game": "dungeon",
+    "layout": "easy",
+    "variant": "C0",
+    "case": "sequencing",
+    "mode": "HUMAN"
+  }
+]

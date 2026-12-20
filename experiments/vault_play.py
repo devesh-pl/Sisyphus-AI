@@ -30,9 +30,9 @@ SAMPLING = {"temperature": 0, "seed": 42, "max_tokens": 32, "response_format": {
             "type": "json_schema", "json_schema": {"name": "action", "schema": SCHEMA}}}
 
 
-def request(user: str):
+def request(user: str, system=SYSTEM):
     """Send the exact saved public messages. Grammar restricts syntax and vocabulary only."""
-    return chat({"model": MODEL, "messages": [{"role": "system", "content": SYSTEM},
+    return chat({"model": MODEL, "messages": [{"role": "system", "content": system},
                  {"role": "user", "content": user}], **SAMPLING})
 
 

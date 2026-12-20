@@ -29,6 +29,8 @@ def fingerprint(game: Game) -> str:
     s = game.state
     record = [game.layout.map_id, game.layout.seed, game.layout.budget, s.player,
               sorted(s.collected), s.door_open, s.remaining, s.ending]
+    if hasattr(s,"crates"):
+        record.extend([s.powered,sorted(s.crates)])
     return hashlib.sha256(json.dumps(record, separators=(",", ":")).encode()).hexdigest()
 
 

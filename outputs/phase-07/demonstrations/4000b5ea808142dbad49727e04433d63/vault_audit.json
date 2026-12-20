@@ -1,0 +1,21 @@
+{
+  "session": "344bff4e122b4201b0f38e567b112ba8",
+  "episode": "4000b5ea808142dbad49727e04433d63",
+  "game": "The Dungeon v1",
+  "map_id": "dungeon-v1-c0c3fbe0c9698e65a46e0b5b465d89cf3ea17cbb2ca494d6e713bbe6b1e1507a",
+  "budget": 32,
+  "seed": 42,
+  "orientation": "original",
+  "source": "human_console",
+  "model": null,
+  "replay": false,
+  "state": "RELEASED",
+  "utc": "2026-12-19T15:47:08.297588+00:00",
+  "ending": "victory",
+  "verified": true,
+  "eligible": true,
+  "release_count": 1,
+  "reason": "verified_victory",
+  "verification_id": "07408574587c423db3daad8f3e5b4245",
+  "key_id": "a9fe49dcd8d61279bfe6f223"
+}

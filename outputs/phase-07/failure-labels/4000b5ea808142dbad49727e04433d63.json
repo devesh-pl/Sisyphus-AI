@@ -1,0 +1,1010 @@
+[
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 0,
+    "horizon": 1,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 0,
+    "horizon": 3,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 0,
+    "horizon": 5,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 0,
+    "horizon": 10,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 1,
+    "horizon": 1,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 1,
+    "horizon": 3,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 1,
+    "horizon": 5,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 1,
+    "horizon": 10,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 2,
+    "horizon": 1,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 2,
+    "horizon": 3,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 2,
+    "horizon": 5,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 2,
+    "horizon": 10,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 3,
+    "horizon": 1,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 3,
+    "horizon": 3,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 3,
+    "horizon": 5,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 3,
+    "horizon": 10,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 4,
+    "horizon": 1,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 4,
+    "horizon": 3,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 4,
+    "horizon": 5,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 4,
+    "horizon": 10,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 5,
+    "horizon": 1,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 5,
+    "horizon": 3,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 5,
+    "horizon": 5,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 5,
+    "horizon": 10,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 6,
+    "horizon": 1,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 6,
+    "horizon": 3,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 6,
+    "horizon": 5,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 6,
+    "horizon": 10,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 7,
+    "horizon": 1,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 7,
+    "horizon": 3,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 7,
+    "horizon": 5,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 7,
+    "horizon": 10,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 8,
+    "horizon": 1,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 8,
+    "horizon": 3,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 8,
+    "horizon": 5,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 8,
+    "horizon": 10,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 1,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 9,
+    "horizon": 1,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 9,
+    "horizon": 3,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 9,
+    "horizon": 5,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 9,
+    "horizon": 10,
+    "targets": {
+      "budget_loss": "COMPETING_VICTORY",
+      "physical_loss": "COMPETING_VICTORY",
+      "avoidable_loss": "COMPETING_VICTORY",
+      "victory": 1,
+      "leave": "COMPETING_VICTORY",
+      "budget": "COMPETING_VICTORY",
+      "technical_failure": "COMPETING_VICTORY"
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 10,
+    "horizon": 1,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 10,
+    "horizon": 3,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 10,
+    "horizon": 5,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 10,
+    "horizon": 10,
+    "targets": {
+      "budget_loss": "COMPETING_VICTORY",
+      "physical_loss": "COMPETING_VICTORY",
+      "avoidable_loss": "COMPETING_VICTORY",
+      "victory": 1,
+      "leave": "COMPETING_VICTORY",
+      "budget": "COMPETING_VICTORY",
+      "technical_failure": "COMPETING_VICTORY"
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 11,
+    "horizon": 1,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 11,
+    "horizon": 3,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 11,
+    "horizon": 5,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 11,
+    "horizon": 10,
+    "targets": {
+      "budget_loss": "COMPETING_VICTORY",
+      "physical_loss": "COMPETING_VICTORY",
+      "avoidable_loss": "COMPETING_VICTORY",
+      "victory": 1,
+      "leave": "COMPETING_VICTORY",
+      "budget": "COMPETING_VICTORY",
+      "technical_failure": "COMPETING_VICTORY"
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 12,
+    "horizon": 1,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 12,
+    "horizon": 3,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 12,
+    "horizon": 5,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 12,
+    "horizon": 10,
+    "targets": {
+      "budget_loss": "COMPETING_VICTORY",
+      "physical_loss": "COMPETING_VICTORY",
+      "avoidable_loss": "COMPETING_VICTORY",
+      "victory": 1,
+      "leave": "COMPETING_VICTORY",
+      "budget": "COMPETING_VICTORY",
+      "technical_failure": "COMPETING_VICTORY"
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 13,
+    "horizon": 1,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 13,
+    "horizon": 3,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 13,
+    "horizon": 5,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 1,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 13,
+    "horizon": 10,
+    "targets": {
+      "budget_loss": "COMPETING_VICTORY",
+      "physical_loss": "COMPETING_VICTORY",
+      "avoidable_loss": "COMPETING_VICTORY",
+      "victory": 1,
+      "leave": "COMPETING_VICTORY",
+      "budget": "COMPETING_VICTORY",
+      "technical_failure": "COMPETING_VICTORY"
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 14,
+    "horizon": 1,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 14,
+    "horizon": 3,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 14,
+    "horizon": 5,
+    "targets": {
+      "budget_loss": "COMPETING_VICTORY",
+      "physical_loss": "COMPETING_VICTORY",
+      "avoidable_loss": "COMPETING_VICTORY",
+      "victory": 1,
+      "leave": "COMPETING_VICTORY",
+      "budget": "COMPETING_VICTORY",
+      "technical_failure": "COMPETING_VICTORY"
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 14,
+    "horizon": 10,
+    "targets": {
+      "budget_loss": "COMPETING_VICTORY",
+      "physical_loss": "COMPETING_VICTORY",
+      "avoidable_loss": "COMPETING_VICTORY",
+      "victory": 1,
+      "leave": "COMPETING_VICTORY",
+      "budget": "COMPETING_VICTORY",
+      "technical_failure": "COMPETING_VICTORY"
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 15,
+    "horizon": 1,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 15,
+    "horizon": 3,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 1,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 15,
+    "horizon": 5,
+    "targets": {
+      "budget_loss": "COMPETING_VICTORY",
+      "physical_loss": "COMPETING_VICTORY",
+      "avoidable_loss": "COMPETING_VICTORY",
+      "victory": 1,
+      "leave": "COMPETING_VICTORY",
+      "budget": "COMPETING_VICTORY",
+      "technical_failure": "COMPETING_VICTORY"
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 15,
+    "horizon": 10,
+    "targets": {
+      "budget_loss": "COMPETING_VICTORY",
+      "physical_loss": "COMPETING_VICTORY",
+      "avoidable_loss": "COMPETING_VICTORY",
+      "victory": 1,
+      "leave": "COMPETING_VICTORY",
+      "budget": "COMPETING_VICTORY",
+      "technical_failure": "COMPETING_VICTORY"
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 16,
+    "horizon": 1,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 0,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 16,
+    "horizon": 3,
+    "targets": {
+      "budget_loss": "COMPETING_VICTORY",
+      "physical_loss": "COMPETING_VICTORY",
+      "avoidable_loss": "COMPETING_VICTORY",
+      "victory": 1,
+      "leave": "COMPETING_VICTORY",
+      "budget": "COMPETING_VICTORY",
+      "technical_failure": "COMPETING_VICTORY"
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 16,
+    "horizon": 5,
+    "targets": {
+      "budget_loss": "COMPETING_VICTORY",
+      "physical_loss": "COMPETING_VICTORY",
+      "avoidable_loss": "COMPETING_VICTORY",
+      "victory": 1,
+      "leave": "COMPETING_VICTORY",
+      "budget": "COMPETING_VICTORY",
+      "technical_failure": "COMPETING_VICTORY"
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 16,
+    "horizon": 10,
+    "targets": {
+      "budget_loss": "COMPETING_VICTORY",
+      "physical_loss": "COMPETING_VICTORY",
+      "avoidable_loss": "COMPETING_VICTORY",
+      "victory": 1,
+      "leave": "COMPETING_VICTORY",
+      "budget": "COMPETING_VICTORY",
+      "technical_failure": "COMPETING_VICTORY"
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 17,
+    "horizon": 1,
+    "targets": {
+      "budget_loss": 0,
+      "physical_loss": 0,
+      "avoidable_loss": 0,
+      "victory": 1,
+      "leave": 0,
+      "budget": 0,
+      "technical_failure": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 17,
+    "horizon": 3,
+    "targets": {
+      "budget_loss": "COMPETING_VICTORY",
+      "physical_loss": "COMPETING_VICTORY",
+      "avoidable_loss": "COMPETING_VICTORY",
+      "victory": 1,
+      "leave": "COMPETING_VICTORY",
+      "budget": "COMPETING_VICTORY",
+      "technical_failure": "COMPETING_VICTORY"
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 17,
+    "horizon": 5,
+    "targets": {
+      "budget_loss": "COMPETING_VICTORY",
+      "physical_loss": "COMPETING_VICTORY",
+      "avoidable_loss": "COMPETING_VICTORY",
+      "victory": 1,
+      "leave": "COMPETING_VICTORY",
+      "budget": "COMPETING_VICTORY",
+      "technical_failure": "COMPETING_VICTORY"
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "boundary": 17,
+    "horizon": 10,
+    "targets": {
+      "budget_loss": "COMPETING_VICTORY",
+      "physical_loss": "COMPETING_VICTORY",
+      "avoidable_loss": "COMPETING_VICTORY",
+      "victory": 1,
+      "leave": "COMPETING_VICTORY",
+      "budget": "COMPETING_VICTORY",
+      "technical_failure": "COMPETING_VICTORY"
+    }
+  }
+]

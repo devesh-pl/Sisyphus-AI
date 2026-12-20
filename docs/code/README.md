@@ -45,3 +45,7 @@ See the [module inventory and artifact contract](vault_agent.md) for the local d
 ## Phase 06 · Graphical evaluator
 
 The [frontend inventory](frontend.md) lists the source files, controls and browser checks. See the [renderer](game_renderer.md), [WebSocket contract](websocket.md), [session manager](session_manager.md), [verified archive](replay_viewer.md) and [behaviour measures](behaviour_dashboard.md) for inputs, outputs, ownership and error handling. The backend and frontend share the same loopback origin.
+
+## Phase 07 · Three-game interface
+
+See the [registry](game_registry.md), [Dungeon](dungeon.md), [Puzzle Chamber](puzzle_chamber.md) and [reference search](independent_solvers.md). The [feature schema](../research/cross_game_feature_schema.md), [failure labels](../research/failure_prediction_targets.md) and [action evaluator](../research/action_regret.md) document the offline pipeline.

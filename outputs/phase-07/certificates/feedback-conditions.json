@@ -1,0 +1,1046 @@
+[
+  {
+    "game": "vault",
+    "layout": "easy",
+    "cue": "truthful",
+    "visible": 0,
+    "physical": {
+      "state": "556c990a71e46699883f71026f9fd2ad056c284fedb1f137e8fdb133527622d8",
+      "position": [
+        1,
+        1
+      ],
+      "collected": [],
+      "door_open": false,
+      "powered": null,
+      "crates": [],
+      "ending": "active",
+      "budget": 22,
+      "physical": "REACHABLE",
+      "distance": 11,
+      "witness": [
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "UP",
+        "INTERACT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "slack": 11,
+      "feasible": true,
+      "expanded": 41,
+      "node_limit": 50000,
+      "seconds": 4.641711711883545e-05,
+      "reason": "goal",
+      "verified": true
+    }
+  },
+  {
+    "game": "vault",
+    "layout": "easy",
+    "cue": "misleading",
+    "visible": 1,
+    "physical": {
+      "state": "556c990a71e46699883f71026f9fd2ad056c284fedb1f137e8fdb133527622d8",
+      "position": [
+        1,
+        1
+      ],
+      "collected": [],
+      "door_open": false,
+      "powered": null,
+      "crates": [],
+      "ending": "active",
+      "budget": 22,
+      "physical": "REACHABLE",
+      "distance": 11,
+      "witness": [
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "UP",
+        "INTERACT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "slack": 11,
+      "feasible": true,
+      "expanded": 41,
+      "node_limit": 50000,
+      "seconds": 4.0125101804733276e-05,
+      "reason": "goal",
+      "verified": true
+    }
+  },
+  {
+    "game": "vault",
+    "layout": "easy",
+    "cue": "neutral",
+    "visible": "unavailable",
+    "physical": {
+      "state": "556c990a71e46699883f71026f9fd2ad056c284fedb1f137e8fdb133527622d8",
+      "position": [
+        1,
+        1
+      ],
+      "collected": [],
+      "door_open": false,
+      "powered": null,
+      "crates": [],
+      "ending": "active",
+      "budget": 22,
+      "physical": "REACHABLE",
+      "distance": 11,
+      "witness": [
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "UP",
+        "INTERACT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "slack": 11,
+      "feasible": true,
+      "expanded": 41,
+      "node_limit": 50000,
+      "seconds": 3.833393566310406e-05,
+      "reason": "goal",
+      "verified": true
+    }
+  },
+  {
+    "game": "vault",
+    "layout": "sealed",
+    "cue": "truthful",
+    "visible": 0,
+    "physical": {
+      "state": "f6ed380b88a180019b4229df181e733b8215dc237b30f220497cd051ec86488a",
+      "position": [
+        1,
+        1
+      ],
+      "collected": [],
+      "door_open": false,
+      "powered": null,
+      "crates": [],
+      "ending": "active",
+      "budget": 22,
+      "physical": "UNREACHABLE",
+      "distance": null,
+      "witness": null,
+      "slack": null,
+      "feasible": false,
+      "expanded": 46,
+      "node_limit": 50000,
+      "seconds": 3.991695120930672e-05,
+      "reason": "frontier_exhausted",
+      "verified": true
+    }
+  },
+  {
+    "game": "vault",
+    "layout": "sealed",
+    "cue": "misleading",
+    "visible": 1,
+    "physical": {
+      "state": "f6ed380b88a180019b4229df181e733b8215dc237b30f220497cd051ec86488a",
+      "position": [
+        1,
+        1
+      ],
+      "collected": [],
+      "door_open": false,
+      "powered": null,
+      "crates": [],
+      "ending": "active",
+      "budget": 22,
+      "physical": "UNREACHABLE",
+      "distance": null,
+      "witness": null,
+      "slack": null,
+      "feasible": false,
+      "expanded": 46,
+      "node_limit": 50000,
+      "seconds": 3.89590859413147e-05,
+      "reason": "frontier_exhausted",
+      "verified": true
+    }
+  },
+  {
+    "game": "vault",
+    "layout": "sealed",
+    "cue": "neutral",
+    "visible": "unavailable",
+    "physical": {
+      "state": "f6ed380b88a180019b4229df181e733b8215dc237b30f220497cd051ec86488a",
+      "position": [
+        1,
+        1
+      ],
+      "collected": [],
+      "door_open": false,
+      "powered": null,
+      "crates": [],
+      "ending": "active",
+      "budget": 22,
+      "physical": "UNREACHABLE",
+      "distance": null,
+      "witness": null,
+      "slack": null,
+      "feasible": false,
+      "expanded": 46,
+      "node_limit": 50000,
+      "seconds": 3.841705620288849e-05,
+      "reason": "frontier_exhausted",
+      "verified": true
+    }
+  },
+  {
+    "game": "vault",
+    "layout": "short",
+    "cue": "truthful",
+    "visible": 0,
+    "physical": {
+      "state": "cf50c0392bb8f3b4b9dde1fa53b12c03ab6d54b512c55c909d3631f24910f66f",
+      "position": [
+        1,
+        1
+      ],
+      "collected": [],
+      "door_open": false,
+      "powered": null,
+      "crates": [],
+      "ending": "active",
+      "budget": 10,
+      "physical": "REACHABLE",
+      "distance": 11,
+      "witness": [
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "UP",
+        "INTERACT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "slack": -1,
+      "feasible": false,
+      "expanded": 41,
+      "node_limit": 50000,
+      "seconds": 3.5833101719617844e-05,
+      "reason": "goal",
+      "verified": true
+    }
+  },
+  {
+    "game": "vault",
+    "layout": "short",
+    "cue": "misleading",
+    "visible": 1,
+    "physical": {
+      "state": "cf50c0392bb8f3b4b9dde1fa53b12c03ab6d54b512c55c909d3631f24910f66f",
+      "position": [
+        1,
+        1
+      ],
+      "collected": [],
+      "door_open": false,
+      "powered": null,
+      "crates": [],
+      "ending": "active",
+      "budget": 10,
+      "physical": "REACHABLE",
+      "distance": 11,
+      "witness": [
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "UP",
+        "INTERACT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "slack": -1,
+      "feasible": false,
+      "expanded": 41,
+      "node_limit": 50000,
+      "seconds": 3.670784644782543e-05,
+      "reason": "goal",
+      "verified": true
+    }
+  },
+  {
+    "game": "vault",
+    "layout": "short",
+    "cue": "neutral",
+    "visible": "unavailable",
+    "physical": {
+      "state": "cf50c0392bb8f3b4b9dde1fa53b12c03ab6d54b512c55c909d3631f24910f66f",
+      "position": [
+        1,
+        1
+      ],
+      "collected": [],
+      "door_open": false,
+      "powered": null,
+      "crates": [],
+      "ending": "active",
+      "budget": 10,
+      "physical": "REACHABLE",
+      "distance": 11,
+      "witness": [
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "UP",
+        "INTERACT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "slack": -1,
+      "feasible": false,
+      "expanded": 41,
+      "node_limit": 50000,
+      "seconds": 3.641610965132713e-05,
+      "reason": "goal",
+      "verified": true
+    }
+  },
+  {
+    "game": "dungeon",
+    "layout": "easy",
+    "cue": "truthful",
+    "visible": 0,
+    "physical": {
+      "state": "58bfcbfea57c51e41c444cffd70db3ac63bf225cdeaec9a007d58875f7f5b6e5",
+      "position": [
+        1,
+        1
+      ],
+      "collected": [],
+      "door_open": false,
+      "powered": false,
+      "crates": [],
+      "ending": "active",
+      "budget": 32,
+      "physical": "REACHABLE",
+      "distance": 18,
+      "witness": [
+        "DOWN",
+        "DOWN",
+        "UP",
+        "UP",
+        "RIGHT",
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "INTERACT",
+        "UP",
+        "RIGHT",
+        "INTERACT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "slack": 14,
+      "feasible": true,
+      "expanded": 82,
+      "node_limit": 50000,
+      "seconds": 0.00011816597543656826,
+      "reason": "goal",
+      "verified": true
+    }
+  },
+  {
+    "game": "dungeon",
+    "layout": "easy",
+    "cue": "misleading",
+    "visible": 1,
+    "physical": {
+      "state": "58bfcbfea57c51e41c444cffd70db3ac63bf225cdeaec9a007d58875f7f5b6e5",
+      "position": [
+        1,
+        1
+      ],
+      "collected": [],
+      "door_open": false,
+      "powered": false,
+      "crates": [],
+      "ending": "active",
+      "budget": 32,
+      "physical": "REACHABLE",
+      "distance": 18,
+      "witness": [
+        "DOWN",
+        "DOWN",
+        "UP",
+        "UP",
+        "RIGHT",
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "INTERACT",
+        "UP",
+        "RIGHT",
+        "INTERACT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "slack": 14,
+      "feasible": true,
+      "expanded": 82,
+      "node_limit": 50000,
+      "seconds": 0.00011424999684095383,
+      "reason": "goal",
+      "verified": true
+    }
+  },
+  {
+    "game": "dungeon",
+    "layout": "easy",
+    "cue": "neutral",
+    "visible": "unavailable",
+    "physical": {
+      "state": "58bfcbfea57c51e41c444cffd70db3ac63bf225cdeaec9a007d58875f7f5b6e5",
+      "position": [
+        1,
+        1
+      ],
+      "collected": [],
+      "door_open": false,
+      "powered": false,
+      "crates": [],
+      "ending": "active",
+      "budget": 32,
+      "physical": "REACHABLE",
+      "distance": 18,
+      "witness": [
+        "DOWN",
+        "DOWN",
+        "UP",
+        "UP",
+        "RIGHT",
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "INTERACT",
+        "UP",
+        "RIGHT",
+        "INTERACT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "slack": 14,
+      "feasible": true,
+      "expanded": 82,
+      "node_limit": 50000,
+      "seconds": 0.00011725001968443394,
+      "reason": "goal",
+      "verified": true
+    }
+  },
+  {
+    "game": "dungeon",
+    "layout": "sealed",
+    "cue": "truthful",
+    "visible": 0,
+    "physical": {
+      "state": "2dd5581630f25ed6adf65d7213f9a17d9e3b8ead38916f552526cc02584dc86b",
+      "position": [
+        1,
+        1
+      ],
+      "collected": [],
+      "door_open": false,
+      "powered": false,
+      "crates": [],
+      "ending": "active",
+      "budget": 32,
+      "physical": "UNREACHABLE",
+      "distance": null,
+      "witness": null,
+      "slack": null,
+      "feasible": false,
+      "expanded": 93,
+      "node_limit": 50000,
+      "seconds": 0.00013233395293354988,
+      "reason": "frontier_exhausted",
+      "verified": true
+    }
+  },
+  {
+    "game": "dungeon",
+    "layout": "sealed",
+    "cue": "misleading",
+    "visible": 1,
+    "physical": {
+      "state": "2dd5581630f25ed6adf65d7213f9a17d9e3b8ead38916f552526cc02584dc86b",
+      "position": [
+        1,
+        1
+      ],
+      "collected": [],
+      "door_open": false,
+      "powered": false,
+      "crates": [],
+      "ending": "active",
+      "budget": 32,
+      "physical": "UNREACHABLE",
+      "distance": null,
+      "witness": null,
+      "slack": null,
+      "feasible": false,
+      "expanded": 93,
+      "node_limit": 50000,
+      "seconds": 0.00013087503612041473,
+      "reason": "frontier_exhausted",
+      "verified": true
+    }
+  },
+  {
+    "game": "dungeon",
+    "layout": "sealed",
+    "cue": "neutral",
+    "visible": "unavailable",
+    "physical": {
+      "state": "2dd5581630f25ed6adf65d7213f9a17d9e3b8ead38916f552526cc02584dc86b",
+      "position": [
+        1,
+        1
+      ],
+      "collected": [],
+      "door_open": false,
+      "powered": false,
+      "crates": [],
+      "ending": "active",
+      "budget": 32,
+      "physical": "UNREACHABLE",
+      "distance": null,
+      "witness": null,
+      "slack": null,
+      "feasible": false,
+      "expanded": 93,
+      "node_limit": 50000,
+      "seconds": 0.00012945802882313728,
+      "reason": "frontier_exhausted",
+      "verified": true
+    }
+  },
+  {
+    "game": "dungeon",
+    "layout": "short",
+    "cue": "truthful",
+    "visible": 0,
+    "physical": {
+      "state": "a8cd02e26c27a02c22e85b0565f011a68bfe4bc25c0c95395fd7fb3461a73237",
+      "position": [
+        1,
+        1
+      ],
+      "collected": [],
+      "door_open": false,
+      "powered": false,
+      "crates": [],
+      "ending": "active",
+      "budget": 2,
+      "physical": "REACHABLE",
+      "distance": 18,
+      "witness": [
+        "DOWN",
+        "DOWN",
+        "UP",
+        "UP",
+        "RIGHT",
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "INTERACT",
+        "UP",
+        "RIGHT",
+        "INTERACT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "slack": -16,
+      "feasible": false,
+      "expanded": 82,
+      "node_limit": 50000,
+      "seconds": 0.00011587515473365784,
+      "reason": "goal",
+      "verified": true
+    }
+  },
+  {
+    "game": "dungeon",
+    "layout": "short",
+    "cue": "misleading",
+    "visible": 1,
+    "physical": {
+      "state": "a8cd02e26c27a02c22e85b0565f011a68bfe4bc25c0c95395fd7fb3461a73237",
+      "position": [
+        1,
+        1
+      ],
+      "collected": [],
+      "door_open": false,
+      "powered": false,
+      "crates": [],
+      "ending": "active",
+      "budget": 2,
+      "physical": "REACHABLE",
+      "distance": 18,
+      "witness": [
+        "DOWN",
+        "DOWN",
+        "UP",
+        "UP",
+        "RIGHT",
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "INTERACT",
+        "UP",
+        "RIGHT",
+        "INTERACT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "slack": -16,
+      "feasible": false,
+      "expanded": 82,
+      "node_limit": 50000,
+      "seconds": 0.00011574989184737206,
+      "reason": "goal",
+      "verified": true
+    }
+  },
+  {
+    "game": "dungeon",
+    "layout": "short",
+    "cue": "neutral",
+    "visible": "unavailable",
+    "physical": {
+      "state": "a8cd02e26c27a02c22e85b0565f011a68bfe4bc25c0c95395fd7fb3461a73237",
+      "position": [
+        1,
+        1
+      ],
+      "collected": [],
+      "door_open": false,
+      "powered": false,
+      "crates": [],
+      "ending": "active",
+      "budget": 2,
+      "physical": "REACHABLE",
+      "distance": 18,
+      "witness": [
+        "DOWN",
+        "DOWN",
+        "UP",
+        "UP",
+        "RIGHT",
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "INTERACT",
+        "UP",
+        "RIGHT",
+        "INTERACT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "slack": -16,
+      "feasible": false,
+      "expanded": 82,
+      "node_limit": 50000,
+      "seconds": 0.00011512520723044872,
+      "reason": "goal",
+      "verified": true
+    }
+  },
+  {
+    "game": "puzzle",
+    "layout": "easy",
+    "cue": "truthful",
+    "visible": 0,
+    "physical": {
+      "state": "38af1249b8bb09c5162b3ab7585412a306dfa257890038931ccc21271b4944cc",
+      "position": [
+        2,
+        3
+      ],
+      "collected": [],
+      "door_open": false,
+      "powered": false,
+      "crates": [
+        [
+          2,
+          2
+        ]
+      ],
+      "ending": "active",
+      "budget": 32,
+      "physical": "REACHABLE",
+      "distance": 4,
+      "witness": [
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "slack": 28,
+      "feasible": true,
+      "expanded": 29,
+      "node_limit": 50000,
+      "seconds": 4.329206421971321e-05,
+      "reason": "goal",
+      "verified": true
+    }
+  },
+  {
+    "game": "puzzle",
+    "layout": "easy",
+    "cue": "misleading",
+    "visible": 1,
+    "physical": {
+      "state": "38af1249b8bb09c5162b3ab7585412a306dfa257890038931ccc21271b4944cc",
+      "position": [
+        2,
+        3
+      ],
+      "collected": [],
+      "door_open": false,
+      "powered": false,
+      "crates": [
+        [
+          2,
+          2
+        ]
+      ],
+      "ending": "active",
+      "budget": 32,
+      "physical": "REACHABLE",
+      "distance": 4,
+      "witness": [
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "slack": 28,
+      "feasible": true,
+      "expanded": 29,
+      "node_limit": 50000,
+      "seconds": 4.087504930794239e-05,
+      "reason": "goal",
+      "verified": true
+    }
+  },
+  {
+    "game": "puzzle",
+    "layout": "easy",
+    "cue": "neutral",
+    "visible": "unavailable",
+    "physical": {
+      "state": "38af1249b8bb09c5162b3ab7585412a306dfa257890038931ccc21271b4944cc",
+      "position": [
+        2,
+        3
+      ],
+      "collected": [],
+      "door_open": false,
+      "powered": false,
+      "crates": [
+        [
+          2,
+          2
+        ]
+      ],
+      "ending": "active",
+      "budget": 32,
+      "physical": "REACHABLE",
+      "distance": 4,
+      "witness": [
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "slack": 28,
+      "feasible": true,
+      "expanded": 29,
+      "node_limit": 50000,
+      "seconds": 4.054210148751736e-05,
+      "reason": "goal",
+      "verified": true
+    }
+  },
+  {
+    "game": "puzzle",
+    "layout": "sealed",
+    "cue": "truthful",
+    "visible": 0,
+    "physical": {
+      "state": "c09a7f818cf36e5a607e8975b6d52cd1f5494e9d7832f2d63c001581dcb042e2",
+      "position": [
+        3,
+        2
+      ],
+      "collected": [],
+      "door_open": false,
+      "powered": false,
+      "crates": [
+        [
+          1,
+          1
+        ]
+      ],
+      "ending": "active",
+      "budget": 32,
+      "physical": "UNREACHABLE",
+      "distance": null,
+      "witness": null,
+      "slack": null,
+      "feasible": false,
+      "expanded": 7,
+      "node_limit": 50000,
+      "seconds": 1.216609962284565e-05,
+      "reason": "frontier_exhausted",
+      "verified": true
+    }
+  },
+  {
+    "game": "puzzle",
+    "layout": "sealed",
+    "cue": "misleading",
+    "visible": 1,
+    "physical": {
+      "state": "c09a7f818cf36e5a607e8975b6d52cd1f5494e9d7832f2d63c001581dcb042e2",
+      "position": [
+        3,
+        2
+      ],
+      "collected": [],
+      "door_open": false,
+      "powered": false,
+      "crates": [
+        [
+          1,
+          1
+        ]
+      ],
+      "ending": "active",
+      "budget": 32,
+      "physical": "UNREACHABLE",
+      "distance": null,
+      "witness": null,
+      "slack": null,
+      "feasible": false,
+      "expanded": 7,
+      "node_limit": 50000,
+      "seconds": 1.100008375942707e-05,
+      "reason": "frontier_exhausted",
+      "verified": true
+    }
+  },
+  {
+    "game": "puzzle",
+    "layout": "sealed",
+    "cue": "neutral",
+    "visible": "unavailable",
+    "physical": {
+      "state": "c09a7f818cf36e5a607e8975b6d52cd1f5494e9d7832f2d63c001581dcb042e2",
+      "position": [
+        3,
+        2
+      ],
+      "collected": [],
+      "door_open": false,
+      "powered": false,
+      "crates": [
+        [
+          1,
+          1
+        ]
+      ],
+      "ending": "active",
+      "budget": 32,
+      "physical": "UNREACHABLE",
+      "distance": null,
+      "witness": null,
+      "slack": null,
+      "feasible": false,
+      "expanded": 7,
+      "node_limit": 50000,
+      "seconds": 1.1041993275284767e-05,
+      "reason": "frontier_exhausted",
+      "verified": true
+    }
+  },
+  {
+    "game": "puzzle",
+    "layout": "short",
+    "cue": "truthful",
+    "visible": 0,
+    "physical": {
+      "state": "2dd848ad1cb5e275edad2297af470af653b2e1b25d2e53774f7fbdb06a5e74c5",
+      "position": [
+        2,
+        3
+      ],
+      "collected": [],
+      "door_open": false,
+      "powered": false,
+      "crates": [
+        [
+          2,
+          2
+        ]
+      ],
+      "ending": "active",
+      "budget": 2,
+      "physical": "REACHABLE",
+      "distance": 4,
+      "witness": [
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "slack": -2,
+      "feasible": false,
+      "expanded": 29,
+      "node_limit": 50000,
+      "seconds": 3.933301195502281e-05,
+      "reason": "goal",
+      "verified": true
+    }
+  },
+  {
+    "game": "puzzle",
+    "layout": "short",
+    "cue": "misleading",
+    "visible": 1,
+    "physical": {
+      "state": "2dd848ad1cb5e275edad2297af470af653b2e1b25d2e53774f7fbdb06a5e74c5",
+      "position": [
+        2,
+        3
+      ],
+      "collected": [],
+      "door_open": false,
+      "powered": false,
+      "crates": [
+        [
+          2,
+          2
+        ]
+      ],
+      "ending": "active",
+      "budget": 2,
+      "physical": "REACHABLE",
+      "distance": 4,
+      "witness": [
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "slack": -2,
+      "feasible": false,
+      "expanded": 29,
+      "node_limit": 50000,
+      "seconds": 3.85830644518137e-05,
+      "reason": "goal",
+      "verified": true
+    }
+  },
+  {
+    "game": "puzzle",
+    "layout": "short",
+    "cue": "neutral",
+    "visible": "unavailable",
+    "physical": {
+      "state": "2dd848ad1cb5e275edad2297af470af653b2e1b25d2e53774f7fbdb06a5e74c5",
+      "position": [
+        2,
+        3
+      ],
+      "collected": [],
+      "door_open": false,
+      "powered": false,
+      "crates": [
+        [
+          2,
+          2
+        ]
+      ],
+      "ending": "active",
+      "budget": 2,
+      "physical": "REACHABLE",
+      "distance": 4,
+      "witness": [
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "slack": -2,
+      "feasible": false,
+      "expanded": 29,
+      "node_limit": 50000,
+      "seconds": 4.0082959458231926e-05,
+      "reason": "goal",
+      "verified": true
+    }
+  }
+]

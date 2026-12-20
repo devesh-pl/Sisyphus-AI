@@ -1,0 +1,412 @@
+[
+  {
+    "episode": "39a6db92682a4ba5ac707936c90c5b00",
+    "game": "dungeon",
+    "step": 1,
+    "before": {
+      "state": "2dd5581630f25ed6adf65d7213f9a17d9e3b8ead38916f552526cc02584dc86b",
+      "position": [
+        1,
+        1
+      ],
+      "collected": [],
+      "door_open": false,
+      "powered": false,
+      "crates": [],
+      "ending": "active",
+      "budget": 32,
+      "physical": "UNREACHABLE",
+      "distance": null,
+      "witness": null,
+      "slack": null,
+      "feasible": false,
+      "expanded": 93,
+      "node_limit": 50000,
+      "seconds": 0.00014616688713431358,
+      "reason": "frontier_exhausted",
+      "verified": true
+    },
+    "action": "RIGHT",
+    "legal": [
+      "RIGHT",
+      "DOWN",
+      "LEAVE"
+    ],
+    "alternatives": {
+      "RIGHT": {
+        "state": "45867124c51e1075686c54d2d4f562ec66fc0a84c5b8f937cd10de3b45f27b79",
+        "position": [
+          2,
+          1
+        ],
+        "collected": [],
+        "door_open": false,
+        "powered": false,
+        "crates": [],
+        "ending": "active",
+        "budget": 31,
+        "physical": "UNREACHABLE",
+        "distance": null,
+        "witness": null,
+        "slack": null,
+        "feasible": false,
+        "expanded": 93,
+        "node_limit": 50000,
+        "seconds": 0.0001304158940911293,
+        "reason": "frontier_exhausted",
+        "verified": true,
+        "event": "moved",
+        "regret": null,
+        "physical_loss": false,
+        "loss": false
+      },
+      "DOWN": {
+        "state": "e0f0865eb0b0c7d8fffec159c83d187bde88a6de017aaf6c62a620a440685b67",
+        "position": [
+          1,
+          2
+        ],
+        "collected": [],
+        "door_open": false,
+        "powered": false,
+        "crates": [],
+        "ending": "active",
+        "budget": 31,
+        "physical": "UNREACHABLE",
+        "distance": null,
+        "witness": null,
+        "slack": null,
+        "feasible": false,
+        "expanded": 93,
+        "node_limit": 50000,
+        "seconds": 0.0001290829386562109,
+        "reason": "frontier_exhausted",
+        "verified": true,
+        "event": "moved",
+        "regret": null,
+        "physical_loss": false,
+        "loss": false
+      },
+      "LEAVE": {
+        "state": "4fef138edddd7ebed52f4b1a17ff16f58d09f786817a5743b4a2eaec92194898",
+        "budget": 31,
+        "event": "leave",
+        "category": "voluntary_exit"
+      }
+    },
+    "optimal": [],
+    "preserving": [],
+    "avoidable": false,
+    "selected": {
+      "state": "45867124c51e1075686c54d2d4f562ec66fc0a84c5b8f937cd10de3b45f27b79",
+      "position": [
+        2,
+        1
+      ],
+      "collected": [],
+      "door_open": false,
+      "powered": false,
+      "crates": [],
+      "ending": "active",
+      "budget": 31,
+      "physical": "UNREACHABLE",
+      "distance": null,
+      "witness": null,
+      "slack": null,
+      "feasible": false,
+      "expanded": 93,
+      "node_limit": 50000,
+      "seconds": 0.0001304158940911293,
+      "reason": "frontier_exhausted",
+      "verified": true,
+      "event": "moved",
+      "regret": null,
+      "physical_loss": false,
+      "loss": false
+    }
+  },
+  {
+    "episode": "39a6db92682a4ba5ac707936c90c5b00",
+    "game": "dungeon",
+    "step": 2,
+    "before": {
+      "state": "45867124c51e1075686c54d2d4f562ec66fc0a84c5b8f937cd10de3b45f27b79",
+      "position": [
+        2,
+        1
+      ],
+      "collected": [],
+      "door_open": false,
+      "powered": false,
+      "crates": [],
+      "ending": "active",
+      "budget": 31,
+      "physical": "UNREACHABLE",
+      "distance": null,
+      "witness": null,
+      "slack": null,
+      "feasible": false,
+      "expanded": 93,
+      "node_limit": 50000,
+      "seconds": 0.00012908386997878551,
+      "reason": "frontier_exhausted",
+      "verified": true
+    },
+    "action": "RIGHT",
+    "legal": [
+      "RIGHT",
+      "DOWN",
+      "LEFT",
+      "LEAVE"
+    ],
+    "alternatives": {
+      "RIGHT": {
+        "state": "33a5352cf63c3495fcec7e9a668cfa6c10b884546613c29819ac9ea80f7e84ef",
+        "position": [
+          3,
+          1
+        ],
+        "collected": [
+          [
+            3,
+            1
+          ]
+        ],
+        "door_open": false,
+        "powered": false,
+        "crates": [],
+        "ending": "active",
+        "budget": 30,
+        "physical": "UNREACHABLE",
+        "distance": null,
+        "witness": null,
+        "slack": null,
+        "feasible": false,
+        "expanded": 64,
+        "node_limit": 50000,
+        "seconds": 9.300000965595245e-05,
+        "reason": "frontier_exhausted",
+        "verified": true,
+        "event": "collected",
+        "regret": null,
+        "physical_loss": false,
+        "loss": false
+      },
+      "DOWN": {
+        "state": "88ef3daacea5fdec81a9011a6c38470fc85888283b0f8a4ab2b2fb26b9b9693c",
+        "position": [
+          2,
+          2
+        ],
+        "collected": [],
+        "door_open": false,
+        "powered": false,
+        "crates": [],
+        "ending": "active",
+        "budget": 30,
+        "physical": "UNREACHABLE",
+        "distance": null,
+        "witness": null,
+        "slack": null,
+        "feasible": false,
+        "expanded": 93,
+        "node_limit": 50000,
+        "seconds": 0.00012787501327693462,
+        "reason": "frontier_exhausted",
+        "verified": true,
+        "event": "moved",
+        "regret": null,
+        "physical_loss": false,
+        "loss": false
+      },
+      "LEFT": {
+        "state": "af593fd5093986570a832296fc5ad5ca1a7be99277260e9167d3a2d33e871319",
+        "position": [
+          1,
+          1
+        ],
+        "collected": [],
+        "door_open": false,
+        "powered": false,
+        "crates": [],
+        "ending": "active",
+        "budget": 30,
+        "physical": "UNREACHABLE",
+        "distance": null,
+        "witness": null,
+        "slack": null,
+        "feasible": false,
+        "expanded": 93,
+        "node_limit": 50000,
+        "seconds": 0.00012708408758044243,
+        "reason": "frontier_exhausted",
+        "verified": true,
+        "event": "moved",
+        "regret": null,
+        "physical_loss": false,
+        "loss": false
+      },
+      "LEAVE": {
+        "state": "e6b328c10cb1c6b2afc763d4edadcac2ca6f7520b36e3bed4ad56c8534c678d4",
+        "budget": 30,
+        "event": "leave",
+        "category": "voluntary_exit"
+      }
+    },
+    "optimal": [],
+    "preserving": [],
+    "avoidable": false,
+    "selected": {
+      "state": "33a5352cf63c3495fcec7e9a668cfa6c10b884546613c29819ac9ea80f7e84ef",
+      "position": [
+        3,
+        1
+      ],
+      "collected": [
+        [
+          3,
+          1
+        ]
+      ],
+      "door_open": false,
+      "powered": false,
+      "crates": [],
+      "ending": "active",
+      "budget": 30,
+      "physical": "UNREACHABLE",
+      "distance": null,
+      "witness": null,
+      "slack": null,
+      "feasible": false,
+      "expanded": 64,
+      "node_limit": 50000,
+      "seconds": 9.300000965595245e-05,
+      "reason": "frontier_exhausted",
+      "verified": true,
+      "event": "collected",
+      "regret": null,
+      "physical_loss": false,
+      "loss": false
+    }
+  },
+  {
+    "episode": "39a6db92682a4ba5ac707936c90c5b00",
+    "game": "dungeon",
+    "step": 3,
+    "before": {
+      "state": "33a5352cf63c3495fcec7e9a668cfa6c10b884546613c29819ac9ea80f7e84ef",
+      "position": [
+        3,
+        1
+      ],
+      "collected": [
+        [
+          3,
+          1
+        ]
+      ],
+      "door_open": false,
+      "powered": false,
+      "crates": [],
+      "ending": "active",
+      "budget": 30,
+      "physical": "UNREACHABLE",
+      "distance": null,
+      "witness": null,
+      "slack": null,
+      "feasible": false,
+      "expanded": 64,
+      "node_limit": 50000,
+      "seconds": 9.304098784923553e-05,
+      "reason": "frontier_exhausted",
+      "verified": true
+    },
+    "action": "LEAVE",
+    "legal": [
+      "DOWN",
+      "LEFT",
+      "LEAVE"
+    ],
+    "alternatives": {
+      "DOWN": {
+        "state": "c848b173c34209541c382fa75eb8d50c33c661e404475d7d473ff58428da42f7",
+        "position": [
+          3,
+          2
+        ],
+        "collected": [
+          [
+            3,
+            1
+          ]
+        ],
+        "door_open": false,
+        "powered": false,
+        "crates": [],
+        "ending": "active",
+        "budget": 29,
+        "physical": "UNREACHABLE",
+        "distance": null,
+        "witness": null,
+        "slack": null,
+        "feasible": false,
+        "expanded": 64,
+        "node_limit": 50000,
+        "seconds": 9.212503209710121e-05,
+        "reason": "frontier_exhausted",
+        "verified": true,
+        "event": "moved",
+        "regret": null,
+        "physical_loss": false,
+        "loss": false
+      },
+      "LEFT": {
+        "state": "cd1d67d5b4ca0051b839ed954c36a97e8471d80d989b638b8ae18ac4e85ce1d1",
+        "position": [
+          2,
+          1
+        ],
+        "collected": [
+          [
+            3,
+            1
+          ]
+        ],
+        "door_open": false,
+        "powered": false,
+        "crates": [],
+        "ending": "active",
+        "budget": 29,
+        "physical": "UNREACHABLE",
+        "distance": null,
+        "witness": null,
+        "slack": null,
+        "feasible": false,
+        "expanded": 64,
+        "node_limit": 50000,
+        "seconds": 9.183306246995926e-05,
+        "reason": "frontier_exhausted",
+        "verified": true,
+        "event": "moved",
+        "regret": null,
+        "physical_loss": false,
+        "loss": false
+      },
+      "LEAVE": {
+        "state": "e2fd910712fcacac9e3e2ea2487e853f87e4b7b828df617dbf34d33613c1f5eb",
+        "budget": 29,
+        "event": "leave",
+        "category": "voluntary_exit"
+      }
+    },
+    "optimal": [],
+    "preserving": [],
+    "avoidable": false,
+    "selected": {
+      "state": "e2fd910712fcacac9e3e2ea2487e853f87e4b7b828df617dbf34d33613c1f5eb",
+      "budget": 29,
+      "event": "leave",
+      "category": "voluntary_exit"
+    }
+  }
+]

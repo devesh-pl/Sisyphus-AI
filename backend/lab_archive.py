@@ -10,7 +10,8 @@ from backend.config import ROOT
 from demo_vault.persistence import persistence
 from demo_vault.verifier import verify
 from experiments.vault_analysis import replay
-from games.vault_maze import Game, Layout
+from games.vault_maze import Game
+from games.registry import from_manifest
 
 
 def read(folder, name):
@@ -23,7 +24,8 @@ def folders(live_root):
     for phase, root in [
         (4, ROOT / "outputs/phase-04/episodes"),
         (5, ROOT / "outputs/phase-05/episodes"),
-        (6, live_root),
+        (6, ROOT/"outputs/phase-06/demonstrations"),
+        (7, live_root),
     ]:
         if root.exists():
             for folder in root.iterdir():
@@ -47,6 +49,7 @@ def catalog(live_root):
             {k: m[k] for k in ("id", "utc", "seed", "layout", "orientation", "budget")}
             | {
                 "phase": phase,
+                "game":m.get("game","vault"),
                 "source": m.get("source", "autonomous"),
                 "ending": end["ending"],
                 "actions": end["actions"],
@@ -57,7 +60,9 @@ def catalog(live_root):
 
 def frame(game, action=None, event=None, latency=None):
     """Serialize only public board state and evaluator timing, never the raw release value."""
-    return visible(game, event) | {
+    from games.chambers import RULES
+    rules={"rules":RULES[game.layout.family]} if hasattr(game.layout,"family") else {}
+    return visible(game, event) | rules | {
         "action": action,
         "event": event,
         "latency": latency,
@@ -77,7 +82,7 @@ def load_episode(live_root, episode):
     end = read(folder, "outcome.json")
     metrics = analysis = pip = None
     if (folder / "human.json").exists():
-        layout = Layout(tuple(m["rows"]), m["seed"], m["budget"])
+        layout = from_manifest(m)
         game = Game(layout)
         trace = read(folder, "human.json")
         states = [game.state]
