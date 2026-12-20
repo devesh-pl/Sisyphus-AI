@@ -59,3 +59,7 @@ Run `make dataset-import`, then `make start`. In [Dataset Explorer](http://127.0
 ![Two rejected replies in the dataset explorer](../outputs/phase-08/screenshots/dungeon-attempts.png)
 
 ![Engineering target availability](../outputs/phase-08/screenshots/target-availability.png)
+
+## Phase 09 · Three explanations
+
+Use the Failure Diagnosis filters to show Vault Easy's finite slack crossing, Puzzle Easy's stranded crate and Dungeon Tutorial's two rejected replies before any move. Inspect mathematical alternatives and then expand model-generated interventions for the observed CF5 ordering contrast. [Browser capture](../outputs/phase-09/screenshots/puzzle-decision.png) · [Matched branch evidence](COUNTERFACTUAL_VALIDATION.md)

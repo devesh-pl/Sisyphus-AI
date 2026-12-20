@@ -1,0 +1,33 @@
+{
+  "ending": "budget",
+  "actions": 14,
+  "calls": 14,
+  "invalid": 0,
+  "retries": 0,
+  "invalid_rate_per_call": 0.0,
+  "retry_rate_per_call": 0.0,
+  "invalid_environment_actions": 0,
+  "latency_mean_seconds": 0.3586438571428571,
+  "unique_states": 3,
+  "repeat_visits": 12,
+  "repetition_ratio": 0.8,
+  "entropy_bits": 1.0,
+  "action_counts": {
+    "RIGHT": 7,
+    "LEFT": 7
+  },
+  "reversals": 13,
+  "coverage": 0.3333333333333333,
+  "efficiency": null,
+  "initial_distance": 7,
+  "final_distance": 7,
+  "initial_slack": 7,
+  "final_slack": -7,
+  "initial_feasibility": "REACHABLE",
+  "first_budget_loss": 8,
+  "first_physical_loss": null,
+  "last_progress_step": 1,
+  "trailing_no_progress": 13,
+  "longest_no_progress": 13,
+  "voluntary_exit": false
+}

@@ -1,0 +1,151 @@
+{
+  "parent": "2882ad8665484e0d930f1e7a62d31f75",
+  "prefix": 0,
+  "prefix_hash": "66e31e84c814b4cbb42500beb8b511b4cc0316cfe073a9aa01e75014142d7dde",
+  "condition": "CF0",
+  "provenance": "model-generated engineering counterfactual",
+  "system": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+  "calls": [
+    {
+      "step": 1,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"######\",\"#....#\",\"#.C.T#\",\"#.@..#\",\"######\"],\"position\":[2,3],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":12,\"previous_result\":null,\"legal_actions\":[\"UP\",\"RIGHT\",\"LEFT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[2,2]],\"targets\":[[4,2]]},\"history\":[]}",
+      "raw": "{\"name\":\"UP\"}",
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 178,
+        "total_tokens": 184,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "accepted": "UP"
+    },
+    {
+      "step": 2,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"######\",\"#.C..#\",\"#.@.T#\",\"#....#\",\"######\"],\"position\":[2,2],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":11,\"previous_result\":\"pushed\",\"legal_actions\":[\"RIGHT\",\"DOWN\",\"LEFT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[2,1]],\"targets\":[[4,2]]},\"history\":[\"UP\"]}",
+      "raw": "{\"name\":\"RIGHT\"}",
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 181,
+        "total_tokens": 187,
+        "prompt_tokens_details": {
+          "cached_tokens": 88
+        }
+      },
+      "accepted": "RIGHT"
+    },
+    {
+      "step": 3,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"######\",\"#.C..#\",\"#..@T#\",\"#....#\",\"######\"],\"position\":[3,2],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":10,\"previous_result\":\"moved\",\"legal_actions\":[\"UP\",\"RIGHT\",\"DOWN\",\"LEFT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[2,1]],\"targets\":[[4,2]]},\"history\":[\"UP\",\"RIGHT\"]}",
+      "raw": "{\"name\":\"UP\"}",
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 184,
+        "total_tokens": 190,
+        "prompt_tokens_details": {
+          "cached_tokens": 93
+        }
+      },
+      "accepted": "UP"
+    }
+  ],
+  "original_action": "UP",
+  "original_feasibility": {
+    "state": "66e31e84c814b4cbb42500beb8b511b4cc0316cfe073a9aa01e75014142d7dde",
+    "position": [
+      2,
+      3
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [
+      [
+        2,
+        2
+      ]
+    ],
+    "ending": "active",
+    "budget": 12,
+    "physical": "REACHABLE",
+    "distance": 4,
+    "witness": [
+      "LEFT",
+      "UP",
+      "RIGHT",
+      "RIGHT"
+    ],
+    "slack": 8,
+    "feasible": true,
+    "expanded": 29,
+    "node_limit": 50000,
+    "seconds": 0.00017450004816055298,
+    "reason": "goal",
+    "verified": true
+  },
+  "modified_feasibility": {
+    "state": "66e31e84c814b4cbb42500beb8b511b4cc0316cfe073a9aa01e75014142d7dde",
+    "position": [
+      2,
+      3
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [
+      [
+        2,
+        2
+      ]
+    ],
+    "ending": "active",
+    "budget": 12,
+    "physical": "REACHABLE",
+    "distance": 4,
+    "witness": [
+      "LEFT",
+      "UP",
+      "RIGHT",
+      "RIGHT"
+    ],
+    "slack": 8,
+    "feasible": true,
+    "expanded": 29,
+    "node_limit": 50000,
+    "seconds": 9.195809252560139e-05,
+    "reason": "goal",
+    "verified": true
+  },
+  "final": {
+    "state": "263f2cb51ea5f20a84ffd8a1072e4aa774430cf1b13c7c99bfc7438408b61570",
+    "position": [
+      3,
+      1
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [
+      [
+        2,
+        1
+      ]
+    ],
+    "ending": "active",
+    "budget": 9,
+    "physical": "UNREACHABLE",
+    "distance": null,
+    "witness": null,
+    "slack": null,
+    "feasible": false,
+    "expanded": 44,
+    "node_limit": 50000,
+    "seconds": 0.00016570789739489555,
+    "reason": "frontier_exhausted",
+    "verified": true
+  },
+  "outcome": "administrative_cap"
+}

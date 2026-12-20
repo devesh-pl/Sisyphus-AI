@@ -1,0 +1,150 @@
+{
+  "parent": "0e9b28664b4e4a6ea5d26f10a22958a8",
+  "prefix": 0,
+  "prefix_hash": "76d757a116cd1d37a4eb418189c30e8b6874234c3064c5892069d7c87dcd91e8",
+  "condition": "CF0",
+  "provenance": "model-generated engineering counterfactual",
+  "system": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action.",
+  "calls": [
+    {
+      "step": 1,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"GD**@\"],\"position\":[4,0],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":10,\"previous_result\":null,\"legal_actions\":[\"LEFT\",\"LEAVE\"]},\"history\":[]}",
+      "raw": "{\"name\":\"LEFT\"}",
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 183,
+        "total_tokens": 189,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "accepted": "LEFT"
+    },
+    {
+      "step": 2,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"GD*@.\"],\"position\":[3,0],\"shards\":1,\"required\":2,\"door\":\"closed\",\"remaining\":9,\"previous_result\":\"collected\",\"legal_actions\":[\"RIGHT\",\"LEFT\",\"LEAVE\"]},\"history\":[\"LEFT\"]}",
+      "raw": "{\"name\":\"LEFT\"}",
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 186,
+        "total_tokens": 192,
+        "prompt_tokens_details": {
+          "cached_tokens": 134
+        }
+      },
+      "accepted": "LEFT"
+    },
+    {
+      "step": 3,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"GD@..\"],\"position\":[2,0],\"shards\":2,\"required\":2,\"door\":\"closed\",\"remaining\":8,\"previous_result\":\"collected\",\"legal_actions\":[\"RIGHT\",\"INTERACT\",\"LEAVE\"]},\"history\":[\"LEFT\",\"LEFT\"]}",
+      "raw": "{\"name\":\"INTERACT\"}",
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 189,
+        "total_tokens": 196,
+        "prompt_tokens_details": {
+          "cached_tokens": 134
+        }
+      },
+      "accepted": "INTERACT"
+    }
+  ],
+  "original_action": "LEFT",
+  "original_feasibility": {
+    "state": "76d757a116cd1d37a4eb418189c30e8b6874234c3064c5892069d7c87dcd91e8",
+    "position": [
+      4,
+      0
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": null,
+    "crates": [],
+    "ending": "active",
+    "budget": 10,
+    "physical": "REACHABLE",
+    "distance": 5,
+    "witness": [
+      "LEFT",
+      "LEFT",
+      "INTERACT",
+      "LEFT",
+      "LEFT"
+    ],
+    "slack": 5,
+    "feasible": true,
+    "expanded": 10,
+    "node_limit": 50000,
+    "seconds": 2.7749920263886452e-05,
+    "reason": "goal",
+    "verified": true
+  },
+  "modified_feasibility": {
+    "state": "76d757a116cd1d37a4eb418189c30e8b6874234c3064c5892069d7c87dcd91e8",
+    "position": [
+      4,
+      0
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": null,
+    "crates": [],
+    "ending": "active",
+    "budget": 10,
+    "physical": "REACHABLE",
+    "distance": 5,
+    "witness": [
+      "LEFT",
+      "LEFT",
+      "INTERACT",
+      "LEFT",
+      "LEFT"
+    ],
+    "slack": 5,
+    "feasible": true,
+    "expanded": 10,
+    "node_limit": 50000,
+    "seconds": 1.537497155368328e-05,
+    "reason": "goal",
+    "verified": true
+  },
+  "final": {
+    "state": "95611f0b051069661d3196dd5d22416df86c3992153286f265c7738b489a710a",
+    "position": [
+      2,
+      0
+    ],
+    "collected": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "door_open": true,
+    "powered": null,
+    "crates": [],
+    "ending": "active",
+    "budget": 7,
+    "physical": "REACHABLE",
+    "distance": 2,
+    "witness": [
+      "LEFT",
+      "LEFT"
+    ],
+    "slack": 5,
+    "feasible": true,
+    "expanded": 4,
+    "node_limit": 50000,
+    "seconds": 0.00012095808051526546,
+    "reason": "goal",
+    "verified": true
+  },
+  "outcome": "administrative_cap"
+}

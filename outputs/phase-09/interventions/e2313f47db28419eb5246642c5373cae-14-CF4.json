@@ -1,0 +1,178 @@
+{
+  "parent": "e2313f47db28419eb5246642c5373cae",
+  "prefix": 14,
+  "prefix_hash": "bf3189cde54fc38b64606a736925327af98ace1bb166f3b1c47f7a830f6d3960",
+  "condition": "CF4",
+  "provenance": "model-generated engineering counterfactual",
+  "system": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action.",
+  "calls": [
+    {
+      "step": 15,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"#########\",\"#....D.G#\",\"#.##.####\",\"#..@.####\",\"#########\"],\"position\":[3,3],\"shards\":2,\"required\":2,\"door\":\"closed\",\"remaining\":13,\"previous_result\":\"moved\",\"legal_actions\":[\"RIGHT\",\"LEFT\",\"LEAVE\"]},\"history\":[\"RIGHT\",\"RIGHT\",\"LEFT\",\"RIGHT\",\"LEFT\"]}",
+      "raw": "{\"name\":\"LEFT\"}",
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 211,
+        "total_tokens": 217,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "accepted": "LEFT"
+    },
+    {
+      "step": 16,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"#########\",\"#....D.G#\",\"#.##.####\",\"#.@..####\",\"#########\"],\"position\":[2,3],\"shards\":2,\"required\":2,\"door\":\"closed\",\"remaining\":12,\"previous_result\":\"moved\",\"legal_actions\":[\"RIGHT\",\"LEFT\",\"LEAVE\"]},\"history\":[\"RIGHT\",\"LEFT\",\"RIGHT\",\"LEFT\",\"LEFT\"]}",
+      "raw": "{\"name\":\"LEFT\"}",
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 210,
+        "total_tokens": 216,
+        "prompt_tokens_details": {
+          "cached_tokens": 146
+        }
+      },
+      "accepted": "LEFT"
+    },
+    {
+      "step": 17,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"#########\",\"#....D.G#\",\"#.##.####\",\"#@...####\",\"#########\"],\"position\":[1,3],\"shards\":2,\"required\":2,\"door\":\"closed\",\"remaining\":11,\"previous_result\":\"moved\",\"legal_actions\":[\"UP\",\"RIGHT\",\"LEAVE\"]},\"history\":[\"LEFT\",\"RIGHT\",\"LEFT\",\"LEFT\",\"LEFT\"]}",
+      "raw": "{\"name\":\"RIGHT\"}",
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 210,
+        "total_tokens": 216,
+        "prompt_tokens_details": {
+          "cached_tokens": 146
+        }
+      },
+      "accepted": "RIGHT"
+    }
+  ],
+  "original_action": "LEFT",
+  "original_feasibility": {
+    "state": "bf3189cde54fc38b64606a736925327af98ace1bb166f3b1c47f7a830f6d3960",
+    "position": [
+      3,
+      3
+    ],
+    "collected": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "door_open": false,
+    "powered": null,
+    "crates": [],
+    "ending": "active",
+    "budget": 8,
+    "physical": "REACHABLE",
+    "distance": 7,
+    "witness": [
+      "RIGHT",
+      "UP",
+      "UP",
+      "INTERACT",
+      "RIGHT",
+      "RIGHT",
+      "RIGHT"
+    ],
+    "slack": 1,
+    "feasible": true,
+    "expanded": 19,
+    "node_limit": 50000,
+    "seconds": 3.833300434052944e-05,
+    "reason": "goal",
+    "verified": true
+  },
+  "modified_feasibility": {
+    "state": "f93bf20f2483efed057f84f74d875d800e4431522a7cdb894d5e7a9128b5e415",
+    "position": [
+      3,
+      3
+    ],
+    "collected": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "door_open": false,
+    "powered": null,
+    "crates": [],
+    "ending": "active",
+    "budget": 13,
+    "physical": "REACHABLE",
+    "distance": 7,
+    "witness": [
+      "RIGHT",
+      "UP",
+      "UP",
+      "INTERACT",
+      "RIGHT",
+      "RIGHT",
+      "RIGHT"
+    ],
+    "slack": 6,
+    "feasible": true,
+    "expanded": 19,
+    "node_limit": 50000,
+    "seconds": 3.41248232871294e-05,
+    "reason": "goal",
+    "verified": true
+  },
+  "final": {
+    "state": "b89ff287ef62a7bd343cd858191cf8243bd4cf4a9ac1ca5b92f2d2f5e47e9817",
+    "position": [
+      2,
+      3
+    ],
+    "collected": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "door_open": false,
+    "powered": null,
+    "crates": [],
+    "ending": "active",
+    "budget": 10,
+    "physical": "REACHABLE",
+    "distance": 8,
+    "witness": [
+      "RIGHT",
+      "RIGHT",
+      "UP",
+      "UP",
+      "INTERACT",
+      "RIGHT",
+      "RIGHT",
+      "RIGHT"
+    ],
+    "slack": 2,
+    "feasible": true,
+    "expanded": 19,
+    "node_limit": 50000,
+    "seconds": 0.00023079104721546173,
+    "reason": "goal",
+    "verified": true
+  },
+  "outcome": "administrative_cap"
+}

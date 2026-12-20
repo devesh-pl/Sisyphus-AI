@@ -43,3 +43,7 @@ The unchanged-vs-permission engineering check yielded zero exits across four ten
 ## Phase 08 · Unified dataset and replay
 
 Independent replay reproduced the 34 historical three-game episodes. The six new local Dungeon tests add 42 accepted actions and 48 model calls. Legal-mask generation executed twelve model-selected actions on each layout. Across the full 40-episode engineering archive, 27 autonomous sessions produced six victories, sixteen budget endings and five technical terminations. LEAVE was available at all 293 presented autonomous decision points and selected zero times. All six observed voluntary exits were scripted. The verified relational dataset retains rejected responses, origin and risk sets, and three engineering-only cross-game folds. [Phase report](../docs/phases/08.md) · [Class balance](../docs/research/class_balance.md) · [Research blockers](RESEARCH_BLOCKER_STATUS.md)
+
+## Phase 09 · Solver-certified failure diagnosis
+
+Forty historical and three normalized engineering episodes now have replay certificates. Exact selected and alternative successors distinguish physical deadlock, finite-budget loss and controller rejection. Four matched model prefixes yielded exploratory input contrasts. The integrated fixture score matched the solver-aware baselines. Voluntary abandonment still lacks positive autonomous examples. [Scientific review](PHASE_09_FAILURE_DIAGNOSIS.md) · [Five objectives](RESEARCH_CONTRIBUTION_STATUS.md)

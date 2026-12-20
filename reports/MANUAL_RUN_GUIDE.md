@@ -204,3 +204,7 @@ make start
 ```
 
 Expect 40 episodes, 374 transitions, 414 observations and 298 attempts. Open [Dataset Explorer](http://127.0.0.1:8765/#dataset) and filter by phase, source, layout or ending. Each selected episode links to replay. Observable rows are in `outputs/phase-08/observable-features/rows.parquet`. Privileged measures, future targets, class-balance tables and figure CSVs have their own directories under `outputs/phase-08`. The manifest lists schemas, source checksums, missing fields and fingerprint. For a fresh rebuild, select a new absolute database file using `SISYPHUS_DB` for the same Make commands. A quarantined record is identified in the validation report; preserve its original bytes while investigating. [Schema and commands](../docs/code/dataset_export.md)
+
+## Phase 09 · Inspect failure evidence
+
+Run `make diagnosis-import diagnosis-test diagnosis-graphs`, then `make start`. Open [Failure Diagnosis](http://127.0.0.1:8765/#diagnosis). Select Puzzle and F03, jump before the decisive action and compare UP with LEFT. For a finite-budget loss select Vault Easy, and for technical termination select Dungeon and F07. Previous and Next replay observed states. The shortest witness and alternative board are evaluator evidence. Expand matched branches for separate model responses. Run `.venv/bin/python -m diagnosis.audit` after a Phase 08 database import to rebuild the target join and branch lineage.

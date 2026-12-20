@@ -1,0 +1,3 @@
+# Future failure readiness
+
+All 11,592 Phase 08 T1–T7 target rows joined to a historical episode and a decision boundary at horizons 1, 3, 5 and 10. Public repetition, entropy, reversal frequency, budget consumed, distinct action types, milestone inactivity and three-action progress velocity use only the prefix. Privileged slack, current action-menu recoverability and accumulated finite regret are separate. Pre-failure opportunities require an active feasible state; task-specific Phase 08 eligibility and censoring still apply. No classifier was fitted. The 30 model episodes include repeated deterministic runs and only one model family.

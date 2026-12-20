@@ -7,3 +7,7 @@
 | Cross-game generalization | PARTIALLY_RESOLVED | Three split manifests passed grouped isolation. One Puzzle test trajectory, one model family and zero autonomous exits preclude a transfer conclusion. [Readiness audit](CROSS_GAME_DATASET_READINESS.md) |
 
 Phase 08 closes the engineering gates for archive replay, prospective configuration and dataset construction. A future pilot requires a separate decision.
+
+## Phase 09
+
+Normalized Dungeon gameplay is RESOLVED for bounded legal autonomous execution. Voluntary abandonment remains INSUFFICIENT_EVIDENCE with zero model exits. Cross-game diagnosis is PARTIALLY_RESOLVED with three passing fixture panels and one model family. [Five-objective assessment](RESEARCH_CONTRIBUTION_STATUS.md)

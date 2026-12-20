@@ -1,0 +1,26 @@
+{
+  "certificates": 43,
+  "target_rows_joined": 11592,
+  "autonomous_continuations": {
+    "feasible": 177,
+    "budget_infeasible": 168,
+    "physical_impossibility": 33
+  },
+  "endings": {
+    "victory": 6,
+    "budget": 19,
+    "technical_failure": 5
+  },
+  "label_counts": {
+    "F04": 10,
+    "F05": 29,
+    "F11": 12,
+    "F06": 27,
+    "F07": 5,
+    "F09": 5,
+    "F03": 2,
+    "F02": 9,
+    "F01": 2,
+    "F10": 6
+  }
+}

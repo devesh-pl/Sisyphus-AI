@@ -1,0 +1,3 @@
+# Decision 0010 · Separate physical witnesses from behavioural branches
+
+Use immutable verified parent archives, a separately versioned SQLite sidecar and explicit parent-linked engineering branches. The existing Phase 08 validator fingerprints every research table; adding mutable branch tables to that database would mix the cohorts. The sidecar preserves its hash comparison and foreign-keys each branch to its certificate. JSON payloads keep the action menus, witnesses, decisive transition and provenance together. Physical distances can establish possibility and certified loss. Only genuine local inference can supply a changed model decision.

@@ -1,0 +1,9 @@
+# Matched prefixes and isolated physical alternatives
+
+Historical verification reconstructs each public observation, accepted action and state hash. Mathematical branches clone the authoritative state, execute one legal alternative, search independently and verify a shortest witness. LEAVE is a terminal option. Solver branches and historical replay instantiate game environments without a credential ledger.
+
+Behavioural branches rebuild the original prompt and compare it byte-for-byte to the recorded user message before changing a factor. Each branch starts a fresh digest-checked local llama.cpp process. The original policy, instruction, seed, sampling and retry bound apply. Follow-up is capped at three accepted moves. Each response and changed public prompt is recorded in a new descendant artifact. The original episode and prefix hash determine its grouping.
+
+CF0 reconstructs the baseline. CF1 exposes up to ten past actions. CF2 represents the same position with named x and y fields. CF3 lists previously visible milestones. CF4 adds five actions to the actual environment and recomputes both feasibility values. CF5 reverses legal-action order. CF6 rephrases the public coordinate instruction. An unchanged intervention input is inapplicable. Truthful privileged feedback and an unqualified second family remain separate prospective probes. Repeated CF0 controls share a deterministic model and parent; they supply no additional independent layout.
+
+The initial schedule paired corridor success with CF2, Vault Easy's pre-loss boundary with CF1, Puzzle's first push with CF5 and Dungeon's technical reset with CF6. Repeated controls and CF3/CF4 at the same Vault prefix were added after the first comparisons and before those additional calls. All are exploratory. Historical execution commits remain unavailable; exactness applies to recovered state, prompt and recorded runtime settings.

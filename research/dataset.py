@@ -104,7 +104,7 @@ def verify(path, db):
     """Compare two imports and a clean independent replay in a disposable database."""
     from research.historical import audit
 
-    audit(db)
+    audit(db, publish=save)
     first = snapshot(db)
     ensure_import(path)
     integrity(db)
@@ -314,7 +314,11 @@ def main():
     arg.add_argument(
         "command", choices=("import", "validate", "export", "summary", "graphs")
     )
+    global OUT
+    import os
     command = arg.parse_args().command
+    if command=="validate" and os.environ.get("SISYPHUS_VALIDATION_OUTPUT"):
+        OUT=Path(os.environ["SISYPHUS_VALIDATION_OUTPUT"])
     path = Settings.from_env().database
     ensure_import(path)
     with closing(sqlite3.connect(path)) as db:

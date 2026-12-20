@@ -9,7 +9,7 @@ from research.action_evidence import certificate
 from research.dataset import rows, save
 
 
-def audit(db):
+def audit(db, publish=save):
     archive = ROOT / "outputs/phase-07"
     episodes = [e for e in rows(db, "episodes") if e["phase"] < 8]
     original = {
@@ -39,7 +39,7 @@ def audit(db):
     configs = {(g, n) for g, n, _ in configurations}
     if any(configurations[(g, n, o)] != 1 for g, n in configs for o in ORIENTATIONS):
         raise ValueError("Missing or duplicated oriented layout")
-    save(
+    publish(
         "dataset-inventory/historical.json",
         dict(
             episodes=len(episodes),

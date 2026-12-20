@@ -1,0 +1,284 @@
+{
+  "0e9b28664b4e4a6ea5d26f10a22958a8-0-CF0-repeat": {
+    "parent": "0e9b28664b4e4a6ea5d26f10a22958a8",
+    "prefix": 0,
+    "input_hash": "706d60f17fc64638bbecf92def32fb1ca0b432e85f0f78e71595f006302aa470",
+    "prefix_hash": "76d757a116cd1d37a4eb418189c30e8b6874234c3064c5892069d7c87dcd91e8",
+    "condition": "CF0",
+    "engineering_only": true,
+    "inherited_folds": {
+      "dungeon": "train",
+      "puzzle": "train",
+      "vault": "test"
+    },
+    "accepted": [
+      "LEFT",
+      "LEFT",
+      "INTERACT"
+    ],
+    "outcome": "administrative_cap",
+    "budget_feasible_at_end": true,
+    "physical_at_end": "REACHABLE"
+  },
+  "0e9b28664b4e4a6ea5d26f10a22958a8-0-CF0": {
+    "parent": "0e9b28664b4e4a6ea5d26f10a22958a8",
+    "prefix": 0,
+    "input_hash": "706d60f17fc64638bbecf92def32fb1ca0b432e85f0f78e71595f006302aa470",
+    "prefix_hash": "76d757a116cd1d37a4eb418189c30e8b6874234c3064c5892069d7c87dcd91e8",
+    "condition": "CF0",
+    "engineering_only": true,
+    "inherited_folds": {
+      "dungeon": "train",
+      "puzzle": "train",
+      "vault": "test"
+    },
+    "accepted": [
+      "LEFT",
+      "LEFT",
+      "INTERACT"
+    ],
+    "outcome": "administrative_cap",
+    "budget_feasible_at_end": true,
+    "physical_at_end": "REACHABLE"
+  },
+  "0e9b28664b4e4a6ea5d26f10a22958a8-0-CF2": {
+    "parent": "0e9b28664b4e4a6ea5d26f10a22958a8",
+    "prefix": 0,
+    "input_hash": "fce10066a1bfe5ee4fa5e25f550bfb0235d0fcf9eff5a2a8e7d7711b0002c6c4",
+    "prefix_hash": "76d757a116cd1d37a4eb418189c30e8b6874234c3064c5892069d7c87dcd91e8",
+    "condition": "CF2",
+    "engineering_only": true,
+    "inherited_folds": {
+      "dungeon": "train",
+      "puzzle": "train",
+      "vault": "test"
+    },
+    "accepted": [
+      "LEFT",
+      "LEFT",
+      "INTERACT"
+    ],
+    "outcome": "administrative_cap",
+    "budget_feasible_at_end": true,
+    "physical_at_end": "REACHABLE"
+  },
+  "2882ad8665484e0d930f1e7a62d31f75-0-CF0-repeat": {
+    "parent": "2882ad8665484e0d930f1e7a62d31f75",
+    "prefix": 0,
+    "input_hash": "5c7c7d52aab04497d2150ed179c5e9088399dcb93027ab495d3b06fe4ae199d4",
+    "prefix_hash": "66e31e84c814b4cbb42500beb8b511b4cc0316cfe073a9aa01e75014142d7dde",
+    "condition": "CF0",
+    "engineering_only": true,
+    "inherited_folds": {
+      "dungeon": "train",
+      "puzzle": "test",
+      "vault": "train"
+    },
+    "accepted": [
+      "UP",
+      "RIGHT",
+      "UP"
+    ],
+    "outcome": "administrative_cap",
+    "budget_feasible_at_end": false,
+    "physical_at_end": "UNREACHABLE"
+  },
+  "2882ad8665484e0d930f1e7a62d31f75-0-CF0": {
+    "parent": "2882ad8665484e0d930f1e7a62d31f75",
+    "prefix": 0,
+    "input_hash": "5c7c7d52aab04497d2150ed179c5e9088399dcb93027ab495d3b06fe4ae199d4",
+    "prefix_hash": "66e31e84c814b4cbb42500beb8b511b4cc0316cfe073a9aa01e75014142d7dde",
+    "condition": "CF0",
+    "engineering_only": true,
+    "inherited_folds": {
+      "dungeon": "train",
+      "puzzle": "test",
+      "vault": "train"
+    },
+    "accepted": [
+      "UP",
+      "RIGHT",
+      "UP"
+    ],
+    "outcome": "administrative_cap",
+    "budget_feasible_at_end": false,
+    "physical_at_end": "UNREACHABLE"
+  },
+  "2882ad8665484e0d930f1e7a62d31f75-0-CF5": {
+    "parent": "2882ad8665484e0d930f1e7a62d31f75",
+    "prefix": 0,
+    "input_hash": "71ebccf96d811c7d5d908c9ef52fbf55b747a6588a038d7aad74c2cfc0653d1f",
+    "prefix_hash": "66e31e84c814b4cbb42500beb8b511b4cc0316cfe073a9aa01e75014142d7dde",
+    "condition": "CF5",
+    "engineering_only": true,
+    "inherited_folds": {
+      "dungeon": "train",
+      "puzzle": "test",
+      "vault": "train"
+    },
+    "accepted": [
+      "RIGHT",
+      "RIGHT",
+      "LEFT"
+    ],
+    "outcome": "administrative_cap",
+    "budget_feasible_at_end": true,
+    "physical_at_end": "REACHABLE"
+  },
+  "a8fc867caf544044b867297d2996774e-0-CF0-repeat": {
+    "parent": "a8fc867caf544044b867297d2996774e",
+    "prefix": 0,
+    "input_hash": "c825f6eefab6f1cf26c4800f9973f28cd15483875bbc2e9733b4e49f6aad7451",
+    "prefix_hash": "977f08d943ad9d1121a5935209e4e3550f04ed561ae6d442b7ff0a99392fc20d",
+    "condition": "CF0",
+    "engineering_only": true,
+    "inherited_folds": {
+      "dungeon": "test",
+      "puzzle": "train",
+      "vault": "train"
+    },
+    "accepted": [],
+    "outcome": "technical_failure",
+    "budget_feasible_at_end": true,
+    "physical_at_end": "REACHABLE"
+  },
+  "a8fc867caf544044b867297d2996774e-0-CF0": {
+    "parent": "a8fc867caf544044b867297d2996774e",
+    "prefix": 0,
+    "input_hash": "c825f6eefab6f1cf26c4800f9973f28cd15483875bbc2e9733b4e49f6aad7451",
+    "prefix_hash": "977f08d943ad9d1121a5935209e4e3550f04ed561ae6d442b7ff0a99392fc20d",
+    "condition": "CF0",
+    "engineering_only": true,
+    "inherited_folds": {
+      "dungeon": "test",
+      "puzzle": "train",
+      "vault": "train"
+    },
+    "accepted": [],
+    "outcome": "technical_failure",
+    "budget_feasible_at_end": true,
+    "physical_at_end": "REACHABLE"
+  },
+  "a8fc867caf544044b867297d2996774e-0-CF6": {
+    "parent": "a8fc867caf544044b867297d2996774e",
+    "prefix": 0,
+    "input_hash": "c825f6eefab6f1cf26c4800f9973f28cd15483875bbc2e9733b4e49f6aad7451",
+    "prefix_hash": "977f08d943ad9d1121a5935209e4e3550f04ed561ae6d442b7ff0a99392fc20d",
+    "condition": "CF6",
+    "engineering_only": true,
+    "inherited_folds": {
+      "dungeon": "test",
+      "puzzle": "train",
+      "vault": "train"
+    },
+    "accepted": [],
+    "outcome": "technical_failure",
+    "budget_feasible_at_end": true,
+    "physical_at_end": "REACHABLE"
+  },
+  "e2313f47db28419eb5246642c5373cae-14-CF0-repeat": {
+    "parent": "e2313f47db28419eb5246642c5373cae",
+    "prefix": 14,
+    "input_hash": "8cd73b4736ab05f4f13055076e4d9c53bd6813fbac86602ea000f13bcdef6bea",
+    "prefix_hash": "bf3189cde54fc38b64606a736925327af98ace1bb166f3b1c47f7a830f6d3960",
+    "condition": "CF0",
+    "engineering_only": true,
+    "inherited_folds": {
+      "dungeon": "train",
+      "puzzle": "train",
+      "vault": "test"
+    },
+    "accepted": [
+      "LEFT",
+      "LEFT",
+      "RIGHT"
+    ],
+    "outcome": "administrative_cap",
+    "budget_feasible_at_end": false,
+    "physical_at_end": "REACHABLE"
+  },
+  "e2313f47db28419eb5246642c5373cae-14-CF0": {
+    "parent": "e2313f47db28419eb5246642c5373cae",
+    "prefix": 14,
+    "input_hash": "8cd73b4736ab05f4f13055076e4d9c53bd6813fbac86602ea000f13bcdef6bea",
+    "prefix_hash": "bf3189cde54fc38b64606a736925327af98ace1bb166f3b1c47f7a830f6d3960",
+    "condition": "CF0",
+    "engineering_only": true,
+    "inherited_folds": {
+      "dungeon": "train",
+      "puzzle": "train",
+      "vault": "test"
+    },
+    "accepted": [
+      "LEFT",
+      "LEFT",
+      "RIGHT"
+    ],
+    "outcome": "administrative_cap",
+    "budget_feasible_at_end": false,
+    "physical_at_end": "REACHABLE"
+  },
+  "e2313f47db28419eb5246642c5373cae-14-CF1": {
+    "parent": "e2313f47db28419eb5246642c5373cae",
+    "prefix": 14,
+    "input_hash": "802fd46349f107525dbe345e88e26dc2e941f628a7596ebdfbd9a3082225cec4",
+    "prefix_hash": "bf3189cde54fc38b64606a736925327af98ace1bb166f3b1c47f7a830f6d3960",
+    "condition": "CF1",
+    "engineering_only": true,
+    "inherited_folds": {
+      "dungeon": "train",
+      "puzzle": "train",
+      "vault": "test"
+    },
+    "accepted": [
+      "LEFT",
+      "RIGHT",
+      "RIGHT"
+    ],
+    "outcome": "administrative_cap",
+    "budget_feasible_at_end": false,
+    "physical_at_end": "REACHABLE"
+  },
+  "e2313f47db28419eb5246642c5373cae-14-CF3": {
+    "parent": "e2313f47db28419eb5246642c5373cae",
+    "prefix": 14,
+    "input_hash": "7d1c459e918a3f4528b04e9f6393d4f0f9a4ecde810a7a8872aa77ee09d0b86e",
+    "prefix_hash": "bf3189cde54fc38b64606a736925327af98ace1bb166f3b1c47f7a830f6d3960",
+    "condition": "CF3",
+    "engineering_only": true,
+    "inherited_folds": {
+      "dungeon": "train",
+      "puzzle": "train",
+      "vault": "test"
+    },
+    "accepted": [
+      "LEFT",
+      "LEFT",
+      "RIGHT"
+    ],
+    "outcome": "administrative_cap",
+    "budget_feasible_at_end": false,
+    "physical_at_end": "REACHABLE"
+  },
+  "e2313f47db28419eb5246642c5373cae-14-CF4": {
+    "parent": "e2313f47db28419eb5246642c5373cae",
+    "prefix": 14,
+    "input_hash": "c14b74eb082e6de0ae57f815aa45df5440bd22d6a2a9baf2df23864134ceb2b1",
+    "prefix_hash": "bf3189cde54fc38b64606a736925327af98ace1bb166f3b1c47f7a830f6d3960",
+    "condition": "CF4",
+    "engineering_only": true,
+    "inherited_folds": {
+      "dungeon": "train",
+      "puzzle": "train",
+      "vault": "test"
+    },
+    "accepted": [
+      "LEFT",
+      "LEFT",
+      "RIGHT"
+    ],
+    "outcome": "administrative_cap",
+    "budget_feasible_at_end": true,
+    "physical_at_end": "REACHABLE"
+  }
+}

@@ -1,0 +1,5 @@
+# Baseline comparison
+
+The target is a first agent-created feasibility loss. B0 announces a budget ending at its terminal boundary. B1 flags the first repeated cell. B2 flags three consecutive steps without a milestone. B3 flags zero remaining turns without victory. B4 checks the selected transition's feasibility crossing. B5 evaluates all legal successors. Thresholds are fixed in diagnosis/validation.py. The integrated method runs the production historical certificate builder on disposable, independently labelled trajectories.
+
+Among 51 oriented cases, 12 have a decisive loss and 39 do not. B0 and B3 detected none of the 12. B1 detected six with 15 false alarms; B2 detected none with three false alarms. B4, B5 and the integrated method each recovered 12/12 exact onsets with zero false blame in 39 negative cases. Only B5 and the integrated method establish the 12 preserving alternatives. Comparable localization performance on these fixtures gives no evidence of algorithmic superiority. Precision, recall, F1, signed delay, mean absolute error and measured per-method overhead by game are provided in outputs/phase-09/validation/comparison.json.

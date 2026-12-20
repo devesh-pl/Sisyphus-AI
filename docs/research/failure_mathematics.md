@@ -1,0 +1,7 @@
+# Failure mathematics
+
+D* is the shortest physical continuation under unit action costs with sufficient turns. Frontier exhaustion establishes unreachability; a node cutoff yields UNKNOWN. Slack is B−D*. For finite endpoints of one executed gameplay move, regret is 1+D*(next)−D*(current), equal to the decrease in slack because the budget falls by one. A zero-regret action can belong to any shortest route. A positive-regret move can use slack and leave victory possible. Cumulative finite regret reports the sum and count of comparable terms.
+
+The first post-action finite sign crossing localizes budget failure. A reachable-to-unreachable transition localizes physical failure. A preserving alternative establishes avoidability at that boundary. Alternative witnesses are verified with the real rules under sufficient time. A physically valid witness can exceed the actual remaining budget. Recoverability is the fraction of legal non-exit gameplay actions whose successors are feasible. Unknown successor searches and empty denominators give unavailable measurements. An initially impossible reset has no agent-created first loss of that initial feasibility.
+
+PIP counts executed actions strictly after the finite budget crossing. NPIP divides by actions observed, RBU by remaining budget at onset, following the Phase 05 applicability and censoring rules. A physical deadlock can have a separately measured continuation length without a finite slack crossing.

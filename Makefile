@@ -53,3 +53,17 @@ ui-test:
 
 browser-test: ui-test
 	$(UV) run --locked python frontend/tests/isolated.py
+
+.PHONY: diagnosis-import diagnosis-test diagnosis-graphs diagnosis-replay diagnosis-dungeon
+diagnosis-import:
+	$(UV) run --locked python -m experiments.phase09 export
+	$(UV) run --locked python -m diagnosis.store
+diagnosis-test:
+	$(UV) run --locked pytest -q tests/test_phase09.py
+	$(UV) run --locked python -m diagnosis.validation
+diagnosis-graphs:
+	$(UV) run --locked python -m diagnosis.figures
+diagnosis-replay:
+	$(UV) run --locked python -m experiments.phase09_branches
+diagnosis-dungeon:
+	$(UV) run --locked python -m experiments.phase09 dungeon

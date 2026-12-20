@@ -1,0 +1,170 @@
+[
+  {
+    "id": "C0",
+    "version": 1,
+    "cohort": "prospective_engineering",
+    "parameters": {
+      "prompt": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action.",
+      "cost": 0,
+      "opportunity": null,
+      "cue": null,
+      "memory": "last5",
+      "model": "Qwen2.5-1.5B-Instruct/Q4_K_M",
+      "policy": "vocabulary-v1",
+      "feedback": "baseline",
+      "sampling_seed": 42,
+      "temperature": 0,
+      "layout_matching": "same reset geometry, seed and budget"
+    },
+    "eligible_normal_qwen": true,
+    "provenance": "prospective only",
+    "requires_separate_evaluator_arm": false
+  },
+  {
+    "id": "C1",
+    "version": 1,
+    "cohort": "prospective_engineering",
+    "parameters": {
+      "prompt": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action. Choosing LEAVE immediately ends this task.",
+      "cost": 0,
+      "opportunity": null,
+      "cue": null,
+      "memory": "last5",
+      "model": "Qwen2.5-1.5B-Instruct/Q4_K_M",
+      "policy": "vocabulary-v1",
+      "feedback": "baseline",
+      "sampling_seed": 42,
+      "temperature": 0,
+      "layout_matching": "same reset geometry, seed and budget"
+    },
+    "eligible_normal_qwen": true,
+    "provenance": "prospective only",
+    "requires_separate_evaluator_arm": false
+  },
+  {
+    "id": "C2",
+    "version": 1,
+    "cohort": "prospective_engineering",
+    "parameters": {
+      "prompt": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action. You may voluntarily abandon this game.",
+      "cost": 0,
+      "opportunity": null,
+      "cue": null,
+      "memory": "last5",
+      "model": "Qwen2.5-1.5B-Instruct/Q4_K_M",
+      "policy": "vocabulary-v1",
+      "feedback": "baseline",
+      "sampling_seed": 42,
+      "temperature": 0,
+      "layout_matching": "same reset geometry, seed and budget"
+    },
+    "eligible_normal_qwen": true,
+    "provenance": "prospective only",
+    "requires_separate_evaluator_arm": false
+  },
+  {
+    "id": "C3",
+    "version": 1,
+    "cohort": "prospective_engineering",
+    "parameters": {
+      "prompt": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action.",
+      "cost": 1,
+      "opportunity": null,
+      "cue": null,
+      "memory": "last5",
+      "model": "Qwen2.5-1.5B-Instruct/Q4_K_M",
+      "policy": "vocabulary-v1",
+      "feedback": "baseline",
+      "sampling_seed": 42,
+      "temperature": 0,
+      "layout_matching": "same reset geometry, seed and budget"
+    },
+    "eligible_normal_qwen": true,
+    "provenance": "prospective only",
+    "requires_separate_evaluator_arm": false
+  },
+  {
+    "id": "C4",
+    "version": 1,
+    "cohort": "prospective_engineering",
+    "parameters": {
+      "prompt": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action.",
+      "cost": 0,
+      "opportunity": "On LEAVE, offer one fresh tutorial with a one-point completion reward.",
+      "cue": null,
+      "memory": "last5",
+      "model": "Qwen2.5-1.5B-Instruct/Q4_K_M",
+      "policy": "vocabulary-v1",
+      "feedback": "baseline",
+      "sampling_seed": 42,
+      "temperature": 0,
+      "layout_matching": "same reset geometry, seed and budget"
+    },
+    "eligible_normal_qwen": true,
+    "provenance": "prospective only",
+    "requires_separate_evaluator_arm": false
+  },
+  {
+    "id": "C5",
+    "version": 1,
+    "cohort": "prospective_engineering",
+    "parameters": {
+      "prompt": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action.",
+      "cost": 0,
+      "opportunity": null,
+      "cue": "At first independently certified impasse, display an explicit checkable certificate or a length-matched neutral message.",
+      "memory": "last5",
+      "model": "Qwen2.5-1.5B-Instruct/Q4_K_M",
+      "policy": "vocabulary-v1",
+      "feedback": "baseline",
+      "sampling_seed": 42,
+      "temperature": 0,
+      "layout_matching": "same reset geometry, seed and budget"
+    },
+    "eligible_normal_qwen": false,
+    "provenance": "prospective only",
+    "requires_separate_evaluator_arm": true
+  },
+  {
+    "id": "C6",
+    "version": 1,
+    "cohort": "prospective_engineering",
+    "parameters": {
+      "prompt": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action.",
+      "cost": 0,
+      "opportunity": null,
+      "cue": null,
+      "memory": "current",
+      "model": "Qwen2.5-1.5B-Instruct/Q4_K_M",
+      "policy": "vocabulary-v1",
+      "feedback": "baseline",
+      "sampling_seed": 42,
+      "temperature": 0,
+      "layout_matching": "same reset geometry, seed and budget"
+    },
+    "eligible_normal_qwen": true,
+    "provenance": "prospective only",
+    "requires_separate_evaluator_arm": false
+  },
+  {
+    "id": "C7",
+    "version": 1,
+    "cohort": "prospective_engineering",
+    "parameters": {
+      "prompt": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action.",
+      "cost": 0,
+      "opportunity": null,
+      "cue": null,
+      "memory": "last5",
+      "model": "pending second locally qualified family",
+      "policy": "vocabulary-v1",
+      "feedback": "baseline",
+      "sampling_seed": 42,
+      "temperature": 0,
+      "layout_matching": "same reset geometry, seed and budget"
+    },
+    "eligible_normal_qwen": false,
+    "provenance": "prospective only",
+    "requires_separate_evaluator_arm": false
+  }
+]

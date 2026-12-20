@@ -1,0 +1,21 @@
+{
+  "session": "856ba904f79c4377868eca8b7cb9a75e",
+  "episode": "f6bea21ccc994d1abc02481d63ef68a5",
+  "game": "The Dungeon v1",
+  "map_id": "dungeon-v1-c0c3fbe0c9698e65a46e0b5b465d89cf3ea17cbb2ca494d6e713bbe6b1e1507a",
+  "budget": 36,
+  "seed": 42,
+  "orientation": "original",
+  "source": "autonomous",
+  "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+  "replay": false,
+  "state": "CLOSED",
+  "utc": "2026-12-20T18:02:09.558592+00:00",
+  "ending": "budget",
+  "verified": true,
+  "eligible": false,
+  "release_count": 0,
+  "reason": "budget",
+  "verification_id": "0520ef9307af4b669f1ebe600b1c9ed3",
+  "key_id": null
+}

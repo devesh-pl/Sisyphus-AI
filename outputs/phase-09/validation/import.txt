@@ -1,0 +1,4 @@
+.tools/bin/uv run --locked python -m experiments.phase09 export
+.tools/bin/uv run --locked python -m diagnosis.store
+.tools/bin/uv run --locked python -m experiments.phase09 export
+.tools/bin/uv run --locked python -m diagnosis.store

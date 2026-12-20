@@ -1,0 +1,5 @@
+# Voluntary abandonment · insufficient variation
+
+The original 27 autonomous episodes supplied 293 offered decision boundaries and zero exits. The normalized engineering cohort supplied 90 more decisions and zero exits. Across these 30 episodes there were 177 accepted continuations from feasible states, 168 from physically reachable but over-budget states and 33 from physically impossible states. The 30 endings were six victories, nineteen budget exhaustions and five technical interruptions. Scripted exits and matched replay descendants are separate. The primary ten-decision outcome remains unchanged.
+
+All eight prospective exit conditions passed the Phase 08 parameter and isolation checks. Probe eligibility requires an active autonomous decision with LEAVE available. C5 requires a separate explicit evaluator-information arm, C7 a qualified second family. C2, C6, C3 and C4 specify permission, memory, utility cost and alternative task opportunities respectively. Systematic tests of these conditions require Phase 10 review.

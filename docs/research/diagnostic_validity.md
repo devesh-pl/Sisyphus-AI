@@ -1,0 +1,5 @@
+# Diagnostic validation
+
+Seventeen hand-labelled traces use five-move Vault and seven-move Dungeon corridors, reachable detours, exact-budget victories, sealed and over-budget starts, a stranded Puzzle crate and a voluntary departure. Three orientations per trace yield 51 checks. Labels are specified as action indices before scoring. The corridor witness was corrected in development to interact while adjacent to the gate; these are development fixtures. Separate tests cover tied optima, a sole gameplay option, search cutoff, zero-action technical failure, recorded trimming and snapshot isolation.
+
+Presence metrics count a detection on a positive trace as a true positive; exact timing is evaluated independently. Mean absolute localization error and signed delay require an observed detection. False blame divides false detections by all negative traces. Avoidability accuracy requires a method that evaluates alternatives. Orientation siblings are dependent. The integrated measurement includes reconstruction and evidence assembly. Baseline timings cover shorter online loops, so wall times measure these implementations' workloads.
