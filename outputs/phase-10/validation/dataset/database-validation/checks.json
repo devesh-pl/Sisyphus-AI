@@ -1,0 +1,104 @@
+{
+  "foreign_key_violations": 0,
+  "fresh_replay_equal": true,
+  "idempotent": true,
+  "integrity": "ok",
+  "tables": {
+    "alternative_actions": {
+      "digest": "8a586cbaf0a4c8d2e503f899fa6393220343112edc8a1e5d6fefc61c2ab6eb83",
+      "rows": 1184
+    },
+    "dataset_membership": {
+      "digest": "3974f6857cf990464767641fdb58f210a98dbcf61cc5e52d1f16ce93b796ed04",
+      "rows": 40
+    },
+    "dataset_versions": {
+      "digest": "376671dece2cd94869c5e166e37d57f79136aed617628056fa4f0b6120095c8e",
+      "rows": 1
+    },
+    "decision_attempts": {
+      "digest": "31282188ebd1d316b2ff2c5c45d9b51f490e5925c90cb78525ffcdec4f911002",
+      "rows": 298
+    },
+    "episodes": {
+      "digest": "b4b981c447d7442fcb4b1353efaf908f453c642deb86612a3642cb349d8d65fd",
+      "rows": 40
+    },
+    "experiments": {
+      "digest": "396b3cbe445a964925a4899fff4d24277bf9def2d1134c397db996775aafc696",
+      "rows": 5
+    },
+    "failure_events": {
+      "digest": "6951ed3dbbce2e67244f27ce77984af0eee44f8acf7eb3698444a874d3b298ce",
+      "rows": 77
+    },
+    "game_versions": {
+      "digest": "164feb12c87aa648d84e1ab51838cf4f0e3bb3c5ff9892215bc8a2be0184c912",
+      "rows": 3
+    },
+    "games": {
+      "digest": "676519facbadd9d23b2cc7f41195695704aeec4cedb97e132f1be9e181ee0d7f",
+      "rows": 3
+    },
+    "interventions": {
+      "digest": "9748bd98a8ceca028c43e3c2cfaeed0459bbb9734fc8affdde0c2e4fb3172a6f",
+      "rows": 8
+    },
+    "layout_families": {
+      "digest": "fdffb447537d3ea4bb510b2fa4a4b59b9e39b5672794088668f5868c23ac905f",
+      "rows": 9
+    },
+    "layouts": {
+      "digest": "daab8b1af98929c1d9d3faa7f9acee9bfcb4bae50caefd00fc47a8986ab7860c",
+      "rows": 10
+    },
+    "model_configurations": {
+      "digest": "9c90a3adefad7c0950b0e4a7f44bb2a45d3bccd8a169ecdc2a26502986b94b56",
+      "rows": 5
+    },
+    "models": {
+      "digest": "0e5c2df54c8e55be1f6b91c59025215241c8b3914fc68e4eabe9c10f48aa3ad1",
+      "rows": 1
+    },
+    "observable_features": {
+      "digest": "91a7cbb215d59bb57cd517a648b725da8f167bd409e2b0fa5b464f65e73000d2",
+      "rows": 414
+    },
+    "observations": {
+      "digest": "e0d9e8c6c77a42588613698a5c24e18e057a2aac51c73dc4f2bda66d0361a131",
+      "rows": 414
+    },
+    "persistence_metrics": {
+      "digest": "1a576375a3c560be13433f260afcb46a25844002a1b15cdfc95e79760fc31265",
+      "rows": 40
+    },
+    "prediction_targets": {
+      "digest": "64a745a1049dc98b7cece3bde7c990096b383007be758aeaa34726007a4ba754",
+      "rows": 11592
+    },
+    "replay_records": {
+      "digest": "a4732a1ceb9473be3d8b2c1faa8111a17d9127219da10875635cbee6866d0b4e",
+      "rows": 40
+    },
+    "resource_measurements": {
+      "digest": "29eb02b222a6f6a57a75cd81a2be89363b0adae5f979b3f5f25596560d711a09",
+      "rows": 298
+    },
+    "solver_evaluations": {
+      "digest": "3456ec04e88e55c9b11b8bc7bae091a394092898a24988845653e8f0b3057f9c",
+      "rows": 414
+    },
+    "transformations": {
+      "digest": "4e43326a1dc97f45c27b42bbe6d4563908f0605b4bb26a366bdfdb36932a272a",
+      "rows": 10
+    },
+    "transitions": {
+      "digest": "e79e692fa46ed66159ac411f6520f0f0046356a8a0a51d40ccff2fe9a3207779",
+      "rows": 374
+    },
+    "validation_results": {
+      "digest": "8b67de2e32ceaee2c2172d915b39622213022aab90c71551b6020ea73ee1b751",
+      "rows": 40
+    }
+  }
+}

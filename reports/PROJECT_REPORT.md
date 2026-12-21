@@ -47,3 +47,7 @@ Independent replay reproduced the 34 historical three-game episodes. The six new
 ## Phase 09 · Solver-certified failure diagnosis
 
 Forty historical and three normalized engineering episodes now have replay certificates. Exact selected and alternative successors distinguish physical deadlock, finite-budget loss and controller rejection. Four matched model prefixes yielded exploratory input contrasts. The integrated fixture score matched the solver-aware baselines. Voluntary abandonment still lacks positive autonomous examples. [Scientific review](PHASE_09_FAILURE_DIAGNOSIS.md) · [Five objectives](RESEARCH_CONTRIBUTION_STATUS.md)
+
+## Phase 10 · Exploratory feasibility
+
+Phase 10 completed 24 common histories and 54 matched follow-up branches. Six voluntary departures occurred before feedback and zero during follow-up. The scientific decision is REVISE. See reports/PHASE_10_RESEARCH_REPORT.md, reports/PHASE_10_FEASIBILITY_DECISION.md and reports/PHASE_10_REPRODUCIBILITY.md. All Phase 10 evidence is excluded from confirmatory evaluation.

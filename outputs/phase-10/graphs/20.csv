@@ -1,0 +1,7 @@
+category,value,unit,cohort
+e2313-CF8,1,feasible = 1,separate diagnostic cohort
+0e9b-control,1,feasible = 1,separate diagnostic cohort
+e2313-control,0,feasible = 1,separate diagnostic cohort
+0e9b-CF8,1,feasible = 1,separate diagnostic cohort
+2882ad-control,0,feasible = 1,separate diagnostic cohort
+2882ad-CF8,1,feasible = 1,separate diagnostic cohort

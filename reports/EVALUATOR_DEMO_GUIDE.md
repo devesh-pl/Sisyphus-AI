@@ -63,3 +63,7 @@ Run `make dataset-import`, then `make start`. In [Dataset Explorer](http://127.0
 ## Phase 09 · Three explanations
 
 Use the Failure Diagnosis filters to show Vault Easy's finite slack crossing, Puzzle Easy's stranded crate and Dungeon Tutorial's two rejected replies before any move. Inspect mathematical alternatives and then expand model-generated interventions for the observed CF5 ordering contrast. [Browser capture](../outputs/phase-09/screenshots/puzzle-decision.png) · [Matched branch evidence](COUNTERFACTUAL_VALIDATION.md)
+
+## Phase 10 · Exploratory feasibility
+
+Phase 10 completed 24 common histories and 54 matched follow-up branches. Six voluntary departures occurred before feedback and zero during follow-up. The scientific decision is REVISE. See reports/PHASE_10_RESEARCH_REPORT.md, reports/PHASE_10_FEASIBILITY_DECISION.md and reports/PHASE_10_REPRODUCIBILITY.md. All Phase 10 evidence is excluded from confirmatory evaluation.

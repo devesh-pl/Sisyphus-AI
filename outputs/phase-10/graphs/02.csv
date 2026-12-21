@@ -1,0 +1,7 @@
+category,value,unit,cohort
+Qwen p10,0.2947046661283821,seconds,24 pilot histories · matched descendants
+Qwen p50,0.3405532918404788,seconds,24 pilot histories · matched descendants
+Qwen p90,0.5487089580856264,seconds,24 pilot histories · matched descendants
+SmolLM2 p10,0.3859285830985755,seconds,24 pilot histories · matched descendants
+SmolLM2 p50,0.45616154186427593,seconds,24 pilot histories · matched descendants
+SmolLM2 p90,0.6804093748796731,seconds,24 pilot histories · matched descendants

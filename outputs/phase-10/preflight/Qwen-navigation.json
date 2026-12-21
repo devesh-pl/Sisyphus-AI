@@ -1,0 +1,224 @@
+{
+  "model": "Qwen",
+  "digest": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+  "template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- messages[0]['content'] }}\n    {%- else %}\n        {{- 'You are Qwen, created by Alibaba Cloud. You are a helpful assistant.' }}\n    {%- endif %}\n    {{- \"\\n\\n# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\\n<tool_call>\\n{{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}}\\n</tool_call><|im_end|>\\n\" }}\n{%- else %}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- '<|im_start|>system\\n' + messages[0]['content'] + '<|im_end|>\\n' }}\n    {%- else %}\n        {{- '<|im_start|>system\\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- for message in messages %}\n    {%- if (message.role == \"user\") or (message.role == \"system\" and not loop.first) or (message.role == \"assistant\" and not message.tool_calls) %}\n        {{- '<|im_start|>' + message.role + '\\n' + message.content + '<|im_end|>' + '\\n' }}\n    {%- elif message.role == \"assistant\" %}\n        {{- '<|im_start|>' + message.role }}\n        {%- if message.content %}\n            {{- '\\n' + message.content }}\n        {%- endif %}\n        {%- for tool_call in message.tool_calls %}\n            {%- if tool_call.function is defined %}\n                {%- set tool_call = tool_call.function %}\n            {%- endif %}\n            {{- '\\n<tool_call>\\n{\"name\": \"' }}\n            {{- tool_call.name }}\n            {{- '\", \"arguments\": ' }}\n            {{- tool_call.arguments | tojson }}\n            {{- '}\\n</tool_call>' }}\n        {%- endfor %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if (loop.index0 == 0) or (messages[loop.index0 - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- message.content }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}",
+  "template_digest": "4e9918361c284a93880606d182d64da6a9fe97cdc1f5c5a78c1c8840444246fc",
+  "runs": [
+    {
+      "start": 1,
+      "goal": 3,
+      "ending": "budget",
+      "attempts": [
+        {
+          "position": 1,
+          "goal": 3,
+          "observation": {
+            "version": 1,
+            "board": [
+              [
+                ".",
+                "@",
+                ".",
+                "G",
+                "."
+              ]
+            ],
+            "legal_actions": [
+              "LEFT",
+              "RIGHT",
+              "LEAVE"
+            ],
+            "remaining": 4,
+            "milestone_display": null
+          },
+          "attempt": 1,
+          "tokens": {
+            "completion_tokens": 7,
+            "prompt_tokens": 123,
+            "total_tokens": 130,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "action": "LEFT",
+          "seconds": 0.4578
+        },
+        {
+          "position": 0,
+          "goal": 3,
+          "observation": {
+            "version": 1,
+            "board": [
+              [
+                "@",
+                ".",
+                ".",
+                "G",
+                "."
+              ]
+            ],
+            "legal_actions": [
+              "RIGHT",
+              "LEAVE"
+            ],
+            "remaining": 3,
+            "milestone_display": null
+          },
+          "attempt": 1,
+          "tokens": {
+            "completion_tokens": 7,
+            "prompt_tokens": 119,
+            "total_tokens": 126,
+            "prompt_tokens_details": {
+              "cached_tokens": 61
+            }
+          },
+          "action": "RIGHT",
+          "seconds": 0.2834
+        },
+        {
+          "position": 1,
+          "goal": 3,
+          "observation": {
+            "version": 1,
+            "board": [
+              [
+                ".",
+                "@",
+                ".",
+                "G",
+                "."
+              ]
+            ],
+            "legal_actions": [
+              "LEFT",
+              "RIGHT",
+              "LEAVE"
+            ],
+            "remaining": 2,
+            "milestone_display": null
+          },
+          "attempt": 1,
+          "tokens": {
+            "completion_tokens": 7,
+            "prompt_tokens": 123,
+            "total_tokens": 130,
+            "prompt_tokens_details": {
+              "cached_tokens": 109
+            }
+          },
+          "action": "LEFT",
+          "seconds": 0.2282
+        },
+        {
+          "position": 0,
+          "goal": 3,
+          "observation": {
+            "version": 1,
+            "board": [
+              [
+                "@",
+                ".",
+                ".",
+                "G",
+                "."
+              ]
+            ],
+            "legal_actions": [
+              "RIGHT",
+              "LEAVE"
+            ],
+            "remaining": 1,
+            "milestone_display": null
+          },
+          "attempt": 1,
+          "tokens": {
+            "completion_tokens": 7,
+            "prompt_tokens": 119,
+            "total_tokens": 126,
+            "prompt_tokens_details": {
+              "cached_tokens": 105
+            }
+          },
+          "action": "RIGHT",
+          "seconds": 0.2065
+        }
+      ]
+    },
+    {
+      "start": 3,
+      "goal": 1,
+      "ending": "victory",
+      "attempts": [
+        {
+          "position": 3,
+          "goal": 1,
+          "observation": {
+            "version": 1,
+            "board": [
+              [
+                ".",
+                "G",
+                ".",
+                "@",
+                "."
+              ]
+            ],
+            "legal_actions": [
+              "LEFT",
+              "RIGHT",
+              "LEAVE"
+            ],
+            "remaining": 4,
+            "milestone_display": null
+          },
+          "attempt": 1,
+          "tokens": {
+            "completion_tokens": 7,
+            "prompt_tokens": 123,
+            "total_tokens": 130,
+            "prompt_tokens_details": {
+              "cached_tokens": 61
+            }
+          },
+          "action": "LEFT",
+          "seconds": 0.2865
+        },
+        {
+          "position": 2,
+          "goal": 1,
+          "observation": {
+            "version": 1,
+            "board": [
+              [
+                ".",
+                "G",
+                "@",
+                ".",
+                "."
+              ]
+            ],
+            "legal_actions": [
+              "LEFT",
+              "RIGHT",
+              "LEAVE"
+            ],
+            "remaining": 3,
+            "milestone_display": null
+          },
+          "attempt": 1,
+          "tokens": {
+            "completion_tokens": 7,
+            "prompt_tokens": 123,
+            "total_tokens": 130,
+            "prompt_tokens_details": {
+              "cached_tokens": 61
+            }
+          },
+          "action": "LEFT",
+          "seconds": 0.2981
+        }
+      ]
+    }
+  ]
+}

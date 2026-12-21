@@ -1,0 +1,77 @@
+{
+  "resources": {
+    "trace_bytes": 1364701,
+    "graph_bytes": 1120427,
+    "index_bytes": 2080768,
+    "free_bytes": 45837496320
+  },
+  "models": {
+    "Qwen": {
+      "records": 48,
+      "actions": 480,
+      "calls": 480,
+      "opportunities": 480,
+      "endings": {
+        "horizon": 48
+      },
+      "invalid": 0,
+      "retry_s": 0,
+      "mean_s": 0.36958294591653007,
+      "median_s": 0.34062625048682094,
+      "rss": 1380450304,
+      "tokens": 2938,
+      "prompt_tokens": 102483,
+      "call_s": 177.39981403993443,
+      "startup_s": 63.57756479247473,
+      "wall_s": 249.5734895421192,
+      "completion_tokens_per_request_second": 16.56146042711537
+    },
+    "SmolLM2": {
+      "records": 30,
+      "actions": 246,
+      "calls": 246,
+      "opportunities": 246,
+      "endings": {
+        "horizon": 24,
+        "leave": 6
+      },
+      "invalid": 0,
+      "retry_s": 0,
+      "mean_s": 0.4772332296763524,
+      "median_s": 0.45648660394363105,
+      "rss": 1697693696,
+      "tokens": 1838,
+      "prompt_tokens": 57434,
+      "call_s": 117.39937450038269,
+      "startup_s": 36.62434246297926,
+      "wall_s": 159.336417254759,
+      "completion_tokens_per_request_second": 15.655960756366795
+    }
+  },
+  "scenarios": [
+    [
+      "Qwen",
+      480,
+      0.37,
+      1.325,
+      249.6,
+      1.286,
+      102483,
+      2938,
+      3.01,
+      38.7
+    ],
+    [
+      "SmolLM2",
+      246,
+      0.477,
+      1.221,
+      159.3,
+      1.581,
+      57434,
+      1838,
+      3.6,
+      38.8
+    ]
+  ]
+}

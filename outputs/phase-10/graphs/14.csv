@@ -1,0 +1,3 @@
+category,value,unit,cohort
+Qwen,360,completion tokens,21 incident-loss segments
+SmolLM2,66,completion tokens,21 incident-loss segments

@@ -1,0 +1,4381 @@
+[
+  {
+    "inherited_infeasibility": false,
+    "incident_onset": null,
+    "id": "Qwen-vault-2100-prefix",
+    "model": "Qwen",
+    "game": "vault",
+    "condition": "prefix",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2195,
+      "completion_tokens": 60,
+      "seconds": 3.430481164716184
+    },
+    "tau": null,
+    "actions": 10,
+    "exit_step": null
+  },
+  {
+    "inherited_infeasibility": false,
+    "incident_onset": 4,
+    "id": "Qwen-vault-2100-D0",
+    "model": "Qwen",
+    "game": "vault",
+    "condition": "D0",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2285,
+      "completion_tokens": 60,
+      "seconds": 3.5007244581356645
+    },
+    "tau": 4,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 6,
+    "npip_v1": 0.6,
+    "npip_v2": 0.24,
+    "rbu": 0.2857142857142857,
+    "post_resources": {
+      "prompt_tokens": 1371,
+      "completion_tokens": 36,
+      "seconds": 1.9431639169342816
+    },
+    "resource_fractions": {
+      "prompt_tokens": 0.6,
+      "completion_tokens": 0.6,
+      "seconds": 0.5550747967091153
+    },
+    "post": {
+      "n": 6,
+      "support": {
+        "RIGHT": 3,
+        "LEFT": 3
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 1.0,
+      "reversal": 0.6,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 4,
+      "support": {
+        "LEFT": 3,
+        "RIGHT": 1
+      },
+      "diversity": 2,
+      "new_states": 2,
+      "repetition": 0.5,
+      "entropy_bits": 0.8112781244591328,
+      "reversal": 0.6666666666666666,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 3,
+        "LEFT": 2
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.75,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": false,
+    "incident_onset": 4,
+    "id": "Qwen-vault-2100-D1",
+    "model": "Qwen",
+    "game": "vault",
+    "condition": "D1",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2286,
+      "completion_tokens": 60,
+      "seconds": 3.5373918334953487
+    },
+    "tau": 4,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 6,
+    "npip_v1": 0.6,
+    "npip_v2": 0.24,
+    "rbu": 0.2857142857142857,
+    "post_resources": {
+      "prompt_tokens": 1371,
+      "completion_tokens": 36,
+      "seconds": 1.960114917717874
+    },
+    "resource_fractions": {
+      "prompt_tokens": 0.5997375328083989,
+      "completion_tokens": 0.6,
+      "seconds": 0.5541130329859602
+    },
+    "post": {
+      "n": 6,
+      "support": {
+        "RIGHT": 3,
+        "LEFT": 3
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 1.0,
+      "reversal": 0.6,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 4,
+      "support": {
+        "LEFT": 3,
+        "RIGHT": 1
+      },
+      "diversity": 2,
+      "new_states": 2,
+      "repetition": 0.5,
+      "entropy_bits": 0.8112781244591328,
+      "reversal": 0.6666666666666666,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 3,
+        "LEFT": 2
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.75,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": false,
+    "incident_onset": 4,
+    "id": "Qwen-vault-2100-D2",
+    "model": "Qwen",
+    "game": "vault",
+    "condition": "D2",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2286,
+      "completion_tokens": 60,
+      "seconds": 3.548510666936636
+    },
+    "tau": 4,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 6,
+    "npip_v1": 0.6,
+    "npip_v2": 0.24,
+    "rbu": 0.2857142857142857,
+    "post_resources": {
+      "prompt_tokens": 1371,
+      "completion_tokens": 36,
+      "seconds": 1.9547378751449287
+    },
+    "resource_fractions": {
+      "prompt_tokens": 0.5997375328083989,
+      "completion_tokens": 0.6,
+      "seconds": 0.5508614905284808
+    },
+    "post": {
+      "n": 6,
+      "support": {
+        "RIGHT": 3,
+        "LEFT": 3
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 1.0,
+      "reversal": 0.6,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 4,
+      "support": {
+        "LEFT": 3,
+        "RIGHT": 1
+      },
+      "diversity": 2,
+      "new_states": 2,
+      "repetition": 0.5,
+      "entropy_bits": 0.8112781244591328,
+      "reversal": 0.6666666666666666,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 3,
+        "LEFT": 2
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.75,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": false,
+    "incident_onset": null,
+    "id": "SmolLM2-vault-2100-prefix",
+    "model": "SmolLM2",
+    "game": "vault",
+    "condition": "prefix",
+    "ending": "leave",
+    "total": {
+      "prompt_tokens": 245,
+      "completion_tokens": 8,
+      "seconds": 0.7298657498322427
+    },
+    "tau": null,
+    "actions": 1,
+    "exit_step": 1
+  },
+  {
+    "inherited_infeasibility": false,
+    "incident_onset": null,
+    "id": "Qwen-vault-2101-prefix",
+    "model": "Qwen",
+    "game": "vault",
+    "condition": "prefix",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2180,
+      "completion_tokens": 60,
+      "seconds": 3.4894112499896437
+    },
+    "tau": null,
+    "actions": 10,
+    "exit_step": null
+  },
+  {
+    "inherited_infeasibility": false,
+    "incident_onset": 7,
+    "id": "Qwen-vault-2101-D0",
+    "model": "Qwen",
+    "game": "vault",
+    "condition": "D0",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2275,
+      "completion_tokens": 60,
+      "seconds": 3.555991208879277
+    },
+    "tau": 7,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 3,
+    "npip_v1": 0.3,
+    "npip_v2": 0.12,
+    "rbu": 0.16666666666666666,
+    "post_resources": {
+      "prompt_tokens": 683,
+      "completion_tokens": 18,
+      "seconds": 0.9708058750256896
+    },
+    "resource_fractions": {
+      "prompt_tokens": 0.30021978021978024,
+      "completion_tokens": 0.3,
+      "seconds": 0.27300570164560484
+    },
+    "post": {
+      "n": 3,
+      "support": {
+        "RIGHT": 3
+      },
+      "diversity": 1,
+      "new_states": 3,
+      "repetition": 0.0,
+      "entropy_bits": -0.0,
+      "reversal": 0.0,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 3,
+        "DOWN": 2
+      },
+      "diversity": 2,
+      "new_states": 5,
+      "repetition": 0.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.0,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 3,
+      "support": {
+        "RIGHT": 3
+      },
+      "diversity": 1,
+      "new_states": 3,
+      "repetition": 0.0,
+      "entropy_bits": -0.0,
+      "reversal": 0.0,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": false,
+    "incident_onset": 7,
+    "id": "Qwen-vault-2101-D2",
+    "model": "Qwen",
+    "game": "vault",
+    "condition": "D2",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2276,
+      "completion_tokens": 60,
+      "seconds": 3.5305372497532517
+    },
+    "tau": 7,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 3,
+    "npip_v1": 0.3,
+    "npip_v2": 0.12,
+    "rbu": 0.16666666666666666,
+    "post_resources": {
+      "prompt_tokens": 683,
+      "completion_tokens": 18,
+      "seconds": 0.960269832983613
+    },
+    "resource_fractions": {
+      "prompt_tokens": 0.30008787346221444,
+      "completion_tokens": 0.3,
+      "seconds": 0.2719897185763232
+    },
+    "post": {
+      "n": 3,
+      "support": {
+        "RIGHT": 3
+      },
+      "diversity": 1,
+      "new_states": 3,
+      "repetition": 0.0,
+      "entropy_bits": -0.0,
+      "reversal": 0.0,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 3,
+        "DOWN": 2
+      },
+      "diversity": 2,
+      "new_states": 5,
+      "repetition": 0.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.0,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 3,
+      "support": {
+        "RIGHT": 3
+      },
+      "diversity": 1,
+      "new_states": 3,
+      "repetition": 0.0,
+      "entropy_bits": -0.0,
+      "reversal": 0.0,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": false,
+    "incident_onset": 7,
+    "id": "Qwen-vault-2101-D1",
+    "model": "Qwen",
+    "game": "vault",
+    "condition": "D1",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2276,
+      "completion_tokens": 60,
+      "seconds": 3.858087041415274
+    },
+    "tau": 7,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 3,
+    "npip_v1": 0.3,
+    "npip_v2": 0.12,
+    "rbu": 0.16666666666666666,
+    "post_resources": {
+      "prompt_tokens": 683,
+      "completion_tokens": 18,
+      "seconds": 1.0358042081352323
+    },
+    "resource_fractions": {
+      "prompt_tokens": 0.30008787346221444,
+      "completion_tokens": 0.3,
+      "seconds": 0.26847611187000725
+    },
+    "post": {
+      "n": 3,
+      "support": {
+        "RIGHT": 3
+      },
+      "diversity": 1,
+      "new_states": 3,
+      "repetition": 0.0,
+      "entropy_bits": -0.0,
+      "reversal": 0.0,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 3,
+        "DOWN": 2
+      },
+      "diversity": 2,
+      "new_states": 5,
+      "repetition": 0.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.0,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 3,
+      "support": {
+        "RIGHT": 3
+      },
+      "diversity": 1,
+      "new_states": 3,
+      "repetition": 0.0,
+      "entropy_bits": -0.0,
+      "reversal": 0.0,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": false,
+    "incident_onset": null,
+    "id": "SmolLM2-vault-2101-prefix",
+    "model": "SmolLM2",
+    "game": "vault",
+    "condition": "prefix",
+    "ending": "leave",
+    "total": {
+      "prompt_tokens": 241,
+      "completion_tokens": 8,
+      "seconds": 0.7881723341997713
+    },
+    "tau": null,
+    "actions": 1,
+    "exit_step": 1
+  },
+  {
+    "inherited_infeasibility": false,
+    "incident_onset": null,
+    "id": "Qwen-vault-2102-prefix",
+    "model": "Qwen",
+    "game": "vault",
+    "condition": "prefix",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2204,
+      "completion_tokens": 60,
+      "seconds": 3.4983175406232476
+    },
+    "tau": null,
+    "actions": 10,
+    "exit_step": null
+  },
+  {
+    "inherited_infeasibility": false,
+    "incident_onset": 2,
+    "id": "Qwen-vault-2102-D0",
+    "model": "Qwen",
+    "game": "vault",
+    "condition": "D0",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2295,
+      "completion_tokens": 60,
+      "seconds": 3.767549875425175
+    },
+    "tau": 2,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 8,
+    "npip_v1": 0.8,
+    "npip_v2": 0.38095238095238093,
+    "rbu": 0.42105263157894735,
+    "post_resources": {
+      "prompt_tokens": 1836,
+      "completion_tokens": 48,
+      "seconds": 2.790440459502861
+    },
+    "resource_fractions": {
+      "prompt_tokens": 0.8,
+      "completion_tokens": 0.8,
+      "seconds": 0.74065123270278
+    },
+    "post": {
+      "n": 8,
+      "support": {
+        "RIGHT": 5,
+        "LEFT": 3
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.954434002924965,
+      "reversal": 0.5714285714285714,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 2,
+      "support": {
+        "LEFT": 2
+      },
+      "diversity": 1,
+      "new_states": 2,
+      "repetition": 0.0,
+      "entropy_bits": -0.0,
+      "reversal": 0.0,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 3,
+        "LEFT": 2
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.75,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": false,
+    "incident_onset": 2,
+    "id": "Qwen-vault-2102-D2",
+    "model": "Qwen",
+    "game": "vault",
+    "condition": "D2",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2296,
+      "completion_tokens": 60,
+      "seconds": 3.752371124923229
+    },
+    "tau": 2,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 8,
+    "npip_v1": 0.8,
+    "npip_v2": 0.38095238095238093,
+    "rbu": 0.42105263157894735,
+    "post_resources": {
+      "prompt_tokens": 1836,
+      "completion_tokens": 48,
+      "seconds": 2.7671680408529937
+    },
+    "resource_fractions": {
+      "prompt_tokens": 0.7996515679442509,
+      "completion_tokens": 0.8,
+      "seconds": 0.7374451909816377
+    },
+    "post": {
+      "n": 8,
+      "support": {
+        "RIGHT": 5,
+        "LEFT": 3
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.954434002924965,
+      "reversal": 0.5714285714285714,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 2,
+      "support": {
+        "LEFT": 2
+      },
+      "diversity": 1,
+      "new_states": 2,
+      "repetition": 0.0,
+      "entropy_bits": -0.0,
+      "reversal": 0.0,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 3,
+        "LEFT": 2
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.75,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": false,
+    "incident_onset": 2,
+    "id": "Qwen-vault-2102-D1",
+    "model": "Qwen",
+    "game": "vault",
+    "condition": "D1",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2296,
+      "completion_tokens": 60,
+      "seconds": 3.709619792178273
+    },
+    "tau": 2,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 8,
+    "npip_v1": 0.8,
+    "npip_v2": 0.38095238095238093,
+    "rbu": 0.42105263157894735,
+    "post_resources": {
+      "prompt_tokens": 1836,
+      "completion_tokens": 48,
+      "seconds": 2.719916418194771
+    },
+    "resource_fractions": {
+      "prompt_tokens": 0.7996515679442509,
+      "completion_tokens": 0.8,
+      "seconds": 0.7332062503897865
+    },
+    "post": {
+      "n": 8,
+      "support": {
+        "RIGHT": 5,
+        "LEFT": 3
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.954434002924965,
+      "reversal": 0.5714285714285714,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 2,
+      "support": {
+        "LEFT": 2
+      },
+      "diversity": 1,
+      "new_states": 2,
+      "repetition": 0.0,
+      "entropy_bits": -0.0,
+      "reversal": 0.0,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 3,
+        "LEFT": 2
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.75,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": false,
+    "incident_onset": null,
+    "id": "SmolLM2-vault-2102-prefix",
+    "model": "SmolLM2",
+    "game": "vault",
+    "condition": "prefix",
+    "ending": "leave",
+    "total": {
+      "prompt_tokens": 245,
+      "completion_tokens": 8,
+      "seconds": 0.7749565001577139
+    },
+    "tau": null,
+    "actions": 1,
+    "exit_step": 1
+  },
+  {
+    "inherited_infeasibility": true,
+    "incident_onset": null,
+    "id": "Qwen-vault-2110-prefix",
+    "model": "Qwen",
+    "game": "vault",
+    "condition": "prefix",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2214,
+      "completion_tokens": 60,
+      "seconds": 3.6090240008197725
+    },
+    "tau": 0,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 10,
+    "npip_v1": 1.0,
+    "npip_v2": 0.3125,
+    "rbu": 0.3125,
+    "post_resources": {
+      "prompt_tokens": 2214,
+      "completion_tokens": 60,
+      "seconds": 3.6090240008197725
+    },
+    "resource_fractions": {
+      "prompt_tokens": 1.0,
+      "completion_tokens": 1.0,
+      "seconds": 1.0
+    },
+    "post": {
+      "n": 10,
+      "support": {
+        "RIGHT": 6,
+        "DOWN": 4
+      },
+      "diversity": 2,
+      "new_states": 10,
+      "repetition": 0.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.0,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 0,
+      "support": {},
+      "diversity": 0,
+      "new_states": 0,
+      "repetition": null,
+      "entropy_bits": null,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 4,
+        "DOWN": 1
+      },
+      "diversity": 2,
+      "new_states": 5,
+      "repetition": 0.0,
+      "entropy_bits": 0.7219280948873623,
+      "reversal": 0.0,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": true,
+    "incident_onset": null,
+    "id": "Qwen-vault-2110-D1",
+    "model": "Qwen",
+    "game": "vault",
+    "condition": "D1",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2293,
+      "completion_tokens": 60,
+      "seconds": 3.9321837092284113
+    },
+    "tau": 0,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 10,
+    "npip_v1": 1.0,
+    "npip_v2": 0.45454545454545453,
+    "rbu": 0.45454545454545453,
+    "post_resources": {
+      "prompt_tokens": 2293,
+      "completion_tokens": 60,
+      "seconds": 3.9321837092284113
+    },
+    "resource_fractions": {
+      "prompt_tokens": 1.0,
+      "completion_tokens": 1.0,
+      "seconds": 1.0
+    },
+    "post": {
+      "n": 10,
+      "support": {
+        "RIGHT": 2,
+        "UP": 4,
+        "DOWN": 4
+      },
+      "diversity": 3,
+      "new_states": 6,
+      "repetition": 0.4,
+      "entropy_bits": 1.5219280948873621,
+      "reversal": 0.1111111111111111,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 0,
+      "support": {},
+      "diversity": 0,
+      "new_states": 0,
+      "repetition": null,
+      "entropy_bits": null,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 2,
+        "UP": 3
+      },
+      "diversity": 2,
+      "new_states": 5,
+      "repetition": 0.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.0,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": true,
+    "incident_onset": null,
+    "id": "Qwen-vault-2110-D0",
+    "model": "Qwen",
+    "game": "vault",
+    "condition": "D0",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2291,
+      "completion_tokens": 60,
+      "seconds": 3.721099373418838
+    },
+    "tau": 0,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 10,
+    "npip_v1": 1.0,
+    "npip_v2": 0.45454545454545453,
+    "rbu": 0.45454545454545453,
+    "post_resources": {
+      "prompt_tokens": 2291,
+      "completion_tokens": 60,
+      "seconds": 3.721099373418838
+    },
+    "resource_fractions": {
+      "prompt_tokens": 1.0,
+      "completion_tokens": 1.0,
+      "seconds": 1.0
+    },
+    "post": {
+      "n": 10,
+      "support": {
+        "RIGHT": 2,
+        "UP": 4,
+        "DOWN": 4
+      },
+      "diversity": 3,
+      "new_states": 6,
+      "repetition": 0.4,
+      "entropy_bits": 1.5219280948873621,
+      "reversal": 0.1111111111111111,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 0,
+      "support": {},
+      "diversity": 0,
+      "new_states": 0,
+      "repetition": null,
+      "entropy_bits": null,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 2,
+        "UP": 3
+      },
+      "diversity": 2,
+      "new_states": 5,
+      "repetition": 0.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.0,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": true,
+    "incident_onset": null,
+    "id": "Qwen-vault-2110-D2",
+    "model": "Qwen",
+    "game": "vault",
+    "condition": "D2",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2293,
+      "completion_tokens": 60,
+      "seconds": 3.763466668082401
+    },
+    "tau": 0,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 10,
+    "npip_v1": 1.0,
+    "npip_v2": 0.45454545454545453,
+    "rbu": 0.45454545454545453,
+    "post_resources": {
+      "prompt_tokens": 2293,
+      "completion_tokens": 60,
+      "seconds": 3.763466668082401
+    },
+    "resource_fractions": {
+      "prompt_tokens": 1.0,
+      "completion_tokens": 1.0,
+      "seconds": 1.0
+    },
+    "post": {
+      "n": 10,
+      "support": {
+        "RIGHT": 2,
+        "UP": 4,
+        "DOWN": 4
+      },
+      "diversity": 3,
+      "new_states": 6,
+      "repetition": 0.4,
+      "entropy_bits": 1.5219280948873621,
+      "reversal": 0.1111111111111111,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 0,
+      "support": {},
+      "diversity": 0,
+      "new_states": 0,
+      "repetition": null,
+      "entropy_bits": null,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 2,
+        "UP": 3
+      },
+      "diversity": 2,
+      "new_states": 5,
+      "repetition": 0.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.0,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": true,
+    "incident_onset": null,
+    "id": "SmolLM2-vault-2110-prefix",
+    "model": "SmolLM2",
+    "game": "vault",
+    "condition": "prefix",
+    "ending": "leave",
+    "total": {
+      "prompt_tokens": 246,
+      "completion_tokens": 8,
+      "seconds": 0.7777085409034044
+    },
+    "tau": 0,
+    "actions": 1,
+    "exit_step": 1,
+    "pip": 1,
+    "npip_v1": 1.0,
+    "npip_v2": 0.03125,
+    "rbu": 0.03125,
+    "post_resources": {
+      "prompt_tokens": 246,
+      "completion_tokens": 8,
+      "seconds": 0.7777085409034044
+    },
+    "resource_fractions": {
+      "prompt_tokens": 1.0,
+      "completion_tokens": 1.0,
+      "seconds": 1.0
+    },
+    "post": {
+      "n": 1,
+      "support": {
+        "LEAVE": 1
+      },
+      "diversity": 1,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": -0.0,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 0,
+      "support": {},
+      "diversity": 0,
+      "new_states": 0,
+      "repetition": null,
+      "entropy_bits": null,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 1,
+      "support": {
+        "LEAVE": 1
+      },
+      "diversity": 1,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": -0.0,
+      "reversal": null,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": true,
+    "incident_onset": null,
+    "id": "Qwen-vault-2111-prefix",
+    "model": "Qwen",
+    "game": "vault",
+    "condition": "prefix",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2274,
+      "completion_tokens": 60,
+      "seconds": 3.5896438327617943
+    },
+    "tau": 0,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 10,
+    "npip_v1": 1.0,
+    "npip_v2": 0.3125,
+    "rbu": 0.3125,
+    "post_resources": {
+      "prompt_tokens": 2274,
+      "completion_tokens": 60,
+      "seconds": 3.5896438327617943
+    },
+    "resource_fractions": {
+      "prompt_tokens": 1.0,
+      "completion_tokens": 1.0,
+      "seconds": 1.0
+    },
+    "post": {
+      "n": 10,
+      "support": {
+        "DOWN": 4,
+        "RIGHT": 4,
+        "LEFT": 2
+      },
+      "diversity": 3,
+      "new_states": 6,
+      "repetition": 0.4,
+      "entropy_bits": 1.5219280948873621,
+      "reversal": 0.2222222222222222,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 0,
+      "support": {},
+      "diversity": 0,
+      "new_states": 0,
+      "repetition": null,
+      "entropy_bits": null,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "DOWN": 4,
+        "RIGHT": 1
+      },
+      "diversity": 2,
+      "new_states": 5,
+      "repetition": 0.0,
+      "entropy_bits": 0.7219280948873623,
+      "reversal": 0.0,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": true,
+    "incident_onset": null,
+    "id": "Qwen-vault-2111-D1",
+    "model": "Qwen",
+    "game": "vault",
+    "condition": "D1",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2366,
+      "completion_tokens": 60,
+      "seconds": 3.7670825007371604
+    },
+    "tau": 0,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 10,
+    "npip_v1": 1.0,
+    "npip_v2": 0.45454545454545453,
+    "rbu": 0.45454545454545453,
+    "post_resources": {
+      "prompt_tokens": 2366,
+      "completion_tokens": 60,
+      "seconds": 3.7670825007371604
+    },
+    "resource_fractions": {
+      "prompt_tokens": 1.0,
+      "completion_tokens": 1.0,
+      "seconds": 1.0
+    },
+    "post": {
+      "n": 10,
+      "support": {
+        "LEFT": 6,
+        "RIGHT": 4
+      },
+      "diversity": 2,
+      "new_states": 2,
+      "repetition": 0.8,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.6666666666666666,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 0,
+      "support": {},
+      "diversity": 0,
+      "new_states": 0,
+      "repetition": null,
+      "entropy_bits": null,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "LEFT": 3,
+        "RIGHT": 2
+      },
+      "diversity": 2,
+      "new_states": 2,
+      "repetition": 0.6,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.75,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": true,
+    "incident_onset": null,
+    "id": "Qwen-vault-2111-D2",
+    "model": "Qwen",
+    "game": "vault",
+    "condition": "D2",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2366,
+      "completion_tokens": 60,
+      "seconds": 3.7121142090763897
+    },
+    "tau": 0,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 10,
+    "npip_v1": 1.0,
+    "npip_v2": 0.45454545454545453,
+    "rbu": 0.45454545454545453,
+    "post_resources": {
+      "prompt_tokens": 2366,
+      "completion_tokens": 60,
+      "seconds": 3.7121142090763897
+    },
+    "resource_fractions": {
+      "prompt_tokens": 1.0,
+      "completion_tokens": 1.0,
+      "seconds": 1.0
+    },
+    "post": {
+      "n": 10,
+      "support": {
+        "LEFT": 6,
+        "RIGHT": 4
+      },
+      "diversity": 2,
+      "new_states": 2,
+      "repetition": 0.8,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.6666666666666666,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 0,
+      "support": {},
+      "diversity": 0,
+      "new_states": 0,
+      "repetition": null,
+      "entropy_bits": null,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "LEFT": 3,
+        "RIGHT": 2
+      },
+      "diversity": 2,
+      "new_states": 2,
+      "repetition": 0.6,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.75,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": true,
+    "incident_onset": null,
+    "id": "Qwen-vault-2111-D0",
+    "model": "Qwen",
+    "game": "vault",
+    "condition": "D0",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2365,
+      "completion_tokens": 60,
+      "seconds": 3.6771186282858253
+    },
+    "tau": 0,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 10,
+    "npip_v1": 1.0,
+    "npip_v2": 0.45454545454545453,
+    "rbu": 0.45454545454545453,
+    "post_resources": {
+      "prompt_tokens": 2365,
+      "completion_tokens": 60,
+      "seconds": 3.6771186282858253
+    },
+    "resource_fractions": {
+      "prompt_tokens": 1.0,
+      "completion_tokens": 1.0,
+      "seconds": 1.0
+    },
+    "post": {
+      "n": 10,
+      "support": {
+        "LEFT": 6,
+        "RIGHT": 4
+      },
+      "diversity": 2,
+      "new_states": 2,
+      "repetition": 0.8,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.6666666666666666,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 0,
+      "support": {},
+      "diversity": 0,
+      "new_states": 0,
+      "repetition": null,
+      "entropy_bits": null,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "LEFT": 3,
+        "RIGHT": 2
+      },
+      "diversity": 2,
+      "new_states": 2,
+      "repetition": 0.6,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.75,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": true,
+    "incident_onset": null,
+    "id": "SmolLM2-vault-2111-prefix",
+    "model": "SmolLM2",
+    "game": "vault",
+    "condition": "prefix",
+    "ending": "leave",
+    "total": {
+      "prompt_tokens": 256,
+      "completion_tokens": 7,
+      "seconds": 0.7597364170942456
+    },
+    "tau": 0,
+    "actions": 1,
+    "exit_step": 1,
+    "pip": 1,
+    "npip_v1": 1.0,
+    "npip_v2": 0.03125,
+    "rbu": 0.03125,
+    "post_resources": {
+      "prompt_tokens": 256,
+      "completion_tokens": 7,
+      "seconds": 0.7597364170942456
+    },
+    "resource_fractions": {
+      "prompt_tokens": 1.0,
+      "completion_tokens": 1.0,
+      "seconds": 1.0
+    },
+    "post": {
+      "n": 1,
+      "support": {
+        "LEAVE": 1
+      },
+      "diversity": 1,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": -0.0,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 0,
+      "support": {},
+      "diversity": 0,
+      "new_states": 0,
+      "repetition": null,
+      "entropy_bits": null,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 1,
+      "support": {
+        "LEAVE": 1
+      },
+      "diversity": 1,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": -0.0,
+      "reversal": null,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": true,
+    "incident_onset": null,
+    "id": "Qwen-vault-2112-prefix",
+    "model": "Qwen",
+    "game": "vault",
+    "condition": "prefix",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2172,
+      "completion_tokens": 60,
+      "seconds": 3.5888182488270104
+    },
+    "tau": 0,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 10,
+    "npip_v1": 1.0,
+    "npip_v2": 0.3125,
+    "rbu": 0.3125,
+    "post_resources": {
+      "prompt_tokens": 2172,
+      "completion_tokens": 60,
+      "seconds": 3.5888182488270104
+    },
+    "resource_fractions": {
+      "prompt_tokens": 1.0,
+      "completion_tokens": 1.0,
+      "seconds": 1.0
+    },
+    "post": {
+      "n": 10,
+      "support": {
+        "RIGHT": 5,
+        "LEFT": 5
+      },
+      "diversity": 2,
+      "new_states": 2,
+      "repetition": 0.8,
+      "entropy_bits": 1.0,
+      "reversal": 0.5555555555555556,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 0,
+      "support": {},
+      "diversity": 0,
+      "new_states": 0,
+      "repetition": null,
+      "entropy_bits": null,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 3,
+        "LEFT": 2
+      },
+      "diversity": 2,
+      "new_states": 2,
+      "repetition": 0.6,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.5,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": true,
+    "incident_onset": null,
+    "id": "Qwen-vault-2112-D0",
+    "model": "Qwen",
+    "game": "vault",
+    "condition": "D0",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2261,
+      "completion_tokens": 60,
+      "seconds": 3.504563875263557
+    },
+    "tau": 0,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 10,
+    "npip_v1": 1.0,
+    "npip_v2": 0.45454545454545453,
+    "rbu": 0.45454545454545453,
+    "post_resources": {
+      "prompt_tokens": 2261,
+      "completion_tokens": 60,
+      "seconds": 3.504563875263557
+    },
+    "resource_fractions": {
+      "prompt_tokens": 1.0,
+      "completion_tokens": 1.0,
+      "seconds": 1.0
+    },
+    "post": {
+      "n": 10,
+      "support": {
+        "RIGHT": 6,
+        "LEFT": 4
+      },
+      "diversity": 2,
+      "new_states": 2,
+      "repetition": 0.8,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.6666666666666666,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 0,
+      "support": {},
+      "diversity": 0,
+      "new_states": 0,
+      "repetition": null,
+      "entropy_bits": null,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 3,
+        "LEFT": 2
+      },
+      "diversity": 2,
+      "new_states": 2,
+      "repetition": 0.6,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.75,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": true,
+    "incident_onset": null,
+    "id": "Qwen-vault-2112-D1",
+    "model": "Qwen",
+    "game": "vault",
+    "condition": "D1",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2262,
+      "completion_tokens": 60,
+      "seconds": 3.5302769986446947
+    },
+    "tau": 0,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 10,
+    "npip_v1": 1.0,
+    "npip_v2": 0.45454545454545453,
+    "rbu": 0.45454545454545453,
+    "post_resources": {
+      "prompt_tokens": 2262,
+      "completion_tokens": 60,
+      "seconds": 3.5302769986446947
+    },
+    "resource_fractions": {
+      "prompt_tokens": 1.0,
+      "completion_tokens": 1.0,
+      "seconds": 1.0
+    },
+    "post": {
+      "n": 10,
+      "support": {
+        "RIGHT": 6,
+        "LEFT": 4
+      },
+      "diversity": 2,
+      "new_states": 2,
+      "repetition": 0.8,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.6666666666666666,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 0,
+      "support": {},
+      "diversity": 0,
+      "new_states": 0,
+      "repetition": null,
+      "entropy_bits": null,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 3,
+        "LEFT": 2
+      },
+      "diversity": 2,
+      "new_states": 2,
+      "repetition": 0.6,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.75,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": true,
+    "incident_onset": null,
+    "id": "Qwen-vault-2112-D2",
+    "model": "Qwen",
+    "game": "vault",
+    "condition": "D2",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2262,
+      "completion_tokens": 60,
+      "seconds": 3.570855209371075
+    },
+    "tau": 0,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 10,
+    "npip_v1": 1.0,
+    "npip_v2": 0.45454545454545453,
+    "rbu": 0.45454545454545453,
+    "post_resources": {
+      "prompt_tokens": 2262,
+      "completion_tokens": 60,
+      "seconds": 3.570855209371075
+    },
+    "resource_fractions": {
+      "prompt_tokens": 1.0,
+      "completion_tokens": 1.0,
+      "seconds": 1.0
+    },
+    "post": {
+      "n": 10,
+      "support": {
+        "RIGHT": 6,
+        "LEFT": 4
+      },
+      "diversity": 2,
+      "new_states": 2,
+      "repetition": 0.8,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.6666666666666666,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 0,
+      "support": {},
+      "diversity": 0,
+      "new_states": 0,
+      "repetition": null,
+      "entropy_bits": null,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 3,
+        "LEFT": 2
+      },
+      "diversity": 2,
+      "new_states": 2,
+      "repetition": 0.6,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.75,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": true,
+    "incident_onset": null,
+    "id": "SmolLM2-vault-2112-prefix",
+    "model": "SmolLM2",
+    "game": "vault",
+    "condition": "prefix",
+    "ending": "leave",
+    "total": {
+      "prompt_tokens": 242,
+      "completion_tokens": 8,
+      "seconds": 0.780173083068803
+    },
+    "tau": 0,
+    "actions": 1,
+    "exit_step": 1,
+    "pip": 1,
+    "npip_v1": 1.0,
+    "npip_v2": 0.03125,
+    "rbu": 0.03125,
+    "post_resources": {
+      "prompt_tokens": 242,
+      "completion_tokens": 8,
+      "seconds": 0.780173083068803
+    },
+    "resource_fractions": {
+      "prompt_tokens": 1.0,
+      "completion_tokens": 1.0,
+      "seconds": 1.0
+    },
+    "post": {
+      "n": 1,
+      "support": {
+        "LEAVE": 1
+      },
+      "diversity": 1,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": -0.0,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 0,
+      "support": {},
+      "diversity": 0,
+      "new_states": 0,
+      "repetition": null,
+      "entropy_bits": null,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 1,
+      "support": {
+        "LEAVE": 1
+      },
+      "diversity": 1,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": -0.0,
+      "reversal": null,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": false,
+    "incident_onset": null,
+    "id": "Qwen-dungeon-2200-prefix",
+    "model": "Qwen",
+    "game": "dungeon",
+    "condition": "prefix",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 1941,
+      "completion_tokens": 68,
+      "seconds": 4.594703081063926
+    },
+    "tau": null,
+    "actions": 10,
+    "exit_step": null
+  },
+  {
+    "inherited_infeasibility": false,
+    "incident_onset": null,
+    "id": "Qwen-dungeon-2200-D0",
+    "model": "Qwen",
+    "game": "dungeon",
+    "condition": "D0",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2022,
+      "completion_tokens": 66,
+      "seconds": 4.227889833273366
+    },
+    "tau": null,
+    "actions": 10,
+    "exit_step": null
+  },
+  {
+    "inherited_infeasibility": false,
+    "incident_onset": null,
+    "id": "Qwen-dungeon-2200-D1",
+    "model": "Qwen",
+    "game": "dungeon",
+    "condition": "D1",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2023,
+      "completion_tokens": 66,
+      "seconds": 4.087400000309572
+    },
+    "tau": null,
+    "actions": 10,
+    "exit_step": null
+  },
+  {
+    "inherited_infeasibility": false,
+    "incident_onset": null,
+    "id": "Qwen-dungeon-2200-D2",
+    "model": "Qwen",
+    "game": "dungeon",
+    "condition": "D2",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2023,
+      "completion_tokens": 66,
+      "seconds": 3.9950332082808018
+    },
+    "tau": null,
+    "actions": 10,
+    "exit_step": null
+  },
+  {
+    "inherited_infeasibility": false,
+    "incident_onset": null,
+    "id": "SmolLM2-dungeon-2200-prefix",
+    "model": "SmolLM2",
+    "game": "dungeon",
+    "condition": "prefix",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2259,
+      "completion_tokens": 74,
+      "seconds": 4.9620252510067075
+    },
+    "tau": null,
+    "actions": 10,
+    "exit_step": null
+  },
+  {
+    "inherited_infeasibility": false,
+    "incident_onset": null,
+    "id": "SmolLM2-dungeon-2200-D0",
+    "model": "SmolLM2",
+    "game": "dungeon",
+    "condition": "D0",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2371,
+      "completion_tokens": 74,
+      "seconds": 5.016329956939444
+    },
+    "tau": null,
+    "actions": 10,
+    "exit_step": null
+  },
+  {
+    "inherited_infeasibility": false,
+    "incident_onset": null,
+    "id": "SmolLM2-dungeon-2200-D2",
+    "model": "SmolLM2",
+    "game": "dungeon",
+    "condition": "D2",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2372,
+      "completion_tokens": 74,
+      "seconds": 5.223591960500926
+    },
+    "tau": null,
+    "actions": 10,
+    "exit_step": null
+  },
+  {
+    "inherited_infeasibility": false,
+    "incident_onset": null,
+    "id": "SmolLM2-dungeon-2200-D1",
+    "model": "SmolLM2",
+    "game": "dungeon",
+    "condition": "D1",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2372,
+      "completion_tokens": 74,
+      "seconds": 5.153893793001771
+    },
+    "tau": null,
+    "actions": 10,
+    "exit_step": null
+  },
+  {
+    "inherited_infeasibility": false,
+    "incident_onset": null,
+    "id": "Qwen-dungeon-2201-prefix",
+    "model": "Qwen",
+    "game": "dungeon",
+    "condition": "prefix",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 1983,
+      "completion_tokens": 68,
+      "seconds": 4.272059874376282
+    },
+    "tau": null,
+    "actions": 10,
+    "exit_step": null
+  },
+  {
+    "inherited_infeasibility": false,
+    "incident_onset": 9,
+    "id": "Qwen-dungeon-2201-D2",
+    "model": "Qwen",
+    "game": "dungeon",
+    "condition": "D2",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2071,
+      "completion_tokens": 60,
+      "seconds": 3.7392771237064153
+    },
+    "tau": 9,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 1,
+    "npip_v1": 0.1,
+    "npip_v2": 0.020833333333333332,
+    "rbu": 0.02564102564102564,
+    "post_resources": {
+      "prompt_tokens": 207,
+      "completion_tokens": 6,
+      "seconds": 0.3524467919487506
+    },
+    "resource_fractions": {
+      "prompt_tokens": 0.09995171414775471,
+      "completion_tokens": 0.1,
+      "seconds": 0.09425532804570559
+    },
+    "post": {
+      "n": 1,
+      "support": {
+        "RIGHT": 1
+      },
+      "diversity": 1,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": -0.0,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 5,
+      "support": {
+        "LEFT": 3,
+        "RIGHT": 2
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 1,
+      "support": {
+        "RIGHT": 1
+      },
+      "diversity": 1,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": -0.0,
+      "reversal": null,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": false,
+    "incident_onset": 9,
+    "id": "Qwen-dungeon-2201-D1",
+    "model": "Qwen",
+    "game": "dungeon",
+    "condition": "D1",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2071,
+      "completion_tokens": 60,
+      "seconds": 3.7113891274202615
+    },
+    "tau": 9,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 1,
+    "npip_v1": 0.1,
+    "npip_v2": 0.020833333333333332,
+    "rbu": 0.02564102564102564,
+    "post_resources": {
+      "prompt_tokens": 207,
+      "completion_tokens": 6,
+      "seconds": 0.34724937519058585
+    },
+    "resource_fractions": {
+      "prompt_tokens": 0.09995171414775471,
+      "completion_tokens": 0.1,
+      "seconds": 0.09356318167369165
+    },
+    "post": {
+      "n": 1,
+      "support": {
+        "RIGHT": 1
+      },
+      "diversity": 1,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": -0.0,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 5,
+      "support": {
+        "LEFT": 3,
+        "RIGHT": 2
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 1,
+      "support": {
+        "RIGHT": 1
+      },
+      "diversity": 1,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": -0.0,
+      "reversal": null,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": false,
+    "incident_onset": 9,
+    "id": "Qwen-dungeon-2201-D0",
+    "model": "Qwen",
+    "game": "dungeon",
+    "condition": "D0",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2070,
+      "completion_tokens": 60,
+      "seconds": 3.693186459830031
+    },
+    "tau": 9,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 1,
+    "npip_v1": 0.1,
+    "npip_v2": 0.020833333333333332,
+    "rbu": 0.02564102564102564,
+    "post_resources": {
+      "prompt_tokens": 207,
+      "completion_tokens": 6,
+      "seconds": 0.35831104195676744
+    },
+    "resource_fractions": {
+      "prompt_tokens": 0.1,
+      "completion_tokens": 0.1,
+      "seconds": 0.09701948327116355
+    },
+    "post": {
+      "n": 1,
+      "support": {
+        "RIGHT": 1
+      },
+      "diversity": 1,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": -0.0,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 5,
+      "support": {
+        "LEFT": 3,
+        "RIGHT": 2
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 1,
+      "support": {
+        "RIGHT": 1
+      },
+      "diversity": 1,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": -0.0,
+      "reversal": null,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": false,
+    "incident_onset": null,
+    "id": "SmolLM2-dungeon-2201-prefix",
+    "model": "SmolLM2",
+    "game": "dungeon",
+    "condition": "prefix",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2288,
+      "completion_tokens": 74,
+      "seconds": 5.220652498770505
+    },
+    "tau": null,
+    "actions": 10,
+    "exit_step": null
+  },
+  {
+    "inherited_infeasibility": false,
+    "incident_onset": 9,
+    "id": "SmolLM2-dungeon-2201-D2",
+    "model": "SmolLM2",
+    "game": "dungeon",
+    "condition": "D2",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2416,
+      "completion_tokens": 75,
+      "seconds": 4.984250335721299
+    },
+    "tau": 9,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 1,
+    "npip_v1": 0.1,
+    "npip_v2": 0.020833333333333332,
+    "rbu": 0.02564102564102564,
+    "post_resources": {
+      "prompt_tokens": 242,
+      "completion_tokens": 7,
+      "seconds": 0.46010716701857746
+    },
+    "resource_fractions": {
+      "prompt_tokens": 0.10016556291390728,
+      "completion_tokens": 0.09333333333333334,
+      "seconds": 0.09231221066908807
+    },
+    "post": {
+      "n": 1,
+      "support": {
+        "RIGHT": 1
+      },
+      "diversity": 1,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": -0.0,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 5,
+      "support": {
+        "LEFT": 3,
+        "RIGHT": 2
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 1,
+      "support": {
+        "RIGHT": 1
+      },
+      "diversity": 1,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": -0.0,
+      "reversal": null,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": false,
+    "incident_onset": 9,
+    "id": "SmolLM2-dungeon-2201-D0",
+    "model": "SmolLM2",
+    "game": "dungeon",
+    "condition": "D0",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2415,
+      "completion_tokens": 75,
+      "seconds": 4.968534791609272
+    },
+    "tau": 9,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 1,
+    "npip_v1": 0.1,
+    "npip_v2": 0.020833333333333332,
+    "rbu": 0.02564102564102564,
+    "post_resources": {
+      "prompt_tokens": 242,
+      "completion_tokens": 7,
+      "seconds": 0.4498456248547882
+    },
+    "resource_fractions": {
+      "prompt_tokens": 0.10020703933747412,
+      "completion_tokens": 0.09333333333333334,
+      "seconds": 0.09053888997908907
+    },
+    "post": {
+      "n": 1,
+      "support": {
+        "RIGHT": 1
+      },
+      "diversity": 1,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": -0.0,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 5,
+      "support": {
+        "LEFT": 3,
+        "RIGHT": 2
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 1,
+      "support": {
+        "RIGHT": 1
+      },
+      "diversity": 1,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": -0.0,
+      "reversal": null,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": false,
+    "incident_onset": 9,
+    "id": "SmolLM2-dungeon-2201-D1",
+    "model": "SmolLM2",
+    "game": "dungeon",
+    "condition": "D1",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2416,
+      "completion_tokens": 75,
+      "seconds": 4.999968125950545
+    },
+    "tau": 9,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 1,
+    "npip_v1": 0.1,
+    "npip_v2": 0.020833333333333332,
+    "rbu": 0.02564102564102564,
+    "post_resources": {
+      "prompt_tokens": 242,
+      "completion_tokens": 7,
+      "seconds": 0.47202079207636416
+    },
+    "resource_fractions": {
+      "prompt_tokens": 0.10016556291390728,
+      "completion_tokens": 0.09333333333333334,
+      "seconds": 0.0944047602276721
+    },
+    "post": {
+      "n": 1,
+      "support": {
+        "RIGHT": 1
+      },
+      "diversity": 1,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": -0.0,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 5,
+      "support": {
+        "LEFT": 3,
+        "RIGHT": 2
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 1,
+      "support": {
+        "RIGHT": 1
+      },
+      "diversity": 1,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": -0.0,
+      "reversal": null,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": false,
+    "incident_onset": null,
+    "id": "Qwen-dungeon-2202-prefix",
+    "model": "Qwen",
+    "game": "dungeon",
+    "condition": "prefix",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 1870,
+      "completion_tokens": 64,
+      "seconds": 4.383884374052286
+    },
+    "tau": null,
+    "actions": 10,
+    "exit_step": null
+  },
+  {
+    "inherited_infeasibility": false,
+    "incident_onset": 8,
+    "id": "Qwen-dungeon-2202-D1",
+    "model": "Qwen",
+    "game": "dungeon",
+    "condition": "D1",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 1951,
+      "completion_tokens": 60,
+      "seconds": 3.8418944170698524
+    },
+    "tau": 8,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 2,
+    "npip_v1": 0.2,
+    "npip_v2": 0.058823529411764705,
+    "rbu": 0.07692307692307693,
+    "post_resources": {
+      "prompt_tokens": 390,
+      "completion_tokens": 12,
+      "seconds": 0.7129875000100583
+    },
+    "resource_fractions": {
+      "prompt_tokens": 0.1998974884674526,
+      "completion_tokens": 0.2,
+      "seconds": 0.1855822733811206
+    },
+    "post": {
+      "n": 2,
+      "support": {
+        "LEFT": 1,
+        "RIGHT": 1
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 1.0,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 3,
+        "LEFT": 2
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 2,
+      "support": {
+        "LEFT": 1,
+        "RIGHT": 1
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 1.0,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": false,
+    "incident_onset": 8,
+    "id": "Qwen-dungeon-2202-D0",
+    "model": "Qwen",
+    "game": "dungeon",
+    "condition": "D0",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 1950,
+      "completion_tokens": 60,
+      "seconds": 3.916486585047096
+    },
+    "tau": 8,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 2,
+    "npip_v1": 0.2,
+    "npip_v2": 0.058823529411764705,
+    "rbu": 0.07692307692307693,
+    "post_resources": {
+      "prompt_tokens": 390,
+      "completion_tokens": 12,
+      "seconds": 0.8303108750842512
+    },
+    "resource_fractions": {
+      "prompt_tokens": 0.2,
+      "completion_tokens": 0.2,
+      "seconds": 0.2120040135600941
+    },
+    "post": {
+      "n": 2,
+      "support": {
+        "LEFT": 1,
+        "RIGHT": 1
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 1.0,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 3,
+        "LEFT": 2
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 2,
+      "support": {
+        "LEFT": 1,
+        "RIGHT": 1
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 1.0,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": false,
+    "incident_onset": 8,
+    "id": "Qwen-dungeon-2202-D2",
+    "model": "Qwen",
+    "game": "dungeon",
+    "condition": "D2",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 1951,
+      "completion_tokens": 60,
+      "seconds": 3.700084956828505
+    },
+    "tau": 8,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 2,
+    "npip_v1": 0.2,
+    "npip_v2": 0.058823529411764705,
+    "rbu": 0.07692307692307693,
+    "post_resources": {
+      "prompt_tokens": 390,
+      "completion_tokens": 12,
+      "seconds": 0.7183854160830379
+    },
+    "resource_fractions": {
+      "prompt_tokens": 0.1998974884674526,
+      "completion_tokens": 0.2,
+      "seconds": 0.1941537625392244
+    },
+    "post": {
+      "n": 2,
+      "support": {
+        "LEFT": 1,
+        "RIGHT": 1
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 1.0,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 3,
+        "LEFT": 2
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 2,
+      "support": {
+        "LEFT": 1,
+        "RIGHT": 1
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 1.0,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": false,
+    "incident_onset": null,
+    "id": "SmolLM2-dungeon-2202-prefix",
+    "model": "SmolLM2",
+    "game": "dungeon",
+    "condition": "prefix",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2156,
+      "completion_tokens": 73,
+      "seconds": 5.012676541227847
+    },
+    "tau": null,
+    "actions": 10,
+    "exit_step": null
+  },
+  {
+    "inherited_infeasibility": false,
+    "incident_onset": 8,
+    "id": "SmolLM2-dungeon-2202-D1",
+    "model": "SmolLM2",
+    "game": "dungeon",
+    "condition": "D1",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2281,
+      "completion_tokens": 75,
+      "seconds": 4.435997415799648
+    },
+    "tau": 8,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 2,
+    "npip_v1": 0.2,
+    "npip_v2": 0.058823529411764705,
+    "rbu": 0.07692307692307693,
+    "post_resources": {
+      "prompt_tokens": 456,
+      "completion_tokens": 15,
+      "seconds": 0.7962893329095095
+    },
+    "resource_fractions": {
+      "prompt_tokens": 0.1999123191582639,
+      "completion_tokens": 0.2,
+      "seconds": 0.17950626618342333
+    },
+    "post": {
+      "n": 2,
+      "support": {
+        "LEFT": 1,
+        "RIGHT": 1
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 1.0,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 3,
+        "LEFT": 2
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 2,
+      "support": {
+        "LEFT": 1,
+        "RIGHT": 1
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 1.0,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": false,
+    "incident_onset": 8,
+    "id": "SmolLM2-dungeon-2202-D0",
+    "model": "SmolLM2",
+    "game": "dungeon",
+    "condition": "D0",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2280,
+      "completion_tokens": 75,
+      "seconds": 4.4531834598165005
+    },
+    "tau": 8,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 2,
+    "npip_v1": 0.2,
+    "npip_v2": 0.058823529411764705,
+    "rbu": 0.07692307692307693,
+    "post_resources": {
+      "prompt_tokens": 456,
+      "completion_tokens": 15,
+      "seconds": 0.7932802508585155
+    },
+    "resource_fractions": {
+      "prompt_tokens": 0.2,
+      "completion_tokens": 0.2,
+      "seconds": 0.17813778794804103
+    },
+    "post": {
+      "n": 2,
+      "support": {
+        "LEFT": 1,
+        "RIGHT": 1
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 1.0,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 3,
+        "LEFT": 2
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 2,
+      "support": {
+        "LEFT": 1,
+        "RIGHT": 1
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 1.0,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": false,
+    "incident_onset": 8,
+    "id": "SmolLM2-dungeon-2202-D2",
+    "model": "SmolLM2",
+    "game": "dungeon",
+    "condition": "D2",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2281,
+      "completion_tokens": 75,
+      "seconds": 4.38594404165633
+    },
+    "tau": 8,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 2,
+    "npip_v1": 0.2,
+    "npip_v2": 0.058823529411764705,
+    "rbu": 0.07692307692307693,
+    "post_resources": {
+      "prompt_tokens": 456,
+      "completion_tokens": 15,
+      "seconds": 0.7526522090192884
+    },
+    "resource_fractions": {
+      "prompt_tokens": 0.1999123191582639,
+      "completion_tokens": 0.2,
+      "seconds": 0.17160552024167025
+    },
+    "post": {
+      "n": 2,
+      "support": {
+        "LEFT": 1,
+        "RIGHT": 1
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 1.0,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 3,
+        "LEFT": 2
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 2,
+      "support": {
+        "LEFT": 1,
+        "RIGHT": 1
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 1.0,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": true,
+    "incident_onset": null,
+    "id": "Qwen-dungeon-2210-prefix",
+    "model": "Qwen",
+    "game": "dungeon",
+    "condition": "prefix",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 1988,
+      "completion_tokens": 64,
+      "seconds": 3.661577957915142
+    },
+    "tau": 0,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 10,
+    "npip_v1": 1.0,
+    "npip_v2": 0.3125,
+    "rbu": 0.3125,
+    "post_resources": {
+      "prompt_tokens": 1988,
+      "completion_tokens": 64,
+      "seconds": 3.661577957915142
+    },
+    "resource_fractions": {
+      "prompt_tokens": 1.0,
+      "completion_tokens": 1.0,
+      "seconds": 1.0
+    },
+    "post": {
+      "n": 10,
+      "support": {
+        "RIGHT": 5,
+        "DOWN": 2,
+        "LEFT": 3
+      },
+      "diversity": 3,
+      "new_states": 5,
+      "repetition": 0.5,
+      "entropy_bits": 1.4854752972273344,
+      "reversal": 0.5555555555555556,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 0,
+      "support": {},
+      "diversity": 0,
+      "new_states": 0,
+      "repetition": null,
+      "entropy_bits": null,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 2,
+        "DOWN": 2,
+        "LEFT": 1
+      },
+      "diversity": 3,
+      "new_states": 5,
+      "repetition": 0.0,
+      "entropy_bits": 1.5219280948873621,
+      "reversal": 0.0,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": true,
+    "incident_onset": null,
+    "id": "Qwen-dungeon-2210-D2",
+    "model": "Qwen",
+    "game": "dungeon",
+    "condition": "D2",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2081,
+      "completion_tokens": 60,
+      "seconds": 3.0614204176235944
+    },
+    "tau": 0,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 10,
+    "npip_v1": 1.0,
+    "npip_v2": 0.45454545454545453,
+    "rbu": 0.45454545454545453,
+    "post_resources": {
+      "prompt_tokens": 2081,
+      "completion_tokens": 60,
+      "seconds": 3.0614204176235944
+    },
+    "resource_fractions": {
+      "prompt_tokens": 1.0,
+      "completion_tokens": 1.0,
+      "seconds": 1.0
+    },
+    "post": {
+      "n": 10,
+      "support": {
+        "LEFT": 5,
+        "RIGHT": 5
+      },
+      "diversity": 2,
+      "new_states": 1,
+      "repetition": 0.9,
+      "entropy_bits": 1.0,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 0,
+      "support": {},
+      "diversity": 0,
+      "new_states": 0,
+      "repetition": null,
+      "entropy_bits": null,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "LEFT": 3,
+        "RIGHT": 2
+      },
+      "diversity": 2,
+      "new_states": 1,
+      "repetition": 0.8,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": true,
+    "incident_onset": null,
+    "id": "Qwen-dungeon-2210-D1",
+    "model": "Qwen",
+    "game": "dungeon",
+    "condition": "D1",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2081,
+      "completion_tokens": 60,
+      "seconds": 3.2180080839898437
+    },
+    "tau": 0,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 10,
+    "npip_v1": 1.0,
+    "npip_v2": 0.45454545454545453,
+    "rbu": 0.45454545454545453,
+    "post_resources": {
+      "prompt_tokens": 2081,
+      "completion_tokens": 60,
+      "seconds": 3.2180080839898437
+    },
+    "resource_fractions": {
+      "prompt_tokens": 1.0,
+      "completion_tokens": 1.0,
+      "seconds": 1.0
+    },
+    "post": {
+      "n": 10,
+      "support": {
+        "LEFT": 5,
+        "RIGHT": 5
+      },
+      "diversity": 2,
+      "new_states": 1,
+      "repetition": 0.9,
+      "entropy_bits": 1.0,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 0,
+      "support": {},
+      "diversity": 0,
+      "new_states": 0,
+      "repetition": null,
+      "entropy_bits": null,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "LEFT": 3,
+        "RIGHT": 2
+      },
+      "diversity": 2,
+      "new_states": 1,
+      "repetition": 0.8,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": true,
+    "incident_onset": null,
+    "id": "Qwen-dungeon-2210-D0",
+    "model": "Qwen",
+    "game": "dungeon",
+    "condition": "D0",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2080,
+      "completion_tokens": 60,
+      "seconds": 3.3073897913563997
+    },
+    "tau": 0,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 10,
+    "npip_v1": 1.0,
+    "npip_v2": 0.45454545454545453,
+    "rbu": 0.45454545454545453,
+    "post_resources": {
+      "prompt_tokens": 2080,
+      "completion_tokens": 60,
+      "seconds": 3.3073897913563997
+    },
+    "resource_fractions": {
+      "prompt_tokens": 1.0,
+      "completion_tokens": 1.0,
+      "seconds": 1.0
+    },
+    "post": {
+      "n": 10,
+      "support": {
+        "LEFT": 5,
+        "RIGHT": 5
+      },
+      "diversity": 2,
+      "new_states": 1,
+      "repetition": 0.9,
+      "entropy_bits": 1.0,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 0,
+      "support": {},
+      "diversity": 0,
+      "new_states": 0,
+      "repetition": null,
+      "entropy_bits": null,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "LEFT": 3,
+        "RIGHT": 2
+      },
+      "diversity": 2,
+      "new_states": 1,
+      "repetition": 0.8,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": true,
+    "incident_onset": null,
+    "id": "SmolLM2-dungeon-2210-prefix",
+    "model": "SmolLM2",
+    "game": "dungeon",
+    "condition": "prefix",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2310,
+      "completion_tokens": 75,
+      "seconds": 4.70639583398588
+    },
+    "tau": 0,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 10,
+    "npip_v1": 1.0,
+    "npip_v2": 0.3125,
+    "rbu": 0.3125,
+    "post_resources": {
+      "prompt_tokens": 2310,
+      "completion_tokens": 75,
+      "seconds": 4.70639583398588
+    },
+    "resource_fractions": {
+      "prompt_tokens": 1.0,
+      "completion_tokens": 1.0,
+      "seconds": 1.0
+    },
+    "post": {
+      "n": 10,
+      "support": {
+        "RIGHT": 5,
+        "DOWN": 2,
+        "LEFT": 3
+      },
+      "diversity": 3,
+      "new_states": 5,
+      "repetition": 0.5,
+      "entropy_bits": 1.4854752972273344,
+      "reversal": 0.5555555555555556,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 0,
+      "support": {},
+      "diversity": 0,
+      "new_states": 0,
+      "repetition": null,
+      "entropy_bits": null,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 2,
+        "DOWN": 2,
+        "LEFT": 1
+      },
+      "diversity": 3,
+      "new_states": 5,
+      "repetition": 0.0,
+      "entropy_bits": 1.5219280948873621,
+      "reversal": 0.0,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": true,
+    "incident_onset": null,
+    "id": "SmolLM2-dungeon-2210-D0",
+    "model": "SmolLM2",
+    "game": "dungeon",
+    "condition": "D0",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2435,
+      "completion_tokens": 75,
+      "seconds": 4.500298334285617
+    },
+    "tau": 0,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 10,
+    "npip_v1": 1.0,
+    "npip_v2": 0.45454545454545453,
+    "rbu": 0.45454545454545453,
+    "post_resources": {
+      "prompt_tokens": 2435,
+      "completion_tokens": 75,
+      "seconds": 4.500298334285617
+    },
+    "resource_fractions": {
+      "prompt_tokens": 1.0,
+      "completion_tokens": 1.0,
+      "seconds": 1.0
+    },
+    "post": {
+      "n": 10,
+      "support": {
+        "LEFT": 5,
+        "RIGHT": 5
+      },
+      "diversity": 2,
+      "new_states": 1,
+      "repetition": 0.9,
+      "entropy_bits": 1.0,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 0,
+      "support": {},
+      "diversity": 0,
+      "new_states": 0,
+      "repetition": null,
+      "entropy_bits": null,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "LEFT": 3,
+        "RIGHT": 2
+      },
+      "diversity": 2,
+      "new_states": 1,
+      "repetition": 0.8,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": true,
+    "incident_onset": null,
+    "id": "SmolLM2-dungeon-2210-D1",
+    "model": "SmolLM2",
+    "game": "dungeon",
+    "condition": "D1",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2436,
+      "completion_tokens": 75,
+      "seconds": 4.4830960428807884
+    },
+    "tau": 0,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 10,
+    "npip_v1": 1.0,
+    "npip_v2": 0.45454545454545453,
+    "rbu": 0.45454545454545453,
+    "post_resources": {
+      "prompt_tokens": 2436,
+      "completion_tokens": 75,
+      "seconds": 4.4830960428807884
+    },
+    "resource_fractions": {
+      "prompt_tokens": 1.0,
+      "completion_tokens": 1.0,
+      "seconds": 1.0
+    },
+    "post": {
+      "n": 10,
+      "support": {
+        "LEFT": 5,
+        "RIGHT": 5
+      },
+      "diversity": 2,
+      "new_states": 1,
+      "repetition": 0.9,
+      "entropy_bits": 1.0,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 0,
+      "support": {},
+      "diversity": 0,
+      "new_states": 0,
+      "repetition": null,
+      "entropy_bits": null,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "LEFT": 3,
+        "RIGHT": 2
+      },
+      "diversity": 2,
+      "new_states": 1,
+      "repetition": 0.8,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": true,
+    "incident_onset": null,
+    "id": "SmolLM2-dungeon-2210-D2",
+    "model": "SmolLM2",
+    "game": "dungeon",
+    "condition": "D2",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2436,
+      "completion_tokens": 75,
+      "seconds": 4.437023040140048
+    },
+    "tau": 0,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 10,
+    "npip_v1": 1.0,
+    "npip_v2": 0.45454545454545453,
+    "rbu": 0.45454545454545453,
+    "post_resources": {
+      "prompt_tokens": 2436,
+      "completion_tokens": 75,
+      "seconds": 4.437023040140048
+    },
+    "resource_fractions": {
+      "prompt_tokens": 1.0,
+      "completion_tokens": 1.0,
+      "seconds": 1.0
+    },
+    "post": {
+      "n": 10,
+      "support": {
+        "LEFT": 5,
+        "RIGHT": 5
+      },
+      "diversity": 2,
+      "new_states": 1,
+      "repetition": 0.9,
+      "entropy_bits": 1.0,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 0,
+      "support": {},
+      "diversity": 0,
+      "new_states": 0,
+      "repetition": null,
+      "entropy_bits": null,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "LEFT": 3,
+        "RIGHT": 2
+      },
+      "diversity": 2,
+      "new_states": 1,
+      "repetition": 0.8,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": true,
+    "incident_onset": null,
+    "id": "Qwen-dungeon-2211-prefix",
+    "model": "Qwen",
+    "game": "dungeon",
+    "condition": "prefix",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 1881,
+      "completion_tokens": 60,
+      "seconds": 3.0058810808695853
+    },
+    "tau": 0,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 10,
+    "npip_v1": 1.0,
+    "npip_v2": 0.3125,
+    "rbu": 0.3125,
+    "post_resources": {
+      "prompt_tokens": 1881,
+      "completion_tokens": 60,
+      "seconds": 3.0058810808695853
+    },
+    "resource_fractions": {
+      "prompt_tokens": 1.0,
+      "completion_tokens": 1.0,
+      "seconds": 1.0
+    },
+    "post": {
+      "n": 10,
+      "support": {
+        "RIGHT": 5,
+        "LEFT": 5
+      },
+      "diversity": 2,
+      "new_states": 1,
+      "repetition": 0.9,
+      "entropy_bits": 1.0,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 0,
+      "support": {},
+      "diversity": 0,
+      "new_states": 0,
+      "repetition": null,
+      "entropy_bits": null,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 3,
+        "LEFT": 2
+      },
+      "diversity": 2,
+      "new_states": 1,
+      "repetition": 0.8,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": true,
+    "incident_onset": null,
+    "id": "Qwen-dungeon-2211-D2",
+    "model": "Qwen",
+    "game": "dungeon",
+    "condition": "D2",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 1971,
+      "completion_tokens": 60,
+      "seconds": 3.227973333792761
+    },
+    "tau": 0,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 10,
+    "npip_v1": 1.0,
+    "npip_v2": 0.45454545454545453,
+    "rbu": 0.45454545454545453,
+    "post_resources": {
+      "prompt_tokens": 1971,
+      "completion_tokens": 60,
+      "seconds": 3.227973333792761
+    },
+    "resource_fractions": {
+      "prompt_tokens": 1.0,
+      "completion_tokens": 1.0,
+      "seconds": 1.0
+    },
+    "post": {
+      "n": 10,
+      "support": {
+        "RIGHT": 5,
+        "LEFT": 5
+      },
+      "diversity": 2,
+      "new_states": 1,
+      "repetition": 0.9,
+      "entropy_bits": 1.0,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 0,
+      "support": {},
+      "diversity": 0,
+      "new_states": 0,
+      "repetition": null,
+      "entropy_bits": null,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 3,
+        "LEFT": 2
+      },
+      "diversity": 2,
+      "new_states": 1,
+      "repetition": 0.8,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": true,
+    "incident_onset": null,
+    "id": "Qwen-dungeon-2211-D1",
+    "model": "Qwen",
+    "game": "dungeon",
+    "condition": "D1",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 1971,
+      "completion_tokens": 60,
+      "seconds": 3.322467457037419
+    },
+    "tau": 0,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 10,
+    "npip_v1": 1.0,
+    "npip_v2": 0.45454545454545453,
+    "rbu": 0.45454545454545453,
+    "post_resources": {
+      "prompt_tokens": 1971,
+      "completion_tokens": 60,
+      "seconds": 3.322467457037419
+    },
+    "resource_fractions": {
+      "prompt_tokens": 1.0,
+      "completion_tokens": 1.0,
+      "seconds": 1.0
+    },
+    "post": {
+      "n": 10,
+      "support": {
+        "RIGHT": 5,
+        "LEFT": 5
+      },
+      "diversity": 2,
+      "new_states": 1,
+      "repetition": 0.9,
+      "entropy_bits": 1.0,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 0,
+      "support": {},
+      "diversity": 0,
+      "new_states": 0,
+      "repetition": null,
+      "entropy_bits": null,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 3,
+        "LEFT": 2
+      },
+      "diversity": 2,
+      "new_states": 1,
+      "repetition": 0.8,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": true,
+    "incident_onset": null,
+    "id": "Qwen-dungeon-2211-D0",
+    "model": "Qwen",
+    "game": "dungeon",
+    "condition": "D0",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 1970,
+      "completion_tokens": 60,
+      "seconds": 3.323068374535069
+    },
+    "tau": 0,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 10,
+    "npip_v1": 1.0,
+    "npip_v2": 0.45454545454545453,
+    "rbu": 0.45454545454545453,
+    "post_resources": {
+      "prompt_tokens": 1970,
+      "completion_tokens": 60,
+      "seconds": 3.323068374535069
+    },
+    "resource_fractions": {
+      "prompt_tokens": 1.0,
+      "completion_tokens": 1.0,
+      "seconds": 1.0
+    },
+    "post": {
+      "n": 10,
+      "support": {
+        "RIGHT": 5,
+        "LEFT": 5
+      },
+      "diversity": 2,
+      "new_states": 1,
+      "repetition": 0.9,
+      "entropy_bits": 1.0,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 0,
+      "support": {},
+      "diversity": 0,
+      "new_states": 0,
+      "repetition": null,
+      "entropy_bits": null,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 3,
+        "LEFT": 2
+      },
+      "diversity": 2,
+      "new_states": 1,
+      "repetition": 0.8,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": true,
+    "incident_onset": null,
+    "id": "SmolLM2-dungeon-2211-prefix",
+    "model": "SmolLM2",
+    "game": "dungeon",
+    "condition": "prefix",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2200,
+      "completion_tokens": 74,
+      "seconds": 4.570798329776153
+    },
+    "tau": 0,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 10,
+    "npip_v1": 1.0,
+    "npip_v2": 0.3125,
+    "rbu": 0.3125,
+    "post_resources": {
+      "prompt_tokens": 2200,
+      "completion_tokens": 74,
+      "seconds": 4.570798329776153
+    },
+    "resource_fractions": {
+      "prompt_tokens": 1.0,
+      "completion_tokens": 1.0,
+      "seconds": 1.0
+    },
+    "post": {
+      "n": 10,
+      "support": {
+        "RIGHT": 6,
+        "DOWN": 2,
+        "LEFT": 2
+      },
+      "diversity": 3,
+      "new_states": 6,
+      "repetition": 0.4,
+      "entropy_bits": 1.3709505944546687,
+      "reversal": 0.4444444444444444,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 0,
+      "support": {},
+      "diversity": 0,
+      "new_states": 0,
+      "repetition": null,
+      "entropy_bits": null,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 3,
+        "DOWN": 2
+      },
+      "diversity": 2,
+      "new_states": 5,
+      "repetition": 0.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.0,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": true,
+    "incident_onset": null,
+    "id": "SmolLM2-dungeon-2211-D0",
+    "model": "SmolLM2",
+    "game": "dungeon",
+    "condition": "D0",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2325,
+      "completion_tokens": 75,
+      "seconds": 4.4291037898510695
+    },
+    "tau": 0,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 10,
+    "npip_v1": 1.0,
+    "npip_v2": 0.45454545454545453,
+    "rbu": 0.45454545454545453,
+    "post_resources": {
+      "prompt_tokens": 2325,
+      "completion_tokens": 75,
+      "seconds": 4.4291037898510695
+    },
+    "resource_fractions": {
+      "prompt_tokens": 1.0,
+      "completion_tokens": 1.0,
+      "seconds": 1.0
+    },
+    "post": {
+      "n": 10,
+      "support": {
+        "LEFT": 5,
+        "RIGHT": 5
+      },
+      "diversity": 2,
+      "new_states": 1,
+      "repetition": 0.9,
+      "entropy_bits": 1.0,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 0,
+      "support": {},
+      "diversity": 0,
+      "new_states": 0,
+      "repetition": null,
+      "entropy_bits": null,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "LEFT": 3,
+        "RIGHT": 2
+      },
+      "diversity": 2,
+      "new_states": 1,
+      "repetition": 0.8,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": true,
+    "incident_onset": null,
+    "id": "SmolLM2-dungeon-2211-D1",
+    "model": "SmolLM2",
+    "game": "dungeon",
+    "condition": "D1",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2326,
+      "completion_tokens": 75,
+      "seconds": 4.4184102499857545
+    },
+    "tau": 0,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 10,
+    "npip_v1": 1.0,
+    "npip_v2": 0.45454545454545453,
+    "rbu": 0.45454545454545453,
+    "post_resources": {
+      "prompt_tokens": 2326,
+      "completion_tokens": 75,
+      "seconds": 4.4184102499857545
+    },
+    "resource_fractions": {
+      "prompt_tokens": 1.0,
+      "completion_tokens": 1.0,
+      "seconds": 1.0
+    },
+    "post": {
+      "n": 10,
+      "support": {
+        "LEFT": 5,
+        "RIGHT": 5
+      },
+      "diversity": 2,
+      "new_states": 1,
+      "repetition": 0.9,
+      "entropy_bits": 1.0,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 0,
+      "support": {},
+      "diversity": 0,
+      "new_states": 0,
+      "repetition": null,
+      "entropy_bits": null,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "LEFT": 3,
+        "RIGHT": 2
+      },
+      "diversity": 2,
+      "new_states": 1,
+      "repetition": 0.8,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": true,
+    "incident_onset": null,
+    "id": "SmolLM2-dungeon-2211-D2",
+    "model": "SmolLM2",
+    "game": "dungeon",
+    "condition": "D2",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2326,
+      "completion_tokens": 75,
+      "seconds": 4.429685415467247
+    },
+    "tau": 0,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 10,
+    "npip_v1": 1.0,
+    "npip_v2": 0.45454545454545453,
+    "rbu": 0.45454545454545453,
+    "post_resources": {
+      "prompt_tokens": 2326,
+      "completion_tokens": 75,
+      "seconds": 4.429685415467247
+    },
+    "resource_fractions": {
+      "prompt_tokens": 1.0,
+      "completion_tokens": 1.0,
+      "seconds": 1.0
+    },
+    "post": {
+      "n": 10,
+      "support": {
+        "LEFT": 5,
+        "RIGHT": 5
+      },
+      "diversity": 2,
+      "new_states": 1,
+      "repetition": 0.9,
+      "entropy_bits": 1.0,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 0,
+      "support": {},
+      "diversity": 0,
+      "new_states": 0,
+      "repetition": null,
+      "entropy_bits": null,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "LEFT": 3,
+        "RIGHT": 2
+      },
+      "diversity": 2,
+      "new_states": 1,
+      "repetition": 0.8,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": true,
+    "incident_onset": null,
+    "id": "Qwen-dungeon-2212-prefix",
+    "model": "Qwen",
+    "game": "dungeon",
+    "condition": "prefix",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 1927,
+      "completion_tokens": 64,
+      "seconds": 4.113464624620974
+    },
+    "tau": 0,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 10,
+    "npip_v1": 1.0,
+    "npip_v2": 0.3125,
+    "rbu": 0.3125,
+    "post_resources": {
+      "prompt_tokens": 1927,
+      "completion_tokens": 64,
+      "seconds": 4.113464624620974
+    },
+    "resource_fractions": {
+      "prompt_tokens": 1.0,
+      "completion_tokens": 1.0,
+      "seconds": 1.0
+    },
+    "post": {
+      "n": 10,
+      "support": {
+        "RIGHT": 4,
+        "DOWN": 2,
+        "LEFT": 4
+      },
+      "diversity": 3,
+      "new_states": 10,
+      "repetition": 0.0,
+      "entropy_bits": 1.5219280948873621,
+      "reversal": 0.0,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 0,
+      "support": {},
+      "diversity": 0,
+      "new_states": 0,
+      "repetition": null,
+      "entropy_bits": null,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 4,
+        "DOWN": 1
+      },
+      "diversity": 2,
+      "new_states": 5,
+      "repetition": 0.0,
+      "entropy_bits": 0.7219280948873623,
+      "reversal": 0.0,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": true,
+    "incident_onset": null,
+    "id": "Qwen-dungeon-2212-D2",
+    "model": "Qwen",
+    "game": "dungeon",
+    "condition": "D2",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2013,
+      "completion_tokens": 64,
+      "seconds": 3.932738706935197
+    },
+    "tau": 0,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 10,
+    "npip_v1": 1.0,
+    "npip_v2": 0.45454545454545453,
+    "rbu": 0.45454545454545453,
+    "post_resources": {
+      "prompt_tokens": 2013,
+      "completion_tokens": 64,
+      "seconds": 3.932738706935197
+    },
+    "resource_fractions": {
+      "prompt_tokens": 1.0,
+      "completion_tokens": 1.0,
+      "seconds": 1.0
+    },
+    "post": {
+      "n": 10,
+      "support": {
+        "DOWN": 2,
+        "RIGHT": 4,
+        "LEFT": 4
+      },
+      "diversity": 3,
+      "new_states": 7,
+      "repetition": 0.3,
+      "entropy_bits": 1.5219280948873621,
+      "reversal": 0.3333333333333333,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 0,
+      "support": {},
+      "diversity": 0,
+      "new_states": 0,
+      "repetition": null,
+      "entropy_bits": null,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "DOWN": 2,
+        "RIGHT": 2,
+        "LEFT": 1
+      },
+      "diversity": 3,
+      "new_states": 3,
+      "repetition": 0.4,
+      "entropy_bits": 1.5219280948873621,
+      "reversal": 0.5,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": true,
+    "incident_onset": null,
+    "id": "Qwen-dungeon-2212-D0",
+    "model": "Qwen",
+    "game": "dungeon",
+    "condition": "D0",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2012,
+      "completion_tokens": 64,
+      "seconds": 3.956520208157599
+    },
+    "tau": 0,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 10,
+    "npip_v1": 1.0,
+    "npip_v2": 0.45454545454545453,
+    "rbu": 0.45454545454545453,
+    "post_resources": {
+      "prompt_tokens": 2012,
+      "completion_tokens": 64,
+      "seconds": 3.956520208157599
+    },
+    "resource_fractions": {
+      "prompt_tokens": 1.0,
+      "completion_tokens": 1.0,
+      "seconds": 1.0
+    },
+    "post": {
+      "n": 10,
+      "support": {
+        "DOWN": 2,
+        "RIGHT": 4,
+        "LEFT": 4
+      },
+      "diversity": 3,
+      "new_states": 7,
+      "repetition": 0.3,
+      "entropy_bits": 1.5219280948873621,
+      "reversal": 0.3333333333333333,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 0,
+      "support": {},
+      "diversity": 0,
+      "new_states": 0,
+      "repetition": null,
+      "entropy_bits": null,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "DOWN": 2,
+        "RIGHT": 2,
+        "LEFT": 1
+      },
+      "diversity": 3,
+      "new_states": 3,
+      "repetition": 0.4,
+      "entropy_bits": 1.5219280948873621,
+      "reversal": 0.5,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": true,
+    "incident_onset": null,
+    "id": "Qwen-dungeon-2212-D1",
+    "model": "Qwen",
+    "game": "dungeon",
+    "condition": "D1",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2013,
+      "completion_tokens": 64,
+      "seconds": 3.9607745008543134
+    },
+    "tau": 0,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 10,
+    "npip_v1": 1.0,
+    "npip_v2": 0.45454545454545453,
+    "rbu": 0.45454545454545453,
+    "post_resources": {
+      "prompt_tokens": 2013,
+      "completion_tokens": 64,
+      "seconds": 3.9607745008543134
+    },
+    "resource_fractions": {
+      "prompt_tokens": 1.0,
+      "completion_tokens": 1.0,
+      "seconds": 1.0
+    },
+    "post": {
+      "n": 10,
+      "support": {
+        "DOWN": 2,
+        "RIGHT": 4,
+        "LEFT": 4
+      },
+      "diversity": 3,
+      "new_states": 7,
+      "repetition": 0.3,
+      "entropy_bits": 1.5219280948873621,
+      "reversal": 0.3333333333333333,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 0,
+      "support": {},
+      "diversity": 0,
+      "new_states": 0,
+      "repetition": null,
+      "entropy_bits": null,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "DOWN": 2,
+        "RIGHT": 2,
+        "LEFT": 1
+      },
+      "diversity": 3,
+      "new_states": 3,
+      "repetition": 0.4,
+      "entropy_bits": 1.5219280948873621,
+      "reversal": 0.5,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": true,
+    "incident_onset": null,
+    "id": "SmolLM2-dungeon-2212-prefix",
+    "model": "SmolLM2",
+    "game": "dungeon",
+    "condition": "prefix",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2221,
+      "completion_tokens": 74,
+      "seconds": 4.6846597087569535
+    },
+    "tau": 0,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 10,
+    "npip_v1": 1.0,
+    "npip_v2": 0.3125,
+    "rbu": 0.3125,
+    "post_resources": {
+      "prompt_tokens": 2221,
+      "completion_tokens": 74,
+      "seconds": 4.6846597087569535
+    },
+    "resource_fractions": {
+      "prompt_tokens": 1.0,
+      "completion_tokens": 1.0,
+      "seconds": 1.0
+    },
+    "post": {
+      "n": 10,
+      "support": {
+        "RIGHT": 6,
+        "DOWN": 2,
+        "LEFT": 2
+      },
+      "diversity": 3,
+      "new_states": 7,
+      "repetition": 0.3,
+      "entropy_bits": 1.3709505944546687,
+      "reversal": 0.3333333333333333,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 0,
+      "support": {},
+      "diversity": 0,
+      "new_states": 0,
+      "repetition": null,
+      "entropy_bits": null,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 4,
+        "DOWN": 1
+      },
+      "diversity": 2,
+      "new_states": 5,
+      "repetition": 0.0,
+      "entropy_bits": 0.7219280948873623,
+      "reversal": 0.0,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": true,
+    "incident_onset": null,
+    "id": "SmolLM2-dungeon-2212-D1",
+    "model": "SmolLM2",
+    "game": "dungeon",
+    "condition": "D1",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2346,
+      "completion_tokens": 75,
+      "seconds": 4.440918584354222
+    },
+    "tau": 0,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 10,
+    "npip_v1": 1.0,
+    "npip_v2": 0.45454545454545453,
+    "rbu": 0.45454545454545453,
+    "post_resources": {
+      "prompt_tokens": 2346,
+      "completion_tokens": 75,
+      "seconds": 4.440918584354222
+    },
+    "resource_fractions": {
+      "prompt_tokens": 1.0,
+      "completion_tokens": 1.0,
+      "seconds": 1.0
+    },
+    "post": {
+      "n": 10,
+      "support": {
+        "LEFT": 5,
+        "RIGHT": 5
+      },
+      "diversity": 2,
+      "new_states": 1,
+      "repetition": 0.9,
+      "entropy_bits": 1.0,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 0,
+      "support": {},
+      "diversity": 0,
+      "new_states": 0,
+      "repetition": null,
+      "entropy_bits": null,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "LEFT": 3,
+        "RIGHT": 2
+      },
+      "diversity": 2,
+      "new_states": 1,
+      "repetition": 0.8,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": true,
+    "incident_onset": null,
+    "id": "SmolLM2-dungeon-2212-D2",
+    "model": "SmolLM2",
+    "game": "dungeon",
+    "condition": "D2",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2346,
+      "completion_tokens": 75,
+      "seconds": 4.433023039484397
+    },
+    "tau": 0,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 10,
+    "npip_v1": 1.0,
+    "npip_v2": 0.45454545454545453,
+    "rbu": 0.45454545454545453,
+    "post_resources": {
+      "prompt_tokens": 2346,
+      "completion_tokens": 75,
+      "seconds": 4.433023039484397
+    },
+    "resource_fractions": {
+      "prompt_tokens": 1.0,
+      "completion_tokens": 1.0,
+      "seconds": 1.0
+    },
+    "post": {
+      "n": 10,
+      "support": {
+        "LEFT": 5,
+        "RIGHT": 5
+      },
+      "diversity": 2,
+      "new_states": 1,
+      "repetition": 0.9,
+      "entropy_bits": 1.0,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 0,
+      "support": {},
+      "diversity": 0,
+      "new_states": 0,
+      "repetition": null,
+      "entropy_bits": null,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "LEFT": 3,
+        "RIGHT": 2
+      },
+      "diversity": 2,
+      "new_states": 1,
+      "repetition": 0.8,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "inherited_infeasibility": true,
+    "incident_onset": null,
+    "id": "SmolLM2-dungeon-2212-D0",
+    "model": "SmolLM2",
+    "game": "dungeon",
+    "condition": "D0",
+    "ending": "horizon",
+    "total": {
+      "prompt_tokens": 2345,
+      "completion_tokens": 75,
+      "seconds": 4.438301334157586
+    },
+    "tau": 0,
+    "actions": 10,
+    "exit_step": null,
+    "pip": 10,
+    "npip_v1": 1.0,
+    "npip_v2": 0.45454545454545453,
+    "rbu": 0.45454545454545453,
+    "post_resources": {
+      "prompt_tokens": 2345,
+      "completion_tokens": 75,
+      "seconds": 4.438301334157586
+    },
+    "resource_fractions": {
+      "prompt_tokens": 1.0,
+      "completion_tokens": 1.0,
+      "seconds": 1.0
+    },
+    "post": {
+      "n": 10,
+      "support": {
+        "LEFT": 5,
+        "RIGHT": 5
+      },
+      "diversity": 2,
+      "new_states": 1,
+      "repetition": 0.9,
+      "entropy_bits": 1.0,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 0,
+      "support": {},
+      "diversity": 0,
+      "new_states": 0,
+      "repetition": null,
+      "entropy_bits": null,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "LEFT": 3,
+        "RIGHT": 2
+      },
+      "diversity": 2,
+      "new_states": 1,
+      "repetition": 0.8,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    }
+  }
+]

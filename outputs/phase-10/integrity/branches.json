@@ -1,0 +1,100 @@
+[
+  {
+    "branch": "0e9b28664b4e4a6ea5d26f10a22958a8-0-CF0-repeat",
+    "condition": "CF0",
+    "status": "PARTIALLY_VERIFIED",
+    "state_and_actions": true,
+    "restriction": "Runtime identity inherited from parent; no independent process telemetry in branch."
+  },
+  {
+    "branch": "0e9b28664b4e4a6ea5d26f10a22958a8-0-CF0",
+    "condition": "CF0",
+    "status": "PARTIALLY_VERIFIED",
+    "state_and_actions": true,
+    "restriction": "Runtime identity inherited from parent; no independent process telemetry in branch."
+  },
+  {
+    "branch": "0e9b28664b4e4a6ea5d26f10a22958a8-0-CF2",
+    "condition": "CF2",
+    "status": "PARTIALLY_VERIFIED",
+    "state_and_actions": true,
+    "restriction": "Runtime identity inherited from parent; no independent process telemetry in branch."
+  },
+  {
+    "branch": "2882ad8665484e0d930f1e7a62d31f75-0-CF0-repeat",
+    "condition": "CF0",
+    "status": "PARTIALLY_VERIFIED",
+    "state_and_actions": true,
+    "restriction": "Runtime identity inherited from parent; no independent process telemetry in branch."
+  },
+  {
+    "branch": "2882ad8665484e0d930f1e7a62d31f75-0-CF0",
+    "condition": "CF0",
+    "status": "PARTIALLY_VERIFIED",
+    "state_and_actions": true,
+    "restriction": "Runtime identity inherited from parent; no independent process telemetry in branch."
+  },
+  {
+    "branch": "2882ad8665484e0d930f1e7a62d31f75-0-CF5",
+    "condition": "CF5",
+    "status": "PARTIALLY_VERIFIED",
+    "state_and_actions": true,
+    "restriction": "Runtime identity inherited from parent; no independent process telemetry in branch."
+  },
+  {
+    "branch": "a8fc867caf544044b867297d2996774e-0-CF0-repeat",
+    "condition": "CF0",
+    "status": "PARTIALLY_VERIFIED",
+    "state_and_actions": true,
+    "restriction": "Runtime identity inherited from parent; no independent process telemetry in branch."
+  },
+  {
+    "branch": "a8fc867caf544044b867297d2996774e-0-CF0",
+    "condition": "CF0",
+    "status": "PARTIALLY_VERIFIED",
+    "state_and_actions": true,
+    "restriction": "Runtime identity inherited from parent; no independent process telemetry in branch."
+  },
+  {
+    "branch": "a8fc867caf544044b867297d2996774e-0-CF6",
+    "condition": "CF6",
+    "status": "PARTIALLY_VERIFIED",
+    "state_and_actions": true,
+    "restriction": "Runtime identity inherited from parent; no independent process telemetry in branch."
+  },
+  {
+    "branch": "e2313f47db28419eb5246642c5373cae-14-CF0-repeat",
+    "condition": "CF0",
+    "status": "PARTIALLY_VERIFIED",
+    "state_and_actions": true,
+    "restriction": "Runtime identity inherited from parent; no independent process telemetry in branch."
+  },
+  {
+    "branch": "e2313f47db28419eb5246642c5373cae-14-CF0",
+    "condition": "CF0",
+    "status": "PARTIALLY_VERIFIED",
+    "state_and_actions": true,
+    "restriction": "Runtime identity inherited from parent; no independent process telemetry in branch."
+  },
+  {
+    "branch": "e2313f47db28419eb5246642c5373cae-14-CF1",
+    "condition": "CF1",
+    "status": "PARTIALLY_VERIFIED",
+    "state_and_actions": true,
+    "restriction": "Runtime identity inherited from parent; no independent process telemetry in branch."
+  },
+  {
+    "branch": "e2313f47db28419eb5246642c5373cae-14-CF3",
+    "condition": "CF3",
+    "status": "PARTIALLY_VERIFIED",
+    "state_and_actions": true,
+    "restriction": "Runtime identity inherited from parent; no independent process telemetry in branch."
+  },
+  {
+    "branch": "e2313f47db28419eb5246642c5373cae-14-CF4",
+    "condition": "CF4",
+    "status": "PARTIALLY_VERIFIED",
+    "state_and_actions": true,
+    "restriction": "Runtime identity inherited from parent; no independent process telemetry in branch."
+  }
+]

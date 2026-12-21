@@ -21,6 +21,7 @@ import {
 } from "lucide-react";
 import { Arena, Head, Rows } from "./Arena";
 import { Board, Legend } from "./Board";
+import { Pilot } from "./Pilot";
 import { Diagnosis } from "./Diagnosis";
 import { Dataset } from "./Dataset";
 import { Evidence } from "./Evidence";
@@ -79,6 +80,9 @@ const pages = [
     name: "Experiment History",
     icon: History,
     desc: "Browse the recorded episodes by source, geometry and terminal outcome.",
+  },
+  {
+    id: "pilot", name: "Research Pilot", icon: Activity, desc: "Compare measured local-model histories and matched feedback branches.",
   },
   {
     id: "diagnosis", name: "Failure Diagnosis", icon: Activity, desc: "Inspect observed decisions and solver-certified alternatives.",
@@ -197,6 +201,7 @@ function Dashboard() {
           />
         )}
         {page.id === "vault" && <Vault refresh={token + tick} />}
+        {page.id === "pilot" && <Pilot />}
         {page.id === "diagnosis" && <Diagnosis />}
         {page.id === "dataset" && <Dataset />}
         {page.id === "history" && <HistoryPage entries={entries} />}

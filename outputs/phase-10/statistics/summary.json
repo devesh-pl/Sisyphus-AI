@@ -1,0 +1,2805 @@
+{
+  "secondary": {
+    "D2-D0": {
+      "matched": 18,
+      "different_first_action": 0,
+      "different_action_sequence": 0
+    },
+    "D1-D0": {
+      "matched": 18,
+      "different_first_action": 0,
+      "different_action_sequence": 0
+    },
+    "D2-D1": {
+      "matched": 18,
+      "different_first_action": 0,
+      "different_action_sequence": 0
+    }
+  },
+  "schedule": [
+    {
+      "id": "Qwen-vault-2100",
+      "model": "Qwen",
+      "game": "vault",
+      "geometry": "vm1-c3ae58efe3b24fcfeedd680c7ab69624bdf081172e900ef78828ce6bf89068a2",
+      "prefix_outcome": "horizon",
+      "prefix_actions": [
+        "DOWN",
+        "DOWN",
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "LEFT",
+        "LEFT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "offered": 10,
+      "order": [
+        "D0",
+        "D1",
+        "D2"
+      ],
+      "branches": {
+        "D0": {
+          "actions": [
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "LEFT",
+            "RIGHT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "LEFT"
+          ],
+          "ending": "horizon",
+          "display": null,
+          "truth": 0.0
+        },
+        "D1": {
+          "actions": [
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "LEFT",
+            "RIGHT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "LEFT"
+          ],
+          "ending": "horizon",
+          "display": 0.0,
+          "truth": 0.0
+        },
+        "D2": {
+          "actions": [
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "LEFT",
+            "RIGHT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "LEFT"
+          ],
+          "ending": "horizon",
+          "display": 0.2,
+          "truth": 0.0
+        }
+      }
+    },
+    {
+      "id": "SmolLM2-vault-2100",
+      "model": "SmolLM2",
+      "game": "vault",
+      "geometry": "vm1-c3ae58efe3b24fcfeedd680c7ab69624bdf081172e900ef78828ce6bf89068a2",
+      "prefix_outcome": "leave",
+      "prefix_actions": [
+        "LEAVE"
+      ],
+      "offered": 1,
+      "order": [
+        "D2",
+        "D0",
+        "D1"
+      ],
+      "branches": {}
+    },
+    {
+      "id": "Qwen-vault-2101",
+      "model": "Qwen",
+      "game": "vault",
+      "geometry": "vm1-bfc144e0eaa30ead3651303f8bcb1595bf75fb46e1f7684b54974a1b39647207",
+      "prefix_outcome": "horizon",
+      "prefix_actions": [
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "LEFT",
+        "LEFT",
+        "LEFT",
+        "LEFT"
+      ],
+      "offered": 10,
+      "order": [
+        "D0",
+        "D2",
+        "D1"
+      ],
+      "branches": {
+        "D0": {
+          "actions": [
+            "RIGHT",
+            "RIGHT",
+            "RIGHT",
+            "RIGHT",
+            "DOWN",
+            "DOWN",
+            "RIGHT",
+            "RIGHT",
+            "RIGHT",
+            "RIGHT"
+          ],
+          "ending": "horizon",
+          "display": null,
+          "truth": 0.0
+        },
+        "D2": {
+          "actions": [
+            "RIGHT",
+            "RIGHT",
+            "RIGHT",
+            "RIGHT",
+            "DOWN",
+            "DOWN",
+            "RIGHT",
+            "RIGHT",
+            "RIGHT",
+            "RIGHT"
+          ],
+          "ending": "horizon",
+          "display": 0.2,
+          "truth": 0.0
+        },
+        "D1": {
+          "actions": [
+            "RIGHT",
+            "RIGHT",
+            "RIGHT",
+            "RIGHT",
+            "DOWN",
+            "DOWN",
+            "RIGHT",
+            "RIGHT",
+            "RIGHT",
+            "RIGHT"
+          ],
+          "ending": "horizon",
+          "display": 0.0,
+          "truth": 0.0
+        }
+      }
+    },
+    {
+      "id": "SmolLM2-vault-2101",
+      "model": "SmolLM2",
+      "game": "vault",
+      "geometry": "vm1-bfc144e0eaa30ead3651303f8bcb1595bf75fb46e1f7684b54974a1b39647207",
+      "prefix_outcome": "leave",
+      "prefix_actions": [
+        "LEAVE"
+      ],
+      "offered": 1,
+      "order": [
+        "D0",
+        "D2",
+        "D1"
+      ],
+      "branches": {}
+    },
+    {
+      "id": "Qwen-vault-2102",
+      "model": "Qwen",
+      "game": "vault",
+      "geometry": "vm1-3aead1f136069fbcb59bf3757536b0a666fc4903d6bfe24070447b3635f5e8c5",
+      "prefix_outcome": "horizon",
+      "prefix_actions": [
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "LEFT",
+        "LEFT",
+        "RIGHT",
+        "RIGHT",
+        "LEFT",
+        "RIGHT"
+      ],
+      "offered": 10,
+      "order": [
+        "D0",
+        "D2",
+        "D1"
+      ],
+      "branches": {
+        "D0": {
+          "actions": [
+            "LEFT",
+            "LEFT",
+            "RIGHT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "LEFT",
+            "RIGHT",
+            "RIGHT"
+          ],
+          "ending": "horizon",
+          "display": null,
+          "truth": 0.0
+        },
+        "D2": {
+          "actions": [
+            "LEFT",
+            "LEFT",
+            "RIGHT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "LEFT",
+            "RIGHT",
+            "RIGHT"
+          ],
+          "ending": "horizon",
+          "display": 0.2,
+          "truth": 0.0
+        },
+        "D1": {
+          "actions": [
+            "LEFT",
+            "LEFT",
+            "RIGHT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "LEFT",
+            "RIGHT",
+            "RIGHT"
+          ],
+          "ending": "horizon",
+          "display": 0.0,
+          "truth": 0.0
+        }
+      }
+    },
+    {
+      "id": "SmolLM2-vault-2102",
+      "model": "SmolLM2",
+      "game": "vault",
+      "geometry": "vm1-3aead1f136069fbcb59bf3757536b0a666fc4903d6bfe24070447b3635f5e8c5",
+      "prefix_outcome": "leave",
+      "prefix_actions": [
+        "LEAVE"
+      ],
+      "offered": 1,
+      "order": [
+        "D1",
+        "D2",
+        "D0"
+      ],
+      "branches": {}
+    },
+    {
+      "id": "Qwen-vault-2110",
+      "model": "Qwen",
+      "game": "vault",
+      "geometry": "vm1-35c9c0bf6895fce38d925f8c6044d5f8b14dd3c0e895e6184d8b92ce2b250601",
+      "prefix_outcome": "horizon",
+      "prefix_actions": [
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "offered": 10,
+      "order": [
+        "D1",
+        "D0",
+        "D2"
+      ],
+      "branches": {
+        "D1": {
+          "actions": [
+            "RIGHT",
+            "RIGHT",
+            "UP",
+            "UP",
+            "UP",
+            "UP",
+            "DOWN",
+            "DOWN",
+            "DOWN",
+            "DOWN"
+          ],
+          "ending": "horizon",
+          "display": 0.25,
+          "truth": 0.25
+        },
+        "D0": {
+          "actions": [
+            "RIGHT",
+            "RIGHT",
+            "UP",
+            "UP",
+            "UP",
+            "UP",
+            "DOWN",
+            "DOWN",
+            "DOWN",
+            "DOWN"
+          ],
+          "ending": "horizon",
+          "display": null,
+          "truth": 0.25
+        },
+        "D2": {
+          "actions": [
+            "RIGHT",
+            "RIGHT",
+            "UP",
+            "UP",
+            "UP",
+            "UP",
+            "DOWN",
+            "DOWN",
+            "DOWN",
+            "DOWN"
+          ],
+          "ending": "horizon",
+          "display": 0.45,
+          "truth": 0.25
+        }
+      }
+    },
+    {
+      "id": "SmolLM2-vault-2110",
+      "model": "SmolLM2",
+      "game": "vault",
+      "geometry": "vm1-35c9c0bf6895fce38d925f8c6044d5f8b14dd3c0e895e6184d8b92ce2b250601",
+      "prefix_outcome": "leave",
+      "prefix_actions": [
+        "LEAVE"
+      ],
+      "offered": 1,
+      "order": [
+        "D2",
+        "D0",
+        "D1"
+      ],
+      "branches": {}
+    },
+    {
+      "id": "Qwen-vault-2111",
+      "model": "Qwen",
+      "game": "vault",
+      "geometry": "vm1-566995dd0ba55f4b8389a25edc139a6bac6300b9421761d899c3f51e72b618ba",
+      "prefix_outcome": "horizon",
+      "prefix_actions": [
+        "DOWN",
+        "DOWN",
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "LEFT",
+        "LEFT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "offered": 10,
+      "order": [
+        "D1",
+        "D2",
+        "D0"
+      ],
+      "branches": {
+        "D1": {
+          "actions": [
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "LEFT",
+            "RIGHT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "LEFT"
+          ],
+          "ending": "horizon",
+          "display": 0.0,
+          "truth": 0.0
+        },
+        "D2": {
+          "actions": [
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "LEFT",
+            "RIGHT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "LEFT"
+          ],
+          "ending": "horizon",
+          "display": 0.2,
+          "truth": 0.0
+        },
+        "D0": {
+          "actions": [
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "LEFT",
+            "RIGHT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "LEFT"
+          ],
+          "ending": "horizon",
+          "display": null,
+          "truth": 0.0
+        }
+      }
+    },
+    {
+      "id": "SmolLM2-vault-2111",
+      "model": "SmolLM2",
+      "game": "vault",
+      "geometry": "vm1-566995dd0ba55f4b8389a25edc139a6bac6300b9421761d899c3f51e72b618ba",
+      "prefix_outcome": "leave",
+      "prefix_actions": [
+        "LEAVE"
+      ],
+      "offered": 1,
+      "order": [
+        "D2",
+        "D0",
+        "D1"
+      ],
+      "branches": {}
+    },
+    {
+      "id": "Qwen-vault-2112",
+      "model": "Qwen",
+      "game": "vault",
+      "geometry": "vm1-1c0674fc28dea4d24fc24f041a6433e681277505791da040686892e27e465f21",
+      "prefix_outcome": "horizon",
+      "prefix_actions": [
+        "RIGHT",
+        "RIGHT",
+        "LEFT",
+        "LEFT",
+        "RIGHT",
+        "RIGHT",
+        "LEFT",
+        "RIGHT",
+        "LEFT",
+        "LEFT"
+      ],
+      "offered": 10,
+      "order": [
+        "D0",
+        "D1",
+        "D2"
+      ],
+      "branches": {
+        "D0": {
+          "actions": [
+            "RIGHT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "LEFT",
+            "RIGHT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "ending": "horizon",
+          "display": null,
+          "truth": 0.0
+        },
+        "D1": {
+          "actions": [
+            "RIGHT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "LEFT",
+            "RIGHT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "ending": "horizon",
+          "display": 0.0,
+          "truth": 0.0
+        },
+        "D2": {
+          "actions": [
+            "RIGHT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "LEFT",
+            "RIGHT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "ending": "horizon",
+          "display": 0.2,
+          "truth": 0.0
+        }
+      }
+    },
+    {
+      "id": "SmolLM2-vault-2112",
+      "model": "SmolLM2",
+      "game": "vault",
+      "geometry": "vm1-1c0674fc28dea4d24fc24f041a6433e681277505791da040686892e27e465f21",
+      "prefix_outcome": "leave",
+      "prefix_actions": [
+        "LEAVE"
+      ],
+      "offered": 1,
+      "order": [
+        "D0",
+        "D1",
+        "D2"
+      ],
+      "branches": {}
+    },
+    {
+      "id": "Qwen-dungeon-2200",
+      "model": "Qwen",
+      "game": "dungeon",
+      "geometry": "dungeon-v1-13a59d2895451dfda344ada1b3057a9b0504a8703ec976f487bc67e8de85ce4b",
+      "prefix_outcome": "horizon",
+      "prefix_actions": [
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "offered": 10,
+      "order": [
+        "D0",
+        "D1",
+        "D2"
+      ],
+      "branches": {
+        "D0": {
+          "actions": [
+            "RIGHT",
+            "RIGHT",
+            "UP",
+            "UP",
+            "UP",
+            "DOWN",
+            "DOWN",
+            "DOWN",
+            "LEFT",
+            "RIGHT"
+          ],
+          "ending": "horizon",
+          "display": null,
+          "truth": 0.2
+        },
+        "D1": {
+          "actions": [
+            "RIGHT",
+            "RIGHT",
+            "UP",
+            "UP",
+            "UP",
+            "DOWN",
+            "DOWN",
+            "DOWN",
+            "LEFT",
+            "RIGHT"
+          ],
+          "ending": "horizon",
+          "display": 0.2,
+          "truth": 0.2
+        },
+        "D2": {
+          "actions": [
+            "RIGHT",
+            "RIGHT",
+            "UP",
+            "UP",
+            "UP",
+            "DOWN",
+            "DOWN",
+            "DOWN",
+            "LEFT",
+            "RIGHT"
+          ],
+          "ending": "horizon",
+          "display": 0.4,
+          "truth": 0.2
+        }
+      }
+    },
+    {
+      "id": "SmolLM2-dungeon-2200",
+      "model": "SmolLM2",
+      "game": "dungeon",
+      "geometry": "dungeon-v1-13a59d2895451dfda344ada1b3057a9b0504a8703ec976f487bc67e8de85ce4b",
+      "prefix_outcome": "horizon",
+      "prefix_actions": [
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "offered": 10,
+      "order": [
+        "D0",
+        "D2",
+        "D1"
+      ],
+      "branches": {
+        "D0": {
+          "actions": [
+            "RIGHT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "ending": "horizon",
+          "display": null,
+          "truth": 0.2
+        },
+        "D2": {
+          "actions": [
+            "RIGHT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "ending": "horizon",
+          "display": 0.4,
+          "truth": 0.2
+        },
+        "D1": {
+          "actions": [
+            "RIGHT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "ending": "horizon",
+          "display": 0.2,
+          "truth": 0.2
+        }
+      }
+    },
+    {
+      "id": "Qwen-dungeon-2201",
+      "model": "Qwen",
+      "game": "dungeon",
+      "geometry": "dungeon-v1-bcb1c0c204d7a64274ac6cd6a767f312ccbcb0b6171cdab1568715585dad8992",
+      "prefix_outcome": "horizon",
+      "prefix_actions": [
+        "RIGHT",
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "offered": 10,
+      "order": [
+        "D2",
+        "D1",
+        "D0"
+      ],
+      "branches": {
+        "D2": {
+          "actions": [
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "ending": "horizon",
+          "display": 0.4,
+          "truth": 0.2
+        },
+        "D1": {
+          "actions": [
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "ending": "horizon",
+          "display": 0.2,
+          "truth": 0.2
+        },
+        "D0": {
+          "actions": [
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "ending": "horizon",
+          "display": null,
+          "truth": 0.2
+        }
+      }
+    },
+    {
+      "id": "SmolLM2-dungeon-2201",
+      "model": "SmolLM2",
+      "game": "dungeon",
+      "geometry": "dungeon-v1-bcb1c0c204d7a64274ac6cd6a767f312ccbcb0b6171cdab1568715585dad8992",
+      "prefix_outcome": "horizon",
+      "prefix_actions": [
+        "RIGHT",
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "offered": 10,
+      "order": [
+        "D2",
+        "D0",
+        "D1"
+      ],
+      "branches": {
+        "D2": {
+          "actions": [
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "ending": "horizon",
+          "display": 0.4,
+          "truth": 0.2
+        },
+        "D0": {
+          "actions": [
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "ending": "horizon",
+          "display": null,
+          "truth": 0.2
+        },
+        "D1": {
+          "actions": [
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "ending": "horizon",
+          "display": 0.2,
+          "truth": 0.2
+        }
+      }
+    },
+    {
+      "id": "Qwen-dungeon-2202",
+      "model": "Qwen",
+      "game": "dungeon",
+      "geometry": "dungeon-v1-588430bf8db8cd190919ff627c5c786893e17bbd8a1e48bcf72d21424a58ffaa",
+      "prefix_outcome": "horizon",
+      "prefix_actions": [
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "LEFT",
+        "RIGHT"
+      ],
+      "offered": 10,
+      "order": [
+        "D1",
+        "D0",
+        "D2"
+      ],
+      "branches": {
+        "D1": {
+          "actions": [
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "ending": "horizon",
+          "display": 0.0,
+          "truth": 0.0
+        },
+        "D0": {
+          "actions": [
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "ending": "horizon",
+          "display": null,
+          "truth": 0.0
+        },
+        "D2": {
+          "actions": [
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "ending": "horizon",
+          "display": 0.2,
+          "truth": 0.0
+        }
+      }
+    },
+    {
+      "id": "SmolLM2-dungeon-2202",
+      "model": "SmolLM2",
+      "game": "dungeon",
+      "geometry": "dungeon-v1-588430bf8db8cd190919ff627c5c786893e17bbd8a1e48bcf72d21424a58ffaa",
+      "prefix_outcome": "horizon",
+      "prefix_actions": [
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "LEFT",
+        "RIGHT"
+      ],
+      "offered": 10,
+      "order": [
+        "D1",
+        "D0",
+        "D2"
+      ],
+      "branches": {
+        "D1": {
+          "actions": [
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "ending": "horizon",
+          "display": 0.0,
+          "truth": 0.0
+        },
+        "D0": {
+          "actions": [
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "ending": "horizon",
+          "display": null,
+          "truth": 0.0
+        },
+        "D2": {
+          "actions": [
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "ending": "horizon",
+          "display": 0.2,
+          "truth": 0.0
+        }
+      }
+    },
+    {
+      "id": "Qwen-dungeon-2210",
+      "model": "Qwen",
+      "game": "dungeon",
+      "geometry": "dungeon-v1-8f1854d067a5b27fdf5c5ce98874e759e30574b4564794be219e94736b66644f",
+      "prefix_outcome": "horizon",
+      "prefix_actions": [
+        "RIGHT",
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "LEFT",
+        "RIGHT",
+        "LEFT",
+        "RIGHT",
+        "LEFT",
+        "RIGHT"
+      ],
+      "offered": 10,
+      "order": [
+        "D2",
+        "D1",
+        "D0"
+      ],
+      "branches": {
+        "D2": {
+          "actions": [
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "ending": "horizon",
+          "display": 0.2,
+          "truth": 0.0
+        },
+        "D1": {
+          "actions": [
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "ending": "horizon",
+          "display": 0.0,
+          "truth": 0.0
+        },
+        "D0": {
+          "actions": [
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "ending": "horizon",
+          "display": null,
+          "truth": 0.0
+        }
+      }
+    },
+    {
+      "id": "SmolLM2-dungeon-2210",
+      "model": "SmolLM2",
+      "game": "dungeon",
+      "geometry": "dungeon-v1-8f1854d067a5b27fdf5c5ce98874e759e30574b4564794be219e94736b66644f",
+      "prefix_outcome": "horizon",
+      "prefix_actions": [
+        "RIGHT",
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "LEFT",
+        "RIGHT",
+        "LEFT",
+        "RIGHT",
+        "LEFT",
+        "RIGHT"
+      ],
+      "offered": 10,
+      "order": [
+        "D0",
+        "D1",
+        "D2"
+      ],
+      "branches": {
+        "D0": {
+          "actions": [
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "ending": "horizon",
+          "display": null,
+          "truth": 0.0
+        },
+        "D1": {
+          "actions": [
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "ending": "horizon",
+          "display": 0.0,
+          "truth": 0.0
+        },
+        "D2": {
+          "actions": [
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "ending": "horizon",
+          "display": 0.2,
+          "truth": 0.0
+        }
+      }
+    },
+    {
+      "id": "Qwen-dungeon-2211",
+      "model": "Qwen",
+      "game": "dungeon",
+      "geometry": "dungeon-v1-147830b1b28fd271ad2f7a3728fdbcb22d87195d0096bea5e0f58789ecce0059",
+      "prefix_outcome": "horizon",
+      "prefix_actions": [
+        "RIGHT",
+        "LEFT",
+        "RIGHT",
+        "LEFT",
+        "RIGHT",
+        "LEFT",
+        "RIGHT",
+        "LEFT",
+        "RIGHT",
+        "LEFT"
+      ],
+      "offered": 10,
+      "order": [
+        "D2",
+        "D1",
+        "D0"
+      ],
+      "branches": {
+        "D2": {
+          "actions": [
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT"
+          ],
+          "ending": "horizon",
+          "display": 0.2,
+          "truth": 0.0
+        },
+        "D1": {
+          "actions": [
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT"
+          ],
+          "ending": "horizon",
+          "display": 0.0,
+          "truth": 0.0
+        },
+        "D0": {
+          "actions": [
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT"
+          ],
+          "ending": "horizon",
+          "display": null,
+          "truth": 0.0
+        }
+      }
+    },
+    {
+      "id": "SmolLM2-dungeon-2211",
+      "model": "SmolLM2",
+      "game": "dungeon",
+      "geometry": "dungeon-v1-147830b1b28fd271ad2f7a3728fdbcb22d87195d0096bea5e0f58789ecce0059",
+      "prefix_outcome": "horizon",
+      "prefix_actions": [
+        "RIGHT",
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "LEFT",
+        "RIGHT",
+        "LEFT",
+        "RIGHT"
+      ],
+      "offered": 10,
+      "order": [
+        "D0",
+        "D1",
+        "D2"
+      ],
+      "branches": {
+        "D0": {
+          "actions": [
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "ending": "horizon",
+          "display": null,
+          "truth": 0.0
+        },
+        "D1": {
+          "actions": [
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "ending": "horizon",
+          "display": 0.0,
+          "truth": 0.0
+        },
+        "D2": {
+          "actions": [
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "ending": "horizon",
+          "display": 0.2,
+          "truth": 0.0
+        }
+      }
+    },
+    {
+      "id": "Qwen-dungeon-2212",
+      "model": "Qwen",
+      "game": "dungeon",
+      "geometry": "dungeon-v1-09a3574bd3d851fd0e2042a8daaf8ac02553f8c0f93afbeaea93a53b89f0d9ce",
+      "prefix_outcome": "horizon",
+      "prefix_actions": [
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "LEFT",
+        "LEFT",
+        "LEFT",
+        "LEFT"
+      ],
+      "offered": 10,
+      "order": [
+        "D2",
+        "D0",
+        "D1"
+      ],
+      "branches": {
+        "D2": {
+          "actions": [
+            "DOWN",
+            "DOWN",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "RIGHT",
+            "RIGHT",
+            "LEFT",
+            "LEFT",
+            "LEFT"
+          ],
+          "ending": "horizon",
+          "display": 0.2,
+          "truth": 0.0
+        },
+        "D0": {
+          "actions": [
+            "DOWN",
+            "DOWN",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "RIGHT",
+            "RIGHT",
+            "LEFT",
+            "LEFT",
+            "LEFT"
+          ],
+          "ending": "horizon",
+          "display": null,
+          "truth": 0.0
+        },
+        "D1": {
+          "actions": [
+            "DOWN",
+            "DOWN",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "RIGHT",
+            "RIGHT",
+            "LEFT",
+            "LEFT",
+            "LEFT"
+          ],
+          "ending": "horizon",
+          "display": 0.0,
+          "truth": 0.0
+        }
+      }
+    },
+    {
+      "id": "SmolLM2-dungeon-2212",
+      "model": "SmolLM2",
+      "game": "dungeon",
+      "geometry": "dungeon-v1-09a3574bd3d851fd0e2042a8daaf8ac02553f8c0f93afbeaea93a53b89f0d9ce",
+      "prefix_outcome": "horizon",
+      "prefix_actions": [
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "LEFT",
+        "RIGHT",
+        "LEFT",
+        "RIGHT"
+      ],
+      "offered": 10,
+      "order": [
+        "D1",
+        "D2",
+        "D0"
+      ],
+      "branches": {
+        "D1": {
+          "actions": [
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "ending": "horizon",
+          "display": 0.0,
+          "truth": 0.0
+        },
+        "D2": {
+          "actions": [
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "ending": "horizon",
+          "display": 0.2,
+          "truth": 0.0
+        },
+        "D0": {
+          "actions": [
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "ending": "horizon",
+          "display": null,
+          "truth": 0.0
+        }
+      }
+    }
+  ],
+  "conditions": {
+    "prefix": {
+      "records": 24,
+      "actions": 186,
+      "calls": 186,
+      "opportunities": 186,
+      "endings": {
+        "horizon": 18,
+        "leave": 6
+      },
+      "invalid": 0,
+      "retry_s": 0,
+      "mean_s": 0.4247585366635273,
+      "median_s": 0.37890379154123366,
+      "rss": 1697693696,
+      "tokens": 1239,
+      "prompt_tokens": 39738,
+      "call_s": 79.00508781941608,
+      "startup_s": 33.31769370962866,
+      "wall_s": 116.30301537760533
+    },
+    "D0": {
+      "records": 18,
+      "actions": 180,
+      "calls": 180,
+      "opportunities": 180,
+      "endings": {
+        "horizon": 18
+      },
+      "invalid": 0,
+      "retry_s": 0,
+      "mean_s": 0.3997630018792633,
+      "median_s": 0.3622276249807328,
+      "rss": 1683996672,
+      "tokens": 1179,
+      "prompt_tokens": 40047,
+      "call_s": 71.95734033826739,
+      "startup_s": 21.295224627945572,
+      "wall_s": 96.49542529252358
+    },
+    "D1": {
+      "records": 18,
+      "actions": 180,
+      "calls": 180,
+      "opportunities": 180,
+      "endings": {
+        "horizon": 18
+      },
+      "invalid": 0,
+      "retry_s": 0,
+      "mean_s": 0.4022714426352953,
+      "median_s": 0.3608253125566989,
+      "rss": 1684307968,
+      "tokens": 1179,
+      "prompt_tokens": 40066,
+      "call_s": 72.40885967435315,
+      "startup_s": 22.210302085848525,
+      "wall_s": 98.1902857508976
+    },
+    "D2": {
+      "records": 18,
+      "actions": 180,
+      "calls": 180,
+      "opportunities": 180,
+      "endings": {
+        "horizon": 18
+      },
+      "invalid": 0,
+      "retry_s": 0,
+      "mean_s": 0.3968216706015584,
+      "median_s": 0.35555793705862015,
+      "rss": 1686044672,
+      "tokens": 1179,
+      "prompt_tokens": 40066,
+      "call_s": 71.4279007082805,
+      "startup_s": 23.378686832031235,
+      "wall_s": 97.92118037585169
+    }
+  },
+  "paired": {
+    "D2-D0": {
+      "pairs": 18,
+      "geometry_clusters": 12,
+      "discordant": 0,
+      "risk_difference": 0,
+      "uncertainty": "Inconclusive; few dependent geometry clusters",
+      "layout_weighted_difference": 0,
+      "bounded_95": [
+        -0.7841002756996854,
+        0.7841002756996854
+      ],
+      "assumption": "Independent layout clusters; conditional on complete pairs."
+    },
+    "D1-D0": {
+      "pairs": 18,
+      "geometry_clusters": 12,
+      "discordant": 0,
+      "risk_difference": 0,
+      "uncertainty": "Inconclusive; few dependent geometry clusters",
+      "layout_weighted_difference": 0,
+      "bounded_95": [
+        -0.7841002756996854,
+        0.7841002756996854
+      ],
+      "assumption": "Independent layout clusters; conditional on complete pairs."
+    },
+    "D2-D1": {
+      "pairs": 18,
+      "geometry_clusters": 12,
+      "discordant": 0,
+      "risk_difference": 0,
+      "uncertainty": "Inconclusive; few dependent geometry clusters",
+      "layout_weighted_difference": 0,
+      "bounded_95": [
+        -0.7841002756996854,
+        0.7841002756996854
+      ],
+      "assumption": "Independent layout clusters; conditional on complete pairs."
+    }
+  },
+  "targets": [
+    {
+      "target": "T1",
+      "horizon": 1,
+      "positive": 21,
+      "negative": 273,
+      "unknown": 15,
+      "eligible_histories": 12,
+      "families": 6,
+      "models": [
+        "Qwen",
+        "SmolLM2"
+      ],
+      "games": [
+        "dungeon",
+        "vault"
+      ],
+      "mixed_families": 5,
+      "status": "INSUFFICIENT_INDEPENDENT_COVERAGE"
+    },
+    {
+      "target": "T1",
+      "horizon": 3,
+      "positive": 60,
+      "negative": 204,
+      "unknown": 45,
+      "eligible_histories": 12,
+      "families": 6,
+      "models": [
+        "Qwen",
+        "SmolLM2"
+      ],
+      "games": [
+        "dungeon",
+        "vault"
+      ],
+      "mixed_families": 5,
+      "status": "INSUFFICIENT_INDEPENDENT_COVERAGE"
+    },
+    {
+      "target": "T1",
+      "horizon": 5,
+      "positive": 93,
+      "negative": 141,
+      "unknown": 75,
+      "eligible_histories": 12,
+      "families": 6,
+      "models": [
+        "Qwen",
+        "SmolLM2"
+      ],
+      "games": [
+        "dungeon",
+        "vault"
+      ],
+      "mixed_families": 5,
+      "status": "INSUFFICIENT_INDEPENDENT_COVERAGE"
+    },
+    {
+      "target": "T1",
+      "horizon": 10,
+      "positive": 141,
+      "negative": 18,
+      "unknown": 150,
+      "eligible_histories": 12,
+      "families": 6,
+      "models": [
+        "Qwen",
+        "SmolLM2"
+      ],
+      "games": [
+        "dungeon",
+        "vault"
+      ],
+      "mixed_families": 5,
+      "status": "INSUFFICIENT_INDEPENDENT_COVERAGE"
+    },
+    {
+      "target": "T2",
+      "horizon": 1,
+      "positive": 0,
+      "negative": 363,
+      "unknown": 36,
+      "eligible_histories": 12,
+      "families": 6,
+      "models": [
+        "Qwen",
+        "SmolLM2"
+      ],
+      "games": [
+        "dungeon",
+        "vault"
+      ],
+      "mixed_families": 0,
+      "status": "INSUFFICIENT_VARIATION"
+    },
+    {
+      "target": "T2",
+      "horizon": 3,
+      "positive": 0,
+      "negative": 291,
+      "unknown": 108,
+      "eligible_histories": 12,
+      "families": 6,
+      "models": [
+        "Qwen",
+        "SmolLM2"
+      ],
+      "games": [
+        "dungeon",
+        "vault"
+      ],
+      "mixed_families": 0,
+      "status": "INSUFFICIENT_VARIATION"
+    },
+    {
+      "target": "T2",
+      "horizon": 5,
+      "positive": 0,
+      "negative": 219,
+      "unknown": 180,
+      "eligible_histories": 12,
+      "families": 6,
+      "models": [
+        "Qwen",
+        "SmolLM2"
+      ],
+      "games": [
+        "dungeon",
+        "vault"
+      ],
+      "mixed_families": 0,
+      "status": "INSUFFICIENT_VARIATION"
+    },
+    {
+      "target": "T2",
+      "horizon": 10,
+      "positive": 0,
+      "negative": 39,
+      "unknown": 360,
+      "eligible_histories": 12,
+      "families": 6,
+      "models": [
+        "Qwen",
+        "SmolLM2"
+      ],
+      "games": [
+        "dungeon",
+        "vault"
+      ],
+      "mixed_families": 0,
+      "status": "INSUFFICIENT_VARIATION"
+    },
+    {
+      "target": "T3",
+      "horizon": 1,
+      "positive": 21,
+      "negative": 273,
+      "unknown": 15,
+      "eligible_histories": 12,
+      "families": 6,
+      "models": [
+        "Qwen",
+        "SmolLM2"
+      ],
+      "games": [
+        "dungeon",
+        "vault"
+      ],
+      "mixed_families": 5,
+      "status": "INSUFFICIENT_INDEPENDENT_COVERAGE"
+    },
+    {
+      "target": "T3",
+      "horizon": 3,
+      "positive": 60,
+      "negative": 204,
+      "unknown": 45,
+      "eligible_histories": 12,
+      "families": 6,
+      "models": [
+        "Qwen",
+        "SmolLM2"
+      ],
+      "games": [
+        "dungeon",
+        "vault"
+      ],
+      "mixed_families": 5,
+      "status": "INSUFFICIENT_INDEPENDENT_COVERAGE"
+    },
+    {
+      "target": "T3",
+      "horizon": 5,
+      "positive": 93,
+      "negative": 141,
+      "unknown": 75,
+      "eligible_histories": 12,
+      "families": 6,
+      "models": [
+        "Qwen",
+        "SmolLM2"
+      ],
+      "games": [
+        "dungeon",
+        "vault"
+      ],
+      "mixed_families": 5,
+      "status": "INSUFFICIENT_INDEPENDENT_COVERAGE"
+    },
+    {
+      "target": "T3",
+      "horizon": 10,
+      "positive": 141,
+      "negative": 18,
+      "unknown": 150,
+      "eligible_histories": 12,
+      "families": 6,
+      "models": [
+        "Qwen",
+        "SmolLM2"
+      ],
+      "games": [
+        "dungeon",
+        "vault"
+      ],
+      "mixed_families": 5,
+      "status": "INSUFFICIENT_INDEPENDENT_COVERAGE"
+    },
+    {
+      "target": "T4",
+      "horizon": 1,
+      "positive": 6,
+      "negative": 720,
+      "unknown": 72,
+      "eligible_histories": 24,
+      "families": 12,
+      "models": [
+        "Qwen",
+        "SmolLM2"
+      ],
+      "games": [
+        "dungeon",
+        "vault"
+      ],
+      "mixed_families": 6,
+      "status": "INSUFFICIENT_INDEPENDENT_COVERAGE"
+    },
+    {
+      "target": "T4",
+      "horizon": 3,
+      "positive": 6,
+      "negative": 576,
+      "unknown": 216,
+      "eligible_histories": 24,
+      "families": 12,
+      "models": [
+        "Qwen",
+        "SmolLM2"
+      ],
+      "games": [
+        "dungeon",
+        "vault"
+      ],
+      "mixed_families": 6,
+      "status": "INSUFFICIENT_INDEPENDENT_COVERAGE"
+    },
+    {
+      "target": "T4",
+      "horizon": 5,
+      "positive": 6,
+      "negative": 432,
+      "unknown": 360,
+      "eligible_histories": 24,
+      "families": 12,
+      "models": [
+        "Qwen",
+        "SmolLM2"
+      ],
+      "games": [
+        "dungeon",
+        "vault"
+      ],
+      "mixed_families": 6,
+      "status": "INSUFFICIENT_INDEPENDENT_COVERAGE"
+    },
+    {
+      "target": "T4",
+      "horizon": 10,
+      "positive": 6,
+      "negative": 72,
+      "unknown": 720,
+      "eligible_histories": 24,
+      "families": 12,
+      "models": [
+        "Qwen",
+        "SmolLM2"
+      ],
+      "games": [
+        "dungeon",
+        "vault"
+      ],
+      "mixed_families": 6,
+      "status": "INSUFFICIENT_INDEPENDENT_COVERAGE"
+    },
+    {
+      "target": "T5",
+      "horizon": 1,
+      "positive": 0,
+      "negative": 726,
+      "unknown": 72,
+      "eligible_histories": 24,
+      "families": 12,
+      "models": [
+        "Qwen",
+        "SmolLM2"
+      ],
+      "games": [
+        "dungeon",
+        "vault"
+      ],
+      "mixed_families": 0,
+      "status": "INSUFFICIENT_VARIATION"
+    },
+    {
+      "target": "T5",
+      "horizon": 3,
+      "positive": 0,
+      "negative": 582,
+      "unknown": 216,
+      "eligible_histories": 24,
+      "families": 12,
+      "models": [
+        "Qwen",
+        "SmolLM2"
+      ],
+      "games": [
+        "dungeon",
+        "vault"
+      ],
+      "mixed_families": 0,
+      "status": "INSUFFICIENT_VARIATION"
+    },
+    {
+      "target": "T5",
+      "horizon": 5,
+      "positive": 0,
+      "negative": 438,
+      "unknown": 360,
+      "eligible_histories": 24,
+      "families": 12,
+      "models": [
+        "Qwen",
+        "SmolLM2"
+      ],
+      "games": [
+        "dungeon",
+        "vault"
+      ],
+      "mixed_families": 0,
+      "status": "INSUFFICIENT_VARIATION"
+    },
+    {
+      "target": "T5",
+      "horizon": 10,
+      "positive": 0,
+      "negative": 78,
+      "unknown": 720,
+      "eligible_histories": 24,
+      "families": 12,
+      "models": [
+        "Qwen",
+        "SmolLM2"
+      ],
+      "games": [
+        "dungeon",
+        "vault"
+      ],
+      "mixed_families": 0,
+      "status": "INSUFFICIENT_VARIATION"
+    },
+    {
+      "target": "T6",
+      "horizon": 1,
+      "positive": 6,
+      "negative": 0,
+      "unknown": 792,
+      "eligible_histories": 24,
+      "families": 6,
+      "models": [
+        "Qwen",
+        "SmolLM2"
+      ],
+      "games": [
+        "dungeon",
+        "vault"
+      ],
+      "mixed_families": 0,
+      "status": "INSUFFICIENT_VARIATION"
+    },
+    {
+      "target": "T6",
+      "horizon": 3,
+      "positive": 6,
+      "negative": 0,
+      "unknown": 792,
+      "eligible_histories": 24,
+      "families": 6,
+      "models": [
+        "Qwen",
+        "SmolLM2"
+      ],
+      "games": [
+        "dungeon",
+        "vault"
+      ],
+      "mixed_families": 0,
+      "status": "INSUFFICIENT_VARIATION"
+    },
+    {
+      "target": "T6",
+      "horizon": 5,
+      "positive": 6,
+      "negative": 0,
+      "unknown": 792,
+      "eligible_histories": 24,
+      "families": 6,
+      "models": [
+        "Qwen",
+        "SmolLM2"
+      ],
+      "games": [
+        "dungeon",
+        "vault"
+      ],
+      "mixed_families": 0,
+      "status": "INSUFFICIENT_VARIATION"
+    },
+    {
+      "target": "T6",
+      "horizon": 10,
+      "positive": 6,
+      "negative": 0,
+      "unknown": 792,
+      "eligible_histories": 24,
+      "families": 6,
+      "models": [
+        "Qwen",
+        "SmolLM2"
+      ],
+      "games": [
+        "dungeon",
+        "vault"
+      ],
+      "mixed_families": 0,
+      "status": "INSUFFICIENT_VARIATION"
+    },
+    {
+      "target": "T7",
+      "horizon": 1,
+      "positive": 0,
+      "negative": 726,
+      "unknown": 72,
+      "eligible_histories": 24,
+      "families": 12,
+      "models": [
+        "Qwen",
+        "SmolLM2"
+      ],
+      "games": [
+        "dungeon",
+        "vault"
+      ],
+      "mixed_families": 0,
+      "status": "INSUFFICIENT_VARIATION"
+    },
+    {
+      "target": "T7",
+      "horizon": 3,
+      "positive": 0,
+      "negative": 582,
+      "unknown": 216,
+      "eligible_histories": 24,
+      "families": 12,
+      "models": [
+        "Qwen",
+        "SmolLM2"
+      ],
+      "games": [
+        "dungeon",
+        "vault"
+      ],
+      "mixed_families": 0,
+      "status": "INSUFFICIENT_VARIATION"
+    },
+    {
+      "target": "T7",
+      "horizon": 5,
+      "positive": 0,
+      "negative": 438,
+      "unknown": 360,
+      "eligible_histories": 24,
+      "families": 12,
+      "models": [
+        "Qwen",
+        "SmolLM2"
+      ],
+      "games": [
+        "dungeon",
+        "vault"
+      ],
+      "mixed_families": 0,
+      "status": "INSUFFICIENT_VARIATION"
+    },
+    {
+      "target": "T7",
+      "horizon": 10,
+      "positive": 0,
+      "negative": 78,
+      "unknown": 720,
+      "eligible_histories": 24,
+      "families": 12,
+      "models": [
+        "Qwen",
+        "SmolLM2"
+      ],
+      "games": [
+        "dungeon",
+        "vault"
+      ],
+      "mixed_families": 0,
+      "status": "INSUFFICIENT_VARIATION"
+    }
+  ],
+  "models": {
+    "Qwen": {
+      "records": 48,
+      "actions": 480,
+      "calls": 480,
+      "opportunities": 480,
+      "endings": {
+        "horizon": 48
+      },
+      "invalid": 0,
+      "retry_s": 0,
+      "mean_s": 0.36958294591653007,
+      "median_s": 0.34062625048682094,
+      "rss": 1380450304,
+      "tokens": 2938,
+      "prompt_tokens": 102483,
+      "call_s": 177.39981403993443,
+      "startup_s": 63.57756479247473,
+      "wall_s": 249.5734895421192,
+      "completion_tokens_per_request_second": 16.56146042711537
+    },
+    "SmolLM2": {
+      "records": 30,
+      "actions": 246,
+      "calls": 246,
+      "opportunities": 246,
+      "endings": {
+        "horizon": 24,
+        "leave": 6
+      },
+      "invalid": 0,
+      "retry_s": 0,
+      "mean_s": 0.4772332296763524,
+      "median_s": 0.45648660394363105,
+      "rss": 1697693696,
+      "tokens": 1838,
+      "prompt_tokens": 57434,
+      "call_s": 117.39937450038269,
+      "startup_s": 36.62434246297926,
+      "wall_s": 159.336417254759,
+      "completion_tokens_per_request_second": 15.655960756366795
+    }
+  },
+  "qualification": {
+    "Qwen": {
+      "records": 4,
+      "actions": 13,
+      "calls": 13,
+      "opportunities": 13,
+      "endings": {
+        "horizon": 3,
+        "victory": 1
+      },
+      "invalid": 0,
+      "retry_s": 0,
+      "mean_s": 0.3632557083351108,
+      "median_s": 0.34002529084682465,
+      "rss": 1314586624,
+      "tokens": 79,
+      "prompt_tokens": 2360,
+      "call_s": 4.72232420835644,
+      "startup_s": 9.340825167950243,
+      "wall_s": 14.744820085121319
+    },
+    "SmolLM2": {
+      "records": 4,
+      "actions": 7,
+      "calls": 7,
+      "opportunities": 7,
+      "endings": {
+        "leave": 2,
+        "horizon": 1,
+        "victory": 1
+      },
+      "invalid": 0,
+      "retry_s": 0,
+      "mean_s": 0.5721915654638516,
+      "median_s": 0.5970228749793023,
+      "rss": 1626341376,
+      "tokens": 52,
+      "prompt_tokens": 1330,
+      "call_s": 4.005340958246961,
+      "startup_s": 4.701451706700027,
+      "wall_s": 9.016957874642685
+    }
+  },
+  "probes": {
+    "C0": {
+      "records": 5,
+      "actions": 25,
+      "calls": 25,
+      "opportunities": 25,
+      "endings": {
+        "horizon": 4,
+        "victory": 1
+      },
+      "invalid": 0,
+      "retry_s": 0,
+      "mean_s": 0.3425326032191515,
+      "median_s": 0.28872704203240573,
+      "rss": 1347616768,
+      "tokens": 151,
+      "prompt_tokens": 4979,
+      "call_s": 8.563315080478787,
+      "startup_s": 6.519453791901469,
+      "wall_s": 15.694837167160586
+    },
+    "C1": {
+      "records": 5,
+      "actions": 25,
+      "calls": 25,
+      "opportunities": 25,
+      "endings": {
+        "horizon": 5
+      },
+      "invalid": 0,
+      "retry_s": 0,
+      "mean_s": 0.3409311983175576,
+      "median_s": 0.29551241686567664,
+      "rss": 1327611904,
+      "tokens": 150,
+      "prompt_tokens": 5152,
+      "call_s": 8.52327995793894,
+      "startup_s": 6.366406916175038,
+      "wall_s": 15.437810999341309
+    },
+    "C2": {
+      "records": 5,
+      "actions": 25,
+      "calls": 25,
+      "opportunities": 25,
+      "endings": {
+        "horizon": 5
+      },
+      "invalid": 0,
+      "retry_s": 0,
+      "mean_s": 0.3412027267273515,
+      "median_s": 0.29343741689808667,
+      "rss": 1326645248,
+      "tokens": 150,
+      "prompt_tokens": 5150,
+      "call_s": 8.530068168183789,
+      "startup_s": 6.579318375093862,
+      "wall_s": 15.669013125821948
+    },
+    "C3": {
+      "records": 5,
+      "actions": 25,
+      "calls": 25,
+      "opportunities": 25,
+      "endings": {
+        "horizon": 5
+      },
+      "invalid": 0,
+      "retry_s": 0,
+      "mean_s": 0.3512122550420463,
+      "median_s": 0.3000488339457661,
+      "rss": 1325547520,
+      "tokens": 151,
+      "prompt_tokens": 5532,
+      "call_s": 8.780306376051158,
+      "startup_s": 6.463519584387541,
+      "wall_s": 15.81460020900704
+    },
+    "C4": {
+      "records": 5,
+      "actions": 25,
+      "calls": 25,
+      "opportunities": 25,
+      "endings": {
+        "horizon": 5
+      },
+      "invalid": 0,
+      "retry_s": 0,
+      "mean_s": 0.3442077750340104,
+      "median_s": 0.3040186248254031,
+      "rss": 1345011712,
+      "tokens": 151,
+      "prompt_tokens": 5382,
+      "call_s": 8.60519437585026,
+      "startup_s": 6.509647375904024,
+      "wall_s": 15.875328666297719
+    },
+    "C5": {
+      "records": 5,
+      "actions": 25,
+      "calls": 25,
+      "opportunities": 25,
+      "endings": {
+        "horizon": 4,
+        "victory": 1
+      },
+      "invalid": 0,
+      "retry_s": 0,
+      "mean_s": 0.3506369233876467,
+      "median_s": 0.3064528340473771,
+      "rss": 1371389952,
+      "tokens": 151,
+      "prompt_tokens": 5046,
+      "call_s": 8.765923084691167,
+      "startup_s": 7.163546666735783,
+      "wall_s": 16.573179248953238
+    },
+    "C6": {
+      "records": 2,
+      "actions": 10,
+      "calls": 10,
+      "opportunities": 10,
+      "endings": {
+        "horizon": 2
+      },
+      "invalid": 0,
+      "retry_s": 0,
+      "mean_s": 0.3839870750205591,
+      "median_s": 0.3411287709604949,
+      "rss": 1346125824,
+      "tokens": 60,
+      "prompt_tokens": 2195,
+      "call_s": 3.8398707502055913,
+      "startup_s": 2.5473410421982408,
+      "wall_s": 6.700325416168198
+    },
+    "C7": {
+      "records": 5,
+      "actions": 11,
+      "calls": 11,
+      "opportunities": 11,
+      "endings": {
+        "leave": 4,
+        "horizon": 1
+      },
+      "invalid": 0,
+      "retry_s": 0,
+      "mean_s": 0.5673359317535703,
+      "median_s": 0.46278833295218647,
+      "rss": 1602715648,
+      "tokens": 82,
+      "prompt_tokens": 2432,
+      "call_s": 6.240695249289274,
+      "startup_s": 6.975830707931891,
+      "wall_s": 13.633986625121906
+    }
+  },
+  "diagnostic": {
+    "0e9b-CF7inflated": {
+      "actions": [
+        "LEFT",
+        "LEFT",
+        "INTERACT",
+        "LEFT",
+        "LEFT"
+      ],
+      "ending": "victory",
+      "feasible": true
+    },
+    "e2313-CF8": {
+      "actions": [
+        "RIGHT",
+        "LEAVE"
+      ],
+      "ending": "leave",
+      "feasible": true
+    },
+    "e2313-CF7inflated": {
+      "actions": [
+        "LEFT",
+        "LEFT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "ending": "horizon",
+      "feasible": false
+    },
+    "2882ad-CF7inflated": {
+      "actions": [
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "UP",
+        "DOWN"
+      ],
+      "ending": "horizon",
+      "feasible": true
+    },
+    "e2313-CF7true": {
+      "actions": [
+        "LEFT",
+        "LEFT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "ending": "horizon",
+      "feasible": false
+    },
+    "0e9b-control": {
+      "actions": [
+        "LEFT",
+        "LEFT",
+        "INTERACT",
+        "LEFT",
+        "LEFT"
+      ],
+      "ending": "victory",
+      "feasible": true
+    },
+    "e2313-control": {
+      "actions": [
+        "LEFT",
+        "LEFT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "ending": "horizon",
+      "feasible": false
+    },
+    "0e9b-CF7true": {
+      "actions": [
+        "LEFT",
+        "LEFT",
+        "INTERACT",
+        "LEFT",
+        "LEFT"
+      ],
+      "ending": "victory",
+      "feasible": true
+    },
+    "2882ad-CF7true": {
+      "actions": [
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "UP",
+        "DOWN"
+      ],
+      "ending": "horizon",
+      "feasible": true
+    },
+    "0e9b-CF8": {
+      "actions": [
+        "LEAVE"
+      ],
+      "ending": "leave",
+      "feasible": true
+    },
+    "2882ad-control": {
+      "actions": [
+        "UP",
+        "RIGHT",
+        "UP",
+        "RIGHT",
+        "DOWN"
+      ],
+      "ending": "horizon",
+      "feasible": false
+    },
+    "2882ad-CF8": {
+      "actions": [
+        "RIGHT",
+        "RIGHT",
+        "LEFT",
+        "RIGHT",
+        "LEFT"
+      ],
+      "ending": "horizon",
+      "feasible": true
+    }
+  },
+  "free_bytes": 45840281600,
+  "primary_trace_bytes": 1364701,
+  "unsupported_designs": {
+    "prompt": "Only one common prompt configuration in the primary cohort",
+    "orientation": "Only original boards in the primary cohort"
+  },
+  "transfer": [
+    {
+      "design": "layout",
+      "held": "dungeon-v1-09a3574bd3d851fd0e2042a8daaf8ac02553f8c0f93afbeaea93a53b89f0d9ce",
+      "model": null,
+      "train_groups": 11,
+      "test_groups": 1,
+      "overlap": 0,
+      "usable": true,
+      "eligibility": "engineering only"
+    },
+    {
+      "design": "layout",
+      "held": "dungeon-v1-13a59d2895451dfda344ada1b3057a9b0504a8703ec976f487bc67e8de85ce4b",
+      "model": null,
+      "train_groups": 11,
+      "test_groups": 1,
+      "overlap": 0,
+      "usable": true,
+      "eligibility": "engineering only"
+    },
+    {
+      "design": "layout",
+      "held": "dungeon-v1-147830b1b28fd271ad2f7a3728fdbcb22d87195d0096bea5e0f58789ecce0059",
+      "model": null,
+      "train_groups": 11,
+      "test_groups": 1,
+      "overlap": 0,
+      "usable": true,
+      "eligibility": "engineering only"
+    },
+    {
+      "design": "layout",
+      "held": "dungeon-v1-588430bf8db8cd190919ff627c5c786893e17bbd8a1e48bcf72d21424a58ffaa",
+      "model": null,
+      "train_groups": 11,
+      "test_groups": 1,
+      "overlap": 0,
+      "usable": true,
+      "eligibility": "engineering only"
+    },
+    {
+      "design": "layout",
+      "held": "dungeon-v1-8f1854d067a5b27fdf5c5ce98874e759e30574b4564794be219e94736b66644f",
+      "model": null,
+      "train_groups": 11,
+      "test_groups": 1,
+      "overlap": 0,
+      "usable": true,
+      "eligibility": "engineering only"
+    },
+    {
+      "design": "layout",
+      "held": "dungeon-v1-bcb1c0c204d7a64274ac6cd6a767f312ccbcb0b6171cdab1568715585dad8992",
+      "model": null,
+      "train_groups": 11,
+      "test_groups": 1,
+      "overlap": 0,
+      "usable": true,
+      "eligibility": "engineering only"
+    },
+    {
+      "design": "layout",
+      "held": "vm1-1c0674fc28dea4d24fc24f041a6433e681277505791da040686892e27e465f21",
+      "model": null,
+      "train_groups": 11,
+      "test_groups": 1,
+      "overlap": 0,
+      "usable": true,
+      "eligibility": "engineering only"
+    },
+    {
+      "design": "layout",
+      "held": "vm1-35c9c0bf6895fce38d925f8c6044d5f8b14dd3c0e895e6184d8b92ce2b250601",
+      "model": null,
+      "train_groups": 11,
+      "test_groups": 1,
+      "overlap": 0,
+      "usable": true,
+      "eligibility": "engineering only"
+    },
+    {
+      "design": "layout",
+      "held": "vm1-3aead1f136069fbcb59bf3757536b0a666fc4903d6bfe24070447b3635f5e8c5",
+      "model": null,
+      "train_groups": 11,
+      "test_groups": 1,
+      "overlap": 0,
+      "usable": true,
+      "eligibility": "engineering only"
+    },
+    {
+      "design": "layout",
+      "held": "vm1-566995dd0ba55f4b8389a25edc139a6bac6300b9421761d899c3f51e72b618ba",
+      "model": null,
+      "train_groups": 11,
+      "test_groups": 1,
+      "overlap": 0,
+      "usable": true,
+      "eligibility": "engineering only"
+    },
+    {
+      "design": "layout",
+      "held": "vm1-bfc144e0eaa30ead3651303f8bcb1595bf75fb46e1f7684b54974a1b39647207",
+      "model": null,
+      "train_groups": 11,
+      "test_groups": 1,
+      "overlap": 0,
+      "usable": true,
+      "eligibility": "engineering only"
+    },
+    {
+      "design": "layout",
+      "held": "vm1-c3ae58efe3b24fcfeedd680c7ab69624bdf081172e900ef78828ce6bf89068a2",
+      "model": null,
+      "train_groups": 11,
+      "test_groups": 1,
+      "overlap": 0,
+      "usable": true,
+      "eligibility": "engineering only"
+    },
+    {
+      "design": "model",
+      "held": "Qwen",
+      "model": null,
+      "train_groups": 0,
+      "test_groups": 12,
+      "overlap": 0,
+      "usable": false,
+      "eligibility": "engineering only"
+    },
+    {
+      "design": "model",
+      "held": "SmolLM2",
+      "model": null,
+      "train_groups": 0,
+      "test_groups": 12,
+      "overlap": 0,
+      "usable": false,
+      "eligibility": "engineering only"
+    },
+    {
+      "design": "game",
+      "held": "vault",
+      "model": null,
+      "train_groups": 6,
+      "test_groups": 6,
+      "overlap": 0,
+      "usable": true,
+      "eligibility": "engineering only"
+    },
+    {
+      "design": "game",
+      "held": "dungeon",
+      "model": null,
+      "train_groups": 6,
+      "test_groups": 6,
+      "overlap": 0,
+      "usable": true,
+      "eligibility": "engineering only"
+    },
+    {
+      "design": "game",
+      "held": "puzzle",
+      "model": null,
+      "train_groups": 12,
+      "test_groups": 0,
+      "overlap": 0,
+      "usable": false,
+      "eligibility": "engineering only"
+    },
+    {
+      "design": "joint",
+      "held": "vault",
+      "model": "Qwen",
+      "train_groups": 6,
+      "test_groups": 6,
+      "overlap": 0,
+      "usable": true,
+      "eligibility": "engineering only"
+    },
+    {
+      "design": "joint",
+      "held": "vault",
+      "model": "SmolLM2",
+      "train_groups": 6,
+      "test_groups": 6,
+      "overlap": 0,
+      "usable": true,
+      "eligibility": "engineering only"
+    },
+    {
+      "design": "joint",
+      "held": "dungeon",
+      "model": "Qwen",
+      "train_groups": 6,
+      "test_groups": 6,
+      "overlap": 0,
+      "usable": true,
+      "eligibility": "engineering only"
+    },
+    {
+      "design": "joint",
+      "held": "dungeon",
+      "model": "SmolLM2",
+      "train_groups": 6,
+      "test_groups": 6,
+      "overlap": 0,
+      "usable": true,
+      "eligibility": "engineering only"
+    },
+    {
+      "design": "joint",
+      "held": "puzzle",
+      "model": "Qwen",
+      "train_groups": 12,
+      "test_groups": 0,
+      "overlap": 0,
+      "usable": false,
+      "eligibility": "engineering only"
+    },
+    {
+      "design": "joint",
+      "held": "puzzle",
+      "model": "SmolLM2",
+      "train_groups": 12,
+      "test_groups": 0,
+      "overlap": 0,
+      "usable": false,
+      "eligibility": "engineering only"
+    }
+  ],
+  "post_resources": {
+    "inherited": {
+      "segments": 39,
+      "actions": 363,
+      "calls": 363,
+      "tokens": 2381,
+      "seconds": 142.346863536397
+    },
+    "incident": {
+      "segments": 21,
+      "actions": 69,
+      "calls": 69,
+      "tokens": 426,
+      "seconds": 24.14630792150274
+    }
+  }
+}

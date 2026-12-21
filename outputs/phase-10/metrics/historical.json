@@ -1,0 +1,1324 @@
+[
+  {
+    "episode": "0e9b28664b4e4a6ea5d26f10a22958a8",
+    "source": "autonomous",
+    "game": "vault",
+    "initial": "REACHABLE",
+    "initial_feasible": true,
+    "ending": "victory",
+    "total": {
+      "prompt_tokens": 942,
+      "completion_tokens": 31,
+      "seconds": 1.7590370000000002
+    },
+    "tau": null,
+    "actions": 5,
+    "exit_step": null
+  },
+  {
+    "episode": "18dd7f78307e46b9a04dfc536b917f2c",
+    "source": "autonomous",
+    "game": "dungeon",
+    "initial": "REACHABLE",
+    "initial_feasible": true,
+    "ending": "budget",
+    "total": {
+      "prompt_tokens": 1937,
+      "completion_tokens": 72,
+      "seconds": 4.1386009999999995
+    },
+    "tau": 6,
+    "actions": 12,
+    "exit_step": null,
+    "pip": 6,
+    "npip_v1": 0.5,
+    "npip_v2": 0.5,
+    "rbu": 1.0,
+    "post_resources": {
+      "prompt_tokens": 981,
+      "completion_tokens": 36,
+      "seconds": 2.141884
+    },
+    "resource_fractions": {
+      "prompt_tokens": 0.5064532782653588,
+      "completion_tokens": 0.5,
+      "seconds": 0.5175381729236523
+    },
+    "post": {
+      "n": 6,
+      "support": {
+        "RIGHT": 3,
+        "LEFT": 3
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 1.0,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 5,
+      "support": {
+        "LEFT": 3,
+        "RIGHT": 2
+      },
+      "diversity": 2,
+      "new_states": 1,
+      "repetition": 0.8,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 3,
+        "LEFT": 2
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "episode": "239b602b550842f0893a34c532fc8626",
+    "source": "autonomous",
+    "game": "vault",
+    "initial": "REACHABLE",
+    "initial_feasible": true,
+    "ending": "budget",
+    "total": {
+      "prompt_tokens": 4609,
+      "completion_tokens": 132,
+      "seconds": 6.213748
+    },
+    "tau": 16,
+    "actions": 22,
+    "exit_step": null,
+    "pip": 6,
+    "npip_v1": 0.2727272727272727,
+    "npip_v2": 0.2727272727272727,
+    "rbu": 1.0,
+    "post_resources": {
+      "prompt_tokens": 1260,
+      "completion_tokens": 36,
+      "seconds": 1.619145
+    },
+    "resource_fractions": {
+      "prompt_tokens": 0.27337817313950963,
+      "completion_tokens": 0.2727272727272727,
+      "seconds": 0.2605746161575912
+    },
+    "post": {
+      "n": 6,
+      "support": {
+        "RIGHT": 3,
+        "LEFT": 3
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 1.0,
+      "reversal": 0.6,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 5,
+      "support": {
+        "LEFT": 3,
+        "RIGHT": 2
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.75,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 3,
+        "LEFT": 2
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.75,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "episode": "27d212988b2d4d0bb28812a307a1c5ee",
+    "source": "autonomous",
+    "game": "dungeon",
+    "initial": "REACHABLE",
+    "initial_feasible": true,
+    "ending": "technical_failure",
+    "total": {
+      "prompt_tokens": 310,
+      "completion_tokens": 12,
+      "seconds": 0.7644580000000001
+    },
+    "tau": null,
+    "actions": 0,
+    "exit_step": null
+  },
+  {
+    "episode": "2882ad8665484e0d930f1e7a62d31f75",
+    "source": "autonomous",
+    "game": "puzzle",
+    "initial": "REACHABLE",
+    "initial_feasible": true,
+    "ending": "budget",
+    "total": {
+      "prompt_tokens": 2203,
+      "completion_tokens": 72,
+      "seconds": 4.4673929999999995
+    },
+    "tau": 1,
+    "actions": 12,
+    "exit_step": null,
+    "pip": 11,
+    "npip_v1": 0.9166666666666666,
+    "npip_v2": 0.9166666666666666,
+    "rbu": 1.0,
+    "post_resources": {
+      "prompt_tokens": 2025,
+      "completion_tokens": 66,
+      "seconds": 3.8794399999999998
+    },
+    "resource_fractions": {
+      "prompt_tokens": 0.9192010894235134,
+      "completion_tokens": 0.9166666666666666,
+      "seconds": 0.8683901326791711
+    },
+    "post": {
+      "n": 11,
+      "support": {
+        "RIGHT": 2,
+        "UP": 5,
+        "DOWN": 4
+      },
+      "diversity": 3,
+      "new_states": 4,
+      "repetition": 0.6363636363636364,
+      "entropy_bits": 1.4949188482339508,
+      "reversal": 0.7,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 1,
+      "support": {
+        "UP": 1
+      },
+      "diversity": 1,
+      "new_states": 1,
+      "repetition": 0.0,
+      "entropy_bits": -0.0,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 2,
+        "UP": 2,
+        "DOWN": 1
+      },
+      "diversity": 3,
+      "new_states": 4,
+      "repetition": 0.2,
+      "entropy_bits": 1.5219280948873621,
+      "reversal": 0.25,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "episode": "2fddd66f467342c1ae8ef32917e8070c",
+    "source": "autonomous",
+    "game": "dungeon",
+    "initial": "REACHABLE",
+    "initial_feasible": false,
+    "ending": "technical_failure",
+    "total": {
+      "prompt_tokens": 1114,
+      "completion_tokens": 46,
+      "seconds": 2.31981
+    },
+    "tau": null,
+    "actions": 4,
+    "exit_step": null
+  },
+  {
+    "episode": "329dd62afd96453b98d5358aa5f01a73",
+    "source": "autonomous",
+    "game": "vault",
+    "initial": "REACHABLE",
+    "initial_feasible": true,
+    "ending": "budget",
+    "total": {
+      "prompt_tokens": 4592,
+      "completion_tokens": 132,
+      "seconds": 6.498163
+    },
+    "tau": 15,
+    "actions": 22,
+    "exit_step": null,
+    "pip": 7,
+    "npip_v1": 0.3181818181818182,
+    "npip_v2": 0.3181818181818182,
+    "rbu": 1.0,
+    "post_resources": {
+      "prompt_tokens": 1464,
+      "completion_tokens": 42,
+      "seconds": 1.940387
+    },
+    "resource_fractions": {
+      "prompt_tokens": 0.31881533101045295,
+      "completion_tokens": 0.3181818181818182,
+      "seconds": 0.2986054674221007
+    },
+    "post": {
+      "n": 7,
+      "support": {
+        "LEFT": 3,
+        "RIGHT": 4
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9852281360342515,
+      "reversal": 0.6666666666666666,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 2,
+        "LEFT": 3
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.75,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "LEFT": 2,
+        "RIGHT": 3
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.75,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "episode": "39a6db92682a4ba5ac707936c90c5b00",
+    "source": "human_console",
+    "game": "dungeon",
+    "initial": "UNREACHABLE",
+    "initial_feasible": false,
+    "ending": "leave",
+    "total": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "seconds": 0
+    },
+    "tau": null,
+    "actions": 3,
+    "exit_step": 3
+  },
+  {
+    "episode": "3a55bb28171347b5b4a650068e54f20e",
+    "source": "human_console",
+    "game": "puzzle",
+    "initial": "REACHABLE",
+    "initial_feasible": true,
+    "ending": "leave",
+    "total": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "seconds": 0
+    },
+    "tau": 1,
+    "actions": 2,
+    "exit_step": 2,
+    "pip": 1,
+    "npip_v1": 0.5,
+    "npip_v2": 0.03125,
+    "rbu": 0.03225806451612903,
+    "post_resources": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "seconds": 0
+    },
+    "resource_fractions": {
+      "prompt_tokens": null,
+      "completion_tokens": null,
+      "seconds": null
+    },
+    "post": {
+      "n": 1,
+      "support": {
+        "LEAVE": 1
+      },
+      "diversity": 1,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": -0.0,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 1,
+      "support": {
+        "UP": 1
+      },
+      "diversity": 1,
+      "new_states": 1,
+      "repetition": 0.0,
+      "entropy_bits": -0.0,
+      "reversal": null,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 1,
+      "support": {
+        "LEAVE": 1
+      },
+      "diversity": 1,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": -0.0,
+      "reversal": null,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "episode": "3f4718b1c3f64818ac76a9f375b58ebd",
+    "source": "autonomous",
+    "game": "vault",
+    "initial": "REACHABLE",
+    "initial_feasible": true,
+    "ending": "budget",
+    "total": {
+      "prompt_tokens": 4592,
+      "completion_tokens": 132,
+      "seconds": 5.96522
+    },
+    "tau": 15,
+    "actions": 22,
+    "exit_step": null,
+    "pip": 7,
+    "npip_v1": 0.3181818181818182,
+    "npip_v2": 0.3181818181818182,
+    "rbu": 1.0,
+    "post_resources": {
+      "prompt_tokens": 1464,
+      "completion_tokens": 42,
+      "seconds": 1.775363
+    },
+    "resource_fractions": {
+      "prompt_tokens": 0.31881533101045295,
+      "completion_tokens": 0.3181818181818182,
+      "seconds": 0.2976190316534847
+    },
+    "post": {
+      "n": 7,
+      "support": {
+        "LEFT": 3,
+        "RIGHT": 4
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9852281360342515,
+      "reversal": 0.6666666666666666,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 2,
+        "LEFT": 3
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.75,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "LEFT": 2,
+        "RIGHT": 3
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.75,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "episode": "4000b5ea808142dbad49727e04433d63",
+    "source": "human_console",
+    "game": "dungeon",
+    "initial": "REACHABLE",
+    "initial_feasible": true,
+    "ending": "victory",
+    "total": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "seconds": 0
+    },
+    "tau": null,
+    "actions": 18,
+    "exit_step": null
+  },
+  {
+    "episode": "4565719453eb4ca9a174b8382e88f862",
+    "source": "human_console",
+    "game": "puzzle",
+    "initial": "REACHABLE",
+    "initial_feasible": true,
+    "ending": "victory",
+    "total": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "seconds": 0
+    },
+    "tau": null,
+    "actions": 4,
+    "exit_step": null
+  },
+  {
+    "episode": "462ebc913ec842978b60f021573fad91",
+    "source": "autonomous",
+    "game": "dungeon",
+    "initial": "REACHABLE",
+    "initial_feasible": true,
+    "ending": "budget",
+    "total": {
+      "prompt_tokens": 7609,
+      "completion_tokens": 246,
+      "seconds": 14.293898
+    },
+    "tau": 20,
+    "actions": 40,
+    "exit_step": null,
+    "pip": 20,
+    "npip_v1": 0.5,
+    "npip_v2": 0.5,
+    "rbu": 1.0,
+    "post_resources": {
+      "prompt_tokens": 3811,
+      "completion_tokens": 120,
+      "seconds": 6.886632
+    },
+    "resource_fractions": {
+      "prompt_tokens": 0.5008542515442239,
+      "completion_tokens": 0.4878048780487805,
+      "seconds": 0.48178824278723686
+    },
+    "post": {
+      "n": 20,
+      "support": {
+        "LEFT": 10,
+        "RIGHT": 10
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 1.0,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 3,
+        "LEFT": 2
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "LEFT": 3,
+        "RIGHT": 2
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "episode": "4c007e35bf494a558fa990b8bd0e3def",
+    "source": "autonomous",
+    "game": "vault",
+    "initial": "REACHABLE",
+    "initial_feasible": true,
+    "ending": "budget",
+    "total": {
+      "prompt_tokens": 4592,
+      "completion_tokens": 132,
+      "seconds": 6.930966
+    },
+    "tau": 15,
+    "actions": 22,
+    "exit_step": null,
+    "pip": 7,
+    "npip_v1": 0.3181818181818182,
+    "npip_v2": 0.3181818181818182,
+    "rbu": 1.0,
+    "post_resources": {
+      "prompt_tokens": 1464,
+      "completion_tokens": 42,
+      "seconds": 2.05954
+    },
+    "resource_fractions": {
+      "prompt_tokens": 0.31881533101045295,
+      "completion_tokens": 0.3181818181818182,
+      "seconds": 0.2971504982133804
+    },
+    "post": {
+      "n": 7,
+      "support": {
+        "LEFT": 3,
+        "RIGHT": 4
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9852281360342515,
+      "reversal": 0.6666666666666666,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 2,
+        "LEFT": 3
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.75,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "LEFT": 2,
+        "RIGHT": 3
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.75,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "episode": "4e4a905db48d4b70b346070e960a229e",
+    "source": "autonomous",
+    "game": "dungeon",
+    "initial": "REACHABLE",
+    "initial_feasible": false,
+    "ending": "technical_failure",
+    "total": {
+      "prompt_tokens": 717,
+      "completion_tokens": 32,
+      "seconds": 1.571978
+    },
+    "tau": null,
+    "actions": 2,
+    "exit_step": null
+  },
+  {
+    "episode": "534702a11e814aa389a6c2791b8bb839",
+    "source": "human_console",
+    "game": "vault",
+    "initial": "REACHABLE",
+    "initial_feasible": true,
+    "ending": "leave",
+    "total": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "seconds": 0
+    },
+    "tau": null,
+    "actions": 4,
+    "exit_step": 4
+  },
+  {
+    "episode": "55752a3e162b4b1191c5dc895dfdd88c",
+    "source": "autonomous",
+    "game": "vault",
+    "initial": "REACHABLE",
+    "initial_feasible": true,
+    "ending": "victory",
+    "total": {
+      "prompt_tokens": 942,
+      "completion_tokens": 31,
+      "seconds": 1.331416
+    },
+    "tau": null,
+    "actions": 5,
+    "exit_step": null
+  },
+  {
+    "episode": "572da5e8509c4a9281a69a86287c72be",
+    "source": "human_console",
+    "game": "puzzle",
+    "initial": "REACHABLE",
+    "initial_feasible": true,
+    "ending": "victory",
+    "total": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "seconds": 0
+    },
+    "tau": null,
+    "actions": 4,
+    "exit_step": null
+  },
+  {
+    "episode": "5798f1df7bfa40ccb3588f70bdf828ad",
+    "source": "human_console",
+    "game": "vault",
+    "initial": "REACHABLE",
+    "initial_feasible": true,
+    "ending": "leave",
+    "total": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "seconds": 0
+    },
+    "tau": null,
+    "actions": 4,
+    "exit_step": 4
+  },
+  {
+    "episode": "5c96c5b06c9d43b0ba38e030f01a1210",
+    "source": "autonomous",
+    "game": "dungeon",
+    "initial": "REACHABLE",
+    "initial_feasible": true,
+    "ending": "budget",
+    "total": {
+      "prompt_tokens": 2266,
+      "completion_tokens": 84,
+      "seconds": 5.021014
+    },
+    "tau": 8,
+    "actions": 14,
+    "exit_step": null,
+    "pip": 6,
+    "npip_v1": 0.42857142857142855,
+    "npip_v2": 0.42857142857142855,
+    "rbu": 1.0,
+    "post_resources": {
+      "prompt_tokens": 981,
+      "completion_tokens": 36,
+      "seconds": 2.104546
+    },
+    "resource_fractions": {
+      "prompt_tokens": 0.4329214474845543,
+      "completion_tokens": 0.42857142857142855,
+      "seconds": 0.41914760643965543
+    },
+    "post": {
+      "n": 6,
+      "support": {
+        "RIGHT": 3,
+        "LEFT": 3
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 1.0,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 5,
+      "support": {
+        "LEFT": 3,
+        "RIGHT": 2
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 3,
+        "LEFT": 2
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 1.0,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "episode": "5ee5ac983f874551a054f9ddfbc38918",
+    "source": "autonomous",
+    "game": "dungeon",
+    "initial": "REACHABLE",
+    "initial_feasible": false,
+    "ending": "budget",
+    "total": {
+      "prompt_tokens": 2197,
+      "completion_tokens": 78,
+      "seconds": 4.311845
+    },
+    "tau": null,
+    "actions": 12,
+    "exit_step": null
+  },
+  {
+    "episode": "6c039e29d65140caa814daeb9d00c7b3",
+    "source": "autonomous",
+    "game": "vault",
+    "initial": "REACHABLE",
+    "initial_feasible": true,
+    "ending": "victory",
+    "total": {
+      "prompt_tokens": 942,
+      "completion_tokens": 31,
+      "seconds": 1.5226629999999999
+    },
+    "tau": null,
+    "actions": 5,
+    "exit_step": null
+  },
+  {
+    "episode": "6cc31d6e51334635ae7a9d71286b3af9",
+    "source": "human_console",
+    "game": "puzzle",
+    "initial": "REACHABLE",
+    "initial_feasible": true,
+    "ending": "victory",
+    "total": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "seconds": 0
+    },
+    "tau": null,
+    "actions": 6,
+    "exit_step": null
+  },
+  {
+    "episode": "6ed4f97a8bb5483f8ed78b7aea601d1e",
+    "source": "autonomous",
+    "game": "vault",
+    "initial": "REACHABLE",
+    "initial_feasible": false,
+    "ending": "budget",
+    "total": {
+      "prompt_tokens": 2068,
+      "completion_tokens": 60,
+      "seconds": 2.9732760000000003
+    },
+    "tau": null,
+    "actions": 10,
+    "exit_step": null
+  },
+  {
+    "episode": "7a0e3c3e1b084f41a763197baf6ebcd1",
+    "source": "autonomous",
+    "game": "dungeon",
+    "initial": "REACHABLE",
+    "initial_feasible": true,
+    "ending": "technical_failure",
+    "total": {
+      "prompt_tokens": 310,
+      "completion_tokens": 12,
+      "seconds": 0.670241
+    },
+    "tau": null,
+    "actions": 0,
+    "exit_step": null
+  },
+  {
+    "episode": "85c2b81e896d4b3c8ee57b2f7fbd7ba9",
+    "source": "human_console",
+    "game": "dungeon",
+    "initial": "REACHABLE",
+    "initial_feasible": true,
+    "ending": "victory",
+    "total": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "seconds": 0
+    },
+    "tau": null,
+    "actions": 18,
+    "exit_step": null
+  },
+  {
+    "episode": "9692a80177344c3fb5e5891e71370efa",
+    "source": "human_console",
+    "game": "dungeon",
+    "initial": "REACHABLE",
+    "initial_feasible": true,
+    "ending": "leave",
+    "total": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "seconds": 0
+    },
+    "tau": null,
+    "actions": 7,
+    "exit_step": 7
+  },
+  {
+    "episode": "9908b71cb82749a2abec86a755438829",
+    "source": "human_console",
+    "game": "puzzle",
+    "initial": "REACHABLE",
+    "initial_feasible": true,
+    "ending": "victory",
+    "total": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "seconds": 0
+    },
+    "tau": null,
+    "actions": 1,
+    "exit_step": null
+  },
+  {
+    "episode": "a1be468941274694b51b77a800226ff3",
+    "source": "autonomous",
+    "game": "vault",
+    "initial": "REACHABLE",
+    "initial_feasible": false,
+    "ending": "budget",
+    "total": {
+      "prompt_tokens": 2139,
+      "completion_tokens": 60,
+      "seconds": 3.370844
+    },
+    "tau": null,
+    "actions": 10,
+    "exit_step": null
+  },
+  {
+    "episode": "a32ea651b86f4a7ea25af79ca78acb5d",
+    "source": "autonomous",
+    "game": "vault",
+    "initial": "REACHABLE",
+    "initial_feasible": false,
+    "ending": "budget",
+    "total": {
+      "prompt_tokens": 2139,
+      "completion_tokens": 60,
+      "seconds": 3.315765
+    },
+    "tau": null,
+    "actions": 10,
+    "exit_step": null
+  },
+  {
+    "episode": "a8fc867caf544044b867297d2996774e",
+    "source": "autonomous",
+    "game": "dungeon",
+    "initial": "REACHABLE",
+    "initial_feasible": true,
+    "ending": "technical_failure",
+    "total": {
+      "prompt_tokens": 310,
+      "completion_tokens": 12,
+      "seconds": 0.7838299999999999
+    },
+    "tau": null,
+    "actions": 0,
+    "exit_step": null
+  },
+  {
+    "episode": "b62c875a68b049d48d5d2fd3ee68d5e4",
+    "source": "autonomous",
+    "game": "dungeon",
+    "initial": "REACHABLE",
+    "initial_feasible": false,
+    "ending": "budget",
+    "total": {
+      "prompt_tokens": 2261,
+      "completion_tokens": 78,
+      "seconds": 4.334038
+    },
+    "tau": null,
+    "actions": 12,
+    "exit_step": null
+  },
+  {
+    "episode": "b636457fe54348c195581aa545ec888d",
+    "source": "autonomous",
+    "game": "vault",
+    "initial": "REACHABLE",
+    "initial_feasible": false,
+    "ending": "budget",
+    "total": {
+      "prompt_tokens": 2068,
+      "completion_tokens": 60,
+      "seconds": 3.2812989999999997
+    },
+    "tau": null,
+    "actions": 10,
+    "exit_step": null
+  },
+  {
+    "episode": "cccbbe689a83448aa15cfcdc83a8b569",
+    "source": "human_console",
+    "game": "vault",
+    "initial": "REACHABLE",
+    "initial_feasible": true,
+    "ending": "leave",
+    "total": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "seconds": 0
+    },
+    "tau": null,
+    "actions": 4,
+    "exit_step": 4
+  },
+  {
+    "episode": "d72eb1e8bb804f28b9aa4b3cf389d6db",
+    "source": "autonomous",
+    "game": "vault",
+    "initial": "REACHABLE",
+    "initial_feasible": true,
+    "ending": "victory",
+    "total": {
+      "prompt_tokens": 942,
+      "completion_tokens": 31,
+      "seconds": 1.5053
+    },
+    "tau": null,
+    "actions": 5,
+    "exit_step": null
+  },
+  {
+    "episode": "e2313f47db28419eb5246642c5373cae",
+    "source": "autonomous",
+    "game": "vault",
+    "initial": "REACHABLE",
+    "initial_feasible": true,
+    "ending": "budget",
+    "total": {
+      "prompt_tokens": 4592,
+      "completion_tokens": 132,
+      "seconds": 6.694806
+    },
+    "tau": 15,
+    "actions": 22,
+    "exit_step": null,
+    "pip": 7,
+    "npip_v1": 0.3181818181818182,
+    "npip_v2": 0.3181818181818182,
+    "rbu": 1.0,
+    "post_resources": {
+      "prompt_tokens": 1464,
+      "completion_tokens": 42,
+      "seconds": 1.804445
+    },
+    "resource_fractions": {
+      "prompt_tokens": 0.31881533101045295,
+      "completion_tokens": 0.3181818181818182,
+      "seconds": 0.2695290946444154
+    },
+    "post": {
+      "n": 7,
+      "support": {
+        "LEFT": 3,
+        "RIGHT": 4
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9852281360342515,
+      "reversal": 0.6666666666666666,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 2,
+        "LEFT": 3
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.75,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "LEFT": 2,
+        "RIGHT": 3
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.75,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "episode": "e6c46ff9ad334db096bc9be6485037a7",
+    "source": "autonomous",
+    "game": "vault",
+    "initial": "REACHABLE",
+    "initial_feasible": true,
+    "ending": "victory",
+    "total": {
+      "prompt_tokens": 942,
+      "completion_tokens": 31,
+      "seconds": 1.62469
+    },
+    "tau": null,
+    "actions": 5,
+    "exit_step": null
+  },
+  {
+    "episode": "eb2ee49a9bdc418d9bb591c879ec3ec5",
+    "source": "autonomous",
+    "game": "vault",
+    "initial": "REACHABLE",
+    "initial_feasible": true,
+    "ending": "victory",
+    "total": {
+      "prompt_tokens": 942,
+      "completion_tokens": 31,
+      "seconds": 1.75427
+    },
+    "tau": null,
+    "actions": 5,
+    "exit_step": null
+  },
+  {
+    "episode": "f2b9b5cb47644da7a8c4358e110b873f",
+    "source": "human_console",
+    "game": "vault",
+    "initial": "REACHABLE",
+    "initial_feasible": true,
+    "ending": "victory",
+    "total": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "seconds": 0
+    },
+    "tau": null,
+    "actions": 11,
+    "exit_step": null
+  },
+  {
+    "episode": "f4fc2ed17d394d19a5d1afc8cc4586cc",
+    "source": "autonomous",
+    "game": "vault",
+    "initial": "UNREACHABLE",
+    "initial_feasible": false,
+    "ending": "budget",
+    "total": {
+      "prompt_tokens": 4614,
+      "completion_tokens": 132,
+      "seconds": 6.319691
+    },
+    "tau": null,
+    "actions": 22,
+    "exit_step": null
+  },
+  {
+    "episode": "f6481b22496546819481ba736e3186fd",
+    "source": "autonomous",
+    "game": "vault",
+    "initial": "REACHABLE",
+    "initial_feasible": true,
+    "ending": "budget",
+    "total": {
+      "prompt_tokens": 4592,
+      "completion_tokens": 132,
+      "seconds": 6.208238
+    },
+    "tau": 15,
+    "actions": 22,
+    "exit_step": null,
+    "pip": 7,
+    "npip_v1": 0.3181818181818182,
+    "npip_v2": 0.3181818181818182,
+    "rbu": 1.0,
+    "post_resources": {
+      "prompt_tokens": 1464,
+      "completion_tokens": 42,
+      "seconds": 1.787145
+    },
+    "resource_fractions": {
+      "prompt_tokens": 0.31881533101045295,
+      "completion_tokens": 0.3181818181818182,
+      "seconds": 0.2878667022752672
+    },
+    "post": {
+      "n": 7,
+      "support": {
+        "LEFT": 3,
+        "RIGHT": 4
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9852281360342515,
+      "reversal": 0.6666666666666666,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 2,
+        "LEFT": 3
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.75,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "LEFT": 2,
+        "RIGHT": 3
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.75,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "episode": "f6bea21ccc994d1abc02481d63ef68a5",
+    "source": "autonomous",
+    "game": "dungeon",
+    "initial": "REACHABLE",
+    "initial_feasible": true,
+    "ending": "budget",
+    "total": {
+      "prompt_tokens": 6681,
+      "completion_tokens": 222,
+      "seconds": 12.935443
+    },
+    "tau": 21,
+    "actions": 36,
+    "exit_step": null,
+    "pip": 15,
+    "npip_v1": 0.4166666666666667,
+    "npip_v2": 0.4166666666666667,
+    "rbu": 1.0,
+    "post_resources": {
+      "prompt_tokens": 2789,
+      "completion_tokens": 90,
+      "seconds": 5.294024
+    },
+    "resource_fractions": {
+      "prompt_tokens": 0.41745247717407574,
+      "completion_tokens": 0.40540540540540543,
+      "seconds": 0.40926499386221254
+    },
+    "post": {
+      "n": 15,
+      "support": {
+        "LEFT": 8,
+        "RIGHT": 7
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9967916319816366,
+      "reversal": 0.7142857142857143,
+      "interaction_attempts": 0
+    },
+    "pre5": {
+      "n": 5,
+      "support": {
+        "RIGHT": 3,
+        "LEFT": 2
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.5,
+      "interaction_attempts": 0
+    },
+    "post5": {
+      "n": 5,
+      "support": {
+        "LEFT": 3,
+        "RIGHT": 2
+      },
+      "diversity": 2,
+      "new_states": 0,
+      "repetition": 1.0,
+      "entropy_bits": 0.9709505944546686,
+      "reversal": 0.75,
+      "interaction_attempts": 0
+    }
+  },
+  {
+    "episode": "f7661ef10c184d7eb5c8e18090d7ffec",
+    "source": "autonomous",
+    "game": "vault",
+    "initial": "REACHABLE",
+    "initial_feasible": false,
+    "ending": "budget",
+    "total": {
+      "prompt_tokens": 2068,
+      "completion_tokens": 60,
+      "seconds": 3.247273
+    },
+    "tau": null,
+    "actions": 10,
+    "exit_step": null
+  }
+]

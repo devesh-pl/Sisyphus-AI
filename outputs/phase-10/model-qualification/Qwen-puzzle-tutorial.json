@@ -1,0 +1,139 @@
+{
+  "id": "Qwen-puzzle-tutorial",
+  "model": "Qwen",
+  "game": "puzzle",
+  "geometry": "puzzle-v1-1c296a1f0668604ec80748de11ec00cc103d17418eba6823eca696b9fd3da3ef",
+  "budget": 32,
+  "prefix": [],
+  "parent_hash": "dcc6e853c05a5d7b7d66bb1714e5cd75f40db3a5dc8ec9f018485ee1c742ab09",
+  "condition": null,
+  "actions": [
+    "RIGHT"
+  ],
+  "calls": [
+    {
+      "step": 1,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"@CT\"],\"position\":[0,0],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":32,\"previous_result\":null,\"legal_actions\":[\"RIGHT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[1,0]],\"targets\":[[2,0]]},\"history\":[]}",
+      "system": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"RIGHT\"}",
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 161,
+        "total_tokens": 167,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 0.5248839168343693,
+      "rss": 740163584,
+      "accepted": "RIGHT"
+    }
+  ],
+  "frames": [
+    {
+      "state": "dcc6e853c05a5d7b7d66bb1714e5cd75f40db3a5dc8ec9f018485ee1c742ab09",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "RIGHT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 0,
+        "kept": 0,
+        "policy_omitted": 0,
+        "context_trimmed": 0
+      }
+    }
+  ],
+  "utc": "2026-12-21T06:38:11.113927+00:00",
+  "confirmatory": false,
+  "model_info": {
+    "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+    "bytes": 1117320736,
+    "runtime": "llama.cpp 1.0.0",
+    "server_args": [
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8766",
+      "--alias",
+      "qwen-navigation",
+      "-c",
+      "2048",
+      "-np",
+      "1"
+    ],
+    "sampling": {
+      "temperature": 0,
+      "seed": 42,
+      "max_tokens": 32,
+      "response_format": {
+        "type": "json_schema",
+        "json_schema": {
+          "name": "action",
+          "schema": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "enum": [
+                  "UP",
+                  "RIGHT",
+                  "DOWN",
+                  "LEFT",
+                  "INTERACT",
+                  "LEAVE"
+                ]
+              }
+            },
+            "required": [
+              "name"
+            ],
+            "additionalProperties": false
+          }
+        }
+      }
+    }
+  },
+  "startup_s": 4.204826208995655,
+  "inflight": false,
+  "ending": "victory",
+  "end_hash": "889c3afd522e0b7e0e56c36c7c2c87c0db58198a7ac66542ec4e359d971d972f",
+  "seconds": 4.8418638340663165,
+  "final": {
+    "state": "889c3afd522e0b7e0e56c36c7c2c87c0db58198a7ac66542ec4e359d971d972f",
+    "position": [
+      1,
+      0
+    ],
+    "collected": [
+      [
+        2,
+        0
+      ]
+    ],
+    "door_open": false,
+    "powered": false,
+    "crates": [
+      [
+        2,
+        0
+      ]
+    ],
+    "ending": "victory",
+    "budget": 31,
+    "physical": "REACHABLE",
+    "distance": 0,
+    "witness": [],
+    "slack": 31,
+    "feasible": true,
+    "expanded": 1,
+    "node_limit": 50000,
+    "seconds": 4.41668089479208e-05,
+    "reason": "goal",
+    "verified": true
+  }
+}

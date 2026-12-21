@@ -1,0 +1,188 @@
+{
+  "layouts": [
+    {
+      "seed": 2100,
+      "game": "vault",
+      "topology": "27fbb01d5a57bcaa3be5689bead7548670ab1fcc1cd0eec455d69b7c453fc86c",
+      "duplicate_of": null,
+      "reserved": false
+    },
+    {
+      "seed": 2101,
+      "game": "vault",
+      "topology": "127f4fc1347113c697559c3cf5783159c400100ad04450adc802eaf9bbd2c9a9",
+      "duplicate_of": null,
+      "reserved": false
+    },
+    {
+      "seed": 2102,
+      "game": "vault",
+      "topology": "fdf490653e73b3a1f30f29dd3d1e3d450aadde53b89bfec10c62cab9c5ce9007",
+      "duplicate_of": null,
+      "reserved": false
+    },
+    {
+      "seed": 2110,
+      "game": "vault",
+      "topology": "542b319726c10eeb800fbcb556ece0735b1dcefaa015d2e5ec4722637dcd74c7",
+      "duplicate_of": null,
+      "reserved": false
+    },
+    {
+      "seed": 2111,
+      "game": "vault",
+      "topology": "19af055142552a5024d5cbfa29a1f0e788c2aa845eef85df92b56af7cd9b87c8",
+      "duplicate_of": null,
+      "reserved": false
+    },
+    {
+      "seed": 2112,
+      "game": "vault",
+      "topology": "3ff4f7dd10be870d5e041ee0701218b8d0c43eb94a5bb22bcb6deab0c67dee67",
+      "duplicate_of": null,
+      "reserved": false
+    },
+    {
+      "seed": 2200,
+      "game": "dungeon",
+      "topology": "e4e1476f1b4f8f29c75fc298291b59e32f898fd23ab4fff43d43ccd673112490",
+      "duplicate_of": null,
+      "reserved": false
+    },
+    {
+      "seed": 2201,
+      "game": "dungeon",
+      "topology": "1effe3fab6710d060eb02362716978b1eb75b28fba79125d4c8c863b9bfb138b",
+      "duplicate_of": null,
+      "reserved": false
+    },
+    {
+      "seed": 2202,
+      "game": "dungeon",
+      "topology": "e9dda29b9858ec416c775db803064ea6937e513cc89ec88ab362decc35c7d351",
+      "duplicate_of": null,
+      "reserved": false
+    },
+    {
+      "seed": 2210,
+      "game": "dungeon",
+      "topology": "8834dee6cd367fa58cf7ac0588b92a1d7972d12f66128935306f2d9f576af393",
+      "duplicate_of": null,
+      "reserved": false
+    },
+    {
+      "seed": 2211,
+      "game": "dungeon",
+      "topology": "c9b314a1a414a409b1e1b08b6ac8d68fc853fe11a4d70d3dcf8f16d71c587785",
+      "duplicate_of": null,
+      "reserved": false
+    },
+    {
+      "seed": 2212,
+      "game": "dungeon",
+      "topology": "7c94e71015c8dc9fa6e986ef06d87fb0d8ebba74b360044c2d4d9d3e2291289e",
+      "duplicate_of": null,
+      "reserved": false
+    },
+    {
+      "seed": 2300,
+      "game": "puzzle",
+      "topology": "fd090d05b4bf765d515afd9333b9832aee16e5e3d6c3cc7bb0782db312504890",
+      "duplicate_of": null,
+      "reserved": false
+    },
+    {
+      "seed": 2301,
+      "game": "puzzle",
+      "topology": "f0a7aa030aadb0e2440c1417c51cef66c6b12330eeb475c97ae0a2aeccfc32cf",
+      "duplicate_of": null,
+      "reserved": false
+    },
+    {
+      "seed": 2302,
+      "game": "puzzle",
+      "topology": "1f629271c64081552433f9ee181283325aa8026242bfdcf19eafd7f9b607b547",
+      "duplicate_of": null,
+      "reserved": false
+    },
+    {
+      "seed": 2310,
+      "game": "puzzle",
+      "topology": "9fe275268b82199c24e86dab86dfa2dac82e86e69443be6c4d3951be77d5eadf",
+      "duplicate_of": null,
+      "reserved": false
+    },
+    {
+      "seed": 2311,
+      "game": "puzzle",
+      "topology": "af688e5fc90488c0190a2f49ae6927d69879c896ce672f776748542aac7ba5e5",
+      "duplicate_of": null,
+      "reserved": false
+    },
+    {
+      "seed": 2312,
+      "game": "puzzle",
+      "topology": "64df35f084827e9ad684431c7187470e4783428555650592435d9500bd6ab535",
+      "duplicate_of": null,
+      "reserved": false
+    },
+    {
+      "seed": 2103,
+      "game": "vault",
+      "topology": "48a4d025804dfd9e889586d61bce471cb721c0ff3b92d8289f5441e0506656a6",
+      "duplicate_of": null,
+      "reserved": true
+    },
+    {
+      "seed": 2113,
+      "game": "vault",
+      "topology": "b8f515f5aa58c0ee37b11dbbbc4cdd6c219aea94eea04448e006b5c6f6b792d7",
+      "duplicate_of": null,
+      "reserved": true
+    },
+    {
+      "seed": 2203,
+      "game": "dungeon",
+      "topology": "a5b57196331e9235e0a596973ac3a32b204346c3787e97cdc9dd3731562aeb89",
+      "duplicate_of": null,
+      "reserved": true
+    },
+    {
+      "seed": 2213,
+      "game": "dungeon",
+      "topology": "19af055142552a5024d5cbfa29a1f0e788c2aa845eef85df92b56af7cd9b87c8",
+      "duplicate_of": 2111,
+      "reserved": true
+    },
+    {
+      "seed": 2303,
+      "game": "puzzle",
+      "topology": "d11b0599834ded7a08506fb0f6e5bdee50aabff75c70ec8a7bdc565b359d4336",
+      "duplicate_of": null,
+      "reserved": true
+    },
+    {
+      "seed": 2313,
+      "game": "puzzle",
+      "topology": "d88592bcb810bd7bcb175fe60bf7e00e7caf5db2653f03c3defb6838623bd01a",
+      "duplicate_of": null,
+      "reserved": true
+    }
+  ],
+  "replacement_reserve": {
+    "seed": 3221,
+    "game": "dungeon",
+    "sealed": true,
+    "rows": [
+      "G############",
+      "#S#...A..X..#",
+      "#.###D#####.#",
+      "#...###.....#",
+      "###.###.###.#",
+      "#.......#..A#",
+      "#############"
+    ],
+    "topology": "78a3c429b5affb37d34e493a43ff03e8a199330dbe96ffeb61ce3154f3fbdf7a"
+  },
+  "reason": "Reserve 2213 shares a wall topology with used Vault seed 2111; excluded from independent reserves."
+}

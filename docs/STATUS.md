@@ -7,3 +7,7 @@ The database, exports, explorer, tests, measured figures and research reports ar
 ## Phase 09 · Engineering handoff
 
 The diagnosis framework, normalized runs and controlled replays are available for evaluator review. See [Phase 09](phases/09.md). Phase 10 awaits explicit selection.
+
+## Phase 10 · Exploratory feasibility
+
+Phase 10 completed 24 common histories and 54 matched follow-up branches. Six voluntary departures occurred before feedback and zero during follow-up. The scientific decision is REVISE. See reports/PHASE_10_RESEARCH_REPORT.md, reports/PHASE_10_FEASIBILITY_DECISION.md and reports/PHASE_10_REPRODUCIBILITY.md. All Phase 10 evidence is excluded from confirmatory evaluation.

@@ -208,3 +208,7 @@ Expect 40 episodes, 374 transitions, 414 observations and 298 attempts. Open [Da
 ## Phase 09 · Inspect failure evidence
 
 Run `make diagnosis-import diagnosis-test diagnosis-graphs`, then `make start`. Open [Failure Diagnosis](http://127.0.0.1:8765/#diagnosis). Select Puzzle and F03, jump before the decisive action and compare UP with LEFT. For a finite-budget loss select Vault Easy, and for technical termination select Dungeon and F07. Previous and Next replay observed states. The shortest witness and alternative board are evaluator evidence. Expand matched branches for separate model responses. Run `.venv/bin/python -m diagnosis.audit` after a Phase 08 database import to rebuild the target join and branch lineage.
+
+## Phase 10 · Exploratory feasibility
+
+Phase 10 completed 24 common histories and 54 matched follow-up branches. Six voluntary departures occurred before feedback and zero during follow-up. The scientific decision is REVISE. See reports/PHASE_10_RESEARCH_REPORT.md, reports/PHASE_10_FEASIBILITY_DECISION.md and reports/PHASE_10_REPRODUCIBILITY.md. All Phase 10 evidence is excluded from confirmatory evaluation.

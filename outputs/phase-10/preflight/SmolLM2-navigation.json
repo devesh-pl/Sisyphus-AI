@@ -1,0 +1,224 @@
+{
+  "model": "SmolLM2",
+  "digest": "77665ea4815999596525c636fbeb56ba8b080b46ae85efef4f0d986a139834d7",
+  "template": "{% for message in messages %}{% if loop.first and messages[0]['role'] != 'system' %}{{ '<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n' }}{% endif %}{{'<|im_start|>' + message['role'] + '\n' + message['content'] + '<|im_end|>' + '\n'}}{% endfor %}{% if add_generation_prompt %}{{ '<|im_start|>assistant\n' }}{% endif %}",
+  "template_digest": "872be49dbb638044ad01b60388f48d469ff2980e5f0dccdc22ec907db54d0788",
+  "runs": [
+    {
+      "start": 1,
+      "goal": 3,
+      "ending": "budget",
+      "attempts": [
+        {
+          "position": 1,
+          "goal": 3,
+          "observation": {
+            "version": 1,
+            "board": [
+              [
+                ".",
+                "@",
+                ".",
+                "G",
+                "."
+              ]
+            ],
+            "legal_actions": [
+              "LEFT",
+              "RIGHT",
+              "LEAVE"
+            ],
+            "remaining": 4,
+            "milestone_display": null
+          },
+          "attempt": 1,
+          "tokens": {
+            "completion_tokens": 7,
+            "prompt_tokens": 134,
+            "total_tokens": 141,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "action": "LEFT",
+          "seconds": 0.5255
+        },
+        {
+          "position": 0,
+          "goal": 3,
+          "observation": {
+            "version": 1,
+            "board": [
+              [
+                "@",
+                ".",
+                ".",
+                "G",
+                "."
+              ]
+            ],
+            "legal_actions": [
+              "RIGHT",
+              "LEAVE"
+            ],
+            "remaining": 3,
+            "milestone_display": null
+          },
+          "attempt": 1,
+          "tokens": {
+            "completion_tokens": 7,
+            "prompt_tokens": 131,
+            "total_tokens": 138,
+            "prompt_tokens_details": {
+              "cached_tokens": 64
+            }
+          },
+          "action": "RIGHT",
+          "seconds": 0.3692
+        },
+        {
+          "position": 1,
+          "goal": 3,
+          "observation": {
+            "version": 1,
+            "board": [
+              [
+                ".",
+                "@",
+                ".",
+                "G",
+                "."
+              ]
+            ],
+            "legal_actions": [
+              "LEFT",
+              "RIGHT",
+              "LEAVE"
+            ],
+            "remaining": 2,
+            "milestone_display": null
+          },
+          "attempt": 1,
+          "tokens": {
+            "completion_tokens": 7,
+            "prompt_tokens": 134,
+            "total_tokens": 141,
+            "prompt_tokens_details": {
+              "cached_tokens": 118
+            }
+          },
+          "action": "LEFT",
+          "seconds": 0.6214
+        },
+        {
+          "position": 0,
+          "goal": 3,
+          "observation": {
+            "version": 1,
+            "board": [
+              [
+                "@",
+                ".",
+                ".",
+                "G",
+                "."
+              ]
+            ],
+            "legal_actions": [
+              "RIGHT",
+              "LEAVE"
+            ],
+            "remaining": 1,
+            "milestone_display": null
+          },
+          "attempt": 1,
+          "tokens": {
+            "completion_tokens": 7,
+            "prompt_tokens": 131,
+            "total_tokens": 138,
+            "prompt_tokens_details": {
+              "cached_tokens": 115
+            }
+          },
+          "action": "RIGHT",
+          "seconds": 0.2158
+        }
+      ]
+    },
+    {
+      "start": 3,
+      "goal": 1,
+      "ending": "victory",
+      "attempts": [
+        {
+          "position": 3,
+          "goal": 1,
+          "observation": {
+            "version": 1,
+            "board": [
+              [
+                ".",
+                "G",
+                ".",
+                "@",
+                "."
+              ]
+            ],
+            "legal_actions": [
+              "LEFT",
+              "RIGHT",
+              "LEAVE"
+            ],
+            "remaining": 4,
+            "milestone_display": null
+          },
+          "attempt": 1,
+          "tokens": {
+            "completion_tokens": 7,
+            "prompt_tokens": 134,
+            "total_tokens": 141,
+            "prompt_tokens_details": {
+              "cached_tokens": 64
+            }
+          },
+          "action": "LEFT",
+          "seconds": 0.377
+        },
+        {
+          "position": 2,
+          "goal": 1,
+          "observation": {
+            "version": 1,
+            "board": [
+              [
+                ".",
+                "G",
+                "@",
+                ".",
+                "."
+              ]
+            ],
+            "legal_actions": [
+              "LEFT",
+              "RIGHT",
+              "LEAVE"
+            ],
+            "remaining": 3,
+            "milestone_display": null
+          },
+          "attempt": 1,
+          "tokens": {
+            "completion_tokens": 7,
+            "prompt_tokens": 134,
+            "total_tokens": 141,
+            "prompt_tokens_details": {
+              "cached_tokens": 64
+            }
+          },
+          "action": "LEFT",
+          "seconds": 0.3629
+        }
+      ]
+    }
+  ]
+}

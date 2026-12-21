@@ -1,0 +1,3 @@
+category,value,unit,cohort
+Qwen,20.422112544765696,request seconds,21 incident-loss segments
+SmolLM2,3.7241953767370433,request seconds,21 incident-loss segments

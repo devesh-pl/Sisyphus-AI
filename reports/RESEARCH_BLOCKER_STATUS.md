@@ -11,3 +11,7 @@ Phase 08 closes the engineering gates for archive replay, prospective configurat
 ## Phase 09
 
 Normalized Dungeon gameplay is RESOLVED for bounded legal autonomous execution. Voluntary abandonment remains INSUFFICIENT_EVIDENCE with zero model exits. Cross-game diagnosis is PARTIALLY_RESOLVED with three passing fixture panels and one model family. [Five-objective assessment](RESEARCH_CONTRIBUTION_STATUS.md)
+
+## Phase 10 · Exploratory feasibility
+
+Phase 10 completed 24 common histories and 54 matched follow-up branches. Six voluntary departures occurred before feedback and zero during follow-up. The scientific decision is REVISE. See reports/PHASE_10_RESEARCH_REPORT.md, reports/PHASE_10_FEASIBILITY_DECISION.md and reports/PHASE_10_REPRODUCIBILITY.md. All Phase 10 evidence is excluded from confirmatory evaluation.

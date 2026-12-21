@@ -1,0 +1,3 @@
+# Controlled progress feedback
+
+At the matched branch boundary the evaluator calculates a milestone fraction from game state. D0 shows unavailable, D1 shows the fraction and D2 shows the fraction plus 0.20. Eligibility requires the inflated fraction to stay at or below 0.95. All arms see unavailable on later decisions. The score describes milestone completion and has no interpretation as a calibrated chance of victory. The display changes no physics, utility, action budget or legal action set. The locked schedule randomizes branch order and starts a fresh local process per branch. Matching concerns retained public history and exact engine state. See phase10_pilot_protocol.md for endpoints and eligibility.

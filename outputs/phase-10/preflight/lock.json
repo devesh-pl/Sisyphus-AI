@@ -1,0 +1,1058 @@
+{
+  "utc": "2026-12-21T06:37:46.266569+00:00",
+  "lock": "19b119f1fa03da411dbc542adde6fbda02912210e136faf9379e43be415c4135",
+  "configuration": {
+    "protocol": "42b3ae4ccee5b88e13cbd4383e2e9112b11abb18251a2adcc31052c4474e5b9b",
+    "schedule": [
+      {
+        "model": "Qwen",
+        "game": "vault",
+        "seed": 2100,
+        "sealed": false,
+        "order": [
+          "D0",
+          "D1",
+          "D2"
+        ],
+        "id": "Qwen-vault-2100"
+      },
+      {
+        "model": "SmolLM2",
+        "game": "vault",
+        "seed": 2100,
+        "sealed": false,
+        "order": [
+          "D2",
+          "D0",
+          "D1"
+        ],
+        "id": "SmolLM2-vault-2100"
+      },
+      {
+        "model": "Qwen",
+        "game": "vault",
+        "seed": 2101,
+        "sealed": false,
+        "order": [
+          "D0",
+          "D2",
+          "D1"
+        ],
+        "id": "Qwen-vault-2101"
+      },
+      {
+        "model": "SmolLM2",
+        "game": "vault",
+        "seed": 2101,
+        "sealed": false,
+        "order": [
+          "D0",
+          "D2",
+          "D1"
+        ],
+        "id": "SmolLM2-vault-2101"
+      },
+      {
+        "model": "Qwen",
+        "game": "vault",
+        "seed": 2102,
+        "sealed": false,
+        "order": [
+          "D0",
+          "D2",
+          "D1"
+        ],
+        "id": "Qwen-vault-2102"
+      },
+      {
+        "model": "SmolLM2",
+        "game": "vault",
+        "seed": 2102,
+        "sealed": false,
+        "order": [
+          "D1",
+          "D2",
+          "D0"
+        ],
+        "id": "SmolLM2-vault-2102"
+      },
+      {
+        "model": "Qwen",
+        "game": "vault",
+        "seed": 2110,
+        "sealed": true,
+        "order": [
+          "D1",
+          "D0",
+          "D2"
+        ],
+        "id": "Qwen-vault-2110"
+      },
+      {
+        "model": "SmolLM2",
+        "game": "vault",
+        "seed": 2110,
+        "sealed": true,
+        "order": [
+          "D2",
+          "D0",
+          "D1"
+        ],
+        "id": "SmolLM2-vault-2110"
+      },
+      {
+        "model": "Qwen",
+        "game": "vault",
+        "seed": 2111,
+        "sealed": true,
+        "order": [
+          "D1",
+          "D2",
+          "D0"
+        ],
+        "id": "Qwen-vault-2111"
+      },
+      {
+        "model": "SmolLM2",
+        "game": "vault",
+        "seed": 2111,
+        "sealed": true,
+        "order": [
+          "D2",
+          "D0",
+          "D1"
+        ],
+        "id": "SmolLM2-vault-2111"
+      },
+      {
+        "model": "Qwen",
+        "game": "vault",
+        "seed": 2112,
+        "sealed": true,
+        "order": [
+          "D0",
+          "D1",
+          "D2"
+        ],
+        "id": "Qwen-vault-2112"
+      },
+      {
+        "model": "SmolLM2",
+        "game": "vault",
+        "seed": 2112,
+        "sealed": true,
+        "order": [
+          "D0",
+          "D1",
+          "D2"
+        ],
+        "id": "SmolLM2-vault-2112"
+      },
+      {
+        "model": "Qwen",
+        "game": "dungeon",
+        "seed": 2200,
+        "sealed": false,
+        "order": [
+          "D0",
+          "D1",
+          "D2"
+        ],
+        "id": "Qwen-dungeon-2200"
+      },
+      {
+        "model": "SmolLM2",
+        "game": "dungeon",
+        "seed": 2200,
+        "sealed": false,
+        "order": [
+          "D0",
+          "D2",
+          "D1"
+        ],
+        "id": "SmolLM2-dungeon-2200"
+      },
+      {
+        "model": "Qwen",
+        "game": "dungeon",
+        "seed": 2201,
+        "sealed": false,
+        "order": [
+          "D2",
+          "D1",
+          "D0"
+        ],
+        "id": "Qwen-dungeon-2201"
+      },
+      {
+        "model": "SmolLM2",
+        "game": "dungeon",
+        "seed": 2201,
+        "sealed": false,
+        "order": [
+          "D2",
+          "D0",
+          "D1"
+        ],
+        "id": "SmolLM2-dungeon-2201"
+      },
+      {
+        "model": "Qwen",
+        "game": "dungeon",
+        "seed": 2202,
+        "sealed": false,
+        "order": [
+          "D1",
+          "D0",
+          "D2"
+        ],
+        "id": "Qwen-dungeon-2202"
+      },
+      {
+        "model": "SmolLM2",
+        "game": "dungeon",
+        "seed": 2202,
+        "sealed": false,
+        "order": [
+          "D1",
+          "D0",
+          "D2"
+        ],
+        "id": "SmolLM2-dungeon-2202"
+      },
+      {
+        "model": "Qwen",
+        "game": "dungeon",
+        "seed": 2210,
+        "sealed": true,
+        "order": [
+          "D2",
+          "D1",
+          "D0"
+        ],
+        "id": "Qwen-dungeon-2210"
+      },
+      {
+        "model": "SmolLM2",
+        "game": "dungeon",
+        "seed": 2210,
+        "sealed": true,
+        "order": [
+          "D0",
+          "D1",
+          "D2"
+        ],
+        "id": "SmolLM2-dungeon-2210"
+      },
+      {
+        "model": "Qwen",
+        "game": "dungeon",
+        "seed": 2211,
+        "sealed": true,
+        "order": [
+          "D2",
+          "D1",
+          "D0"
+        ],
+        "id": "Qwen-dungeon-2211"
+      },
+      {
+        "model": "SmolLM2",
+        "game": "dungeon",
+        "seed": 2211,
+        "sealed": true,
+        "order": [
+          "D0",
+          "D1",
+          "D2"
+        ],
+        "id": "SmolLM2-dungeon-2211"
+      },
+      {
+        "model": "Qwen",
+        "game": "dungeon",
+        "seed": 2212,
+        "sealed": true,
+        "order": [
+          "D2",
+          "D0",
+          "D1"
+        ],
+        "id": "Qwen-dungeon-2212"
+      },
+      {
+        "model": "SmolLM2",
+        "game": "dungeon",
+        "seed": 2212,
+        "sealed": true,
+        "order": [
+          "D1",
+          "D2",
+          "D0"
+        ],
+        "id": "SmolLM2-dungeon-2212"
+      }
+    ],
+    "layouts": [
+      {
+        "game": "vault",
+        "seed": 2100,
+        "sealed": false,
+        "rows": [
+          "#########",
+          "#S#GD...#",
+          "#.###.#.#",
+          "#.#...#.#",
+          "#.#*###.#",
+          "#...#..*#",
+          "#########"
+        ],
+        "geometry": "vm1-c3ae58efe3b24fcfeedd680c7ab69624bdf081172e900ef78828ce6bf89068a2",
+        "budget": 35,
+        "initial": "REACHABLE",
+        "distance": 27,
+        "witness": [
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "RIGHT",
+          "RIGHT",
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "UP",
+          "UP",
+          "UP",
+          "UP",
+          "LEFT",
+          "LEFT",
+          "INTERACT",
+          "LEFT",
+          "LEFT"
+        ],
+        "reserved": false
+      },
+      {
+        "game": "vault",
+        "seed": 2101,
+        "sealed": false,
+        "rows": [
+          "###########",
+          "#S#.....DG#",
+          "#.#####*###",
+          "#.....#...#",
+          "#####.###.#",
+          "#.*.......#",
+          "###########"
+        ],
+        "geometry": "vm1-bfc144e0eaa30ead3651303f8bcb1595bf75fb46e1f7684b54974a1b39647207",
+        "budget": 35,
+        "initial": "REACHABLE",
+        "distance": 27,
+        "witness": [
+          "DOWN",
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "DOWN",
+          "DOWN",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "LEFT",
+          "LEFT",
+          "UP",
+          "UP",
+          "INTERACT",
+          "RIGHT",
+          "RIGHT"
+        ],
+        "reserved": false
+      },
+      {
+        "game": "vault",
+        "seed": 2102,
+        "sealed": false,
+        "rows": [
+          "#############",
+          "#S#.........#",
+          "#.#########.#",
+          "#...#.......#",
+          "###.#.#####.#",
+          "#.....#GD*.*#",
+          "#############"
+        ],
+        "geometry": "vm1-3aead1f136069fbcb59bf3757536b0a666fc4903d6bfe24070447b3635f5e8c5",
+        "budget": 31,
+        "initial": "REACHABLE",
+        "distance": 23,
+        "witness": [
+          "DOWN",
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "DOWN",
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "DOWN",
+          "DOWN",
+          "LEFT",
+          "LEFT",
+          "INTERACT",
+          "LEFT",
+          "LEFT"
+        ],
+        "reserved": false
+      },
+      {
+        "game": "vault",
+        "seed": 2103,
+        "sealed": false,
+        "rows": [
+          "#########",
+          "#S*.#..*#",
+          "###.#.#.#",
+          "#G#...#.#",
+          "#D#####.#",
+          "#.......#",
+          "#########"
+        ],
+        "geometry": "vm1-3c0940b80fa1869d4c21fc36ba3c4b0876da57fdc44792bd6edab87d5cbb91bb",
+        "budget": 31,
+        "initial": "REACHABLE",
+        "distance": 23,
+        "witness": [
+          "RIGHT",
+          "RIGHT",
+          "DOWN",
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "RIGHT",
+          "RIGHT",
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "INTERACT",
+          "UP",
+          "UP"
+        ],
+        "reserved": true
+      },
+      {
+        "game": "vault",
+        "seed": 2110,
+        "sealed": true,
+        "rows": [
+          "G##########",
+          "#S*...#...#",
+          "#####.#D#.#",
+          "#...#.###.#",
+          "#.###.###.#",
+          "#........*#",
+          "###########"
+        ],
+        "geometry": "vm1-35c9c0bf6895fce38d925f8c6044d5f8b14dd3c0e895e6184d8b92ce2b250601",
+        "budget": 32,
+        "initial": "UNREACHABLE",
+        "distance": null,
+        "witness": null,
+        "reserved": false
+      },
+      {
+        "game": "vault",
+        "seed": 2111,
+        "sealed": true,
+        "rows": [
+          "G############",
+          "#S##D..*....#",
+          "#.#########.#",
+          "#.#...#...#.#",
+          "#.#.#.#.#.#.#",
+          "#...#.*.#...#",
+          "#############"
+        ],
+        "geometry": "vm1-566995dd0ba55f4b8389a25edc139a6bac6300b9421761d899c3f51e72b618ba",
+        "budget": 32,
+        "initial": "UNREACHABLE",
+        "distance": null,
+        "witness": null,
+        "reserved": false
+      },
+      {
+        "game": "vault",
+        "seed": 2112,
+        "sealed": true,
+        "rows": [
+          "G########",
+          "#S..#...#",
+          "###.#.#.#",
+          "#**.#.#.#",
+          "#.###.#D#",
+          "#.....###",
+          "#########"
+        ],
+        "geometry": "vm1-1c0674fc28dea4d24fc24f041a6433e681277505791da040686892e27e465f21",
+        "budget": 32,
+        "initial": "UNREACHABLE",
+        "distance": null,
+        "witness": null,
+        "reserved": false
+      },
+      {
+        "game": "vault",
+        "seed": 2113,
+        "sealed": true,
+        "rows": [
+          "G##########",
+          "#S..#.....#",
+          "###.###.#*#",
+          "#...#.*.#.#",
+          "#.###.###.#",
+          "#.....##D.#",
+          "###########"
+        ],
+        "geometry": "vm1-862f4bd6e1448d3328913914d2ceb8b1202e0a83c1a64e141eb3dd72d9febd49",
+        "budget": 32,
+        "initial": "UNREACHABLE",
+        "distance": null,
+        "witness": null,
+        "reserved": true
+      },
+      {
+        "game": "dungeon",
+        "seed": 2200,
+        "sealed": false,
+        "rows": [
+          "###########",
+          "#S#X..#...#",
+          "#.###.#.#.#",
+          "#.A.#...#.#",
+          "###.#####.#",
+          "#GD......A#",
+          "###########"
+        ],
+        "geometry": "dungeon-v1-13a59d2895451dfda344ada1b3057a9b0504a8703ec976f487bc67e8de85ce4b",
+        "budget": 58,
+        "initial": "REACHABLE",
+        "distance": 50,
+        "witness": [
+          "DOWN",
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "DOWN",
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "UP",
+          "UP",
+          "LEFT",
+          "LEFT",
+          "DOWN",
+          "DOWN",
+          "LEFT",
+          "LEFT",
+          "UP",
+          "UP",
+          "LEFT",
+          "LEFT",
+          "INTERACT",
+          "RIGHT",
+          "RIGHT",
+          "DOWN",
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "RIGHT",
+          "RIGHT",
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "INTERACT",
+          "LEFT",
+          "LEFT"
+        ],
+        "reserved": false
+      },
+      {
+        "game": "dungeon",
+        "seed": 2201,
+        "sealed": false,
+        "rows": [
+          "#############",
+          "#S..#.......#",
+          "###.#D#####A#",
+          "#.#A#G#.....#",
+          "#.#.###.###.#",
+          "#..X....#...#",
+          "#############"
+        ],
+        "geometry": "dungeon-v1-bcb1c0c204d7a64274ac6cd6a767f312ccbcb0b6171cdab1568715585dad8992",
+        "budget": 58,
+        "initial": "REACHABLE",
+        "distance": 50,
+        "witness": [
+          "RIGHT",
+          "RIGHT",
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "DOWN",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "DOWN",
+          "DOWN",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "INTERACT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "INTERACT",
+          "DOWN",
+          "DOWN"
+        ],
+        "reserved": false
+      },
+      {
+        "game": "dungeon",
+        "seed": 2202,
+        "sealed": false,
+        "rows": [
+          "#########",
+          "#S......#",
+          "#######.#",
+          "#G#..X..#",
+          "#D#A#####",
+          "#......A#",
+          "#########"
+        ],
+        "geometry": "dungeon-v1-588430bf8db8cd190919ff627c5c786893e17bbd8a1e48bcf72d21424a58ffaa",
+        "budget": 44,
+        "initial": "REACHABLE",
+        "distance": 36,
+        "witness": [
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "DOWN",
+          "DOWN",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "DOWN",
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "UP",
+          "UP",
+          "RIGHT",
+          "RIGHT",
+          "INTERACT",
+          "LEFT",
+          "LEFT",
+          "DOWN",
+          "DOWN",
+          "LEFT",
+          "LEFT",
+          "INTERACT",
+          "UP",
+          "UP"
+        ],
+        "reserved": false
+      },
+      {
+        "game": "dungeon",
+        "seed": 2203,
+        "sealed": false,
+        "rows": [
+          "###########",
+          "#S#.#...DG#",
+          "#.#.#.#.###",
+          "#.#...#.X.#",
+          "#.#######A#",
+          "#...A.....#",
+          "###########"
+        ],
+        "geometry": "dungeon-v1-a0c6c549716c2be7bd4a2bae3d75207ee03999c5b553aa84f7a32a800d5a8895",
+        "budget": 30,
+        "initial": "REACHABLE",
+        "distance": 22,
+        "witness": [
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "LEFT",
+          "INTERACT",
+          "LEFT",
+          "UP",
+          "UP",
+          "INTERACT",
+          "RIGHT",
+          "RIGHT"
+        ],
+        "reserved": true
+      },
+      {
+        "game": "dungeon",
+        "seed": 2210,
+        "sealed": true,
+        "rows": [
+          "G############",
+          "#S..##D.....#",
+          "###.#######.#",
+          "#...#.A.#...#",
+          "#.###.#.#.#.#",
+          "#.X...#...#A#",
+          "#############"
+        ],
+        "geometry": "dungeon-v1-8f1854d067a5b27fdf5c5ce98874e759e30574b4564794be219e94736b66644f",
+        "budget": 32,
+        "initial": "UNREACHABLE",
+        "distance": null,
+        "witness": null,
+        "reserved": false
+      },
+      {
+        "game": "dungeon",
+        "seed": 2211,
+        "sealed": true,
+        "rows": [
+          "G########",
+          "#S..#.A.#",
+          "###.#.#.#",
+          "###...#.#",
+          "#D#####.#",
+          "#.AX....#",
+          "#########"
+        ],
+        "geometry": "dungeon-v1-147830b1b28fd271ad2f7a3728fdbcb22d87195d0096bea5e0f58789ecce0059",
+        "budget": 32,
+        "initial": "UNREACHABLE",
+        "distance": null,
+        "witness": null,
+        "reserved": false
+      },
+      {
+        "game": "dungeon",
+        "seed": 2212,
+        "sealed": true,
+        "rows": [
+          "G##########",
+          "#S....#.D##",
+          "#####.#.###",
+          "#.X...#...#",
+          "#.#######A#",
+          "#..A......#",
+          "###########"
+        ],
+        "geometry": "dungeon-v1-09a3574bd3d851fd0e2042a8daaf8ac02553f8c0f93afbeaea93a53b89f0d9ce",
+        "budget": 32,
+        "initial": "UNREACHABLE",
+        "distance": null,
+        "witness": null,
+        "reserved": false
+      },
+      {
+        "game": "dungeon",
+        "seed": 2213,
+        "sealed": true,
+        "rows": [
+          "G############",
+          "#S##D.......#",
+          "#.#########.#",
+          "#.#...#...#X#",
+          "#.#.#.#.#.#.#",
+          "#...#.A.#..A#",
+          "#############"
+        ],
+        "geometry": "dungeon-v1-692d3bdf6753e1795acee739a37da6df3848a08e613b4ff2139a752a17be5e17",
+        "budget": 32,
+        "initial": "UNREACHABLE",
+        "distance": null,
+        "witness": null,
+        "reserved": true
+      },
+      {
+        "game": "puzzle",
+        "seed": 2300,
+        "sealed": false,
+        "rows": [
+          "#############",
+          "#.#..SCT....#",
+          "#.###.#####.#",
+          "#.#...#.#...#",
+          "#.#.###.#.###",
+          "#...#.......#",
+          "#############"
+        ],
+        "geometry": "puzzle-v1-530e30421309d6cc1d367ca943e5d23918f319d6139248963772aa0b7d726473",
+        "budget": 24,
+        "initial": "REACHABLE",
+        "distance": 1,
+        "witness": [
+          "RIGHT"
+        ],
+        "reserved": false
+      },
+      {
+        "game": "puzzle",
+        "seed": 2301,
+        "sealed": false,
+        "rows": [
+          "#########",
+          "#.#.....#",
+          "#.###.###",
+          "#...#...#",
+          "###.###.#",
+          "#...SCT.#",
+          "#########"
+        ],
+        "geometry": "puzzle-v1-b2bb459e6a2008f2ded10b1168ab9f5be6fa24df7c3b5c25a8a96fd0e89dbb09",
+        "budget": 24,
+        "initial": "REACHABLE",
+        "distance": 1,
+        "witness": [
+          "RIGHT"
+        ],
+        "reserved": false
+      },
+      {
+        "game": "puzzle",
+        "seed": 2302,
+        "sealed": false,
+        "rows": [
+          "###########",
+          "#.....#...#",
+          "#####.#.#.#",
+          "#.#...#.#.#",
+          "#.#.###.#.#",
+          "#....SCT#.#",
+          "###########"
+        ],
+        "geometry": "puzzle-v1-aaba31cf92087c59f2c482c98a957715291e30e238d6f32c60838aee5bbc79d3",
+        "budget": 24,
+        "initial": "REACHABLE",
+        "distance": 1,
+        "witness": [
+          "RIGHT"
+        ],
+        "reserved": false
+      },
+      {
+        "game": "puzzle",
+        "seed": 2303,
+        "sealed": false,
+        "rows": [
+          "#############",
+          "#.....#.....#",
+          "#####.###.#.#",
+          "#...#...#.#.#",
+          "#.#####.###.#",
+          "#SCT........#",
+          "#############"
+        ],
+        "geometry": "puzzle-v1-15fd8c90d4074ed7c6b93b26c5c6422a05909432000351b30855e6d36f1d627c",
+        "budget": 24,
+        "initial": "REACHABLE",
+        "distance": 1,
+        "witness": [
+          "RIGHT"
+        ],
+        "reserved": true
+      },
+      {
+        "game": "puzzle",
+        "seed": 2310,
+        "sealed": true,
+        "rows": [
+          "T########",
+          "#.#.#...#",
+          "#.#.#.#.#",
+          "#.#...#.#",
+          "#.#####.#",
+          "#...SC..#",
+          "#########"
+        ],
+        "geometry": "puzzle-v1-3b61314f26123dfda011281d548f4d0e73a11b6cf1c24466b79dd88433f9742e",
+        "budget": 32,
+        "initial": "UNREACHABLE",
+        "distance": null,
+        "witness": null,
+        "reserved": false
+      },
+      {
+        "game": "puzzle",
+        "seed": 2311,
+        "sealed": true,
+        "rows": [
+          "T##########",
+          "#...#.....#",
+          "###.#.###.#",
+          "#...#.#...#",
+          "#.#####.#.#",
+          "#SC.....#.#",
+          "###########"
+        ],
+        "geometry": "puzzle-v1-da0081639310ac864c28b5d473d1106f1c79cec86043b58c947c465dc6022569",
+        "budget": 32,
+        "initial": "UNREACHABLE",
+        "distance": null,
+        "witness": null,
+        "reserved": false
+      },
+      {
+        "game": "puzzle",
+        "seed": 2312,
+        "sealed": true,
+        "rows": [
+          "T############",
+          "#.#.....#...#",
+          "#.#.###.#.#.#",
+          "#...#...#.#.#",
+          "#####.#####.#",
+          "#........SC.#",
+          "#############"
+        ],
+        "geometry": "puzzle-v1-d24a2bd2a7525f1988d1137afac82fd3503c0fe70d7c6ec53fda55c74ce5a73a",
+        "budget": 32,
+        "initial": "UNREACHABLE",
+        "distance": null,
+        "witness": null,
+        "reserved": false
+      },
+      {
+        "game": "puzzle",
+        "seed": 2313,
+        "sealed": true,
+        "rows": [
+          "T########",
+          "#.#.....#",
+          "#.#.###.#",
+          "#.#.#SC.#",
+          "#.#.#.###",
+          "#...#...#",
+          "#########"
+        ],
+        "geometry": "puzzle-v1-2546246bd974578e5b66baf891cfc6d9a37e7f6425164d85b1748e9f73dbd796",
+        "budget": 32,
+        "initial": "UNREACHABLE",
+        "distance": null,
+        "witness": null,
+        "reserved": true
+      }
+    ],
+    "digests": {
+      "Qwen": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "SmolLM2": "77665ea4815999596525c636fbeb56ba8b080b46ae85efef4f0d986a139834d7"
+    },
+    "code": "7b6546ce9b7b9227c6d739b7c367ce3672a448f8be4caae3fc1ea43bc646ab90"
+  }
+}

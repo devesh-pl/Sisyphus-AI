@@ -1,5 +1,7 @@
 """Engineering fixture benchmark. Target is first agent-created combined feasibility loss."""
 
+import os
+from pathlib import Path
 import time
 from collections import defaultdict
 from agents.vault_controller import dump
@@ -213,7 +215,7 @@ def benchmark():
                     mean_microseconds=sum(r["ns"] for r in group) / len(group) / 1000,
                 )
             )
-    dest = OUT / "validation"
+    dest = Path(os.environ.get("SISYPHUS_DIAGNOSIS_VALIDATION_OUTPUT", OUT / "validation"))
     dest.mkdir(parents=True, exist_ok=True)
     dump(dest / "fixtures.json", records)
     dump(dest / "comparison.json", result)

@@ -43,6 +43,8 @@ def create_app(settings: Settings) -> FastAPI:
     app.include_router(dataset_router(settings.database.resolve()))
     from diagnosis.store import router as diagnosis_router
     app.include_router(diagnosis_router(settings.database))
+    from backend.pilot_api import router as pilot_router
+    app.include_router(pilot_router())
     app.include_router(router(lab))
     app.mount("/", StaticFiles(directory=ROOT / "frontend/dist", html=True, check_dir=False), name="dashboard")
     return app

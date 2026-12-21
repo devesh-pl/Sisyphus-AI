@@ -67,3 +67,31 @@ diagnosis-replay:
 	$(UV) run --locked python -m experiments.phase09_branches
 diagnosis-dungeon:
 	$(UV) run --locked python -m experiments.phase09 dungeon
+
+PILOT_PY = $(UV) run --locked python -m
+.PHONY: pilot-doctor pilot-audit pilot-layouts pilot-models pilot-dry-run pilot-smoke pilot-run pilot-resume pilot-status pilot-analysis pilot-graphs pilot-test
+pilot-doctor: doctor
+	$(PILOT_PY) experiments.pilot10 freeze
+pilot-audit:
+	$(PILOT_PY) experiments.pilot_audit
+	$(PILOT_PY) experiments.pilot_verify
+pilot-layouts:
+	$(PILOT_PY) research.pilot_geometry
+pilot-models:
+	$(PILOT_PY) experiments.pilot10 qualify
+	$(PILOT_PY) experiments.pilot_navigation
+pilot-dry-run:
+	$(PILOT_PY) experiments.pilot10 freeze
+pilot-smoke:
+	$(UV) run --locked python -c 'from experiments.pilot10 import *; run_cell(OUT/"preflight/smoke.json","Qwen","vault",geometry("vault",2103,False),condition="D1",n=2)'
+pilot-run pilot-resume:
+	$(PILOT_PY) experiments.pilot10 run
+pilot-status:
+	$(UV) run --locked python -c 'from experiments.pilot10 import OUT; print(len(list((OUT/"pilot").glob("*-prefix.json"))),"common histories;",len(list((OUT/"pilot").glob("*.json"))),"completed segments")'
+pilot-analysis:
+	$(PILOT_PY) experiments.pilot_analysis
+	$(PILOT_PY) backend.pilot_api
+pilot-graphs:
+	$(PILOT_PY) experiments.pilot_graphs
+pilot-test:
+	$(UV) run --locked pytest -q tests/test_pilot10.py

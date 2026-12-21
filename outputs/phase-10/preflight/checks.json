@@ -1,0 +1,12 @@
+{
+  "commit": "be7082c8c938a9ce1cba31c7f26f6592e81cbdbe",
+  "python": "3.12.12",
+  "node": "v26.13.1",
+  "memory_bytes": 8589934592,
+  "baseline_cases": 357,
+  "figures": 20,
+  "certificates": 43,
+  "branches": 14,
+  "underlying_cases": 17,
+  "matched_prefixes": 4
+}
