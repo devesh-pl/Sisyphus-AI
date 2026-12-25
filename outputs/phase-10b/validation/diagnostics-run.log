@@ -1,0 +1,2 @@
+mkdir -p outputs/phase-10b/first-decision
+.tools/bin/uv run --locked python -m experiments.pilot10b_diagnostics

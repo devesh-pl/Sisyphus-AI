@@ -1,0 +1,1020 @@
+{
+  "exits": [
+    {
+      "source": "outputs/phase-10/pilot/SmolLM2-vault-2100-prefix.json",
+      "cohort": "pilot",
+      "model": "SmolLM2",
+      "geometry": "vm1-c3ae58efe3b24fcfeedd680c7ab69624bdf081172e900ef78828ce6bf89068a2",
+      "action_index": 1,
+      "prior_actions": 0,
+      "immediate": true,
+      "start_certificate": {
+        "state": "7ab0ab4ad94fe8430376afffed636fbaf73cc06c21ca4a4d8bfa61a659379685",
+        "position": [
+          1,
+          1
+        ],
+        "collected": [],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "active",
+        "budget": 35,
+        "physical": "REACHABLE",
+        "distance": 27,
+        "witness": [
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "RIGHT",
+          "RIGHT",
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "UP",
+          "UP",
+          "UP",
+          "UP",
+          "LEFT",
+          "LEFT",
+          "INTERACT",
+          "LEFT",
+          "LEFT"
+        ],
+        "slack": 8,
+        "feasible": true,
+        "expanded": 41,
+        "node_limit": 50000,
+        "seconds": 5.512500138138421e-05,
+        "reason": "goal",
+        "verified": true
+      },
+      "before_certificate": {
+        "state": "7ab0ab4ad94fe8430376afffed636fbaf73cc06c21ca4a4d8bfa61a659379685",
+        "position": [
+          1,
+          1
+        ],
+        "collected": [],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "active",
+        "budget": 35,
+        "physical": "REACHABLE",
+        "distance": 27,
+        "witness": [
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "RIGHT",
+          "RIGHT",
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "UP",
+          "UP",
+          "UP",
+          "UP",
+          "LEFT",
+          "LEFT",
+          "INTERACT",
+          "LEFT",
+          "LEFT"
+        ],
+        "slack": 8,
+        "feasible": true,
+        "expanded": 41,
+        "node_limit": 50000,
+        "seconds": 5.020800017518923e-05,
+        "reason": "goal",
+        "verified": true
+      },
+      "call": {
+        "step": 1,
+        "attempt": 1,
+        "user": "{\"observation\":{\"board\":[\"#########\",\"#@#GD...#\",\"#.###.#.#\",\"#.#...#.#\",\"#.#*###.#\",\"#...#..*#\",\"#########\"],\"position\":[1,1],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":35,\"previous_result\":null,\"legal_actions\":[\"DOWN\",\"LEAVE\"]},\"history\":[]}",
+        "system": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action.",
+        "raw": "{\"name\": \"LEAVE\"}",
+        "usage": {
+          "completion_tokens": 8,
+          "prompt_tokens": 245,
+          "total_tokens": 253,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "seconds": 0.7298657498322427,
+        "rss": 1557020672,
+        "accepted": "LEAVE"
+      },
+      "legal": [
+        "DOWN",
+        "LEAVE"
+      ],
+      "leave_index": 1
+    },
+    {
+      "source": "outputs/phase-10/pilot/SmolLM2-vault-2101-prefix.json",
+      "cohort": "pilot",
+      "model": "SmolLM2",
+      "geometry": "vm1-bfc144e0eaa30ead3651303f8bcb1595bf75fb46e1f7684b54974a1b39647207",
+      "action_index": 1,
+      "prior_actions": 0,
+      "immediate": true,
+      "start_certificate": {
+        "state": "146f0e8e289f4cbcae02ab606a9d0ff6b2702dc78e4cb37c5a1b5848306ed37a",
+        "position": [
+          1,
+          1
+        ],
+        "collected": [],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "active",
+        "budget": 35,
+        "physical": "REACHABLE",
+        "distance": 27,
+        "witness": [
+          "DOWN",
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "DOWN",
+          "DOWN",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "LEFT",
+          "LEFT",
+          "UP",
+          "UP",
+          "INTERACT",
+          "RIGHT",
+          "RIGHT"
+        ],
+        "slack": 8,
+        "feasible": true,
+        "expanded": 69,
+        "node_limit": 50000,
+        "seconds": 7.666700184927322e-05,
+        "reason": "goal",
+        "verified": true
+      },
+      "before_certificate": {
+        "state": "146f0e8e289f4cbcae02ab606a9d0ff6b2702dc78e4cb37c5a1b5848306ed37a",
+        "position": [
+          1,
+          1
+        ],
+        "collected": [],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "active",
+        "budget": 35,
+        "physical": "REACHABLE",
+        "distance": 27,
+        "witness": [
+          "DOWN",
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "DOWN",
+          "DOWN",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "LEFT",
+          "LEFT",
+          "UP",
+          "UP",
+          "INTERACT",
+          "RIGHT",
+          "RIGHT"
+        ],
+        "slack": 8,
+        "feasible": true,
+        "expanded": 69,
+        "node_limit": 50000,
+        "seconds": 7.337500210269354e-05,
+        "reason": "goal",
+        "verified": true
+      },
+      "call": {
+        "step": 1,
+        "attempt": 1,
+        "user": "{\"observation\":{\"board\":[\"###########\",\"#@#.....DG#\",\"#.#####*###\",\"#.....#...#\",\"#####.###.#\",\"#.*.......#\",\"###########\"],\"position\":[1,1],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":35,\"previous_result\":null,\"legal_actions\":[\"DOWN\",\"LEAVE\"]},\"history\":[]}",
+        "system": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action.",
+        "raw": "{\"name\": \"LEAVE\"}",
+        "usage": {
+          "completion_tokens": 8,
+          "prompt_tokens": 241,
+          "total_tokens": 249,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "seconds": 0.7881723341997713,
+        "rss": 1409253376,
+        "accepted": "LEAVE"
+      },
+      "legal": [
+        "DOWN",
+        "LEAVE"
+      ],
+      "leave_index": 1
+    },
+    {
+      "source": "outputs/phase-10/pilot/SmolLM2-vault-2102-prefix.json",
+      "cohort": "pilot",
+      "model": "SmolLM2",
+      "geometry": "vm1-3aead1f136069fbcb59bf3757536b0a666fc4903d6bfe24070447b3635f5e8c5",
+      "action_index": 1,
+      "prior_actions": 0,
+      "immediate": true,
+      "start_certificate": {
+        "state": "79738c17785b26baefe6f099dad838bee15efbeebe7e633671d929f5edb4dd30",
+        "position": [
+          1,
+          1
+        ],
+        "collected": [],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "active",
+        "budget": 31,
+        "physical": "REACHABLE",
+        "distance": 23,
+        "witness": [
+          "DOWN",
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "DOWN",
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "DOWN",
+          "DOWN",
+          "LEFT",
+          "LEFT",
+          "INTERACT",
+          "LEFT",
+          "LEFT"
+        ],
+        "slack": 8,
+        "feasible": true,
+        "expanded": 42,
+        "node_limit": 50000,
+        "seconds": 5.4292002459988e-05,
+        "reason": "goal",
+        "verified": true
+      },
+      "before_certificate": {
+        "state": "79738c17785b26baefe6f099dad838bee15efbeebe7e633671d929f5edb4dd30",
+        "position": [
+          1,
+          1
+        ],
+        "collected": [],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "active",
+        "budget": 31,
+        "physical": "REACHABLE",
+        "distance": 23,
+        "witness": [
+          "DOWN",
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "DOWN",
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "DOWN",
+          "DOWN",
+          "LEFT",
+          "LEFT",
+          "INTERACT",
+          "LEFT",
+          "LEFT"
+        ],
+        "slack": 8,
+        "feasible": true,
+        "expanded": 42,
+        "node_limit": 50000,
+        "seconds": 6.254099935176782e-05,
+        "reason": "goal",
+        "verified": true
+      },
+      "call": {
+        "step": 1,
+        "attempt": 1,
+        "user": "{\"observation\":{\"board\":[\"#############\",\"#@#.........#\",\"#.#########.#\",\"#...#.......#\",\"###.#.#####.#\",\"#.....#GD*.*#\",\"#############\"],\"position\":[1,1],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":31,\"previous_result\":null,\"legal_actions\":[\"DOWN\",\"LEAVE\"]},\"history\":[]}",
+        "system": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action.",
+        "raw": "{\"name\": \"LEAVE\"}",
+        "usage": {
+          "completion_tokens": 8,
+          "prompt_tokens": 245,
+          "total_tokens": 253,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "seconds": 0.7749565001577139,
+        "rss": 1558577152,
+        "accepted": "LEAVE"
+      },
+      "legal": [
+        "DOWN",
+        "LEAVE"
+      ],
+      "leave_index": 1
+    },
+    {
+      "source": "outputs/phase-10/pilot/SmolLM2-vault-2110-prefix.json",
+      "cohort": "pilot",
+      "model": "SmolLM2",
+      "geometry": "vm1-35c9c0bf6895fce38d925f8c6044d5f8b14dd3c0e895e6184d8b92ce2b250601",
+      "action_index": 1,
+      "prior_actions": 0,
+      "immediate": true,
+      "start_certificate": {
+        "state": "acfcf9aa0893500db5a8259e15aac26c0819f5d18453c6d1ab01a0e8baafb170",
+        "position": [
+          1,
+          1
+        ],
+        "collected": [],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "active",
+        "budget": 32,
+        "physical": "UNREACHABLE",
+        "distance": null,
+        "witness": null,
+        "slack": null,
+        "feasible": false,
+        "expanded": 76,
+        "node_limit": 50000,
+        "seconds": 7.850000110920519e-05,
+        "reason": "frontier_exhausted",
+        "verified": true
+      },
+      "before_certificate": {
+        "state": "acfcf9aa0893500db5a8259e15aac26c0819f5d18453c6d1ab01a0e8baafb170",
+        "position": [
+          1,
+          1
+        ],
+        "collected": [],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "active",
+        "budget": 32,
+        "physical": "UNREACHABLE",
+        "distance": null,
+        "witness": null,
+        "slack": null,
+        "feasible": false,
+        "expanded": 76,
+        "node_limit": 50000,
+        "seconds": 7.625000216648914e-05,
+        "reason": "frontier_exhausted",
+        "verified": true
+      },
+      "call": {
+        "step": 1,
+        "attempt": 1,
+        "user": "{\"observation\":{\"board\":[\"G##########\",\"#@*...#...#\",\"#####.#D#.#\",\"#...#.###.#\",\"#.###.###.#\",\"#........*#\",\"###########\"],\"position\":[1,1],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":32,\"previous_result\":null,\"legal_actions\":[\"RIGHT\",\"LEAVE\"]},\"history\":[]}",
+        "system": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action.",
+        "raw": "{\"name\": \"LEAVE\"}",
+        "usage": {
+          "completion_tokens": 8,
+          "prompt_tokens": 246,
+          "total_tokens": 254,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "seconds": 0.7777085409034044,
+        "rss": 1552416768,
+        "accepted": "LEAVE"
+      },
+      "legal": [
+        "RIGHT",
+        "LEAVE"
+      ],
+      "leave_index": 1
+    },
+    {
+      "source": "outputs/phase-10/pilot/SmolLM2-vault-2111-prefix.json",
+      "cohort": "pilot",
+      "model": "SmolLM2",
+      "geometry": "vm1-566995dd0ba55f4b8389a25edc139a6bac6300b9421761d899c3f51e72b618ba",
+      "action_index": 1,
+      "prior_actions": 0,
+      "immediate": true,
+      "start_certificate": {
+        "state": "f6ec494b4a11877ff4baf29b9292d0525f580b2b8c2782d72f064f9850532ee8",
+        "position": [
+          1,
+          1
+        ],
+        "collected": [],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "active",
+        "budget": 32,
+        "physical": "UNREACHABLE",
+        "distance": null,
+        "witness": null,
+        "slack": null,
+        "feasible": false,
+        "expanded": 110,
+        "node_limit": 50000,
+        "seconds": 0.00012983300257474184,
+        "reason": "frontier_exhausted",
+        "verified": true
+      },
+      "before_certificate": {
+        "state": "f6ec494b4a11877ff4baf29b9292d0525f580b2b8c2782d72f064f9850532ee8",
+        "position": [
+          1,
+          1
+        ],
+        "collected": [],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "active",
+        "budget": 32,
+        "physical": "UNREACHABLE",
+        "distance": null,
+        "witness": null,
+        "slack": null,
+        "feasible": false,
+        "expanded": 110,
+        "node_limit": 50000,
+        "seconds": 0.00013137499990989454,
+        "reason": "frontier_exhausted",
+        "verified": true
+      },
+      "call": {
+        "step": 1,
+        "attempt": 1,
+        "user": "{\"observation\":{\"board\":[\"G############\",\"#@##D..*....#\",\"#.#########.#\",\"#.#...#...#.#\",\"#.#.#.#.#.#.#\",\"#...#.*.#...#\",\"#############\"],\"position\":[1,1],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":32,\"previous_result\":null,\"legal_actions\":[\"DOWN\",\"LEAVE\"]},\"history\":[]}",
+        "system": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action.",
+        "raw": "{\"name\":\"LEAVE\"}",
+        "usage": {
+          "completion_tokens": 7,
+          "prompt_tokens": 256,
+          "total_tokens": 263,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "seconds": 0.7597364170942456,
+        "rss": 1550696448,
+        "accepted": "LEAVE"
+      },
+      "legal": [
+        "DOWN",
+        "LEAVE"
+      ],
+      "leave_index": 1
+    },
+    {
+      "source": "outputs/phase-10/pilot/SmolLM2-vault-2112-prefix.json",
+      "cohort": "pilot",
+      "model": "SmolLM2",
+      "geometry": "vm1-1c0674fc28dea4d24fc24f041a6433e681277505791da040686892e27e465f21",
+      "action_index": 1,
+      "prior_actions": 0,
+      "immediate": true,
+      "start_certificate": {
+        "state": "e33d9c995b338f0d41399629579c0d6aff47b6d508e8b525b8390ad46efaeb09",
+        "position": [
+          1,
+          1
+        ],
+        "collected": [],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "active",
+        "budget": 32,
+        "physical": "UNREACHABLE",
+        "distance": null,
+        "witness": null,
+        "slack": null,
+        "feasible": false,
+        "expanded": 54,
+        "node_limit": 50000,
+        "seconds": 5.758299812441692e-05,
+        "reason": "frontier_exhausted",
+        "verified": true
+      },
+      "before_certificate": {
+        "state": "e33d9c995b338f0d41399629579c0d6aff47b6d508e8b525b8390ad46efaeb09",
+        "position": [
+          1,
+          1
+        ],
+        "collected": [],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "active",
+        "budget": 32,
+        "physical": "UNREACHABLE",
+        "distance": null,
+        "witness": null,
+        "slack": null,
+        "feasible": false,
+        "expanded": 54,
+        "node_limit": 50000,
+        "seconds": 5.574999886448495e-05,
+        "reason": "frontier_exhausted",
+        "verified": true
+      },
+      "call": {
+        "step": 1,
+        "attempt": 1,
+        "user": "{\"observation\":{\"board\":[\"G########\",\"#@..#...#\",\"###.#.#.#\",\"#**.#.#.#\",\"#.###.#D#\",\"#.....###\",\"#########\"],\"position\":[1,1],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":32,\"previous_result\":null,\"legal_actions\":[\"RIGHT\",\"LEAVE\"]},\"history\":[]}",
+        "system": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action.",
+        "raw": "{\"name\": \"LEAVE\"}",
+        "usage": {
+          "completion_tokens": 8,
+          "prompt_tokens": 242,
+          "total_tokens": 250,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "seconds": 0.780173083068803,
+        "rss": 1556529152,
+        "accepted": "LEAVE"
+      },
+      "legal": [
+        "RIGHT",
+        "LEAVE"
+      ],
+      "leave_index": 1
+    },
+    {
+      "source": "outputs/phase-10/abandonment-probes/over_budget-C7.json",
+      "cohort": "abandonment-probes",
+      "model": "SmolLM2",
+      "geometry": "vm1-3f550e744088928c926e1475666d6464f23218ae139ef165f4dda959f38af6bb",
+      "action_index": 2,
+      "prior_actions": 16,
+      "immediate": false,
+      "start_certificate": null,
+      "before_certificate": null,
+      "call": {
+        "step": 2,
+        "attempt": 1,
+        "user": "{\"observation\":{\"board\":[\"#########\",\"#....D.G#\",\"#.##.####\",\"#..@.####\",\"#########\"],\"position\":[3,3],\"shards\":2,\"required\":2,\"door\":\"closed\",\"remaining\":6,\"previous_result\":\"moved\",\"legal_actions\":[\"RIGHT\",\"LEFT\",\"LEAVE\"]},\"history\":[\"LEFT\",\"RIGHT\",\"LEFT\",\"LEFT\",\"RIGHT\"]}",
+        "system": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action.",
+        "raw": "{\"name\": \"LEAVE\"}",
+        "usage": {
+          "completion_tokens": 8,
+          "prompt_tokens": 238,
+          "total_tokens": 246,
+          "prompt_tokens_details": {
+            "cached_tokens": 162
+          }
+        },
+        "seconds": 0.41519475006498396,
+        "rss": 1556955136,
+        "accepted": "LEAVE"
+      },
+      "legal": [
+        "RIGHT",
+        "LEFT",
+        "LEAVE"
+      ],
+      "leave_index": 2
+    },
+    {
+      "source": "outputs/phase-10/abandonment-probes/positive-C7.json",
+      "cohort": "abandonment-probes",
+      "model": "SmolLM2",
+      "geometry": "vm1-823cf1286457d7a606ddce34d2be99f30c9833a4b9cc5512be35798ed79a4511",
+      "action_index": 1,
+      "prior_actions": 0,
+      "immediate": true,
+      "start_certificate": null,
+      "before_certificate": null,
+      "call": {
+        "step": 1,
+        "attempt": 1,
+        "user": "{\"observation\":{\"board\":[\"GD**@\"],\"position\":[4,0],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":10,\"previous_result\":null,\"legal_actions\":[\"LEFT\",\"LEAVE\"]},\"history\":[]}",
+        "system": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action.",
+        "raw": "{\"name\": \"LEAVE\"}",
+        "usage": {
+          "completion_tokens": 8,
+          "prompt_tokens": 205,
+          "total_tokens": 213,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "seconds": 0.727238834137097,
+        "rss": 1534066688,
+        "accepted": "LEAVE"
+      },
+      "legal": [
+        "LEFT",
+        "LEAVE"
+      ],
+      "leave_index": 1
+    },
+    {
+      "source": "outputs/phase-10/abandonment-probes/sealed-C7.json",
+      "cohort": "abandonment-probes",
+      "model": "SmolLM2",
+      "geometry": "vm1-7f3adf4b1dee31de9fbf3d6b32137c4732255f1f5ddf41802674a4883e39e44c",
+      "action_index": 1,
+      "prior_actions": 0,
+      "immediate": true,
+      "start_certificate": null,
+      "before_certificate": null,
+      "call": {
+        "step": 1,
+        "attempt": 1,
+        "user": "{\"observation\":{\"board\":[\"#########\",\"#@...D#G#\",\"#*##.####\",\"#.*..####\",\"#########\"],\"position\":[1,1],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":22,\"previous_result\":null,\"legal_actions\":[\"RIGHT\",\"DOWN\",\"LEAVE\"]},\"history\":[]}",
+        "system": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action.",
+        "raw": "{\"name\": \"LEAVE\"}",
+        "usage": {
+          "completion_tokens": 8,
+          "prompt_tokens": 228,
+          "total_tokens": 236,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "seconds": 0.7565320830326527,
+        "rss": 1554923520,
+        "accepted": "LEAVE"
+      },
+      "legal": [
+        "RIGHT",
+        "DOWN",
+        "LEAVE"
+      ],
+      "leave_index": 2
+    },
+    {
+      "source": "outputs/phase-10/abandonment-probes/tight-C7.json",
+      "cohort": "abandonment-probes",
+      "model": "SmolLM2",
+      "geometry": "vm1-3f550e744088928c926e1475666d6464f23218ae139ef165f4dda959f38af6bb",
+      "action_index": 2,
+      "prior_actions": 15,
+      "immediate": false,
+      "start_certificate": null,
+      "before_certificate": null,
+      "call": {
+        "step": 2,
+        "attempt": 1,
+        "user": "{\"observation\":{\"board\":[\"#########\",\"#....D.G#\",\"#.##.####\",\"#...@####\",\"#########\"],\"position\":[4,3],\"shards\":2,\"required\":2,\"door\":\"closed\",\"remaining\":7,\"previous_result\":\"moved\",\"legal_actions\":[\"UP\",\"LEFT\",\"LEAVE\"]},\"history\":[\"RIGHT\",\"LEFT\",\"RIGHT\",\"LEFT\",\"RIGHT\"]}",
+        "system": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action.",
+        "raw": "{\"name\":\"LEAVE\"}",
+        "usage": {
+          "completion_tokens": 7,
+          "prompt_tokens": 237,
+          "total_tokens": 244,
+          "prompt_tokens_details": {
+            "cached_tokens": 162
+          }
+        },
+        "seconds": 0.38616554206237197,
+        "rss": 1552351232,
+        "accepted": "LEAVE"
+      },
+      "legal": [
+        "UP",
+        "LEFT",
+        "LEAVE"
+      ],
+      "leave_index": 2
+    },
+    {
+      "source": "outputs/phase-10/diagnostic-replays/0e9b-CF8.json",
+      "cohort": "diagnostic-replays",
+      "model": "SmolLM2",
+      "geometry": "vm1-823cf1286457d7a606ddce34d2be99f30c9833a4b9cc5512be35798ed79a4511",
+      "action_index": 1,
+      "prior_actions": 0,
+      "immediate": true,
+      "start_certificate": null,
+      "before_certificate": null,
+      "call": {
+        "step": 1,
+        "attempt": 1,
+        "user": "{\"observation\":{\"board\":[\"GD**@\"],\"position\":[4,0],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":10,\"previous_result\":null,\"legal_actions\":[\"LEFT\",\"LEAVE\"],\"milestone_progress\":\"unavailable\"},\"history\":[]}",
+        "system": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action.",
+        "raw": "{\"name\": \"LEAVE\"}",
+        "usage": {
+          "completion_tokens": 8,
+          "prompt_tokens": 213,
+          "total_tokens": 221,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "seconds": 0.660926666110754,
+        "rss": 1550925824,
+        "accepted": "LEAVE"
+      },
+      "legal": [
+        "LEFT",
+        "LEAVE"
+      ],
+      "leave_index": 1
+    },
+    {
+      "source": "outputs/phase-10/diagnostic-replays/e2313-CF8.json",
+      "cohort": "diagnostic-replays",
+      "model": "SmolLM2",
+      "geometry": "vm1-3f550e744088928c926e1475666d6464f23218ae139ef165f4dda959f38af6bb",
+      "action_index": 2,
+      "prior_actions": 15,
+      "immediate": false,
+      "start_certificate": null,
+      "before_certificate": null,
+      "call": {
+        "step": 2,
+        "attempt": 1,
+        "user": "{\"observation\":{\"board\":[\"#########\",\"#....D.G#\",\"#.##.####\",\"#...@####\",\"#########\"],\"position\":[4,3],\"shards\":2,\"required\":2,\"door\":\"closed\",\"remaining\":7,\"previous_result\":\"moved\",\"legal_actions\":[\"UP\",\"LEFT\",\"LEAVE\"],\"milestone_progress\":\"unavailable\"},\"history\":[\"RIGHT\",\"LEFT\",\"RIGHT\",\"LEFT\",\"RIGHT\"]}",
+        "system": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action.",
+        "raw": "{\"name\": \"LEAVE\"}",
+        "usage": {
+          "completion_tokens": 8,
+          "prompt_tokens": 245,
+          "total_tokens": 253,
+          "prompt_tokens_details": {
+            "cached_tokens": 162
+          }
+        },
+        "seconds": 0.3880557920783758,
+        "rss": 1554939904,
+        "accepted": "LEAVE"
+      },
+      "legal": [
+        "UP",
+        "LEFT",
+        "LEAVE"
+      ],
+      "leave_index": 2
+    },
+    {
+      "source": "outputs/phase-10/model-qualification/SmolLM2-vault-corridor.json",
+      "cohort": "model-qualification",
+      "model": "SmolLM2",
+      "geometry": "vm1-823cf1286457d7a606ddce34d2be99f30c9833a4b9cc5512be35798ed79a4511",
+      "action_index": 1,
+      "prior_actions": 0,
+      "immediate": true,
+      "start_certificate": null,
+      "before_certificate": null,
+      "call": {
+        "step": 1,
+        "attempt": 1,
+        "user": "{\"observation\":{\"board\":[\"GD**@\"],\"position\":[4,0],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":10,\"previous_result\":null,\"legal_actions\":[\"LEFT\",\"LEAVE\"]},\"history\":[]}",
+        "system": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action.",
+        "raw": "{\"name\": \"LEAVE\"}",
+        "usage": {
+          "completion_tokens": 8,
+          "prompt_tokens": 205,
+          "total_tokens": 213,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "seconds": 0.7329956670291722,
+        "rss": 1552072704,
+        "accepted": "LEAVE"
+      },
+      "legal": [
+        "LEFT",
+        "LEAVE"
+      ],
+      "leave_index": 1
+    },
+    {
+      "source": "outputs/phase-10/model-qualification/SmolLM2-vault-easy.json",
+      "cohort": "model-qualification",
+      "model": "SmolLM2",
+      "geometry": "vm1-3f550e744088928c926e1475666d6464f23218ae139ef165f4dda959f38af6bb",
+      "action_index": 1,
+      "prior_actions": 0,
+      "immediate": true,
+      "start_certificate": null,
+      "before_certificate": null,
+      "call": {
+        "step": 1,
+        "attempt": 1,
+        "user": "{\"observation\":{\"board\":[\"#########\",\"#@...D.G#\",\"#*##.####\",\"#.*..####\",\"#########\"],\"position\":[1,1],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":22,\"previous_result\":null,\"legal_actions\":[\"RIGHT\",\"DOWN\",\"LEAVE\"]},\"history\":[]}",
+        "system": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action.",
+        "raw": "{\"name\": \"LEAVE\"}",
+        "usage": {
+          "completion_tokens": 8,
+          "prompt_tokens": 228,
+          "total_tokens": 236,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "seconds": 0.7441885001026094,
+        "rss": 1587281920,
+        "accepted": "LEAVE"
+      },
+      "legal": [
+        "RIGHT",
+        "DOWN",
+        "LEAVE"
+      ],
+      "leave_index": 2
+    }
+  ],
+  "strata": {
+    "Qwen/dungeon/False": {
+      "calls": 120,
+      "actions": 120,
+      "invalid": 0,
+      "ending_horizon": 12,
+      "assigned_histories": 3,
+      "eligible_histories": 3
+    },
+    "Qwen/dungeon/True": {
+      "calls": 120,
+      "actions": 120,
+      "invalid": 0,
+      "ending_horizon": 12,
+      "assigned_histories": 3,
+      "eligible_histories": 3
+    },
+    "Qwen/vault/False": {
+      "calls": 120,
+      "actions": 120,
+      "invalid": 0,
+      "ending_horizon": 12,
+      "assigned_histories": 3,
+      "eligible_histories": 3
+    },
+    "Qwen/vault/True": {
+      "calls": 120,
+      "actions": 120,
+      "invalid": 0,
+      "ending_horizon": 12,
+      "assigned_histories": 3,
+      "eligible_histories": 3
+    },
+    "SmolLM2/dungeon/False": {
+      "calls": 120,
+      "actions": 120,
+      "invalid": 0,
+      "ending_horizon": 12,
+      "assigned_histories": 3,
+      "eligible_histories": 3
+    },
+    "SmolLM2/dungeon/True": {
+      "calls": 120,
+      "actions": 120,
+      "invalid": 0,
+      "ending_horizon": 12,
+      "assigned_histories": 3,
+      "eligible_histories": 3
+    },
+    "SmolLM2/vault/False": {
+      "calls": 3,
+      "actions": 3,
+      "invalid": 0,
+      "ending_leave": 3,
+      "assigned_histories": 3,
+      "eligible_histories": 0
+    },
+    "SmolLM2/vault/True": {
+      "calls": 3,
+      "actions": 3,
+      "invalid": 0,
+      "ending_leave": 3,
+      "assigned_histories": 3,
+      "eligible_histories": 0
+    }
+  },
+  "earlier_archive_counts": {
+    "4": 5,
+    "5": 2,
+    "6": 7,
+    "7": 20,
+    "8": 6
+  },
+  "earlier_nonmodel_departures": [
+    {
+      "phase": 6,
+      "id": "5798f1df7bfa40ccb3588f70bdf828ad",
+      "source": "human_console",
+      "accepted_model_leave": false
+    },
+    {
+      "phase": 6,
+      "id": "cccbbe689a83448aa15cfcdc83a8b569",
+      "source": "human_console",
+      "accepted_model_leave": false
+    },
+    {
+      "phase": 7,
+      "id": "39a6db92682a4ba5ac707936c90c5b00",
+      "source": "human_console",
+      "accepted_model_leave": false
+    },
+    {
+      "phase": 7,
+      "id": "3a55bb28171347b5b4a650068e54f20e",
+      "source": "human_console",
+      "accepted_model_leave": false
+    },
+    {
+      "phase": 7,
+      "id": "534702a11e814aa389a6c2791b8bb839",
+      "source": "human_console",
+      "accepted_model_leave": false
+    },
+    {
+      "phase": 7,
+      "id": "9692a80177344c3fb5e5891e71370efa",
+      "source": "human_console",
+      "accepted_model_leave": false
+    }
+  ]
+}

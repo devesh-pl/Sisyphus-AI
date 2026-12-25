@@ -1,0 +1,15 @@
+{
+  "parent": "Qwen-dungeon-6600",
+  "landmark": 10,
+  "active": true,
+  "truth": 0.2,
+  "arms": [
+    "D2",
+    "D0",
+    "D1"
+  ],
+  "excluded_inflation": false,
+  "state": "62914dabee750817fd998b1f3082f6feab6a7c7d4a024186307652045eff7dce",
+  "topology": "87d21a722248d9d94d05902e678b148610f9f1319dd2d9bcbefdc2aed85dc303",
+  "parent_ending": "horizon"
+}

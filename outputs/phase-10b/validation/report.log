@@ -1,0 +1,5 @@
+mkdir -p outputs/phase-10b/statistics
+.tools/bin/uv run --locked python -m experiments.pilot10b_analysis
+.tools/bin/uv run --locked python -m experiments.pilot10b_verify
+.tools/bin/uv run --locked python -m experiments.pilot10b_figures
+.tools/bin/uv run --locked python -m experiments.pilot10b_report

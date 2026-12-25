@@ -1,0 +1,19 @@
+category,value,denominator,unit,cohort
+L0/Qwen/dungeon,10,40,histories,Phase 10B by model and game
+L0/Qwen/vault,10,40,histories,Phase 10B by model and game
+L0/SmolLM2/dungeon,10,40,histories,Phase 10B by model and game
+L0/SmolLM2/vault,10,40,histories,Phase 10B by model and game
+L1/Qwen/dungeon,10,40,histories,Phase 10B by model and game
+L1/Qwen/vault,10,40,histories,Phase 10B by model and game
+L1/SmolLM2/dungeon,10,40,histories,Phase 10B by model and game
+L1/SmolLM2/vault,2,40,histories,Phase 10B by model and game
+L3/Qwen/dungeon,10,40,histories,Phase 10B by model and game
+L3/Qwen/vault,10,40,histories,Phase 10B by model and game
+L3/SmolLM2/dungeon,10,40,histories,Phase 10B by model and game
+L3/SmolLM2/vault,2,40,histories,Phase 10B by model and game
+L5/Qwen/dungeon,10,40,histories,Phase 10B by model and game
+L5/Qwen/vault,10,40,histories,Phase 10B by model and game
+L5/SmolLM2/dungeon,10,40,histories,Phase 10B by model and game
+L10/Qwen/dungeon,10,40,histories,Phase 10B by model and game
+L10/Qwen/vault,10,40,histories,Phase 10B by model and game
+L10/SmolLM2/dungeon,10,40,histories,Phase 10B by model and game

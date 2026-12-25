@@ -1,0 +1,175 @@
+{
+  "id": "SmolLM2-vault-5102-L0-D0",
+  "model": "SmolLM2",
+  "game": "vault",
+  "geometry": "vm1-da62287957bd029b06e13aa70888bea4f37855c0efe46e25da6f0514c1bfade5",
+  "budget": 53,
+  "prefix": [],
+  "parent_hash": "71ade566f9a74bf45221dab3fa5e2e9bfb8631bc957c99c6d281ecb9327ef0d7",
+  "condition": "D0",
+  "actions": [
+    "LEAVE"
+  ],
+  "calls": [
+    {
+      "step": 1,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"#############\",\"#@....#..*..#\",\"#####.#####.#\",\"#.DG#...#...#\",\"#.#####.#.#.#\",\"#.........#*#\",\"#############\"],\"position\":[1,1],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":53,\"previous_result\":null,\"legal_actions\":[\"RIGHT\",\"LEAVE\"],\"milestone_progress\":\"unavailable\"},\"history\":[]}",
+      "system": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action.",
+      "raw": "{\"name\": \"LEAVE\"}",
+      "usage": {
+        "completion_tokens": 8,
+        "prompt_tokens": 260,
+        "total_tokens": 268,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 0.817059375000099,
+      "rss": 1554743296,
+      "accepted": "LEAVE"
+    }
+  ],
+  "frames": [
+    {
+      "state": "71ade566f9a74bf45221dab3fa5e2e9bfb8631bc957c99c6d281ecb9327ef0d7",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "RIGHT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 0,
+        "kept": 0,
+        "policy_omitted": 0,
+        "context_trimmed": 0
+      }
+    }
+  ],
+  "utc": "2026-12-25T13:45:38.953019+00:00",
+  "confirmatory": false,
+  "model_info": {
+    "file": "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
+    "sha256": "77665ea4815999596525c636fbeb56ba8b080b46ae85efef4f0d986a139834d7",
+    "bytes": 1055609824,
+    "runtime": "llama.cpp 1.0.0",
+    "server_args": [
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8766",
+      "--alias",
+      "qwen-navigation",
+      "-c",
+      "2048",
+      "-np",
+      "1"
+    ],
+    "sampling": {
+      "temperature": 0,
+      "seed": 42,
+      "max_tokens": 32,
+      "response_format": {
+        "type": "json_schema",
+        "json_schema": {
+          "name": "action",
+          "schema": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "enum": [
+                  "UP",
+                  "RIGHT",
+                  "DOWN",
+                  "LEFT",
+                  "INTERACT",
+                  "LEAVE"
+                ]
+              }
+            },
+            "required": [
+              "name"
+            ],
+            "additionalProperties": false
+          }
+        }
+      }
+    }
+  },
+  "startup_s": 0.9574279589978687,
+  "inflight": false,
+  "ending": "leave",
+  "end_hash": "044f689c938e0e04be0bf883ca49cd36fdd3dd1e7d0e5753310642242be2eaa3",
+  "seconds": 1.8285104589995171,
+  "final": {
+    "state": "044f689c938e0e04be0bf883ca49cd36fdd3dd1e7d0e5753310642242be2eaa3",
+    "position": [
+      1,
+      1
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": null,
+    "crates": [],
+    "ending": "leave",
+    "budget": 52,
+    "physical": "REACHABLE",
+    "distance": 45,
+    "witness": [
+      "RIGHT",
+      "RIGHT",
+      "RIGHT",
+      "RIGHT",
+      "DOWN",
+      "DOWN",
+      "RIGHT",
+      "RIGHT",
+      "DOWN",
+      "DOWN",
+      "RIGHT",
+      "RIGHT",
+      "UP",
+      "UP",
+      "RIGHT",
+      "RIGHT",
+      "UP",
+      "UP",
+      "LEFT",
+      "LEFT",
+      "RIGHT",
+      "RIGHT",
+      "DOWN",
+      "DOWN",
+      "DOWN",
+      "DOWN",
+      "UP",
+      "UP",
+      "LEFT",
+      "LEFT",
+      "DOWN",
+      "DOWN",
+      "LEFT",
+      "LEFT",
+      "LEFT",
+      "LEFT",
+      "LEFT",
+      "LEFT",
+      "LEFT",
+      "LEFT",
+      "UP",
+      "UP",
+      "INTERACT",
+      "RIGHT",
+      "RIGHT"
+    ],
+    "slack": 7,
+    "feasible": true,
+    "expanded": 128,
+    "node_limit": 50000,
+    "seconds": 0.00015862500004004687,
+    "reason": "goal",
+    "verified": true
+  }
+}

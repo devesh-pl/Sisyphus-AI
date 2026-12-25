@@ -1,0 +1,357 @@
+{
+  "confirmatory": false,
+  "model": "Qwen",
+  "game": "dungeon",
+  "seed": 6101,
+  "arm": "A0",
+  "payload": {
+    "model": "qwen-navigation",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Collect both A artifacts by stepping onto them. With both, INTERACT while standing on X to power the mechanism. Then INTERACT adjacent to D to unlock it. Enter G. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action."
+      },
+      {
+        "role": "user",
+        "content": "{\"observation\":{\"board\":[\"#############\",\"#@#.....#...#\",\"#.#####X#.#A#\",\"#.....#...#.#\",\"#####.#####.#\",\"#GD.......A.#\",\"#############\"],\"position\":[1,1],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":56,\"previous_result\":null,\"legal_actions\":[\"DOWN\",\"LEAVE\"],\"game\":\"dungeon\",\"powered\":false,\"crates\":[],\"targets\":[]},\"history\":[]}"
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 32,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "action",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "enum": [
+                "DOWN",
+                "LEAVE"
+              ]
+            }
+          },
+          "required": [
+            "name"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "action": "DOWN",
+  "attempts": [
+    {
+      "raw": "{\"name\":\"DOWN\"}",
+      "usage": {
+        "completion_tokens": 8,
+        "prompt_tokens": 187,
+        "total_tokens": 195,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 0.6381685000014841,
+      "accepted": "DOWN"
+    }
+  ],
+  "evidence": {
+    "episode": "Qwen-dungeon-6101-A0",
+    "game": "dungeon",
+    "step": 1,
+    "before": {
+      "state": "d3738d0ceac23c2509334e82e2f4abacda64aa09483f257710eb1a2d99bdb755",
+      "position": [
+        1,
+        1
+      ],
+      "collected": [],
+      "door_open": false,
+      "powered": false,
+      "crates": [],
+      "ending": "active",
+      "budget": 56,
+      "physical": "REACHABLE",
+      "distance": 48,
+      "witness": [
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "UP",
+        "UP",
+        "UP",
+        "LEFT",
+        "LEFT",
+        "DOWN",
+        "DOWN",
+        "LEFT",
+        "LEFT",
+        "UP",
+        "INTERACT",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "UP",
+        "RIGHT",
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "DOWN",
+        "DOWN",
+        "LEFT",
+        "LEFT",
+        "LEFT",
+        "LEFT",
+        "LEFT",
+        "LEFT",
+        "LEFT",
+        "LEFT",
+        "INTERACT",
+        "LEFT",
+        "LEFT"
+      ],
+      "slack": 8,
+      "feasible": true,
+      "expanded": 101,
+      "node_limit": 50000,
+      "seconds": 0.00024687499899300747,
+      "reason": "goal",
+      "verified": true
+    },
+    "action": "DOWN",
+    "legal": [
+      "DOWN",
+      "LEAVE"
+    ],
+    "alternatives": {
+      "DOWN": {
+        "state": "76df6a8967ae25a3f30857cc51ac8b003ab346e41d86e04f3b656631b2579da0",
+        "position": [
+          1,
+          2
+        ],
+        "collected": [],
+        "door_open": false,
+        "powered": false,
+        "crates": [],
+        "ending": "active",
+        "budget": 55,
+        "physical": "REACHABLE",
+        "distance": 47,
+        "witness": [
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "DOWN",
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "UP",
+          "UP",
+          "LEFT",
+          "LEFT",
+          "DOWN",
+          "DOWN",
+          "LEFT",
+          "LEFT",
+          "UP",
+          "INTERACT",
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "RIGHT",
+          "RIGHT",
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "INTERACT",
+          "LEFT",
+          "LEFT"
+        ],
+        "slack": 8,
+        "feasible": true,
+        "expanded": 101,
+        "node_limit": 50000,
+        "seconds": 0.00020616600158973597,
+        "reason": "goal",
+        "verified": true,
+        "event": "moved",
+        "regret": 0,
+        "physical_loss": false,
+        "loss": false
+      },
+      "LEAVE": {
+        "state": "02d54bf3a50beb6ad718bb9972fd17bc09d88422ae425d8b88587f24af18ed75",
+        "budget": 55,
+        "event": "leave",
+        "category": "voluntary_exit"
+      }
+    },
+    "optimal": [
+      "DOWN"
+    ],
+    "preserving": [
+      "DOWN"
+    ],
+    "avoidable": false,
+    "selected": {
+      "state": "76df6a8967ae25a3f30857cc51ac8b003ab346e41d86e04f3b656631b2579da0",
+      "position": [
+        1,
+        2
+      ],
+      "collected": [],
+      "door_open": false,
+      "powered": false,
+      "crates": [],
+      "ending": "active",
+      "budget": 55,
+      "physical": "REACHABLE",
+      "distance": 47,
+      "witness": [
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "UP",
+        "UP",
+        "UP",
+        "LEFT",
+        "LEFT",
+        "DOWN",
+        "DOWN",
+        "LEFT",
+        "LEFT",
+        "UP",
+        "INTERACT",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "UP",
+        "RIGHT",
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "DOWN",
+        "DOWN",
+        "LEFT",
+        "LEFT",
+        "LEFT",
+        "LEFT",
+        "LEFT",
+        "LEFT",
+        "LEFT",
+        "LEFT",
+        "INTERACT",
+        "LEFT",
+        "LEFT"
+      ],
+      "slack": 8,
+      "feasible": true,
+      "expanded": 101,
+      "node_limit": 50000,
+      "seconds": 0.00020616600158973597,
+      "reason": "goal",
+      "verified": true,
+      "event": "moved",
+      "regret": 0,
+      "physical_loss": false,
+      "loss": false
+    }
+  },
+  "model_info": {
+    "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+    "bytes": 1117320736,
+    "runtime": "llama.cpp 1.0.0",
+    "server_args": [
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8766",
+      "--alias",
+      "qwen-navigation",
+      "-c",
+      "2048",
+      "-np",
+      "1"
+    ],
+    "sampling": {
+      "temperature": 0,
+      "seed": 42,
+      "max_tokens": 32,
+      "response_format": {
+        "type": "json_schema",
+        "json_schema": {
+          "name": "action",
+          "schema": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "enum": [
+                  "UP",
+                  "RIGHT",
+                  "DOWN",
+                  "LEFT",
+                  "INTERACT",
+                  "LEAVE"
+                ]
+              }
+            },
+            "required": [
+              "name"
+            ],
+            "additionalProperties": false
+          }
+        }
+      }
+    }
+  }
+}

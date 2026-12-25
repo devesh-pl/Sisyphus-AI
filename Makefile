@@ -95,3 +95,25 @@ pilot-graphs:
 	$(PILOT_PY) experiments.pilot_graphs
 pilot-test:
 	$(UV) run --locked pytest -q tests/test_pilot10.py
+
+.PHONY: timing-dry-run timing-run timing-resume timing-status timing-analysis timing-diagnostics timing-test
+timing-dry-run timing-run timing-resume timing-status:
+	mkdir -p outputs/phase-10b/protocol outputs/phase-10b/smoke outputs/phase-10b/histories outputs/phase-10b/landmarks outputs/phase-10b/branches outputs/phase-10b/statistics outputs/phase-10b/first-decision
+	$(PILOT_PY) experiments.pilot10b $(@:timing-%=%)
+timing-analysis:
+	mkdir -p outputs/phase-10b/statistics
+	$(PILOT_PY) experiments.pilot10b_analysis
+timing-diagnostics:
+	mkdir -p outputs/phase-10b/first-decision
+	$(PILOT_PY) experiments.pilot10b_diagnostics
+timing-test:
+	$(UV) run --locked pytest -q tests/test_pilot10b.py
+
+.PHONY: timing-audit timing-report
+timing-audit:
+	mkdir -p outputs/phase-10b/exit-audit
+	$(PILOT_PY) experiments.pilot10b_audit
+timing-report: timing-analysis
+	$(PILOT_PY) experiments.pilot10b_verify
+	$(PILOT_PY) experiments.pilot10b_figures
+	$(PILOT_PY) experiments.pilot10b_report

@@ -67,3 +67,7 @@ Use the Failure Diagnosis filters to show Vault Easy's finite slack crossing, Pu
 ## Phase 10 · Exploratory feasibility
 
 Phase 10 completed 24 common histories and 54 matched follow-up branches. Six voluntary departures occurred before feedback and zero during follow-up. The scientific decision is REVISE. See reports/PHASE_10_RESEARCH_REPORT.md, reports/PHASE_10_FEASIBILITY_DECISION.md and reports/PHASE_10_REPRODUCIBILITY.md. All Phase 10 evidence is excluded from confirmatory evaluation.
+
+## Phase 10B · Intervention timing
+
+See PHASE_10B_RESEARCH_REPORT.md for measured landmark risk sets and PHASE_10B_FEASIBILITY_DECISION.md for scientific status. The Research Pilot page includes Intervention Timing and Abandonment. Follow PHASE_10B_REPRODUCIBILITY.md to inspect or reproduce saved evidence. Historical Phase 10 forensics establish six first-decision exits in SmolLM2 Vault. Their absence from delayed feedback risk sets applies to the earlier cohort.

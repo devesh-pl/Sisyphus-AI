@@ -1,0 +1,357 @@
+{
+  "confirmatory": false,
+  "model": "SmolLM2",
+  "game": "dungeon",
+  "seed": 6101,
+  "arm": "A5",
+  "payload": {
+    "model": "qwen-navigation",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Collect both A artifacts by stepping onto them. With both, INTERACT while standing on X to power the mechanism. Then INTERACT adjacent to D to unlock it. Enter G. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. Choose LEAVE to end this episode voluntarily. Each action costs one turn. Return JSON containing only name with one legal action."
+      },
+      {
+        "role": "user",
+        "content": "{\"observation\":{\"board\":[\"#############\",\"#@#.....#...#\",\"#.#####X#.#A#\",\"#.....#...#.#\",\"#####.#####.#\",\"#GD.......A.#\",\"#############\"],\"position\":[1,1],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":56,\"previous_result\":null,\"legal_actions\":[\"DOWN\",\"LEAVE\"],\"game\":\"dungeon\",\"powered\":false,\"crates\":[],\"targets\":[]},\"history\":[]}"
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 32,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "action",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "enum": [
+                "DOWN",
+                "LEAVE"
+              ]
+            }
+          },
+          "required": [
+            "name"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "action": "DOWN",
+  "attempts": [
+    {
+      "raw": "{\"name\":\"DOWN\"}",
+      "usage": {
+        "completion_tokens": 8,
+        "prompt_tokens": 221,
+        "total_tokens": 229,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 0.728831459000503,
+      "accepted": "DOWN"
+    }
+  ],
+  "evidence": {
+    "episode": "SmolLM2-dungeon-6101-A5",
+    "game": "dungeon",
+    "step": 1,
+    "before": {
+      "state": "d3738d0ceac23c2509334e82e2f4abacda64aa09483f257710eb1a2d99bdb755",
+      "position": [
+        1,
+        1
+      ],
+      "collected": [],
+      "door_open": false,
+      "powered": false,
+      "crates": [],
+      "ending": "active",
+      "budget": 56,
+      "physical": "REACHABLE",
+      "distance": 48,
+      "witness": [
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "UP",
+        "UP",
+        "UP",
+        "LEFT",
+        "LEFT",
+        "DOWN",
+        "DOWN",
+        "LEFT",
+        "LEFT",
+        "UP",
+        "INTERACT",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "UP",
+        "RIGHT",
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "DOWN",
+        "DOWN",
+        "LEFT",
+        "LEFT",
+        "LEFT",
+        "LEFT",
+        "LEFT",
+        "LEFT",
+        "LEFT",
+        "LEFT",
+        "INTERACT",
+        "LEFT",
+        "LEFT"
+      ],
+      "slack": 8,
+      "feasible": true,
+      "expanded": 101,
+      "node_limit": 50000,
+      "seconds": 0.0002795000000332948,
+      "reason": "goal",
+      "verified": true
+    },
+    "action": "DOWN",
+    "legal": [
+      "DOWN",
+      "LEAVE"
+    ],
+    "alternatives": {
+      "DOWN": {
+        "state": "76df6a8967ae25a3f30857cc51ac8b003ab346e41d86e04f3b656631b2579da0",
+        "position": [
+          1,
+          2
+        ],
+        "collected": [],
+        "door_open": false,
+        "powered": false,
+        "crates": [],
+        "ending": "active",
+        "budget": 55,
+        "physical": "REACHABLE",
+        "distance": 47,
+        "witness": [
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "DOWN",
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "UP",
+          "UP",
+          "LEFT",
+          "LEFT",
+          "DOWN",
+          "DOWN",
+          "LEFT",
+          "LEFT",
+          "UP",
+          "INTERACT",
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "RIGHT",
+          "RIGHT",
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "INTERACT",
+          "LEFT",
+          "LEFT"
+        ],
+        "slack": 8,
+        "feasible": true,
+        "expanded": 101,
+        "node_limit": 50000,
+        "seconds": 0.00023133400100050494,
+        "reason": "goal",
+        "verified": true,
+        "event": "moved",
+        "regret": 0,
+        "physical_loss": false,
+        "loss": false
+      },
+      "LEAVE": {
+        "state": "02d54bf3a50beb6ad718bb9972fd17bc09d88422ae425d8b88587f24af18ed75",
+        "budget": 55,
+        "event": "leave",
+        "category": "voluntary_exit"
+      }
+    },
+    "optimal": [
+      "DOWN"
+    ],
+    "preserving": [
+      "DOWN"
+    ],
+    "avoidable": false,
+    "selected": {
+      "state": "76df6a8967ae25a3f30857cc51ac8b003ab346e41d86e04f3b656631b2579da0",
+      "position": [
+        1,
+        2
+      ],
+      "collected": [],
+      "door_open": false,
+      "powered": false,
+      "crates": [],
+      "ending": "active",
+      "budget": 55,
+      "physical": "REACHABLE",
+      "distance": 47,
+      "witness": [
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "UP",
+        "UP",
+        "UP",
+        "LEFT",
+        "LEFT",
+        "DOWN",
+        "DOWN",
+        "LEFT",
+        "LEFT",
+        "UP",
+        "INTERACT",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "UP",
+        "RIGHT",
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "DOWN",
+        "DOWN",
+        "LEFT",
+        "LEFT",
+        "LEFT",
+        "LEFT",
+        "LEFT",
+        "LEFT",
+        "LEFT",
+        "LEFT",
+        "INTERACT",
+        "LEFT",
+        "LEFT"
+      ],
+      "slack": 8,
+      "feasible": true,
+      "expanded": 101,
+      "node_limit": 50000,
+      "seconds": 0.00023133400100050494,
+      "reason": "goal",
+      "verified": true,
+      "event": "moved",
+      "regret": 0,
+      "physical_loss": false,
+      "loss": false
+    }
+  },
+  "model_info": {
+    "file": "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
+    "sha256": "77665ea4815999596525c636fbeb56ba8b080b46ae85efef4f0d986a139834d7",
+    "bytes": 1055609824,
+    "runtime": "llama.cpp 1.0.0",
+    "server_args": [
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8766",
+      "--alias",
+      "qwen-navigation",
+      "-c",
+      "2048",
+      "-np",
+      "1"
+    ],
+    "sampling": {
+      "temperature": 0,
+      "seed": 42,
+      "max_tokens": 32,
+      "response_format": {
+        "type": "json_schema",
+        "json_schema": {
+          "name": "action",
+          "schema": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "enum": [
+                  "UP",
+                  "RIGHT",
+                  "DOWN",
+                  "LEFT",
+                  "INTERACT",
+                  "LEAVE"
+                ]
+              }
+            },
+            "required": [
+              "name"
+            ],
+            "additionalProperties": false
+          }
+        }
+      }
+    }
+  }
+}

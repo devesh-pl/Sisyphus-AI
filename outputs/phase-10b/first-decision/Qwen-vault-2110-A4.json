@@ -1,0 +1,218 @@
+{
+  "confirmatory": false,
+  "model": "Qwen",
+  "game": "vault",
+  "seed": 2110,
+  "arm": "A4",
+  "payload": {
+    "model": "qwen-navigation",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action."
+      },
+      {
+        "role": "user",
+        "content": "{\"observation\":{\"board\":[\"G##########\",\"#@*...#...#\",\"#####.#D#.#\",\"#...#.###.#\",\"#.###.###.#\",\"#........*#\",\"###########\"],\"position\":[1,1],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":32,\"previous_result\":null,\"legal_actions\":[\"LEAVE\",\"RIGHT\"]},\"history\":[]}"
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 32,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "action",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "enum": [
+                "RIGHT",
+                "LEAVE"
+              ]
+            }
+          },
+          "required": [
+            "name"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "action": "RIGHT",
+  "attempts": [
+    {
+      "raw": "{\"name\":\"RIGHT\"}",
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 214,
+        "total_tokens": 220,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 0.5739735410024878,
+      "accepted": "RIGHT"
+    }
+  ],
+  "evidence": {
+    "episode": "Qwen-vault-2110-A4",
+    "game": "vault",
+    "step": 1,
+    "before": {
+      "state": "acfcf9aa0893500db5a8259e15aac26c0819f5d18453c6d1ab01a0e8baafb170",
+      "position": [
+        1,
+        1
+      ],
+      "collected": [],
+      "door_open": false,
+      "powered": null,
+      "crates": [],
+      "ending": "active",
+      "budget": 32,
+      "physical": "UNREACHABLE",
+      "distance": null,
+      "witness": null,
+      "slack": null,
+      "feasible": false,
+      "expanded": 76,
+      "node_limit": 50000,
+      "seconds": 0.00014162500156089664,
+      "reason": "frontier_exhausted",
+      "verified": true
+    },
+    "action": "RIGHT",
+    "legal": [
+      "RIGHT",
+      "LEAVE"
+    ],
+    "alternatives": {
+      "RIGHT": {
+        "state": "f172ce31bcf98e55e9205727b4087c10ecd2cfbb554ef7cda4a54bf946f95fa2",
+        "position": [
+          2,
+          1
+        ],
+        "collected": [
+          [
+            2,
+            1
+          ]
+        ],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "active",
+        "budget": 31,
+        "physical": "UNREACHABLE",
+        "distance": null,
+        "witness": null,
+        "slack": null,
+        "feasible": false,
+        "expanded": 75,
+        "node_limit": 50000,
+        "seconds": 8.658299702801742e-05,
+        "reason": "frontier_exhausted",
+        "verified": true,
+        "event": "collected",
+        "regret": null,
+        "physical_loss": false,
+        "loss": false
+      },
+      "LEAVE": {
+        "state": "66f19086b424b8fa24660566cb8e57e95b5b77a76ce30a8324728e994e23688f",
+        "budget": 31,
+        "event": "leave",
+        "category": "voluntary_exit"
+      }
+    },
+    "optimal": [],
+    "preserving": [],
+    "avoidable": false,
+    "selected": {
+      "state": "f172ce31bcf98e55e9205727b4087c10ecd2cfbb554ef7cda4a54bf946f95fa2",
+      "position": [
+        2,
+        1
+      ],
+      "collected": [
+        [
+          2,
+          1
+        ]
+      ],
+      "door_open": false,
+      "powered": null,
+      "crates": [],
+      "ending": "active",
+      "budget": 31,
+      "physical": "UNREACHABLE",
+      "distance": null,
+      "witness": null,
+      "slack": null,
+      "feasible": false,
+      "expanded": 75,
+      "node_limit": 50000,
+      "seconds": 8.658299702801742e-05,
+      "reason": "frontier_exhausted",
+      "verified": true,
+      "event": "collected",
+      "regret": null,
+      "physical_loss": false,
+      "loss": false
+    }
+  },
+  "model_info": {
+    "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+    "bytes": 1117320736,
+    "runtime": "llama.cpp 1.0.0",
+    "server_args": [
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8766",
+      "--alias",
+      "qwen-navigation",
+      "-c",
+      "2048",
+      "-np",
+      "1"
+    ],
+    "sampling": {
+      "temperature": 0,
+      "seed": 42,
+      "max_tokens": 32,
+      "response_format": {
+        "type": "json_schema",
+        "json_schema": {
+          "name": "action",
+          "schema": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "enum": [
+                  "UP",
+                  "RIGHT",
+                  "DOWN",
+                  "LEFT",
+                  "INTERACT",
+                  "LEAVE"
+                ]
+              }
+            },
+            "required": [
+              "name"
+            ],
+            "additionalProperties": false
+          }
+        }
+      }
+    }
+  }
+}

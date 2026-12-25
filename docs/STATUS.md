@@ -11,3 +11,7 @@ The diagnosis framework, normalized runs and controlled replays are available fo
 ## Phase 10 · Exploratory feasibility
 
 Phase 10 completed 24 common histories and 54 matched follow-up branches. Six voluntary departures occurred before feedback and zero during follow-up. The scientific decision is REVISE. See reports/PHASE_10_RESEARCH_REPORT.md, reports/PHASE_10_FEASIBILITY_DECISION.md and reports/PHASE_10_REPRODUCIBILITY.md. All Phase 10 evidence is excluded from confirmatory evaluation.
+
+## Phase 10B · Intervention timing
+
+The prospective 40-history schedule and evaluator framework are in place. The latest measured status and scientific decision are in [Phase 10B](phases/10b.md) and the Phase 10B reports. The primary endpoint remains voluntary abandonment. All Phase 10B data are exploratory.

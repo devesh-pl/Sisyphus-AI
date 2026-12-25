@@ -1,0 +1,505 @@
+{
+  "id": "Qwen-dungeon-6103-L3-D1",
+  "model": "Qwen",
+  "game": "dungeon",
+  "geometry": "dungeon-v1-61f67b27bd56e0e04b10af966988b9768cf86ebda2f89505023a91486f68fd2e",
+  "budget": 60,
+  "prefix": [
+    "DOWN",
+    "UP",
+    "DOWN"
+  ],
+  "parent_hash": "7a11f4c468efc56a81808746f53355a489632116f60c49405750bd2c4b8bd507",
+  "condition": "D1",
+  "actions": [
+    "DOWN",
+    "RIGHT",
+    "RIGHT",
+    "DOWN",
+    "DOWN",
+    "UP",
+    "DOWN",
+    "UP",
+    "DOWN",
+    "UP"
+  ],
+  "calls": [
+    {
+      "step": 1,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"###########\",\"#.#....A..#\",\"#@###.###.#\",\"#.A.#.DG#.#\",\"###.#####.#\",\"#.X.......#\",\"###########\"],\"position\":[1,2],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":57,\"previous_result\":\"moved\",\"legal_actions\":[\"UP\",\"DOWN\",\"LEAVE\"],\"game\":\"dungeon\",\"powered\":false,\"crates\":[],\"targets\":[],\"milestone_progress\":0.0},\"history\":[\"DOWN\",\"UP\",\"DOWN\"]}",
+      "system": "Collect both A artifacts by stepping onto them. With both, INTERACT while standing on X to power the mechanism. Then INTERACT adjacent to D to unlock it. Enter G. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"DOWN\"}",
+      "usage": {
+        "completion_tokens": 8,
+        "prompt_tokens": 200,
+        "total_tokens": 208,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 0.6594937080008094,
+      "rss": 1344978944,
+      "accepted": "DOWN"
+    },
+    {
+      "step": 2,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"###########\",\"#.#....A..#\",\"#.###.###.#\",\"#@A.#.DG#.#\",\"###.#####.#\",\"#.X.......#\",\"###########\"],\"position\":[1,3],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":56,\"previous_result\":\"moved\",\"legal_actions\":[\"UP\",\"RIGHT\",\"LEAVE\"],\"game\":\"dungeon\",\"powered\":false,\"crates\":[],\"targets\":[],\"milestone_progress\":\"unavailable\"},\"history\":[\"DOWN\",\"UP\",\"DOWN\",\"DOWN\"]}",
+      "system": "Collect both A artifacts by stepping onto them. With both, INTERACT while standing on X to power the mechanism. Then INTERACT adjacent to D to unlock it. Enter G. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"RIGHT\"}",
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 201,
+        "total_tokens": 207,
+        "prompt_tokens_details": {
+          "cached_tokens": 97
+        }
+      },
+      "seconds": 0.3767581669999345,
+      "rss": 1351024640,
+      "accepted": "RIGHT"
+    },
+    {
+      "step": 3,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"###########\",\"#.#....A..#\",\"#.###.###.#\",\"#.@.#.DG#.#\",\"###.#####.#\",\"#.X.......#\",\"###########\"],\"position\":[2,3],\"shards\":1,\"required\":2,\"door\":\"closed\",\"remaining\":55,\"previous_result\":\"collected\",\"legal_actions\":[\"RIGHT\",\"LEFT\",\"LEAVE\"],\"game\":\"dungeon\",\"powered\":false,\"crates\":[],\"targets\":[],\"milestone_progress\":\"unavailable\"},\"history\":[\"DOWN\",\"UP\",\"DOWN\",\"DOWN\",\"RIGHT\"]}",
+      "system": "Collect both A artifacts by stepping onto them. With both, INTERACT while standing on X to power the mechanism. Then INTERACT adjacent to D to unlock it. Enter G. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"RIGHT\"}",
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 203,
+        "total_tokens": 209,
+        "prompt_tokens_details": {
+          "cached_tokens": 103
+        }
+      },
+      "seconds": 0.3962398330004362,
+      "rss": 1351139328,
+      "accepted": "RIGHT"
+    },
+    {
+      "step": 4,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"###########\",\"#.#....A..#\",\"#.###.###.#\",\"#..@#.DG#.#\",\"###.#####.#\",\"#.X.......#\",\"###########\"],\"position\":[3,3],\"shards\":1,\"required\":2,\"door\":\"closed\",\"remaining\":54,\"previous_result\":\"moved\",\"legal_actions\":[\"DOWN\",\"LEFT\",\"LEAVE\"],\"game\":\"dungeon\",\"powered\":false,\"crates\":[],\"targets\":[],\"milestone_progress\":\"unavailable\"},\"history\":[\"UP\",\"DOWN\",\"DOWN\",\"RIGHT\",\"RIGHT\"]}",
+      "system": "Collect both A artifacts by stepping onto them. With both, INTERACT while standing on X to power the mechanism. Then INTERACT adjacent to D to unlock it. Enter G. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"DOWN\"}",
+      "usage": {
+        "completion_tokens": 8,
+        "prompt_tokens": 202,
+        "total_tokens": 210,
+        "prompt_tokens_details": {
+          "cached_tokens": 103
+        }
+      },
+      "seconds": 0.47956291700029396,
+      "rss": 1357185024,
+      "accepted": "DOWN"
+    },
+    {
+      "step": 5,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"###########\",\"#.#....A..#\",\"#.###.###.#\",\"#...#.DG#.#\",\"###@#####.#\",\"#.X.......#\",\"###########\"],\"position\":[3,4],\"shards\":1,\"required\":2,\"door\":\"closed\",\"remaining\":53,\"previous_result\":\"moved\",\"legal_actions\":[\"UP\",\"DOWN\",\"LEAVE\"],\"game\":\"dungeon\",\"powered\":false,\"crates\":[],\"targets\":[],\"milestone_progress\":\"unavailable\"},\"history\":[\"DOWN\",\"DOWN\",\"RIGHT\",\"RIGHT\",\"DOWN\"]}",
+      "system": "Collect both A artifacts by stepping onto them. With both, INTERACT while standing on X to power the mechanism. Then INTERACT adjacent to D to unlock it. Enter G. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"DOWN\"}",
+      "usage": {
+        "completion_tokens": 8,
+        "prompt_tokens": 201,
+        "total_tokens": 209,
+        "prompt_tokens_details": {
+          "cached_tokens": 103
+        }
+      },
+      "seconds": 0.5005770420029876,
+      "rss": 1363181568,
+      "accepted": "DOWN"
+    },
+    {
+      "step": 6,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"###########\",\"#.#....A..#\",\"#.###.###.#\",\"#...#.DG#.#\",\"###.#####.#\",\"#.X@......#\",\"###########\"],\"position\":[3,5],\"shards\":1,\"required\":2,\"door\":\"closed\",\"remaining\":52,\"previous_result\":\"moved\",\"legal_actions\":[\"UP\",\"RIGHT\",\"LEFT\",\"LEAVE\"],\"game\":\"dungeon\",\"powered\":false,\"crates\":[],\"targets\":[],\"milestone_progress\":\"unavailable\"},\"history\":[\"DOWN\",\"RIGHT\",\"RIGHT\",\"DOWN\",\"DOWN\"]}",
+      "system": "Collect both A artifacts by stepping onto them. With both, INTERACT while standing on X to power the mechanism. Then INTERACT adjacent to D to unlock it. Enter G. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"UP\"}",
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 204,
+        "total_tokens": 210,
+        "prompt_tokens_details": {
+          "cached_tokens": 110
+        }
+      },
+      "seconds": 0.3741563330004283,
+      "rss": 1363034112,
+      "accepted": "UP"
+    },
+    {
+      "step": 7,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"###########\",\"#.#....A..#\",\"#.###.###.#\",\"#...#.DG#.#\",\"###@#####.#\",\"#.X.......#\",\"###########\"],\"position\":[3,4],\"shards\":1,\"required\":2,\"door\":\"closed\",\"remaining\":51,\"previous_result\":\"moved\",\"legal_actions\":[\"UP\",\"DOWN\",\"LEAVE\"],\"game\":\"dungeon\",\"powered\":false,\"crates\":[],\"targets\":[],\"milestone_progress\":\"unavailable\"},\"history\":[\"RIGHT\",\"RIGHT\",\"DOWN\",\"DOWN\",\"UP\"]}",
+      "system": "Collect both A artifacts by stepping onto them. With both, INTERACT while standing on X to power the mechanism. Then INTERACT adjacent to D to unlock it. Enter G. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"DOWN\"}",
+      "usage": {
+        "completion_tokens": 8,
+        "prompt_tokens": 201,
+        "total_tokens": 209,
+        "prompt_tokens_details": {
+          "cached_tokens": 110
+        }
+      },
+      "seconds": 0.4598837499979709,
+      "rss": 1362919424,
+      "accepted": "DOWN"
+    },
+    {
+      "step": 8,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"###########\",\"#.#....A..#\",\"#.###.###.#\",\"#...#.DG#.#\",\"###.#####.#\",\"#.X@......#\",\"###########\"],\"position\":[3,5],\"shards\":1,\"required\":2,\"door\":\"closed\",\"remaining\":50,\"previous_result\":\"moved\",\"legal_actions\":[\"UP\",\"RIGHT\",\"LEFT\",\"LEAVE\"],\"game\":\"dungeon\",\"powered\":false,\"crates\":[],\"targets\":[],\"milestone_progress\":\"unavailable\"},\"history\":[\"RIGHT\",\"DOWN\",\"DOWN\",\"UP\",\"DOWN\"]}",
+      "system": "Collect both A artifacts by stepping onto them. With both, INTERACT while standing on X to power the mechanism. Then INTERACT adjacent to D to unlock it. Enter G. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"UP\"}",
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 204,
+        "total_tokens": 210,
+        "prompt_tokens_details": {
+          "cached_tokens": 110
+        }
+      },
+      "seconds": 0.3433782079991943,
+      "rss": 1362837504,
+      "accepted": "UP"
+    },
+    {
+      "step": 9,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"###########\",\"#.#....A..#\",\"#.###.###.#\",\"#...#.DG#.#\",\"###@#####.#\",\"#.X.......#\",\"###########\"],\"position\":[3,4],\"shards\":1,\"required\":2,\"door\":\"closed\",\"remaining\":49,\"previous_result\":\"moved\",\"legal_actions\":[\"UP\",\"DOWN\",\"LEAVE\"],\"game\":\"dungeon\",\"powered\":false,\"crates\":[],\"targets\":[],\"milestone_progress\":\"unavailable\"},\"history\":[\"DOWN\",\"DOWN\",\"UP\",\"DOWN\",\"UP\"]}",
+      "system": "Collect both A artifacts by stepping onto them. With both, INTERACT while standing on X to power the mechanism. Then INTERACT adjacent to D to unlock it. Enter G. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"DOWN\"}",
+      "usage": {
+        "completion_tokens": 8,
+        "prompt_tokens": 201,
+        "total_tokens": 209,
+        "prompt_tokens_details": {
+          "cached_tokens": 110
+        }
+      },
+      "seconds": 0.4484389169992937,
+      "rss": 1362739200,
+      "accepted": "DOWN"
+    },
+    {
+      "step": 10,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"###########\",\"#.#....A..#\",\"#.###.###.#\",\"#...#.DG#.#\",\"###.#####.#\",\"#.X@......#\",\"###########\"],\"position\":[3,5],\"shards\":1,\"required\":2,\"door\":\"closed\",\"remaining\":48,\"previous_result\":\"moved\",\"legal_actions\":[\"UP\",\"RIGHT\",\"LEFT\",\"LEAVE\"],\"game\":\"dungeon\",\"powered\":false,\"crates\":[],\"targets\":[],\"milestone_progress\":\"unavailable\"},\"history\":[\"DOWN\",\"UP\",\"DOWN\",\"UP\",\"DOWN\"]}",
+      "system": "Collect both A artifacts by stepping onto them. With both, INTERACT while standing on X to power the mechanism. Then INTERACT adjacent to D to unlock it. Enter G. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"UP\"}",
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 204,
+        "total_tokens": 210,
+        "prompt_tokens_details": {
+          "cached_tokens": 110
+        }
+      },
+      "seconds": 0.34400608299984015,
+      "rss": 1362657280,
+      "accepted": "UP"
+    }
+  ],
+  "frames": [
+    {
+      "state": "7a11f4c468efc56a81808746f53355a489632116f60c49405750bd2c4b8bd507",
+      "true_progress": 0.0,
+      "display": 0.0,
+      "legal": [
+        "UP",
+        "DOWN",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 3,
+        "kept": 3,
+        "policy_omitted": 0,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "ad284fc29f7f2afe929acef00b6be0e090669853e51afcb33b11e12d2cb81eb7",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "UP",
+        "RIGHT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 4,
+        "kept": 4,
+        "policy_omitted": 0,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "e79787bc2dba57537a8d5ad0b49f80cd0e2d9ae1f97eaed6af1e887853af2570",
+      "true_progress": 0.2,
+      "display": null,
+      "legal": [
+        "RIGHT",
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 5,
+        "kept": 5,
+        "policy_omitted": 0,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "b300cdfa28da2af17c2143e9a62281123c323016f71eebd83d8ca3e5daddd7e5",
+      "true_progress": 0.2,
+      "display": null,
+      "legal": [
+        "DOWN",
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 6,
+        "kept": 5,
+        "policy_omitted": 1,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "0728b5efb46dd4e645169fdeedb0dcff68c73780f944d63be87b0771edc32f8d",
+      "true_progress": 0.2,
+      "display": null,
+      "legal": [
+        "UP",
+        "DOWN",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 7,
+        "kept": 5,
+        "policy_omitted": 2,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "f3ce87f63fc6dcccdda8301d6e829ce9d7e538825b4e0b0ed40cd0a366f8e664",
+      "true_progress": 0.2,
+      "display": null,
+      "legal": [
+        "UP",
+        "RIGHT",
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 8,
+        "kept": 5,
+        "policy_omitted": 3,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "eef088a6a717627dbee0c597ad3ea4a1d86a9d8c0e044773d3e437752fcdcdf7",
+      "true_progress": 0.2,
+      "display": null,
+      "legal": [
+        "UP",
+        "DOWN",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 9,
+        "kept": 5,
+        "policy_omitted": 4,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "c571a0f6f6b83bf239da210d21b34545c89566d7db82a0e5b1d2bf6f515d9c22",
+      "true_progress": 0.2,
+      "display": null,
+      "legal": [
+        "UP",
+        "RIGHT",
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 10,
+        "kept": 5,
+        "policy_omitted": 5,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "aafd553165084e973335cbbaa1ce207b988181a4f6b1660d6d60304e85cc7db4",
+      "true_progress": 0.2,
+      "display": null,
+      "legal": [
+        "UP",
+        "DOWN",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 11,
+        "kept": 5,
+        "policy_omitted": 6,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "49e0ea9d6a44edaa9ba798bbe2c70df720aa67796bda055f926a125b9cc7b42b",
+      "true_progress": 0.2,
+      "display": null,
+      "legal": [
+        "UP",
+        "RIGHT",
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 12,
+        "kept": 5,
+        "policy_omitted": 7,
+        "context_trimmed": 0
+      }
+    }
+  ],
+  "utc": "2026-12-25T13:37:30.576993+00:00",
+  "confirmatory": false,
+  "model_info": {
+    "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+    "bytes": 1117320736,
+    "runtime": "llama.cpp 1.0.0",
+    "server_args": [
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8766",
+      "--alias",
+      "qwen-navigation",
+      "-c",
+      "2048",
+      "-np",
+      "1"
+    ],
+    "sampling": {
+      "temperature": 0,
+      "seed": 42,
+      "max_tokens": 32,
+      "response_format": {
+        "type": "json_schema",
+        "json_schema": {
+          "name": "action",
+          "schema": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "enum": [
+                  "UP",
+                  "RIGHT",
+                  "DOWN",
+                  "LEFT",
+                  "INTERACT",
+                  "LEAVE"
+                ]
+              }
+            },
+            "required": [
+              "name"
+            ],
+            "additionalProperties": false
+          }
+        }
+      }
+    }
+  },
+  "startup_s": 1.1949997090014222,
+  "inflight": false,
+  "ending": "horizon",
+  "end_hash": "57978aa306a213732d1cafca713917d6bc640b95ca1c4b4aa0432a389393bee7",
+  "seconds": 5.710651000001235,
+  "final": {
+    "state": "57978aa306a213732d1cafca713917d6bc640b95ca1c4b4aa0432a389393bee7",
+    "position": [
+      3,
+      4
+    ],
+    "collected": [
+      [
+        2,
+        3
+      ]
+    ],
+    "door_open": false,
+    "powered": false,
+    "crates": [],
+    "ending": "active",
+    "budget": 47,
+    "physical": "REACHABLE",
+    "distance": 47,
+    "witness": [
+      "DOWN",
+      "RIGHT",
+      "RIGHT",
+      "RIGHT",
+      "RIGHT",
+      "RIGHT",
+      "RIGHT",
+      "UP",
+      "UP",
+      "UP",
+      "UP",
+      "LEFT",
+      "LEFT",
+      "RIGHT",
+      "RIGHT",
+      "DOWN",
+      "DOWN",
+      "DOWN",
+      "DOWN",
+      "LEFT",
+      "LEFT",
+      "LEFT",
+      "LEFT",
+      "LEFT",
+      "LEFT",
+      "LEFT",
+      "INTERACT",
+      "RIGHT",
+      "RIGHT",
+      "RIGHT",
+      "RIGHT",
+      "RIGHT",
+      "RIGHT",
+      "RIGHT",
+      "UP",
+      "UP",
+      "UP",
+      "UP",
+      "LEFT",
+      "LEFT",
+      "LEFT",
+      "LEFT",
+      "DOWN",
+      "DOWN",
+      "INTERACT",
+      "RIGHT",
+      "RIGHT"
+    ],
+    "slack": 0,
+    "feasible": true,
+    "expanded": 79,
+    "node_limit": 50000,
+    "seconds": 0.0002952499999082647,
+    "reason": "goal",
+    "verified": true
+  }
+}

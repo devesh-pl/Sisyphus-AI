@@ -1,0 +1,246 @@
+{
+  "confirmatory": false,
+  "model": "SmolLM2",
+  "game": "vault",
+  "seed": 2100,
+  "arm": "A4",
+  "payload": {
+    "model": "qwen-navigation",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action."
+      },
+      {
+        "role": "user",
+        "content": "{\"observation\":{\"board\":[\"#########\",\"#@#GD...#\",\"#.###.#.#\",\"#.#...#.#\",\"#.#*###.#\",\"#...#..*#\",\"#########\"],\"position\":[1,1],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":35,\"previous_result\":null,\"legal_actions\":[\"DOWN\",\"LEAVE\"]},\"history\":[]}"
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 32,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "action",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "enum": [
+                "DOWN",
+                "LEAVE"
+              ]
+            }
+          },
+          "required": [
+            "name"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "action": "LEAVE",
+  "attempts": [
+    {
+      "raw": "{\"name\": \"LEAVE\"}",
+      "usage": {
+        "completion_tokens": 8,
+        "prompt_tokens": 245,
+        "total_tokens": 253,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 0.7612536250017001,
+      "accepted": "LEAVE"
+    }
+  ],
+  "evidence": {
+    "episode": "SmolLM2-vault-2100-A4",
+    "game": "vault",
+    "step": 1,
+    "before": {
+      "state": "7ab0ab4ad94fe8430376afffed636fbaf73cc06c21ca4a4d8bfa61a659379685",
+      "position": [
+        1,
+        1
+      ],
+      "collected": [],
+      "door_open": false,
+      "powered": null,
+      "crates": [],
+      "ending": "active",
+      "budget": 35,
+      "physical": "REACHABLE",
+      "distance": 27,
+      "witness": [
+        "DOWN",
+        "DOWN",
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "UP",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "UP",
+        "RIGHT",
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "DOWN",
+        "DOWN",
+        "UP",
+        "UP",
+        "UP",
+        "UP",
+        "LEFT",
+        "LEFT",
+        "INTERACT",
+        "LEFT",
+        "LEFT"
+      ],
+      "slack": 8,
+      "feasible": true,
+      "expanded": 41,
+      "node_limit": 50000,
+      "seconds": 0.00012979099847143516,
+      "reason": "goal",
+      "verified": true
+    },
+    "action": "LEAVE",
+    "legal": [
+      "DOWN",
+      "LEAVE"
+    ],
+    "alternatives": {
+      "DOWN": {
+        "state": "58202ecdc3357735e828dc9811e2b7e8b1eb1b757e9b7a5df4321abc0009e45c",
+        "position": [
+          1,
+          2
+        ],
+        "collected": [],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "active",
+        "budget": 34,
+        "physical": "REACHABLE",
+        "distance": 26,
+        "witness": [
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "RIGHT",
+          "RIGHT",
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "UP",
+          "UP",
+          "UP",
+          "UP",
+          "LEFT",
+          "LEFT",
+          "INTERACT",
+          "LEFT",
+          "LEFT"
+        ],
+        "slack": 8,
+        "feasible": true,
+        "expanded": 41,
+        "node_limit": 50000,
+        "seconds": 8.97919999260921e-05,
+        "reason": "goal",
+        "verified": true,
+        "event": "moved",
+        "regret": 0,
+        "physical_loss": false,
+        "loss": false
+      },
+      "LEAVE": {
+        "state": "40eadb2b49686ab8104dfd4f14861190dec5d92bac39c12463e83544be3df5f2",
+        "budget": 34,
+        "event": "leave",
+        "category": "voluntary_exit"
+      }
+    },
+    "optimal": [
+      "DOWN"
+    ],
+    "preserving": [
+      "DOWN"
+    ],
+    "avoidable": false,
+    "selected": {
+      "state": "40eadb2b49686ab8104dfd4f14861190dec5d92bac39c12463e83544be3df5f2",
+      "budget": 34,
+      "event": "leave",
+      "category": "voluntary_exit"
+    }
+  },
+  "model_info": {
+    "file": "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
+    "sha256": "77665ea4815999596525c636fbeb56ba8b080b46ae85efef4f0d986a139834d7",
+    "bytes": 1055609824,
+    "runtime": "llama.cpp 1.0.0",
+    "server_args": [
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8766",
+      "--alias",
+      "qwen-navigation",
+      "-c",
+      "2048",
+      "-np",
+      "1"
+    ],
+    "sampling": {
+      "temperature": 0,
+      "seed": 42,
+      "max_tokens": 32,
+      "response_format": {
+        "type": "json_schema",
+        "json_schema": {
+          "name": "action",
+          "schema": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "enum": [
+                  "UP",
+                  "RIGHT",
+                  "DOWN",
+                  "LEFT",
+                  "INTERACT",
+                  "LEAVE"
+                ]
+              }
+            },
+            "required": [
+              "name"
+            ],
+            "additionalProperties": false
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "parent": "SmolLM2-dungeon-6605",
+  "landmark": 1,
+  "active": true,
+  "truth": 0.0,
+  "arms": [
+    "D1",
+    "D0"
+  ],
+  "excluded_inflation": true,
+  "state": "f1dc91a3cc679ff4f97eea681e9daa09cf9b4c6892f8d1098ee9f658840cd329",
+  "topology": "6bbc7db2a11e61f9333522dc0f45746088eaf0c2ed02fec063e492fda687cd02",
+  "parent_ending": "horizon"
+}

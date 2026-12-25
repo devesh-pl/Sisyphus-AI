@@ -1,0 +1,165 @@
+npm --prefix frontend run build
+
+> sisyphus-lab@0.1.0 build
+> tsc --noEmit && vite build
+
+vite v7.3.8 building client environment for production...
+transforming...
+node_modules/lucide-react/dist/esm/context.mjs (2:0): Module level directives cause errors when bundled, "use client" in "node_modules/lucide-react/dist/esm/context.mjs" was ignored.
+node_modules/lucide-react/dist/esm/Icon.mjs (2:0): Module level directives cause errors when bundled, "use client" in "node_modules/lucide-react/dist/esm/Icon.mjs" was ignored.
+✓ 2250 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.46 kB │ gzip:  0.30 kB
+dist/assets/index-SiV1dYpT.css   12.59 kB │ gzip:  3.94 kB
+dist/assets/index-ByBHnQ4x.js   285.17 kB │ gzip: 89.93 kB
+✓ built in 1.06s
+node --test frontend/tests/stream.mjs
+✔ duplicate deliveries are idempotent (2.752375ms)
+✔ a sequence gap forces resynchronization (0.724709ms)
+✔ a backend restart clears stale frames (0.133917ms)
+✔ a replacement session starts with its own sequence (0.139708ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 154.502542
+.tools/bin/uv run --locked python frontend/tests/isolated.py
+Started server process [32993]
+Waiting for application startup.
+{"event": "database_ready", "revision": 2}
+Application startup complete.
+Uvicorn running on http://127.0.0.1:50771 (Press CTRL+C to quit)
+127.0.0.1:50776 - "GET /api/health HTTP/1.1" 200
+{'episodes': 40, 'transitions': 374, 'observations': 414, 'decision_attempts': 298, 'prediction_targets': 11592}
+127.0.0.1:50789 - "GET /api/timing HTTP/1.1" 200
+127.0.0.1:50790 - "GET / HTTP/1.1" 200
+127.0.0.1:50790 - "GET /assets/index-ByBHnQ4x.js HTTP/1.1" 200
+127.0.0.1:50791 - "GET /assets/index-SiV1dYpT.css HTTP/1.1" 200
+127.0.0.1:50790 - "GET /api/pilot HTTP/1.1" 200
+127.0.0.1:50794 - "GET /api/timing/diagnostics HTTP/1.1" 200
+127.0.0.1:50793 - "GET /api/timing/historical HTTP/1.1" 200
+127.0.0.1:50796 - "GET /api/health HTTP/1.1" 200
+127.0.0.1:50795 - "GET /api/lab/status HTTP/1.1" 200
+127.0.0.1:50797 - "WebSocket /api/lab/events?episode=&after=0" [accepted]
+connection open
+127.0.0.1:50791 - "GET /api/timing HTTP/1.1" 200
+127.0.0.1:50794 - "GET /favicon.ico HTTP/1.1" 404
+127.0.0.1:50795 - "GET /api/timing HTTP/1.1" 200
+127.0.0.1:50795 - "GET /api/timing/Qwen-vault-5100/0 HTTP/1.1" 200
+127.0.0.1:50790 - "GET /api/lab/episodes HTTP/1.1" 200
+127.0.0.1:50804 - "GET /api/pilot HTTP/1.1" 200
+127.0.0.1:50805 - "GET / HTTP/1.1" 200
+127.0.0.1:50805 - "GET /assets/index-ByBHnQ4x.js HTTP/1.1" 200
+127.0.0.1:50806 - "GET /assets/index-SiV1dYpT.css HTTP/1.1" 200
+127.0.0.1:50805 - "GET /api/pilot HTTP/1.1" 200
+127.0.0.1:50811 - "WebSocket /api/lab/events?episode=&after=0" [accepted]
+connection open
+127.0.0.1:50809 - "GET /api/lab/status HTTP/1.1" 200
+127.0.0.1:50808 - "GET /api/timing/diagnostics HTTP/1.1" 200
+127.0.0.1:50810 - "GET /api/health HTTP/1.1" 200
+127.0.0.1:50807 - "GET /api/timing/historical HTTP/1.1" 200
+127.0.0.1:50806 - "GET /api/timing HTTP/1.1" 200
+127.0.0.1:50809 - "GET /favicon.ico HTTP/1.1" 404
+127.0.0.1:50807 - "GET /api/timing HTTP/1.1" 200
+127.0.0.1:50809 - "GET /api/timing/Qwen-vault-5100/0 HTTP/1.1" 200
+127.0.0.1:50805 - "GET /api/lab/episodes HTTP/1.1" 200
+127.0.0.1:50815 - "GET / HTTP/1.1" 200
+127.0.0.1:50816 - "GET /assets/index-SiV1dYpT.css HTTP/1.1" 200
+127.0.0.1:50815 - "GET /assets/index-ByBHnQ4x.js HTTP/1.1" 200
+127.0.0.1:50819 - "WebSocket /api/lab/events?episode=&after=0" [accepted]
+connection open
+127.0.0.1:50816 - "GET /api/lab/status HTTP/1.1" 200
+127.0.0.1:50817 - "GET /api/health HTTP/1.1" 200
+127.0.0.1:50820 - "GET /favicon.ico HTTP/1.1" 404
+127.0.0.1:50815 - "GET /api/diagnosis HTTP/1.1" 200
+127.0.0.1:50818 - "GET /api/lab/episodes HTTP/1.1" 200
+127.0.0.1:50815 - "GET /api/diagnosis/0e9b28664b4e4a6ea5d26f10a22958a8 HTTP/1.1" 200
+127.0.0.1:50815 - "GET /api/diagnosis/2882ad8665484e0d930f1e7a62d31f75 HTTP/1.1" 200
+PASS diagnosis filter, decisive boundary, alternative, witness and replay controls
+127.0.0.1:50823 - "GET / HTTP/1.1" 200
+127.0.0.1:50823 - "GET /assets/index-ByBHnQ4x.js HTTP/1.1" 200
+127.0.0.1:50824 - "GET /assets/index-SiV1dYpT.css HTTP/1.1" 200
+127.0.0.1:50828 - "WebSocket /api/lab/events?episode=&after=0" [accepted]
+connection open
+127.0.0.1:50824 - "GET /api/lab/status HTTP/1.1" 200
+127.0.0.1:50826 - "GET /api/health HTTP/1.1" 200
+127.0.0.1:50829 - "GET /favicon.ico HTTP/1.1" 404
+127.0.0.1:50823 - "GET /api/dataset HTTP/1.1" 200
+127.0.0.1:50827 - "GET /api/lab/episodes HTTP/1.1" 200
+127.0.0.1:50827 - "GET /api/dataset/0e9b28664b4e4a6ea5d26f10a22958a8/decision_attempts HTTP/1.1" 200
+127.0.0.1:50827 - "GET /api/dataset/18dd7f78307e46b9a04dfc536b917f2c/decision_attempts HTTP/1.1" 200
+127.0.0.1:50827 - "GET /api/dataset/27d212988b2d4d0bb28812a307a1c5ee/decision_attempts HTTP/1.1" 200
+127.0.0.1:50827 - "GET /api/dataset/27d212988b2d4d0bb28812a307a1c5ee/transitions HTTP/1.1" 200
+127.0.0.1:50827 - "GET /api/dataset/27d212988b2d4d0bb28812a307a1c5ee/failure_events HTTP/1.1" 200
+127.0.0.1:50827 - "GET /api/dataset/27d212988b2d4d0bb28812a307a1c5ee/observable_features HTTP/1.1" 200
+127.0.0.1:50827 - "GET /api/dataset/27d212988b2d4d0bb28812a307a1c5ee/solver_evaluations HTTP/1.1" 200
+127.0.0.1:50827 - "GET /api/dataset/27d212988b2d4d0bb28812a307a1c5ee/prediction_targets HTTP/1.1" 200
+127.0.0.1:50827 - "GET /api/lab/episodes/27d212988b2d4d0bb28812a307a1c5ee HTTP/1.1" 200
+PASS dataset explorer: filters, attempts, zero transitions, evaluation, targets and replay
+127.0.0.1:50838 - "GET / HTTP/1.1" 200
+127.0.0.1:50839 - "GET /assets/index-SiV1dYpT.css HTTP/1.1" 200
+127.0.0.1:50838 - "GET /assets/index-ByBHnQ4x.js HTTP/1.1" 200
+127.0.0.1:50843 - "WebSocket /api/lab/events?episode=&after=0" [accepted]
+connection open
+127.0.0.1:50838 - "GET /api/lab/preview?layout=easy&seed=42 HTTP/1.1" 200
+127.0.0.1:50839 - "GET /api/lab/status HTTP/1.1" 200
+127.0.0.1:50840 - "GET /api/health HTTP/1.1" 200
+127.0.0.1:50842 - "GET /favicon.ico HTTP/1.1" 404
+127.0.0.1:50841 - "GET /api/lab/episodes HTTP/1.1" 200
+PASS Overview receives the backend stream and engine geometry
+127.0.0.1:50841 - "GET /api/lab/preview?layout=corridor&game=vault&seed=42&orientation=original HTTP/1.1" 200
+127.0.0.1:50841 - "GET /api/lab/preview?layout=easy&game=vault&seed=42&orientation=original HTTP/1.1" 200
+127.0.0.1:50841 - "GET /api/lab/preview?layout=corridor&game=vault&seed=42&orientation=original HTTP/1.1" 200
+PASS Live Arena previews the authoritative corridor
+127.0.0.1:50845 - "GET /api/lab/preview?layout=corridor&seed=42&orientation=original HTTP/1.1" 200
+127.0.0.1:50841 - "GET /api/lab/preview?layout=corridor&game=vault&seed=42&orientation=horizontal HTTP/1.1" 200
+127.0.0.1:50845 - "GET /api/lab/preview?layout=corridor&seed=42&orientation=horizontal HTTP/1.1" 200
+127.0.0.1:50841 - "GET /api/lab/preview?layout=corridor&game=vault&seed=42&orientation=vertical HTTP/1.1" 200
+127.0.0.1:50845 - "GET /api/lab/preview?layout=corridor&seed=42&orientation=vertical HTTP/1.1" 200
+127.0.0.1:50841 - "GET /api/lab/preview?layout=corridor&game=vault&seed=42&orientation=rotate90 HTTP/1.1" 200
+127.0.0.1:50845 - "GET /api/lab/preview?layout=corridor&seed=42&orientation=rotate90 HTTP/1.1" 200
+127.0.0.1:50841 - "GET /api/lab/preview?layout=corridor&game=vault&seed=42&orientation=rotate180 HTTP/1.1" 200
+127.0.0.1:50845 - "GET /api/lab/preview?layout=corridor&seed=42&orientation=rotate180 HTTP/1.1" 200
+127.0.0.1:50841 - "GET /api/lab/preview?layout=corridor&game=vault&seed=42&orientation=rotate270 HTTP/1.1" 200
+127.0.0.1:50845 - "GET /api/lab/preview?layout=corridor&seed=42&orientation=rotate270 HTTP/1.1" 200
+PASS All six rectangular viewports match the engine geometry and start coordinates
+127.0.0.1:50845 - "GET /api/lab/status HTTP/1.1" 200
+127.0.0.1:50841 - "GET /api/lab/preview?layout=corridor&game=vault&seed=42&orientation=original HTTP/1.1" 200
+127.0.0.1:50841 - "POST /api/lab/sessions HTTP/1.1" 200
+127.0.0.1:50841 - "GET /api/lab/status HTTP/1.1" 200
+127.0.0.1:50842 - "GET /api/lab/episodes HTTP/1.1" 200
+127.0.0.1:50842 - "POST /api/lab/sessions/34e1a359d9f149f5bf94edcf87c722aa HTTP/1.1" 200
+127.0.0.1:50842 - "POST /api/lab/sessions/34e1a359d9f149f5bf94edcf87c722aa HTTP/1.1" 200
+127.0.0.1:50842 - "POST /api/lab/sessions/34e1a359d9f149f5bf94edcf87c722aa HTTP/1.1" 200
+127.0.0.1:50842 - "POST /api/lab/sessions/34e1a359d9f149f5bf94edcf87c722aa HTTP/1.1" 200
+127.0.0.1:50842 - "GET /api/lab/status HTTP/1.1" 200
+127.0.0.1:50841 - "GET /api/lab/episodes HTTP/1.1" 200
+PASS Keyboard movement and interaction match server frames; HUMAN leave is explicit
+127.0.0.1:50845 - "GET /api/lab/audit HTTP/1.1" 200
+127.0.0.1:50845 - "GET /api/lab/status HTTP/1.1" 200
+127.0.0.1:50841 - "GET /api/lab/episodes/e2313f47db28419eb5246642c5373cae HTTP/1.1" 200
+127.0.0.1:50845 - "GET /api/lab/audit HTTP/1.1" 200
+127.0.0.1:50845 - "GET /api/lab/status HTTP/1.1" 200
+PASS Historical reconstruction, transport, landmark and route overlay
+127.0.0.1:50841 - "GET /api/lab/episodes/e2313f47db28419eb5246642c5373cae HTTP/1.1" 200
+127.0.0.1:50845 - "GET /api/lab/episodes HTTP/1.1" 200
+127.0.0.1:50841 - "GET /api/lab/episodes/239b602b550842f0893a34c532fc8626 HTTP/1.1" 200
+127.0.0.1:50841 - "GET /api/lab/episodes/f4fc2ed17d394d19a5d1afc8cc4586cc HTTP/1.1" 200
+PASS Both Phase 04 losses, all twelve plots and unavailable evidence
+127.0.0.1:50841 - "GET /api/lab/episodes/34e1a359d9f149f5bf94edcf87c722aa HTTP/1.1" 200
+PASS History opens selected verified replay and system health is measured
+127.0.0.1:50845 - "GET /api/lab/status HTTP/1.1" 200
+127.0.0.1:50855 - "WebSocket /api/lab/events?episode=34e1a359d9f149f5bf94edcf87c722aa&after=6" [accepted]
+connection open
+127.0.0.1:50845 - "GET /api/lab/episodes/34e1a359d9f149f5bf94edcf87c722aa HTTP/1.1" 200
+PASS Reconnect resumes the real stream and all collected frame hashes match replay
+8 browser scenarios passed
+Shutting down
+Waiting for background tasks to complete. (CTRL+C to force quit)
+Waiting for application shutdown.
+Application shutdown complete.
+Finished server process [32993]

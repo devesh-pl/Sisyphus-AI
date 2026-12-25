@@ -41,6 +41,7 @@ def main():
                 raise RuntimeError("Temporary backend unavailable")
             subprocess.run([sys.executable,"-m","research.dataset","import"],cwd=root,env=env,check=True)
             subprocess.run([sys.executable,"-m","diagnosis.store"],cwd=root,env=env,check=True)
+            subprocess.run(["node","frontend/tests/timing.mjs"],cwd=root,env=env,check=True)
             subprocess.run(["node","frontend/tests/pilot.mjs"],cwd=root,env=env,check=True)
             subprocess.run(["node","frontend/tests/diagnosis.mjs"],cwd=root,env=env,check=True)
             subprocess.run(["node","frontend/tests/dataset.mjs"],cwd=root,env=env,check=True)

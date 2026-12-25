@@ -1,0 +1,11 @@
+category,value,denominator,unit,cohort
+L0/dungeon,1.0,20,fraction,Observed neutral landmarks
+L1/dungeon,1.0,20,fraction,Observed neutral landmarks
+L10/dungeon,1.0,20,fraction,Observed neutral landmarks
+L3/dungeon,1.0,20,fraction,Observed neutral landmarks
+L5/dungeon,1.0,20,fraction,Observed neutral landmarks
+L0/vault,1.0,20,fraction,Observed neutral landmarks
+L1/vault,0.6,20,fraction,Observed neutral landmarks
+L10/vault,0.5,20,fraction,Observed neutral landmarks
+L3/vault,0.6,20,fraction,Observed neutral landmarks
+L5/vault,0.5,20,fraction,Observed neutral landmarks

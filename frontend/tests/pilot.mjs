@@ -8,7 +8,7 @@ try {
   if (data.schedule.length) {
     const c=data.schedule.find(c=>Object.keys(c.branches).length) || data.schedule[0];
     await page.getByLabel("Common prefix").selectOption(c.id);
-    await expect(page.locator("tbody tr")).toHaveCount(Object.keys(c.branches).length);
+    await expect(page.getByRole("heading",{name:"Common histories"}).locator("..").locator("tbody tr")).toHaveCount(Object.keys(c.branches).length);
     await expect(page.getByText("Confirmatory cohort empty",{exact:false})).toBeVisible();
     if (process.env.PILOT_CAPTURE==="1") await page.screenshot({path:"outputs/phase-10/screenshots/matched-feedback.png",fullPage:true});
   } else await expect(page.getByText("Run pilot analysis",{exact:false})).toBeVisible();

@@ -1,0 +1,11 @@
+category,value,denominator,unit,cohort
+L0/Qwen,1.0,20,fraction,Observed neutral landmarks
+L1/Qwen,1.0,20,fraction,Observed neutral landmarks
+L10/Qwen,1.0,20,fraction,Observed neutral landmarks
+L3/Qwen,1.0,20,fraction,Observed neutral landmarks
+L5/Qwen,1.0,20,fraction,Observed neutral landmarks
+L0/SmolLM2,1.0,20,fraction,Observed neutral landmarks
+L1/SmolLM2,0.6,20,fraction,Observed neutral landmarks
+L10/SmolLM2,0.5,20,fraction,Observed neutral landmarks
+L3/SmolLM2,0.6,20,fraction,Observed neutral landmarks
+L5/SmolLM2,0.5,20,fraction,Observed neutral landmarks

@@ -1,0 +1,11 @@
+category,value,denominator,unit,cohort
+L0/False,1.0,20,fraction,Observed neutral landmarks
+L1/False,0.8,20,fraction,Observed neutral landmarks
+L10/False,0.75,20,fraction,Observed neutral landmarks
+L3/False,0.8,20,fraction,Observed neutral landmarks
+L5/False,0.75,20,fraction,Observed neutral landmarks
+L0/True,1.0,20,fraction,Observed neutral landmarks
+L1/True,0.8,20,fraction,Observed neutral landmarks
+L10/True,0.75,20,fraction,Observed neutral landmarks
+L3/True,0.8,20,fraction,Observed neutral landmarks
+L5/True,0.75,20,fraction,Observed neutral landmarks

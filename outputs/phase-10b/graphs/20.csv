@@ -1,0 +1,3 @@
+category,value,denominator,unit,cohort
+False,0.25,20,fraction,Starting histories grouped by reset reachability
+True,0.25,20,fraction,Starting histories grouped by reset reachability

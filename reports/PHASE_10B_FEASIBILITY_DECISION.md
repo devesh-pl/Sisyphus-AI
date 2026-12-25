@@ -1,0 +1,3 @@
+# Scientific feasibility
+
+**REVISE.** Engineering run status: COMPLETE. Observed 40/40 starting histories and 357 matched branches. Earlier L3 yielded 5 complete inflated-neutral pairs on 4 layouts and 0 discordant pairs. The earlier contrasts have poor treatment support because inflation requires earned milestones and many trajectories make no such progress. Immediate departures select the delayed risk sets. Retain voluntary abandonment as the primary outcome. Departure after meaningful gameplay, prediction and transfer require eligible variation and independent layout coverage. No Phase 10B evidence enters the confirmatory dataset. See the timing, policy, resource and target reports for denominators.

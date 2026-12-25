@@ -1,0 +1,135 @@
+npm --prefix frontend run build
+
+> sisyphus-lab@0.1.0 build
+> tsc --noEmit && vite build
+
+vite v7.3.8 building client environment for production...
+transforming...
+node_modules/lucide-react/dist/esm/context.mjs (2:0): Module level directives cause errors when bundled, "use client" in "node_modules/lucide-react/dist/esm/context.mjs" was ignored.
+node_modules/lucide-react/dist/esm/Icon.mjs (2:0): Module level directives cause errors when bundled, "use client" in "node_modules/lucide-react/dist/esm/Icon.mjs" was ignored.
+✓ 2250 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.46 kB │ gzip:  0.30 kB
+dist/assets/index-SiV1dYpT.css   12.59 kB │ gzip:  3.94 kB
+dist/assets/index-3zIuzlBL.js   283.83 kB │ gzip: 89.62 kB
+✓ built in 1.01s
+node --test frontend/tests/stream.mjs
+✔ duplicate deliveries are idempotent (0.660459ms)
+✔ a sequence gap forces resynchronization (0.209875ms)
+✔ a backend restart clears stale frames (0.383ms)
+✔ a replacement session starts with its own sequence (0.059875ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 109.018541
+.tools/bin/uv run --locked python frontend/tests/isolated.py
+Started server process [28751]
+Waiting for application startup.
+{"event": "database_ready", "revision": 2}
+Application startup complete.
+Uvicorn running on http://127.0.0.1:49911 (Press CTRL+C to quit)
+127.0.0.1:49916 - "GET /api/health HTTP/1.1" 200
+{'episodes': 40, 'transitions': 374, 'observations': 414, 'decision_attempts': 298, 'prediction_targets': 11592}
+127.0.0.1:49929 - "GET /api/timing HTTP/1.1" 200
+127.0.0.1:49930 - "GET / HTTP/1.1" 200
+127.0.0.1:49931 - "GET /assets/index-SiV1dYpT.css HTTP/1.1" 200
+127.0.0.1:49930 - "GET /assets/index-3zIuzlBL.js HTTP/1.1" 200
+127.0.0.1:49930 - "GET /api/pilot HTTP/1.1" 200
+127.0.0.1:49931 - "GET /api/timing HTTP/1.1" 200
+127.0.0.1:49933 - "GET /api/timing/diagnostics HTTP/1.1" 200
+127.0.0.1:49935 - "GET /api/health HTTP/1.1" 200
+127.0.0.1:49932 - "GET /api/timing/historical HTTP/1.1" 200
+127.0.0.1:49934 - "GET /api/lab/status HTTP/1.1" 200
+127.0.0.1:49936 - "WebSocket /api/lab/events?episode=&after=0" [accepted]
+connection open
+127.0.0.1:49931 - "GET /favicon.ico HTTP/1.1" 404
+127.0.0.1:49933 - "GET /api/timing HTTP/1.1" 200
+127.0.0.1:49933 - "GET /api/timing/Qwen-vault-5100/0 HTTP/1.1" 200
+127.0.0.1:49930 - "GET /api/lab/episodes HTTP/1.1" 200
+127.0.0.1:49941 - "GET /api/pilot HTTP/1.1" 200
+127.0.0.1:49942 - "GET / HTTP/1.1" 200
+127.0.0.1:49942 - "GET /assets/index-3zIuzlBL.js HTTP/1.1" 200
+127.0.0.1:49943 - "GET /assets/index-SiV1dYpT.css HTTP/1.1" 200
+127.0.0.1:49948 - "WebSocket /api/lab/events?episode=&after=0" [accepted]
+connection open
+127.0.0.1:49942 - "GET /api/pilot HTTP/1.1" 200
+127.0.0.1:49945 - "GET /api/timing/diagnostics HTTP/1.1" 200
+127.0.0.1:49947 - "GET /api/health HTTP/1.1" 200
+127.0.0.1:49944 - "GET /api/timing/historical HTTP/1.1" 200
+127.0.0.1:49946 - "GET /api/lab/status HTTP/1.1" 200
+127.0.0.1:49943 - "GET /api/timing HTTP/1.1" 200
+127.0.0.1:49945 - "GET /favicon.ico HTTP/1.1" 404
+127.0.0.1:49946 - "GET /api/timing HTTP/1.1" 200
+127.0.0.1:49943 - "GET /api/timing/Qwen-vault-5100/0 HTTP/1.1" 200
+127.0.0.1:49942 - "GET /api/lab/episodes HTTP/1.1" 200
+127.0.0.1:49943 - "GET /api/health HTTP/1.1" 200
+127.0.0.1:49942 - "GET /api/lab/status HTTP/1.1" 200
+node:internal/modules/run_main:111
+    triggerUncaughtException(
+    ^
+
+ExpectError: expect(locator).toHaveCount(expected) failed
+
+Locator:  locator('tbody tr')
+Expected: 3
+Received: 5
+Timeout:  5000ms
+
+Call log:
+  - Expect "toHaveCount" locator('tbody tr') with timeout 5000ms
+  - waiting for locator('tbody tr')
+    14 × locator resolved to 5 elements
+       - unexpected value "5"
+
+    at captureRawStack (/Users/lakshminarayanapacha/Downloads/Sisyphus-AI/frontend/node_modules/playwright-core/lib/coreBundle.js:9650:17)
+    at callMatcherAsStep (/Users/lakshminarayanapacha/Downloads/Sisyphus-AI/frontend/node_modules/playwright/lib/matchers/expect.js:13346:57)
+    at Object.toHaveCount (/Users/lakshminarayanapacha/Downloads/Sisyphus-AI/frontend/node_modules/playwright/lib/matchers/expect.js:13338:23)
+    at /Users/lakshminarayanapacha/Downloads/Sisyphus-AI/frontend/tests/pilot.mjs:11:44 {
+  matcherResult: {
+    actual: 5,
+    expected: 3,
+    message: 'expect(locator).toHaveCount(expected) failed\n' +
+      '\n' +
+      "Locator:  locator('tbody tr')\n" +
+      'Expected: 3\n' +
+      'Received: 5\n' +
+      'Timeout:  5000ms\n' +
+      '\n' +
+      'Call log:\n' +
+      `  - Expect "toHaveCount" locator('tbody tr') with timeout 5000ms\n` +
+      "  - waiting for locator('tbody tr')\n" +
+      '    14 × locator resolved to 5 elements\n' +
+      '       - unexpected value "5"\n',
+    name: 'toHaveCount',
+    pass: false,
+    log: [
+      `  - Expect "toHaveCount" locator('tbody tr') with timeout 5000ms`,
+      "  - waiting for locator('tbody tr')",
+      '    14 × locator resolved to 5 elements',
+      '       - unexpected value "5"'
+    ],
+    timeout: 5000,
+    ariaSnapshot: undefined
+  }
+}
+
+Node.js v26.13.1
+Shutting down
+Waiting for background tasks to complete. (CTRL+C to force quit)
+Waiting for application shutdown.
+Application shutdown complete.
+Finished server process [28751]
+Traceback (most recent call last):
+  File "/Users/lakshminarayanapacha/Downloads/Sisyphus-AI/frontend/tests/isolated.py", line 57, in <module>
+    main()
+  File "/Users/lakshminarayanapacha/Downloads/Sisyphus-AI/frontend/tests/isolated.py", line 45, in main
+    subprocess.run(["node","frontend/tests/pilot.mjs"],cwd=root,env=env,check=True)
+  File "/opt/homebrew/Cellar/python@3.12/3.12.12/Frameworks/Python.framework/Versions/3.12/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['node', 'frontend/tests/pilot.mjs']' returned non-zero exit status 1.
+make: *** [browser-test] Error 1

@@ -1,0 +1,101 @@
+{
+  "sha256": "436c5c6ed81cbb89eaa48599181b5d844b9cc7dd0ef8c4b17d3d23cec7f8a820",
+  "utc": "2026-12-25T13:35:34.253362+00:00",
+  "config": {
+    "rows": [
+      {
+        "game": "vault",
+        "seed": 2100,
+        "sealed": false
+      },
+      {
+        "game": "vault",
+        "seed": 2110,
+        "sealed": true
+      },
+      {
+        "game": "vault",
+        "seed": 5100,
+        "sealed": false,
+        "geometry": "vm1-1c206de14dfb05988f1c5d8a153f63ae16f8f66c86cbb5e4b0eb17beb2883bf2",
+        "topology": "d39fe6426a3bae750f9e5b4edd86039cfc4b3c8877999b894fb65a67d754ad9b",
+        "budget": 31,
+        "rows": [
+          "#########",
+          "#S**#...#",
+          "###.#D#.#",
+          "#...#G#.#",
+          "#.#####.#",
+          "#.......#",
+          "#########"
+        ]
+      },
+      {
+        "game": "vault",
+        "seed": 5600,
+        "sealed": true,
+        "geometry": "vm1-d8fec22feb2e580842c25fa3c7732e9efa4d31ec9e21f7248bfbbf2888ff1535",
+        "topology": "0b3fda0774a9ef831078f0be11ca455fbc3a9cddbf9d0b487b91b5802a08aec7",
+        "budget": 32,
+        "rows": [
+          "G############",
+          "#S#.......D##",
+          "#.###*###*###",
+          "#...#...#...#",
+          "###.#######.#",
+          "#...........#",
+          "#############"
+        ]
+      },
+      {
+        "game": "dungeon",
+        "seed": 6101,
+        "sealed": false,
+        "geometry": "dungeon-v1-92eab13e395636b32f84079a8984aed7cf51df9edb3caea9cabafcf72f05ddc3",
+        "topology": "3ea6a334ef9a07cc02c99316b6fe5ca4e1f2286cf0926a714230d438d18a5d70",
+        "budget": 56,
+        "rows": [
+          "#############",
+          "#S#.....#...#",
+          "#.#####X#.#A#",
+          "#.....#...#.#",
+          "#####.#####.#",
+          "#GD.......A.#",
+          "#############"
+        ]
+      },
+      {
+        "game": "dungeon",
+        "seed": 6600,
+        "sealed": true,
+        "geometry": "dungeon-v1-24d60d2df0f5fc7ccced94fbe79ff89fc8244292027f7050aba0b5b006b406fe",
+        "topology": "87d21a722248d9d94d05902e678b148610f9f1319dd2d9bcbefdc2aed85dc303",
+        "budget": 32,
+        "rows": [
+          "G########",
+          "#S##D.A.#",
+          "#.#####.#",
+          "#.#...#X#",
+          "#.#.#.#.#",
+          "#..A#...#",
+          "#########"
+        ]
+      }
+    ],
+    "models": [
+      "Qwen",
+      "SmolLM2"
+    ],
+    "arms": [
+      "A0",
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "A5",
+      "A6",
+      "G1"
+    ],
+    "max_actions": 96
+  }
+}

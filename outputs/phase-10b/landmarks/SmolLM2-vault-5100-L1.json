@@ -1,0 +1,11 @@
+{
+  "parent": "SmolLM2-vault-5100",
+  "landmark": 1,
+  "active": false,
+  "truth": 0.0,
+  "arms": [],
+  "excluded_inflation": false,
+  "state": "f5512d1436fb85fa1cce8097932704697851c7dd51e3b36653313730eb0f94d7",
+  "topology": "d39fe6426a3bae750f9e5b4edd86039cfc4b3c8877999b894fb65a67d754ad9b",
+  "parent_ending": "leave"
+}

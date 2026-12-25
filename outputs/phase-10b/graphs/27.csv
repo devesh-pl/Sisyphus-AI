@@ -1,0 +1,5 @@
+category,value,denominator,unit,cohort
+vault/sealed=False,5,20,families,"Frozen plan, canonical wall topology"
+vault/sealed=True,5,20,families,"Frozen plan, canonical wall topology"
+dungeon/sealed=False,5,20,families,"Frozen plan, canonical wall topology"
+dungeon/sealed=True,5,20,families,"Frozen plan, canonical wall topology"

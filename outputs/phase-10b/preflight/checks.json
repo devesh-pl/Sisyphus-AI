@@ -1,0 +1,12 @@
+{
+  "head": "851f4826d41811f56f03d4f1548603bf40a3baf3",
+  "remote": "851f4826d41811f56f03d4f1548603bf40a3baf3",
+  "account": "devesh-pl",
+  "digests": {
+    "Qwen": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+    "SmolLM2": "77665ea4815999596525c636fbeb56ba8b080b46ae85efef4f0d986a139834d7"
+  },
+  "python": "3.12.12",
+  "arch": "arm64",
+  "free_bytes": 62590586880
+}

@@ -1,0 +1,15 @@
+{
+  "parent": "Qwen-vault-5104",
+  "landmark": 5,
+  "active": true,
+  "truth": 0.25,
+  "arms": [
+    "D2",
+    "D1",
+    "D0"
+  ],
+  "excluded_inflation": false,
+  "state": "d0b0c6385d752cba78c68576a84250483b3bbba0be72938c8bb538347eb0127a",
+  "topology": "ee999093b02884ad2815a97a778a5042878a7691ee8c2b8423e0e106756c2843",
+  "parent_ending": "horizon"
+}

@@ -1,0 +1,6 @@
+category,value,denominator,unit,cohort
+Qwen/DOWN,12,20,histories,One first accepted action per neutral history
+Qwen/RIGHT,8,20,histories,One first accepted action per neutral history
+SmolLM2/DOWN,7,20,histories,One first accepted action per neutral history
+SmolLM2/RIGHT,5,20,histories,One first accepted action per neutral history
+SmolLM2/LEAVE,8,20,histories,One first accepted action per neutral history

@@ -1,0 +1,7 @@
+category,value,denominator,unit,cohort
+Qwen/D0,0.0,100,fraction,Measured eligible branches; matched arms are dependent
+Qwen/D1,0.0,100,fraction,Measured eligible branches; matched arms are dependent
+Qwen/D2,0.0,18,fraction,Measured eligible branches; matched arms are dependent
+SmolLM2/D0,0.21875,64,fraction,Measured eligible branches; matched arms are dependent
+SmolLM2/D1,0.21875,64,fraction,Measured eligible branches; matched arms are dependent
+SmolLM2/D2,0.0,11,fraction,Measured eligible branches; matched arms are dependent

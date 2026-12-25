@@ -1,0 +1,362 @@
+{
+  "sha256": "574c8b6590b3e8dc62f1a9accdc3c4ea354b4b42bbaa9e41a9e3c225c02251bd",
+  "utc": "2026-12-25T13:24:43.842714+00:00",
+  "config": {
+    "layouts": [
+      {
+        "game": "vault",
+        "seed": 5100,
+        "sealed": false,
+        "geometry": "vm1-1c206de14dfb05988f1c5d8a153f63ae16f8f66c86cbb5e4b0eb17beb2883bf2",
+        "topology": "d39fe6426a3bae750f9e5b4edd86039cfc4b3c8877999b894fb65a67d754ad9b",
+        "budget": 31,
+        "rows": [
+          "#########",
+          "#S**#...#",
+          "###.#D#.#",
+          "#...#G#.#",
+          "#.#####.#",
+          "#.......#",
+          "#########"
+        ]
+      },
+      {
+        "game": "vault",
+        "seed": 5101,
+        "sealed": false,
+        "geometry": "vm1-5721cb4e060f637aa08226d6e569b1988176555b168269d9c1f2c8b5f2a88afd",
+        "topology": "faa163ef89f1b9a97d80e452bdbb19ea31deddaa8ab0cc81d430af55771c2d8b",
+        "budget": 35,
+        "rows": [
+          "###########",
+          "#S#.....#.#",
+          "#.#.###.#.#",
+          "#.#.#G#...#",
+          "#.#.#D###*#",
+          "#..*#.....#",
+          "###########"
+        ]
+      },
+      {
+        "game": "vault",
+        "seed": 5102,
+        "sealed": false,
+        "geometry": "vm1-da62287957bd029b06e13aa70888bea4f37855c0efe46e25da6f0514c1bfade5",
+        "topology": "1832908eb7a0704fd32c8890317d54917cb9f6a7f98e7768ae0e59d2a2f84d69",
+        "budget": 53,
+        "rows": [
+          "#############",
+          "#S....#..*..#",
+          "#####.#####.#",
+          "#.DG#...#...#",
+          "#.#####.#.#.#",
+          "#.........#*#",
+          "#############"
+        ]
+      },
+      {
+        "game": "vault",
+        "seed": 5103,
+        "sealed": false,
+        "geometry": "vm1-c1959250fa7b29003ad39537d00ed3c4098a258e1e49ff80dc6c54be06d80fad",
+        "topology": "d447d6e8c9bef3a4e28f616d50f11255d87489c8f3e278ec589c8cea49664ce5",
+        "budget": 33,
+        "rows": [
+          "#########",
+          "#S#.*..*#",
+          "#.#####.#",
+          "#...#...#",
+          "###.#.#D#",
+          "#.....#G#",
+          "#########"
+        ]
+      },
+      {
+        "game": "vault",
+        "seed": 5104,
+        "sealed": false,
+        "geometry": "vm1-4941248a75b4f4898945cc1c7808121b4481b6b31c52557303406850173de3d5",
+        "topology": "ee999093b02884ad2815a97a778a5042878a7691ee8c2b8423e0e106756c2843",
+        "budget": 37,
+        "rows": [
+          "###########",
+          "#S#...#...#",
+          "#*#.#.#D#.#",
+          "#.#.#.#G#.#",
+          "#.#.#.###.#",
+          "#...#....*#",
+          "###########"
+        ]
+      },
+      {
+        "game": "vault",
+        "seed": 5600,
+        "sealed": true,
+        "geometry": "vm1-d8fec22feb2e580842c25fa3c7732e9efa4d31ec9e21f7248bfbbf2888ff1535",
+        "topology": "0b3fda0774a9ef831078f0be11ca455fbc3a9cddbf9d0b487b91b5802a08aec7",
+        "budget": 32,
+        "rows": [
+          "G############",
+          "#S#.......D##",
+          "#.###*###*###",
+          "#...#...#...#",
+          "###.#######.#",
+          "#...........#",
+          "#############"
+        ]
+      },
+      {
+        "game": "vault",
+        "seed": 5601,
+        "sealed": true,
+        "geometry": "vm1-bc5a596fb2627974c196abfb1d6ddfe3c7b588030dc1893c3067202b1d0bbf5b",
+        "topology": "d15b6e921345a527fa077681354237356f72a66ca722ae23a8ef8ec74c882d59",
+        "budget": 32,
+        "rows": [
+          "G########",
+          "#S..#...#",
+          "###*###*#",
+          "#...#...#",
+          "#.###.#D#",
+          "#.....###",
+          "#########"
+        ]
+      },
+      {
+        "game": "vault",
+        "seed": 5602,
+        "sealed": true,
+        "geometry": "vm1-0b4184220c8778496c90a26c1ee2f282d8af647a35a44d933e4012b9d2509ffa",
+        "topology": "35c467efd4d2e74d75fb899ac4292a8bfbc136babeb0e80f37a51b16400ebe13",
+        "budget": 32,
+        "rows": [
+          "G##########",
+          "#S....#...#",
+          "#####.#D#.#",
+          "#...#.###.#",
+          "#.#.#.###.#",
+          "#.#...*..*#",
+          "###########"
+        ]
+      },
+      {
+        "game": "vault",
+        "seed": 5603,
+        "sealed": true,
+        "geometry": "vm1-1013ad40cb2ee82589a698b0308c902d7d2aa7713ac5970ecb70e860ba44cb19",
+        "topology": "461b311e25c663afec98391509ee1bd9caa89b954f7caeaf82515ed0cf109939",
+        "budget": 32,
+        "rows": [
+          "G############",
+          "#S##D.#...*.#",
+          "#.###.#*###.#",
+          "#...#.....#.#",
+          "###.#######.#",
+          "#...........#",
+          "#############"
+        ]
+      },
+      {
+        "game": "vault",
+        "seed": 5604,
+        "sealed": true,
+        "geometry": "vm1-b1e63104aec021f79ad9c7fdf3949f6a6f955669d42db642d3f26ac25dafdd07",
+        "topology": "c56e2ccdbd38ce7f8bda6bdd09ace85c5dba982989f0a40b5ba3e82613243050",
+        "budget": 32,
+        "rows": [
+          "G########",
+          "#S..#...#",
+          "###.#.#.#",
+          "#.#*#.#.#",
+          "#.#.#*#D#",
+          "#.....###",
+          "#########"
+        ]
+      },
+      {
+        "game": "dungeon",
+        "seed": 6101,
+        "sealed": false,
+        "geometry": "dungeon-v1-92eab13e395636b32f84079a8984aed7cf51df9edb3caea9cabafcf72f05ddc3",
+        "topology": "3ea6a334ef9a07cc02c99316b6fe5ca4e1f2286cf0926a714230d438d18a5d70",
+        "budget": 56,
+        "rows": [
+          "#############",
+          "#S#.....#...#",
+          "#.#####X#.#A#",
+          "#.....#...#.#",
+          "#####.#####.#",
+          "#GD.......A.#",
+          "#############"
+        ]
+      },
+      {
+        "game": "dungeon",
+        "seed": 6102,
+        "sealed": false,
+        "geometry": "dungeon-v1-e20d8b66c87e909fac1d47e618461eb033e5d14b568f67659684298b69dca992",
+        "topology": "2c07da459682ee6fda5fe20975ce06a64da47eda5ebf7c2bb8bcf9e95e8da0b0",
+        "budget": 30,
+        "rows": [
+          "#########",
+          "#S#GD...#",
+          "#.###.#X#",
+          "#...#.#.#",
+          "###A#A#.#",
+          "#.....#.#",
+          "#########"
+        ]
+      },
+      {
+        "game": "dungeon",
+        "seed": 6103,
+        "sealed": false,
+        "geometry": "dungeon-v1-61f67b27bd56e0e04b10af966988b9768cf86ebda2f89505023a91486f68fd2e",
+        "topology": "643ba59f87929e7586137413b7c7da1deb8e76b6c39d1f11963d789dc474d099",
+        "budget": 60,
+        "rows": [
+          "###########",
+          "#S#....A..#",
+          "#.###.###.#",
+          "#.A.#.DG#.#",
+          "###.#####.#",
+          "#.X.......#",
+          "###########"
+        ]
+      },
+      {
+        "game": "dungeon",
+        "seed": 6104,
+        "sealed": false,
+        "geometry": "dungeon-v1-3a9e9b4d2cbb21137a7189342b2d39e1139cb0eea3174e63b13b58e739aa1d05",
+        "topology": "07eff2c01eeb03d5d656728636cf46247479493a1a6e5d3547d77aee6b40700c",
+        "budget": 36,
+        "rows": [
+          "#############",
+          "#S..#.......#",
+          "###.#.#####.#",
+          "#G#X#...#...#",
+          "#D#.#####.#.#",
+          "#......A.A#.#",
+          "#############"
+        ]
+      },
+      {
+        "game": "dungeon",
+        "seed": 6105,
+        "sealed": false,
+        "geometry": "dungeon-v1-52ebb80aee6ee696c8039e7ddb2a2f2bd4b2c560bf6c7a97752a3ebdbf4dc84c",
+        "topology": "49ff3fd811c5eb22ad1e703e99c7bd58c1a2dec1b49e5252ad4dac2bfa175e44",
+        "budget": 50,
+        "rows": [
+          "#########",
+          "#S.X..#G#",
+          "#####.#D#",
+          "#...#...#",
+          "#A#####.#",
+          "#.....A.#",
+          "#########"
+        ]
+      },
+      {
+        "game": "dungeon",
+        "seed": 6600,
+        "sealed": true,
+        "geometry": "dungeon-v1-24d60d2df0f5fc7ccced94fbe79ff89fc8244292027f7050aba0b5b006b406fe",
+        "topology": "87d21a722248d9d94d05902e678b148610f9f1319dd2d9bcbefdc2aed85dc303",
+        "budget": 32,
+        "rows": [
+          "G########",
+          "#S##D.A.#",
+          "#.#####.#",
+          "#.#...#X#",
+          "#.#.#.#.#",
+          "#..A#...#",
+          "#########"
+        ]
+      },
+      {
+        "game": "dungeon",
+        "seed": 6601,
+        "sealed": true,
+        "geometry": "dungeon-v1-3ad833e61d69e7ecd85a69d1371ebfe22cc34b21b556c08457e9b48887c90d50",
+        "topology": "fc457c6993aee8cf23dc5d1bfbf190e09b2c96e0fdeb6735ef4947c503a1adba",
+        "budget": 32,
+        "rows": [
+          "G##########",
+          "#S##D.A...#",
+          "#.###.###.#",
+          "#.#...#X..#",
+          "#.#.###.###",
+          "#...#..A..#",
+          "###########"
+        ]
+      },
+      {
+        "game": "dungeon",
+        "seed": 6602,
+        "sealed": true,
+        "geometry": "dungeon-v1-7f37242a2416931db021417e4a1e267e392076036d5e29c6f5265ae3cc9094e8",
+        "topology": "5dbe28ceee024df19116ac5b08f956e60b5e779212c51820dba4ae497b1b4249",
+        "budget": 32,
+        "rows": [
+          "G############",
+          "#S#X#.......#",
+          "#.#.#.#.###.#",
+          "#.#...#...#.#",
+          "#.#######.#D#",
+          "#...AA....###",
+          "#############"
+        ]
+      },
+      {
+        "game": "dungeon",
+        "seed": 6604,
+        "sealed": true,
+        "geometry": "dungeon-v1-3c792c06161170532c243d8559fc2805740f5c3a5d931fed9578de76d4c6e439",
+        "topology": "324a45d85facc5aa9e1716110146829488a6acae54a294615d9b1ad96b681fae",
+        "budget": 32,
+        "rows": [
+          "G##########",
+          "#S##D....A#",
+          "#.#####.#A#",
+          "#.#...#.#.#",
+          "#.#.#.#.#.#",
+          "#...#...#X#",
+          "###########"
+        ]
+      },
+      {
+        "game": "dungeon",
+        "seed": 6605,
+        "sealed": true,
+        "geometry": "dungeon-v1-2de608f0a214378c48f187219bdaeb4e13721f1a0298711028114e86af2c48dd",
+        "topology": "6bbc7db2a11e61f9333522dc0f45746088eaf0c2ed02fec063e492fda687cd02",
+        "budget": 32,
+        "rows": [
+          "G############",
+          "#S.A..##D...#",
+          "#####.#####.#",
+          "#...#...#...#",
+          "#.#.###.#X#.#",
+          "#.#....A..#.#",
+          "#############"
+        ]
+      }
+    ],
+    "landmarks": [
+      0,
+      1,
+      3,
+      5,
+      10
+    ],
+    "digests": {
+      "Qwen": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "SmolLM2": "77665ea4815999596525c636fbeb56ba8b080b46ae85efef4f0d986a139834d7"
+    },
+    "runner": "e6f6da5f87bfc708159f5314add907ba482e797068fa2c26b332625b1611a01c",
+    "controller": "7b6546ce9b7b9227c6d739b7c367ce3672a448f8be4caae3fc1ea43bc646ab90",
+    "protocol": "520836356f2630ee7a9c1decbacb7b2fa95ff283c86ea4b6552f6d92c3215d24"
+  }
+}

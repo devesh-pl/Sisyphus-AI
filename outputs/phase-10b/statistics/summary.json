@@ -1,0 +1,425 @@
+{
+  "confirmatory": false,
+  "assigned": 40,
+  "recorded": 40,
+  "branches": 357,
+  "landmarks": {
+    "L0": {
+      "flow": {
+        "assigned": 40,
+        "active": 40,
+        "inapplicable_D2": 40
+      },
+      "arms": {
+        "D0": {
+          "horizon": 30,
+          "leave": 10,
+          "immediate_from_reset": 10
+        },
+        "D1": {
+          "horizon": 30,
+          "leave": 10,
+          "immediate_from_reset": 10
+        }
+      },
+      "composition": {
+        "Qwen/dungeon": 10,
+        "Qwen/vault": 10,
+        "SmolLM2/dungeon": 10,
+        "SmolLM2/vault": 10
+      },
+      "contrasts": {
+        "D1-D0": {
+          "assigned": 40,
+          "complete": 40,
+          "layouts": 20,
+          "discordant": 0,
+          "layout_difference": 0,
+          "observed_difference": 0,
+          "bounds": [
+            -0.6073614619083052,
+            0.6073614619083052
+          ]
+        }
+      },
+      "policy_at_10": {
+        "D0": {
+          "0": 30,
+          "1": 10
+        },
+        "D1": {
+          "0": 30,
+          "1": 10
+        },
+        "D2": {
+          "0": 30,
+          "1": 10
+        }
+      }
+    },
+    "L1": {
+      "flow": {
+        "assigned": 40,
+        "active": 32,
+        "inapplicable_D2": 30,
+        "excluded_leave": 8
+      },
+      "arms": {
+        "D0": {
+          "horizon": 30,
+          "leave": 2,
+          "after_gameplay": 2
+        },
+        "D1": {
+          "horizon": 30,
+          "leave": 2,
+          "after_gameplay": 2
+        },
+        "D2": {
+          "horizon": 2
+        }
+      },
+      "composition": {
+        "Qwen/dungeon": 10,
+        "Qwen/vault": 10,
+        "SmolLM2/dungeon": 10,
+        "SmolLM2/vault": 2
+      },
+      "contrasts": {
+        "D1-D0": {
+          "assigned": 32,
+          "complete": 32,
+          "layouts": 20,
+          "discordant": 0,
+          "layout_difference": 0,
+          "observed_difference": 0,
+          "bounds": [
+            -0.6073614619083052,
+            0.6073614619083052
+          ]
+        },
+        "D2-D0": {
+          "assigned": 2,
+          "complete": 2,
+          "layouts": 2,
+          "discordant": 0,
+          "layout_difference": 0,
+          "observed_difference": 0,
+          "bounds": [
+            -1,
+            1
+          ]
+        },
+        "D2-D1": {
+          "assigned": 2,
+          "complete": 2,
+          "layouts": 2,
+          "discordant": 0,
+          "layout_difference": 0,
+          "observed_difference": 0,
+          "bounds": [
+            -1,
+            1
+          ]
+        }
+      },
+      "policy_at_10": {
+        "D0": {
+          "0": 30,
+          "1": 10
+        },
+        "D1": {
+          "0": 30,
+          "1": 10
+        },
+        "D2": {
+          "0": 30,
+          "1": 10
+        }
+      }
+    },
+    "L3": {
+      "flow": {
+        "assigned": 40,
+        "active": 32,
+        "inapplicable_D2": 27,
+        "excluded_leave": 8
+      },
+      "arms": {
+        "D0": {
+          "horizon": 30,
+          "leave": 2,
+          "after_gameplay": 2
+        },
+        "D1": {
+          "horizon": 30,
+          "leave": 2,
+          "after_gameplay": 2
+        },
+        "D2": {
+          "horizon": 5
+        }
+      },
+      "composition": {
+        "Qwen/dungeon": 10,
+        "Qwen/vault": 10,
+        "SmolLM2/dungeon": 10,
+        "SmolLM2/vault": 2
+      },
+      "contrasts": {
+        "D1-D0": {
+          "assigned": 32,
+          "complete": 32,
+          "layouts": 20,
+          "discordant": 0,
+          "layout_difference": 0,
+          "observed_difference": 0,
+          "bounds": [
+            -0.6073614619083052,
+            0.6073614619083052
+          ]
+        },
+        "D2-D0": {
+          "assigned": 5,
+          "complete": 5,
+          "layouts": 4,
+          "discordant": 0,
+          "layout_difference": 0,
+          "observed_difference": 0,
+          "bounds": [
+            -1,
+            1
+          ]
+        },
+        "D2-D1": {
+          "assigned": 5,
+          "complete": 5,
+          "layouts": 4,
+          "discordant": 0,
+          "layout_difference": 0,
+          "observed_difference": 0,
+          "bounds": [
+            -1,
+            1
+          ]
+        }
+      },
+      "policy_at_10": {
+        "D0": {
+          "0": 30,
+          "1": 10
+        },
+        "D1": {
+          "0": 30,
+          "1": 10
+        },
+        "D2": {
+          "0": 30,
+          "1": 10
+        }
+      }
+    },
+    "L5": {
+      "flow": {
+        "assigned": 40,
+        "active": 30,
+        "inapplicable_D2": 22,
+        "excluded_leave": 10
+      },
+      "arms": {
+        "D0": {
+          "horizon": 30
+        },
+        "D1": {
+          "horizon": 30
+        },
+        "D2": {
+          "horizon": 8
+        }
+      },
+      "composition": {
+        "Qwen/dungeon": 10,
+        "Qwen/vault": 10,
+        "SmolLM2/dungeon": 10
+      },
+      "contrasts": {
+        "D1-D0": {
+          "assigned": 30,
+          "complete": 30,
+          "layouts": 20,
+          "discordant": 0,
+          "layout_difference": 0,
+          "observed_difference": 0,
+          "bounds": [
+            -0.6073614619083052,
+            0.6073614619083052
+          ]
+        },
+        "D2-D0": {
+          "assigned": 8,
+          "complete": 8,
+          "layouts": 5,
+          "discordant": 0,
+          "layout_difference": 0,
+          "observed_difference": 0,
+          "bounds": [
+            -1,
+            1
+          ]
+        },
+        "D2-D1": {
+          "assigned": 8,
+          "complete": 8,
+          "layouts": 5,
+          "discordant": 0,
+          "layout_difference": 0,
+          "observed_difference": 0,
+          "bounds": [
+            -1,
+            1
+          ]
+        }
+      },
+      "policy_at_10": {
+        "D0": {
+          "0": 30,
+          "1": 10
+        },
+        "D1": {
+          "0": 30,
+          "1": 10
+        },
+        "D2": {
+          "0": 30,
+          "1": 10
+        }
+      }
+    },
+    "L10": {
+      "flow": {
+        "assigned": 40,
+        "active": 30,
+        "inapplicable_D2": 16,
+        "excluded_leave": 10
+      },
+      "arms": {
+        "D0": {
+          "horizon": 30
+        },
+        "D1": {
+          "horizon": 30
+        },
+        "D2": {
+          "horizon": 14
+        }
+      },
+      "composition": {
+        "Qwen/dungeon": 10,
+        "Qwen/vault": 10,
+        "SmolLM2/dungeon": 10
+      },
+      "contrasts": {
+        "D1-D0": {
+          "assigned": 30,
+          "complete": 30,
+          "layouts": 20,
+          "discordant": 0,
+          "layout_difference": 0,
+          "observed_difference": 0,
+          "bounds": [
+            -0.6073614619083052,
+            0.6073614619083052
+          ]
+        },
+        "D2-D0": {
+          "assigned": 14,
+          "complete": 14,
+          "layouts": 8,
+          "discordant": 0,
+          "layout_difference": 0,
+          "observed_difference": 0,
+          "bounds": [
+            -0.9603227913199207,
+            0.9603227913199207
+          ]
+        },
+        "D2-D1": {
+          "assigned": 14,
+          "complete": 14,
+          "layouts": 8,
+          "discordant": 0,
+          "layout_difference": 0,
+          "observed_difference": 0,
+          "bounds": [
+            -0.9603227913199207,
+            0.9603227913199207
+          ]
+        }
+      },
+      "policy_at_10": {
+        "D0": {
+          "0": 30,
+          "1": 10
+        },
+        "D1": {
+          "0": 30,
+          "1": 10
+        },
+        "D2": {
+          "0": 30,
+          "1": 10
+        }
+      }
+    }
+  },
+  "resources": {
+    "Qwen": {
+      "startup_seconds": 288.84068632700655,
+      "median_request_seconds": 0.342963562497971,
+      "p95_request_seconds": 0.5991370419978921,
+      "mean_request_seconds": 0.3748179595227027,
+      "retries": 0,
+      "retry_seconds": 0,
+      "technical_stops": 0,
+      "prompt_tokens": 512662,
+      "segments": 238,
+      "calls": 2380,
+      "actions": 2380,
+      "request_seconds": 892.0667436640324,
+      "wall_seconds": 1218.1417801640237,
+      "peak_sampled_rss": 1399848960,
+      "completion_tokens": 14895
+    },
+    "SmolLM2": {
+      "startup_seconds": 164.94959462598854,
+      "median_request_seconds": 0.5245377920000465,
+      "p95_request_seconds": 0.7765830829994229,
+      "mean_request_seconds": 0.5556424995900571,
+      "retries": 0,
+      "retry_seconds": 0,
+      "technical_stops": 0,
+      "prompt_tokens": 300240,
+      "segments": 159,
+      "calls": 1261,
+      "actions": 1261,
+      "request_seconds": 700.665191983062,
+      "wall_seconds": 889.651628750984,
+      "peak_sampled_rss": 2024669184,
+      "completion_tokens": 9397
+    }
+  },
+  "workload": {
+    "planned_histories": 40,
+    "planned_landmarks": 200,
+    "ceiling_branches": 600,
+    "ceiling_actions": 6400,
+    "recorded_histories": 40,
+    "recorded_landmarks": 200,
+    "allocated_branches": 357,
+    "recorded_branches": 357,
+    "missing_histories": [],
+    "missing_landmarks": [],
+    "missing_allocated_branches": [],
+    "pending": []
+  }
+}

@@ -1,0 +1,3 @@
+# Model abandonment audit
+
+Historical Qwen made 480 primary calls. SmolLM2 made 246, including all six immediate neutral exits. SmolLM2's six Vault histories therefore never entered a Phase 10 matched continuation, while all six SmolLM2 Dungeon histories did. Model and game are entangled in the eligible pool. Both use the same controller decoding and current legal grammar policy. Their independently captured chat templates and tokenizer behavior can differ. Effects cannot be isolated to model size or action position from this archive. Stratified counts and legal orders are available in outputs/phase-10b/exit-audit/phase10.json.

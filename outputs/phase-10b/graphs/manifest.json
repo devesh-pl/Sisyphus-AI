@@ -1,0 +1,152 @@
+[
+  {
+    "figure": 1,
+    "status": "OBSERVED",
+    "cohort": "Phase 10 exit audit"
+  },
+  {
+    "figure": 2,
+    "status": "OBSERVED",
+    "cohort": "Phase 10 exit audit"
+  },
+  {
+    "figure": 3,
+    "status": "OBSERVED",
+    "cohort": "Neutral Phase 10B histories with recorded landmarks"
+  },
+  {
+    "figure": 4,
+    "status": "OBSERVED",
+    "cohort": "Neutral Phase 10B histories with recorded landmarks"
+  },
+  {
+    "figure": 5,
+    "status": "OBSERVED",
+    "cohort": "Neutral histories by landmark"
+  },
+  {
+    "figure": 6,
+    "status": "OBSERVED",
+    "cohort": "Observed neutral landmarks"
+  },
+  {
+    "figure": 7,
+    "status": "OBSERVED",
+    "cohort": "Observed neutral landmarks"
+  },
+  {
+    "figure": 8,
+    "status": "OBSERVED",
+    "cohort": "Observed neutral landmarks"
+  },
+  {
+    "figure": 9,
+    "status": "OBSERVED",
+    "cohort": "One first accepted action per neutral history"
+  },
+  {
+    "figure": 10,
+    "status": "OBSERVED",
+    "cohort": "Neutral prompt correlations; position is one-indexed"
+  },
+  {
+    "figure": 11,
+    "status": "OBSERVED",
+    "cohort": "Selected first-decision diagnostic pairs"
+  },
+  {
+    "figure": 12,
+    "status": "OBSERVED",
+    "cohort": "Matched diagnostic cases against A0"
+  },
+  {
+    "figure": 13,
+    "status": "OBSERVED",
+    "cohort": "Measured follow-up branches; related arms"
+  },
+  {
+    "figure": 14,
+    "status": "OBSERVED",
+    "cohort": "Measured Phase 10B branches"
+  },
+  {
+    "figure": 15,
+    "status": "OBSERVED",
+    "cohort": "Complete pairs only; cluster bounds in summary"
+  },
+  {
+    "figure": 16,
+    "status": "OBSERVED",
+    "cohort": "Complete pairs only"
+  },
+  {
+    "figure": 17,
+    "status": "OBSERVED",
+    "cohort": "Common neutral histories; administrative cap is separate"
+  },
+  {
+    "figure": 18,
+    "status": "OBSERVED",
+    "cohort": "Observed endpoints only; missing in summary"
+  },
+  {
+    "figure": 19,
+    "status": "OBSERVED",
+    "cohort": "Phase 10B by model and game"
+  },
+  {
+    "figure": 20,
+    "status": "OBSERVED",
+    "cohort": "Starting histories grouped by reset reachability"
+  },
+  {
+    "figure": 21,
+    "status": "OBSERVED",
+    "cohort": "Phase 10 primary exits with defined slack only"
+  },
+  {
+    "figure": 22,
+    "status": "OBSERVED",
+    "cohort": "Verified segments with onset or inherited infeasibility"
+  },
+  {
+    "figure": 23,
+    "status": "OBSERVED",
+    "cohort": "Mean across eligible segments with gameplay"
+  },
+  {
+    "figure": 24,
+    "status": "OBSERVED",
+    "cohort": "Measured eligible branches; matched arms are dependent"
+  },
+  {
+    "figure": 25,
+    "status": "OBSERVED",
+    "cohort": "Includes missing labels in denominator; dependent nested boundaries"
+  },
+  {
+    "figure": 26,
+    "status": "OBSERVED",
+    "cohort": "Phase 10 audit across separately labeled cohorts"
+  },
+  {
+    "figure": 27,
+    "status": "OBSERVED",
+    "cohort": "Frozen plan, canonical wall topology"
+  },
+  {
+    "figure": 28,
+    "status": "OBSERVED",
+    "cohort": "Measured independent layout-cluster count in CSV"
+  },
+  {
+    "figure": 29,
+    "status": "OBSERVED",
+    "cohort": "Phase 10B primary records"
+  },
+  {
+    "figure": 30,
+    "status": "OBSERVED",
+    "cohort": "Separate exploratory cohorts; different layouts"
+  }
+]

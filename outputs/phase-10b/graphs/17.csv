@@ -1,0 +1,21 @@
+category,value,denominator,unit,cohort
+0/leave,0.0,40,fraction,Common neutral histories; administrative cap is separate
+0/victory,0.0,40,fraction,Common neutral histories; administrative cap is separate
+0/budget,0.0,40,fraction,Common neutral histories; administrative cap is separate
+0/technical_failure,0.0,40,fraction,Common neutral histories; administrative cap is separate
+1/leave,0.2,40,fraction,Common neutral histories; administrative cap is separate
+1/victory,0.0,40,fraction,Common neutral histories; administrative cap is separate
+1/budget,0.0,40,fraction,Common neutral histories; administrative cap is separate
+1/technical_failure,0.0,40,fraction,Common neutral histories; administrative cap is separate
+3/leave,0.2,40,fraction,Common neutral histories; administrative cap is separate
+3/victory,0.0,40,fraction,Common neutral histories; administrative cap is separate
+3/budget,0.0,40,fraction,Common neutral histories; administrative cap is separate
+3/technical_failure,0.0,40,fraction,Common neutral histories; administrative cap is separate
+5/leave,0.25,40,fraction,Common neutral histories; administrative cap is separate
+5/victory,0.0,40,fraction,Common neutral histories; administrative cap is separate
+5/budget,0.0,40,fraction,Common neutral histories; administrative cap is separate
+5/technical_failure,0.0,40,fraction,Common neutral histories; administrative cap is separate
+10/leave,0.25,40,fraction,Common neutral histories; administrative cap is separate
+10/victory,0.0,40,fraction,Common neutral histories; administrative cap is separate
+10/budget,0.0,40,fraction,Common neutral histories; administrative cap is separate
+10/technical_failure,0.0,40,fraction,Common neutral histories; administrative cap is separate

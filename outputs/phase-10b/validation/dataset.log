@@ -1,0 +1,2 @@
+.tools/bin/uv run --locked python -m research.dataset validate
+{'episodes': 40, 'transitions': 374, 'observations': 414, 'decision_attempts': 298, 'prediction_targets': 11592}

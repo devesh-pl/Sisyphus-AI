@@ -18,3 +18,8 @@ data/models/
 outputs/phase-08/**/rows.csv
 outputs/phase-08/**/rows.jsonl
 outputs/phase-08/**/rows.parquet
+
+# Regenerated Phase 10B boundary-level labels and incomplete runtime checkpoints.
+outputs/phase-10b/metrics/target-readiness.json
+outputs/phase-10b/**/*.pending
+outputs/phase-10b/**/*.tmp

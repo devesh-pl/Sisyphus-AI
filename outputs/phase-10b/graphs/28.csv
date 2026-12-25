@@ -1,0 +1,5 @@
+category,value,denominator,unit,cohort
+L1,2,2,95% bound width,Measured independent layout-cluster count in CSV
+L3,2,4,95% bound width,Measured independent layout-cluster count in CSV
+L5,2,5,95% bound width,Measured independent layout-cluster count in CSV
+L10,1.9206455826398414,8,95% bound width,Measured independent layout-cluster count in CSV
