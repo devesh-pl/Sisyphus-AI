@@ -1,0 +1,9 @@
+category,value,denominator
+0/Qwen,12,24
+0/SmolLM2,12,24
+1/Qwen,10,24
+1/SmolLM2,6,24
+3/Qwen,9,24
+3/SmolLM2,5,24
+5/Qwen,9,24
+5/SmolLM2,5,24

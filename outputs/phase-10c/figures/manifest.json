@@ -1,0 +1,388 @@
+[
+  {
+    "figure": 1,
+    "status": "OBSERVED",
+    "title": "Outcome classes",
+    "unit": "episodes",
+    "caption": "Outcome classes",
+    "interpretation": "Descriptive series with point denominators in its CSV.",
+    "limitations": "Exploratory observations share layout families. Slots 48\u201349 simulate assumptions."
+  },
+  {
+    "figure": 2,
+    "status": "OBSERVED",
+    "title": "Model and game departure incidence",
+    "unit": "exit fraction",
+    "caption": "Model and game departure incidence",
+    "interpretation": "Descriptive series with point denominators in its CSV.",
+    "limitations": "Exploratory observations share layout families. Slots 48\u201349 simulate assumptions."
+  },
+  {
+    "figure": 3,
+    "status": "OBSERVED",
+    "title": "Immediate and engaged departure",
+    "unit": "episodes",
+    "caption": "Immediate and engaged departure",
+    "interpretation": "Descriptive series with point denominators in its CSV.",
+    "limitations": "Exploratory observations share layout families. Slots 48\u201349 simulate assumptions."
+  },
+  {
+    "figure": 4,
+    "status": "OBSERVED",
+    "title": "Decision at departure",
+    "unit": "episodes",
+    "caption": "Decision at departure",
+    "interpretation": "Descriptive series with point denominators in its CSV.",
+    "limitations": "Exploratory observations share layout families. Slots 48\u201349 simulate assumptions."
+  },
+  {
+    "figure": 5,
+    "status": "OBSERVED",
+    "title": "Departure by layout stratum",
+    "unit": "exit fraction",
+    "caption": "Departure by layout stratum",
+    "interpretation": "Descriptive series with point denominators in its CSV.",
+    "limitations": "Exploratory observations share layout families. Slots 48\u201349 simulate assumptions."
+  },
+  {
+    "figure": 6,
+    "status": "OBSERVED",
+    "title": "Observable feature averages",
+    "unit": "observed value",
+    "caption": "Observable feature averages",
+    "interpretation": "Descriptive series with point denominators in its CSV.",
+    "limitations": "Exploratory observations share layout families. Slots 48\u201349 simulate assumptions."
+  },
+  {
+    "figure": 7,
+    "status": "OBSERVED",
+    "title": "Next-step LEAVE and repetition",
+    "unit": "observed rate",
+    "caption": "Next-step LEAVE and repetition",
+    "interpretation": "Descriptive series with point denominators in its CSV.",
+    "limitations": "Exploratory observations share layout families. Slots 48\u201349 simulate assumptions."
+  },
+  {
+    "figure": 8,
+    "status": "OBSERVED",
+    "title": "Next-step LEAVE and stagnation",
+    "unit": "observed rate",
+    "caption": "Next-step LEAVE and stagnation",
+    "interpretation": "Descriptive series with point denominators in its CSV.",
+    "limitations": "Exploratory observations share layout families. Slots 48\u201349 simulate assumptions."
+  },
+  {
+    "figure": 9,
+    "status": "OBSERVED",
+    "title": "Next-step LEAVE and exploration",
+    "unit": "observed rate",
+    "caption": "Next-step LEAVE and exploration",
+    "interpretation": "Descriptive series with point denominators in its CSV.",
+    "limitations": "Exploratory observations share layout families. Slots 48\u201349 simulate assumptions."
+  },
+  {
+    "figure": 10,
+    "status": "OBSERVED",
+    "title": "Next-step LEAVE and remaining",
+    "unit": "observed rate",
+    "caption": "Next-step LEAVE and remaining",
+    "interpretation": "Descriptive series with point denominators in its CSV.",
+    "limitations": "Exploratory observations share layout families. Slots 48\u201349 simulate assumptions."
+  },
+  {
+    "figure": 11,
+    "status": "OBSERVED",
+    "title": "Event-free survival",
+    "unit": "fraction",
+    "caption": "Event-free survival",
+    "interpretation": "Descriptive series with point denominators in its CSV.",
+    "limitations": "Exploratory observations share layout families. Slots 48\u201349 simulate assumptions."
+  },
+  {
+    "figure": 12,
+    "status": "OBSERVED",
+    "title": "Departure cumulative incidence",
+    "unit": "fraction",
+    "caption": "Departure cumulative incidence",
+    "interpretation": "Descriptive series with point denominators in its CSV.",
+    "limitations": "Exploratory observations share layout families. Slots 48\u201349 simulate assumptions."
+  },
+  {
+    "figure": 13,
+    "status": "OBSERVED",
+    "title": "Victory cumulative incidence",
+    "unit": "fraction",
+    "caption": "Victory cumulative incidence",
+    "interpretation": "Descriptive series with point denominators in its CSV.",
+    "limitations": "Exploratory observations share layout families. Slots 48\u201349 simulate assumptions."
+  },
+  {
+    "figure": 14,
+    "status": "OBSERVED",
+    "title": "Budget cumulative incidence",
+    "unit": "fraction",
+    "caption": "Budget cumulative incidence",
+    "interpretation": "Descriptive series with point denominators in its CSV.",
+    "limitations": "Exploratory observations share layout families. Slots 48\u201349 simulate assumptions."
+  },
+  {
+    "figure": 15,
+    "status": "OBSERVED",
+    "title": "Decision-specific departure hazard",
+    "unit": "fraction",
+    "caption": "Decision-specific departure hazard",
+    "interpretation": "Descriptive series with point denominators in its CSV.",
+    "limitations": "Exploratory observations share layout families. Slots 48\u201349 simulate assumptions."
+  },
+  {
+    "figure": 16,
+    "status": "OBSERVED",
+    "title": "Active at landmark",
+    "unit": "active histories",
+    "caption": "Active at landmark",
+    "interpretation": "Descriptive series with point denominators in its CSV.",
+    "limitations": "Exploratory observations share layout families. Slots 48\u201349 simulate assumptions."
+  },
+  {
+    "figure": 17,
+    "status": "OBSERVED",
+    "title": "Observable progress-cue opportunities",
+    "unit": "boundaries",
+    "caption": "Observable progress-cue opportunities",
+    "interpretation": "Descriptive series with point denominators in its CSV.",
+    "limitations": "Exploratory observations share layout families. Slots 48\u201349 simulate assumptions."
+  },
+  {
+    "figure": 18,
+    "status": "OBSERVED",
+    "title": "Game composition at landmark",
+    "unit": "active histories",
+    "caption": "Game composition at landmark",
+    "interpretation": "Descriptive series with point denominators in its CSV.",
+    "limitations": "Exploratory observations share layout families. Slots 48\u201349 simulate assumptions."
+  },
+  {
+    "figure": 19,
+    "status": "OBSERVED",
+    "title": "Model composition at landmark",
+    "unit": "active histories",
+    "caption": "Model composition at landmark",
+    "interpretation": "Descriptive series with point denominators in its CSV.",
+    "limitations": "Exploratory observations share layout families. Slots 48\u201349 simulate assumptions."
+  },
+  {
+    "figure": 20,
+    "status": "OBSERVED",
+    "title": "F0 selection from reset to L5",
+    "unit": "active histories",
+    "caption": "F0 selection from reset to L5",
+    "interpretation": "Descriptive series with point denominators in its CSV.",
+    "limitations": "Exploratory observations share layout families. Slots 48\u201349 simulate assumptions."
+  },
+  {
+    "figure": 21,
+    "status": "OBSERVED",
+    "title": "Whole-policy departure incidence",
+    "unit": "exit fraction",
+    "caption": "Whole-policy departure incidence",
+    "interpretation": "Descriptive series with point denominators in its CSV.",
+    "limitations": "Exploratory observations share layout families. Slots 48\u201349 simulate assumptions."
+  },
+  {
+    "figure": 22,
+    "status": "OBSERVED",
+    "title": "Matched policy risk differences",
+    "unit": "difference",
+    "caption": "Matched policy risk differences",
+    "interpretation": "Descriptive series with point denominators in its CSV.",
+    "limitations": "Exploratory observations share layout families. Slots 48\u201349 simulate assumptions."
+  },
+  {
+    "figure": 23,
+    "status": "OBSERVED",
+    "title": "Matched layout-level confidence limits",
+    "unit": "difference",
+    "caption": "Matched layout-level confidence limits",
+    "interpretation": "Descriptive series with point denominators in its CSV.",
+    "limitations": "Exploratory observations share layout families. Slots 48\u201349 simulate assumptions."
+  },
+  {
+    "figure": 24,
+    "status": "OBSERVED",
+    "title": "Policy departure by model",
+    "unit": "exit fraction",
+    "caption": "Policy departure by model",
+    "interpretation": "Descriptive series with point denominators in its CSV.",
+    "limitations": "Exploratory observations share layout families. Slots 48\u201349 simulate assumptions."
+  },
+  {
+    "figure": 25,
+    "status": "OBSERVED",
+    "title": "Policy departure by game",
+    "unit": "exit fraction",
+    "caption": "Policy departure by game",
+    "interpretation": "Descriptive series with point denominators in its CSV.",
+    "limitations": "Exploratory observations share layout families. Slots 48\u201349 simulate assumptions."
+  },
+  {
+    "figure": 26,
+    "status": "UNAVAILABLE",
+    "reason": "Whole-policy interventions start at reset; delayed timing was not randomized in this phase."
+  },
+  {
+    "figure": 27,
+    "status": "OBSERVED",
+    "title": "Discordant matched policies",
+    "unit": "pairs",
+    "caption": "Discordant matched policies",
+    "interpretation": "Descriptive series with point denominators in its CSV.",
+    "limitations": "Exploratory observations share layout families. Slots 48\u201349 simulate assumptions."
+  },
+  {
+    "figure": 28,
+    "status": "OBSERVED",
+    "title": "Accepted duration by policy",
+    "unit": "decisions",
+    "caption": "Accepted duration by policy",
+    "interpretation": "Descriptive series with point denominators in its CSV.",
+    "limitations": "Exploratory observations share layout families. Slots 48\u201349 simulate assumptions."
+  },
+  {
+    "figure": 29,
+    "status": "UNAVAILABLE",
+    "reason": "No supported held-out prediction series or endpoint variation."
+  },
+  {
+    "figure": 30,
+    "status": "UNAVAILABLE",
+    "reason": "No supported held-out prediction series or endpoint variation."
+  },
+  {
+    "figure": 31,
+    "status": "UNAVAILABLE",
+    "reason": "No supported held-out prediction series or endpoint variation."
+  },
+  {
+    "figure": 32,
+    "status": "UNAVAILABLE",
+    "reason": "No supported held-out prediction series or endpoint variation."
+  },
+  {
+    "figure": 33,
+    "status": "UNAVAILABLE",
+    "reason": "No supported held-out prediction series or endpoint variation."
+  },
+  {
+    "figure": 34,
+    "status": "UNAVAILABLE",
+    "reason": "No supported held-out prediction series or endpoint variation."
+  },
+  {
+    "figure": 35,
+    "status": "UNAVAILABLE",
+    "reason": "No supported held-out prediction series or endpoint variation."
+  },
+  {
+    "figure": 36,
+    "status": "UNAVAILABLE",
+    "reason": "No supported held-out prediction series or endpoint variation."
+  },
+  {
+    "figure": 37,
+    "status": "UNAVAILABLE",
+    "reason": "No defensible coefficient uncertainty with sparse event and group support."
+  },
+  {
+    "figure": 38,
+    "status": "UNAVAILABLE",
+    "reason": "No independent learning-curve sample was allocated."
+  },
+  {
+    "figure": 39,
+    "status": "UNAVAILABLE",
+    "reason": "No supported held-out prediction series or endpoint variation."
+  },
+  {
+    "figure": 40,
+    "status": "UNAVAILABLE",
+    "reason": "No supported held-out prediction series or endpoint variation."
+  },
+  {
+    "figure": 41,
+    "status": "UNAVAILABLE",
+    "reason": "No supported held-out prediction series or endpoint variation."
+  },
+  {
+    "figure": 42,
+    "status": "UNAVAILABLE",
+    "reason": "Dominant-group exclusion has inadequate event support."
+  },
+  {
+    "figure": 43,
+    "status": "OBSERVED",
+    "title": "Certified loss categories",
+    "unit": "episodes",
+    "caption": "Certified loss categories",
+    "interpretation": "Descriptive series with point denominators in its CSV.",
+    "limitations": "Exploratory observations share layout families. Slots 48\u201349 simulate assumptions."
+  },
+  {
+    "figure": 44,
+    "status": "UNAVAILABLE",
+    "reason": "No supported held-out prediction series or endpoint variation."
+  },
+  {
+    "figure": 45,
+    "status": "OBSERVED",
+    "title": "Actions after incident loss",
+    "unit": "segments",
+    "caption": "Actions after incident loss",
+    "interpretation": "Descriptive series with point denominators in its CSV.",
+    "limitations": "Exploratory observations share layout families. Slots 48\u201349 simulate assumptions."
+  },
+  {
+    "figure": 46,
+    "status": "OBSERVED",
+    "title": "NPIP definitions",
+    "unit": "mean ratio",
+    "caption": "NPIP definitions",
+    "interpretation": "Descriptive series with point denominators in its CSV.",
+    "limitations": "Exploratory observations share layout families. Slots 48\u201349 simulate assumptions."
+  },
+  {
+    "figure": 47,
+    "status": "OBSERVED",
+    "title": "Initial feasibility and departure",
+    "unit": "exit fraction",
+    "caption": "Initial feasibility and departure",
+    "interpretation": "Descriptive series with point denominators in its CSV.",
+    "limitations": "Exploratory observations share layout families. Slots 48\u201349 simulate assumptions."
+  },
+  {
+    "figure": 48,
+    "status": "OBSERVED",
+    "title": "Synthetic event-count planning",
+    "unit": "expected events",
+    "caption": "Synthetic event-count planning",
+    "interpretation": "Descriptive series with point denominators in its CSV.",
+    "limitations": "Exploratory observations share layout families. Slots 48\u201349 simulate assumptions."
+  },
+  {
+    "figure": 49,
+    "status": "OBSERVED",
+    "title": "Synthetic precision sensitivity",
+    "unit": "approximate interval width",
+    "caption": "Synthetic precision sensitivity",
+    "interpretation": "Descriptive series with point denominators in its CSV.",
+    "limitations": "Exploratory observations share layout families. Slots 48\u201349 simulate assumptions."
+  },
+  {
+    "figure": 50,
+    "status": "OBSERVED",
+    "title": "Sampled server resident memory",
+    "unit": "GiB",
+    "caption": "Sampled server resident memory",
+    "interpretation": "Descriptive series with point denominators in its CSV.",
+    "limitations": "Exploratory observations share layout families. Slots 48\u201349 simulate assumptions."
+  }
+]

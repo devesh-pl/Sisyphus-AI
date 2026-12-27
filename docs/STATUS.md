@@ -15,3 +15,7 @@ Phase 10 completed 24 common histories and 54 matched follow-up branches. Six vo
 ## Phase 10B · Intervention timing
 
 The prospective 40-history schedule and evaluator framework are in place. The latest measured status and scientific decision are in [Phase 10B](phases/10b.md) and the Phase 10B reports. The primary endpoint remains voluntary abandonment. All Phase 10B data are exploratory.
+
+## Phase 10C · Feasibility redesign
+
+The bounded three-game intervention run, competing-risk estimator, grouped evaluation and evaluator reports are in place. [Phase 10C scope](phases/10c.md) · [Research report](../reports/PHASE_10C_RESEARCH_REPORT.md) · [Feasibility decision](../reports/PHASE_10C_FEASIBILITY_DECISION.md). The scientific decision is REVISE. All records are exploratory.

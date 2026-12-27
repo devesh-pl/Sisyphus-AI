@@ -47,6 +47,8 @@ def create_app(settings: Settings) -> FastAPI:
     app.include_router(pilot_router())
     from backend.timing_api import router as timing_router
     app.include_router(timing_router())
+    from backend.phase10c_api import router as phase10c_router
+    app.include_router(phase10c_router())
     app.include_router(router(lab))
     app.mount("/", StaticFiles(directory=ROOT / "frontend/dist", html=True, check_dir=False), name="dashboard")
     return app

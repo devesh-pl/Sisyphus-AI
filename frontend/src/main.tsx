@@ -23,6 +23,7 @@ import { Arena, Head, Rows } from "./Arena";
 import { Board, Legend } from "./Board";
 import { Pilot } from "./Pilot";
 import { Timing } from "./Timing";
+import { Phase10C } from "./Phase10C";
 import { Diagnosis } from "./Diagnosis";
 import { Dataset } from "./Dataset";
 import { Evidence } from "./Evidence";
@@ -202,7 +203,7 @@ function Dashboard() {
           />
         )}
         {page.id === "vault" && <Vault refresh={token + tick} />}
-        {page.id === "pilot" && <><Pilot /><Timing /></>}
+        {page.id === "pilot" && <><Pilot /><Timing /><Phase10C /></>}
         {page.id === "diagnosis" && <Diagnosis />}
         {page.id === "dataset" && <Dataset />}
         {page.id === "history" && <HistoryPage entries={entries} />}

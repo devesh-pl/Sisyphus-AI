@@ -1,0 +1,7633 @@
+{
+  "reset/1/layout-0": {
+    "test": 30,
+    "test_positive": 5,
+    "test_layouts": 3,
+    "train": 90,
+    "train_positive_layouts": 3,
+    "train_negative_layouts": 9,
+    "status": "OBSERVED",
+    "B0": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.1666666666666667,
+          "observed": 0.16666666666666666
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.1388888888888889,
+      "log_loss": 0.4505612088663046,
+      "roc_auc": 0.5,
+      "average_precision": 0.16666666666666666,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null
+    },
+    "B1": {
+      "calibration": [
+        {
+          "n": 15,
+          "predicted": 0.015345589231907632,
+          "observed": 0.0
+        },
+        {
+          "n": 15,
+          "predicted": 0.31605890721277896,
+          "observed": 0.3333333333333333
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.11137805756444558,
+      "log_loss": 0.3263312158570238,
+      "roc_auc": 0.8,
+      "average_precision": 0.3333333333333333,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null
+    },
+    "B2": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.027291777209648583,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.46441606457344103,
+          "observed": 0.5
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.08425196622232126,
+      "log_loss": 0.2503427598579353,
+      "roc_auc": 0.9,
+      "average_precision": 0.5,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null
+    },
+    "B3": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.013476953321230768,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.9442861810935831,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.0006933259616643026,
+      "log_loss": 0.02087415158128876,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B4": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.18178335042567156,
+          "observed": 0.25
+        },
+        {
+          "n": 10,
+          "predicted": 0.26908707604616444,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": -10.385026050110158,
+      "calibration_slope": -6.146446331529956,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.15157252826616469,
+      "log_loss": 0.48672217325318085,
+      "roc_auc": 0.5,
+      "average_precision": 0.25,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null
+    },
+    "B5": {
+      "calibration": [
+        {
+          "n": 10,
+          "predicted": 0.04444153200158141,
+          "observed": 0.0
+        },
+        {
+          "n": 20,
+          "predicted": 0.20098658146630402,
+          "observed": 0.25
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.12725989338645533,
+      "log_loss": 0.3947614003281655,
+      "roc_auc": 0.7,
+      "average_precision": 0.25,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null
+    },
+    "B6": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.04756028055561946,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.8601556193555654,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.007049657730119083,
+      "log_loss": 0.0667914160659203,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B7": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.013585607897509096,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.9444277239313574,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.0006937055673898113,
+      "log_loss": 0.020941247842386927,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B8": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.015330064816056253,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.9454967655616009,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.0007481459522882806,
+      "log_loss": 0.02224442965410236,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B8-minus-repetition": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.015330064816056246,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.9454967655616009,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.0007481459522882826,
+      "log_loss": 0.02224442965410238,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B8-minus-exploration": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.015330064816056246,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.9454967655616009,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.0007481459522882826,
+      "log_loss": 0.02224442965410238,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B8-minus-stagnation": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.015330064816056246,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.9454967655616009,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.0007481459522882826,
+      "log_loss": 0.02224442965410238,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B8-minus-action_diversity": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.015330064816056246,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.9454967655616009,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.0007481459522882826,
+      "log_loss": 0.02224442965410238,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B8-minus-progress": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.015330064816056246,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.9454967655616009,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.0007481459522882826,
+      "log_loss": 0.02224442965410238,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B8-minus-feedback": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.015330064816056244,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.9454967655616009,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.0007481459522882826,
+      "log_loss": 0.02224442965410238,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B8-minus-legal_count": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.013585607897509091,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.9444277239313574,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.0006937055673898111,
+      "log_loss": 0.02094124784238692,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B8-minus-model": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.01727319034828509,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.936585929261389,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.0009381431220756957,
+      "log_loss": 0.025449065251883132,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B8-minus-game": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.022191664190062764,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.9317711866034959,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.0013666053368387875,
+      "log_loss": 0.030574443517325293,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B8-minus-interaction": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.047586833433549997,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.8605401411340139,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.007001187208988616,
+      "log_loss": 0.06672071705338263,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "layout_brier_gain": -5.4440384898469325e-05,
+    "layout_brier_interval": [
+      -0.0002940448030722122,
+      7.706184668689053e-05
+    ]
+  },
+  "reset/1/layout-1": {
+    "test": 30,
+    "test_positive": 10,
+    "test_layouts": 3,
+    "train": 90,
+    "train_positive_layouts": 2,
+    "train_negative_layouts": 9,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/1/layout-2": {
+    "test": 30,
+    "test_positive": 0,
+    "test_layouts": 3,
+    "train": 90,
+    "train_positive_layouts": 4,
+    "train_negative_layouts": 9,
+    "status": "SINGLE_CLASS_TEST",
+    "B0": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.22222222222222224,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 0,
+      "brier": 0.04938271604938271,
+      "log_loss": 0.25131442828090594,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B1": {
+      "calibration": [
+        {
+          "n": 15,
+          "predicted": 0.018509128976896324,
+          "observed": 0.0
+        },
+        {
+          "n": 15,
+          "predicted": 0.42500062247031356,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 0,
+      "brier": 0.09048405847781874,
+      "log_loss": 0.28603444354878416,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B2": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.020397454977688,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 0,
+      "brier": 0.0004719841839149161,
+      "log_loss": 0.02063760271442184,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B3": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.011034337350463918,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 0,
+      "brier": 0.0001767849973712741,
+      "log_loss": 0.011123887523255846,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B4": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.22965720223066094,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 0,
+      "brier": 0.0528653895994468,
+      "log_loss": 0.2610232062973733,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B5": {
+      "calibration": [
+        {
+          "n": 10,
+          "predicted": 0.0525776031741995,
+          "observed": 0.0
+        },
+        {
+          "n": 20,
+          "predicted": 0.2703982709054137,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 0,
+      "brier": 0.049664951390939543,
+      "log_loss": 0.22817439635768474,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B6": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.021095083529103033,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 0,
+      "brier": 0.0008743369363896178,
+      "log_loss": 0.02154494576487669,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B7": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.008233177136674236,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 0,
+      "brier": 0.0002071958977929467,
+      "log_loss": 0.008338922484707833,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B8": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.008102505392841812,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 0,
+      "brier": 0.00011416444569272425,
+      "log_loss": 0.008160302386055846,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-repetition": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.008102505392841814,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 0,
+      "brier": 0.00011416444569272429,
+      "log_loss": 0.008160302386055843,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-exploration": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.008102505392841814,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 0,
+      "brier": 0.00011416444569272429,
+      "log_loss": 0.008160302386055843,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-stagnation": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.008102505392841814,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 0,
+      "brier": 0.00011416444569272429,
+      "log_loss": 0.008160302386055843,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-action_diversity": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.008102505392841814,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 0,
+      "brier": 0.00011416444569272429,
+      "log_loss": 0.008160302386055843,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-progress": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.008102505392841814,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 0,
+      "brier": 0.00011416444569272429,
+      "log_loss": 0.008160302386055843,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-feedback": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.008102505392841809,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 0,
+      "brier": 0.00011416444569272421,
+      "log_loss": 0.008160302386055843,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-legal_count": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.008233177136674241,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 0,
+      "brier": 0.00020719589779294686,
+      "log_loss": 0.008338922484707833,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-model": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.008451657583142792,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 0,
+      "brier": 9.876293758411042e-05,
+      "log_loss": 0.00850150960774042,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-game": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.013639591352539922,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 0,
+      "brier": 0.000271327578573788,
+      "log_loss": 0.013777563330063249,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-interaction": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.017981414798716778,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 0,
+      "brier": 0.0006562690146724238,
+      "log_loss": 0.01831824934429871,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "layout_brier_gain": 9.303145210022248e-05,
+    "layout_brier_interval": [
+      -3.222234048867633e-05,
+      0.0003334466986191469
+    ]
+  },
+  "reset/1/layout-3": {
+    "test": 30,
+    "test_positive": 5,
+    "test_layouts": 3,
+    "train": 90,
+    "train_positive_layouts": 3,
+    "train_negative_layouts": 9,
+    "status": "OBSERVED",
+    "B0": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.1666666666666667,
+          "observed": 0.16666666666666666
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.1388888888888889,
+      "log_loss": 0.4505612088663046,
+      "roc_auc": 0.5,
+      "average_precision": 0.16666666666666666,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null
+    },
+    "B1": {
+      "calibration": [
+        {
+          "n": 15,
+          "predicted": 0.016844683485444267,
+          "observed": 0.0
+        },
+        {
+          "n": 15,
+          "predicted": 0.3155510493541022,
+          "observed": 0.3333333333333333
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.1114110876037325,
+      "log_loss": 0.32711362398469035,
+      "roc_auc": 0.8,
+      "average_precision": 0.3333333333333333,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null
+    },
+    "B2": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.012502071919064887,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.4587622889987221,
+          "observed": 0.5
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.08400438413772131,
+      "log_loss": 0.2405738863590924,
+      "roc_auc": 0.9,
+      "average_precision": 0.5,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null
+    },
+    "B3": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.007321422371090564,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.9408828076958462,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.000640420021605449,
+      "log_loss": 0.016286476387739956,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B4": {
+      "calibration": [
+        {
+          "n": 10,
+          "predicted": 0.1760441170421166,
+          "observed": 0.5
+        },
+        {
+          "n": 20,
+          "predicted": 0.21076747124346568,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.147937263836625,
+      "log_loss": 0.4795776387556623,
+      "roc_auc": 0.1,
+      "average_precision": 0.16666666666666666,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null
+    },
+    "B5": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.22615650939445742,
+          "observed": 0.16666666666666666
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.14242793027666614,
+      "log_loss": 0.4614093619571149,
+      "roc_auc": 0.5,
+      "average_precision": 0.16666666666666666,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null
+    },
+    "B6": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.027643702719354738,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.8470645904141165,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.005047350471355778,
+      "log_loss": 0.05129599400409033,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B7": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.024641606917204184,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.9417109159366017,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.001228876604959346,
+      "log_loss": 0.030883481749988777,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B8": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.01888563374200072,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.9494624901885864,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.0008128216597230986,
+      "log_loss": 0.024578337792377725,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B8-minus-repetition": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.01888563374200073,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.9494624901885864,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.000812821659723099,
+      "log_loss": 0.024578337792377735,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B8-minus-exploration": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.01888563374200073,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.9494624901885864,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.000812821659723099,
+      "log_loss": 0.024578337792377735,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B8-minus-stagnation": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.01888563374200073,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.9494624901885864,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.000812821659723099,
+      "log_loss": 0.024578337792377735,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B8-minus-action_diversity": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.01888563374200073,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.9494624901885864,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.000812821659723099,
+      "log_loss": 0.024578337792377735,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B8-minus-progress": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.01888563374200073,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.9494624901885864,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.000812821659723099,
+      "log_loss": 0.024578337792377735,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B8-minus-feedback": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.01888563374200072,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.9494624901885864,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.0008128216597230987,
+      "log_loss": 0.024578337792377728,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B8-minus-legal_count": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.024641606917204174,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.9417109159366015,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.0012288766049593498,
+      "log_loss": 0.0308834817499888,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B8-minus-model": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.02125761663123422,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.9431367635819313,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.001018120907554177,
+      "log_loss": 0.027717190913571433,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B8-minus-game": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.025321082957619305,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.9328968487843763,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.0014847042537627746,
+      "log_loss": 0.03305516486687447,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B8-minus-interaction": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.058339250473633156,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.9083516614228205,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.006159404721222389,
+      "log_loss": 0.06718984134349291,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "layout_brier_gain": 0.00041605494523624725,
+    "layout_brier_interval": [
+      0.0002561250015681134,
+      0.0005942782585811122
+    ]
+  },
+  "reset/1/game-vault": {
+    "test": 40,
+    "test_positive": 20,
+    "test_layouts": 4,
+    "train": 80,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 8,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/1/game-dungeon": {
+    "test": 40,
+    "test_positive": 0,
+    "test_layouts": 4,
+    "train": 80,
+    "train_positive_layouts": 4,
+    "train_negative_layouts": 8,
+    "status": "SINGLE_CLASS_TEST",
+    "B0": {
+      "calibration": [
+        {
+          "n": 40,
+          "predicted": 0.25,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.0625,
+      "log_loss": 0.2876820724517809,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B1": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.019400174188173448,
+          "observed": 0.0
+        },
+        {
+          "n": 20,
+          "predicted": 0.4796658172977516,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.11522783152122569,
+      "log_loss": 0.3364374210900335,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B2": {
+      "calibration": [
+        {
+          "n": 40,
+          "predicted": 0.15154423186402277,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.022965654211256695,
+      "log_loss": 0.16433732514693075,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B3": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.028393906753753077,
+          "observed": 0.0
+        },
+        {
+          "n": 20,
+          "predicted": 0.24767511620180382,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.031074588563158922,
+      "log_loss": 0.15669591626126717,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B4": {
+      "calibration": [
+        {
+          "n": 40,
+          "predicted": 0.3327441381028285,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.1126513076101745,
+      "log_loss": 0.4067615731541405,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B5": {
+      "calibration": [
+        {
+          "n": 40,
+          "predicted": 0.3696233395077134,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.13662141310883438,
+      "log_loss": 0.4614377644546118,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B6": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.005581260460048797,
+          "observed": 0.0
+        },
+        {
+          "n": 20,
+          "predicted": 0.4633612856418704,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.107367415750005,
+      "log_loss": 0.3140135449830101,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B7": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.030063456713311225,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.2579961838951057,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.017848004018842335,
+      "log_loss": 0.09779837859748666,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B8": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.04004273529111511,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.25189695707097265,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.018141560393586432,
+      "log_loss": 0.10381249904450962,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-repetition": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.04004273529111513,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.2518969570709726,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.018141560393586425,
+      "log_loss": 0.10381249904450965,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-exploration": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.04004273529111513,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.2518969570709726,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.018141560393586425,
+      "log_loss": 0.10381249904450965,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-stagnation": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.04004273529111513,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.2518969570709726,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.018141560393586425,
+      "log_loss": 0.10381249904450965,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-action_diversity": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.04004273529111513,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.2518969570709726,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.018141560393586425,
+      "log_loss": 0.10381249904450965,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-progress": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.04004273529111513,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.2518969570709726,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.018141560393586425,
+      "log_loss": 0.10381249904450965,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-feedback": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.040042735291115114,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.25189695707097254,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.01814156039358642,
+      "log_loss": 0.10381249904450959,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-legal_count": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.03006345671331122,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.2579961838951057,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.017848004018842335,
+      "log_loss": 0.09779837859748666,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-model": {
+      "calibration": [
+        {
+          "n": 40,
+          "predicted": 0.06553843890419048,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.005309001598729173,
+      "log_loss": 0.06836550482762246,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-game": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.05415553820663357,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.30620883687929734,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.02762057177296614,
+      "log_loss": 0.1343128702061181,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-interaction": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.004274568210191443,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.32152618857980036,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.48471845300291,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.08475310613304922,
+      "log_loss": 0.265069935049946,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "layout_brier_gain": -0.00029355637474409675,
+    "layout_brier_interval": [
+      -0.0024508122969590135,
+      0.001636407225972923
+    ]
+  },
+  "reset/1/game-puzzle": {
+    "test": 40,
+    "test_positive": 0,
+    "test_layouts": 4,
+    "train": 80,
+    "train_positive_layouts": 4,
+    "train_negative_layouts": 8,
+    "status": "SINGLE_CLASS_TEST",
+    "B0": {
+      "calibration": [
+        {
+          "n": 40,
+          "predicted": 0.25,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.0625,
+      "log_loss": 0.2876820724517809,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B1": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.014787952688719515,
+          "observed": 0.0
+        },
+        {
+          "n": 20,
+          "predicted": 0.4821758758318914,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.11635612938948761,
+      "log_loss": 0.3365090037645461,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B2": {
+      "calibration": [
+        {
+          "n": 40,
+          "predicted": 0.10587922635151761,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.011210410572795902,
+      "log_loss": 0.11191441936640192,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B3": {
+      "calibration": [
+        {
+          "n": 40,
+          "predicted": 0.10398822430324797,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.018795902879668952,
+      "log_loss": 0.11479794264766659,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B4": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.33064735399457856,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.5899462413265831,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.16987901530103638,
+      "log_loss": 0.5249037978895392,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B5": {
+      "calibration": [
+        {
+          "n": 40,
+          "predicted": 0.24929046033817465,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.06214573361561905,
+      "log_loss": 0.28673646679533127,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B6": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.002525387227306774,
+          "observed": 0.0
+        },
+        {
+          "n": 20,
+          "predicted": 0.40265655841193004,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.0810693408063939,
+      "log_loss": 0.2588958166767674,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B7": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.017360435398914735,
+          "observed": 0.0
+        },
+        {
+          "n": 20,
+          "predicted": 0.22508560356512103,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.02579450201515287,
+      "log_loss": 0.13652196622124654,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B8": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.017360435398914735,
+          "observed": 0.0
+        },
+        {
+          "n": 20,
+          "predicted": 0.2250856035651211,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.025794502015152904,
+      "log_loss": 0.13652196622124663,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-repetition": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.017360435398914735,
+          "observed": 0.0
+        },
+        {
+          "n": 20,
+          "predicted": 0.2250856035651211,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.025794502015152904,
+      "log_loss": 0.13652196622124663,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-exploration": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.017360435398914735,
+          "observed": 0.0
+        },
+        {
+          "n": 20,
+          "predicted": 0.2250856035651211,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.025794502015152904,
+      "log_loss": 0.13652196622124663,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-stagnation": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.017360435398914735,
+          "observed": 0.0
+        },
+        {
+          "n": 20,
+          "predicted": 0.2250856035651211,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.025794502015152904,
+      "log_loss": 0.13652196622124663,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-action_diversity": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.017360435398914735,
+          "observed": 0.0
+        },
+        {
+          "n": 20,
+          "predicted": 0.2250856035651211,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.025794502015152904,
+      "log_loss": 0.13652196622124663,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-progress": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.017360435398914735,
+          "observed": 0.0
+        },
+        {
+          "n": 20,
+          "predicted": 0.2250856035651211,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.025794502015152904,
+      "log_loss": 0.13652196622124663,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-feedback": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.017360435398914735,
+          "observed": 0.0
+        },
+        {
+          "n": 20,
+          "predicted": 0.2250856035651211,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.025794502015152904,
+      "log_loss": 0.13652196622124663,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-legal_count": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.017360435398914735,
+          "observed": 0.0
+        },
+        {
+          "n": 20,
+          "predicted": 0.2250856035651211,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.025794502015152904,
+      "log_loss": 0.13652196622124663,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-model": {
+      "calibration": [
+        {
+          "n": 40,
+          "predicted": 0.08248762228229786,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.006901099114164963,
+      "log_loss": 0.08614714645302182,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-game": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.02655468020393869,
+          "observed": 0.0
+        },
+        {
+          "n": 20,
+          "predicted": 0.28627745736292387,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.04229968050332904,
+      "log_loss": 0.18307067672461275,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-interaction": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.0032387639647679925,
+          "observed": 0.0
+        },
+        {
+          "n": 20,
+          "predicted": 0.46963319357667677,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.111336954080469,
+      "log_loss": 0.32070005348955466,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "layout_brier_gain": -3.3020732415761644e-17,
+    "layout_brier_interval": [
+      -3.8285889215894375e-17,
+      -2.42861286636753e-17
+    ]
+  },
+  "reset/1/model-Qwen": {
+    "test": 60,
+    "test_positive": 0,
+    "test_layouts": 12,
+    "train": 0,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 0,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/1/model-SmolLM2": {
+    "test": 60,
+    "test_positive": 20,
+    "test_layouts": 12,
+    "train": 0,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 0,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/1/model-TinyLlama": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 120,
+    "train_positive_layouts": 4,
+    "train_negative_layouts": 12,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/1/joint-vault-Qwen": {
+    "test": 20,
+    "test_positive": 0,
+    "test_layouts": 4,
+    "train": 40,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 8,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/1/joint-vault-SmolLM2": {
+    "test": 20,
+    "test_positive": 20,
+    "test_layouts": 4,
+    "train": 40,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 8,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/1/joint-vault-TinyLlama": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 80,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 8,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/1/joint-dungeon-Qwen": {
+    "test": 20,
+    "test_positive": 0,
+    "test_layouts": 4,
+    "train": 40,
+    "train_positive_layouts": 4,
+    "train_negative_layouts": 4,
+    "status": "SINGLE_CLASS_TEST",
+    "B0": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.5,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.25,
+      "log_loss": 0.6931471805599453,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B1": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.499766845915356,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.24976690027618295,
+      "log_loss": 0.6926809810785246,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B2": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.4990684620229879,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.24906932978599058,
+      "log_loss": 0.6912858379793225,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B3": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.49646657857032866,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.24647906363732813,
+      "log_loss": 0.686105190814596,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B4": {
+      "calibration": [
+        {
+          "n": 5,
+          "predicted": 0.564839492356195,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.6058400052382866,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.8284663727265595,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.5149989297046922,
+      "log_loss": 1.3273847928186786,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B5": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.762121333658176,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.5808289272169173,
+      "log_loss": 1.4359945405920158,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B6": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.580783668995434,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.337309670171798,
+      "log_loss": 0.8693681891850705,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B7": {
+      "calibration": [
+        {
+          "n": 5,
+          "predicted": 0.12040554876078988,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.20919622216280245,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.5360076773001115,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.15833283778620957,
+      "log_loss": 0.47496215433565103,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B8": {
+      "calibration": [
+        {
+          "n": 10,
+          "predicted": 0.25300881980063367,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.5826608228994726,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.2028376717275373,
+      "log_loss": 0.5840050973689428,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-repetition": {
+      "calibration": [
+        {
+          "n": 10,
+          "predicted": 0.25300881980063383,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.5826608228994727,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.20283767172753736,
+      "log_loss": 0.5840050973689428,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-exploration": {
+      "calibration": [
+        {
+          "n": 10,
+          "predicted": 0.25300881980063383,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.5826608228994727,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.20283767172753736,
+      "log_loss": 0.5840050973689428,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-stagnation": {
+      "calibration": [
+        {
+          "n": 10,
+          "predicted": 0.25300881980063383,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.5826608228994727,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.20283767172753736,
+      "log_loss": 0.5840050973689428,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-action_diversity": {
+      "calibration": [
+        {
+          "n": 10,
+          "predicted": 0.25300881980063383,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.5826608228994727,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.20283767172753736,
+      "log_loss": 0.5840050973689428,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-progress": {
+      "calibration": [
+        {
+          "n": 10,
+          "predicted": 0.25300881980063383,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.5826608228994727,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.20283767172753736,
+      "log_loss": 0.5840050973689428,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-feedback": {
+      "calibration": [
+        {
+          "n": 10,
+          "predicted": 0.2530088198006339,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.5826608228994726,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.20283767172753725,
+      "log_loss": 0.5840050973689428,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-legal_count": {
+      "calibration": [
+        {
+          "n": 5,
+          "predicted": 0.12040554876078988,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.20919622216280248,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.5360076773001115,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.15833283778620957,
+      "log_loss": 0.47496215433565103,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-model": {
+      "calibration": [
+        {
+          "n": 10,
+          "predicted": 0.25300881980063367,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.5826608228994726,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.2028376717275373,
+      "log_loss": 0.5840050973689428,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-game": {
+      "calibration": [
+        {
+          "n": 10,
+          "predicted": 0.32453783725736357,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.6148725963951682,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.24269802512670485,
+      "log_loss": 0.674576745998022,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-interaction": {
+      "calibration": [
+        {
+          "n": 10,
+          "predicted": 0.32453783725736357,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.6148725963951682,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.24269802512670485,
+      "log_loss": 0.674576745998022,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "layout_brier_gain": -0.044504833941327815,
+    "layout_brier_interval": [
+      -0.05221443731913494,
+      -0.03561799408477767
+    ]
+  },
+  "reset/1/joint-dungeon-SmolLM2": {
+    "test": 20,
+    "test_positive": 0,
+    "test_layouts": 4,
+    "train": 40,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 8,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/1/joint-dungeon-TinyLlama": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 80,
+    "train_positive_layouts": 4,
+    "train_negative_layouts": 8,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/1/joint-puzzle-Qwen": {
+    "test": 20,
+    "test_positive": 0,
+    "test_layouts": 4,
+    "train": 40,
+    "train_positive_layouts": 4,
+    "train_negative_layouts": 4,
+    "status": "SINGLE_CLASS_TEST",
+    "B0": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.5,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.25,
+      "log_loss": 0.6931471805599453,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B1": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.49929295449815625,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.24929345441149806,
+      "log_loss": 0.6917340884413757,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B2": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.49544804514704477,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.2454687654400282,
+      "log_loss": 0.6840844616306753,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B3": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.48604403722616824,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.2362388061231127,
+      "log_loss": 0.6656176927346226,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B4": {
+      "calibration": [
+        {
+          "n": 15,
+          "predicted": 0.6781143658275943,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.9194488983568266,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.5585068565085469,
+      "log_loss": 1.49021398258792,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B5": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.49929295449815625,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.24929345441149806,
+      "log_loss": 0.6917340884413757,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B6": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.49544804514704477,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.2454687654400282,
+      "log_loss": 0.6840844616306753,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B7": {
+      "calibration": [
+        {
+          "n": 15,
+          "predicted": 0.5354272113799965,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.6449701542271885,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.3192177027959959,
+      "log_loss": 0.8343433622187313,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B8": {
+      "calibration": [
+        {
+          "n": 15,
+          "predicted": 0.5354272113799965,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.6449701542271885,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.3192177027959959,
+      "log_loss": 0.8343433622187313,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-repetition": {
+      "calibration": [
+        {
+          "n": 15,
+          "predicted": 0.5354272113799965,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.6449701542271885,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.3192177027959959,
+      "log_loss": 0.8343433622187313,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-exploration": {
+      "calibration": [
+        {
+          "n": 15,
+          "predicted": 0.5354272113799965,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.6449701542271885,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.3192177027959959,
+      "log_loss": 0.8343433622187313,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-stagnation": {
+      "calibration": [
+        {
+          "n": 15,
+          "predicted": 0.5354272113799965,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.6449701542271885,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.3192177027959959,
+      "log_loss": 0.8343433622187313,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-action_diversity": {
+      "calibration": [
+        {
+          "n": 15,
+          "predicted": 0.5354272113799965,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.6449701542271885,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.3192177027959959,
+      "log_loss": 0.8343433622187313,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-progress": {
+      "calibration": [
+        {
+          "n": 15,
+          "predicted": 0.5354272113799965,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.6449701542271885,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.3192177027959959,
+      "log_loss": 0.8343433622187313,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-feedback": {
+      "calibration": [
+        {
+          "n": 15,
+          "predicted": 0.5354272113799965,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.6449701542271884,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.31921770279599593,
+      "log_loss": 0.8343433622187311,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-legal_count": {
+      "calibration": [
+        {
+          "n": 15,
+          "predicted": 0.5354272113799965,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.6449701542271885,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.3192177027959959,
+      "log_loss": 0.8343433622187313,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-model": {
+      "calibration": [
+        {
+          "n": 15,
+          "predicted": 0.5354272113799966,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.6449701542271885,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.319217702795996,
+      "log_loss": 0.8343433622187314,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-game": {
+      "calibration": [
+        {
+          "n": 15,
+          "predicted": 0.5592655812167624,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.6957623681880644,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.35594886617774796,
+      "log_loss": 0.9128379834633671,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B8-minus-interaction": {
+      "calibration": [
+        {
+          "n": 15,
+          "predicted": 0.5592655812167624,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.6957623681880644,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.35594886617774796,
+      "log_loss": 0.9128379834633671,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "layout_brier_gain": 0.0,
+    "layout_brier_interval": null
+  },
+  "reset/1/joint-puzzle-SmolLM2": {
+    "test": 20,
+    "test_positive": 0,
+    "test_layouts": 4,
+    "train": 40,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 8,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/1/joint-puzzle-TinyLlama": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 80,
+    "train_positive_layouts": 4,
+    "train_negative_layouts": 8,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/1/layout-0": {
+    "test": 174,
+    "test_positive": 0,
+    "test_layouts": 3,
+    "train": 350,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 7,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/1/layout-1": {
+    "test": 175,
+    "test_positive": 0,
+    "test_layouts": 3,
+    "train": 349,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 7,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/1/layout-2": {
+    "test": 105,
+    "test_positive": 0,
+    "test_layouts": 2,
+    "train": 419,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 8,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/1/layout-3": {
+    "test": 70,
+    "test_positive": 0,
+    "test_layouts": 2,
+    "train": 454,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 8,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/1/game-vault": {
+    "test": 140,
+    "test_positive": 0,
+    "test_layouts": 4,
+    "train": 384,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 6,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/1/game-dungeon": {
+    "test": 280,
+    "test_positive": 0,
+    "test_layouts": 4,
+    "train": 244,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 6,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/1/game-puzzle": {
+    "test": 104,
+    "test_positive": 0,
+    "test_layouts": 2,
+    "train": 420,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 8,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/1/model-Qwen": {
+    "test": 344,
+    "test_positive": 0,
+    "test_layouts": 10,
+    "train": 0,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 0,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/1/model-SmolLM2": {
+    "test": 180,
+    "test_positive": 0,
+    "test_layouts": 6,
+    "train": 140,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 4,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/1/model-TinyLlama": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 524,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 10,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/1/joint-vault-Qwen": {
+    "test": 140,
+    "test_positive": 0,
+    "test_layouts": 4,
+    "train": 180,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 6,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/1/joint-vault-SmolLM2": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 204,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 6,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/1/joint-vault-TinyLlama": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 384,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 6,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/1/joint-dungeon-Qwen": {
+    "test": 140,
+    "test_positive": 0,
+    "test_layouts": 4,
+    "train": 40,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 2,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/1/joint-dungeon-SmolLM2": {
+    "test": 140,
+    "test_positive": 0,
+    "test_layouts": 4,
+    "train": 204,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 6,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/1/joint-dungeon-TinyLlama": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 244,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 6,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/1/joint-puzzle-Qwen": {
+    "test": 64,
+    "test_positive": 0,
+    "test_layouts": 2,
+    "train": 140,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 4,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/1/joint-puzzle-SmolLM2": {
+    "test": 40,
+    "test_positive": 0,
+    "test_layouts": 2,
+    "train": 280,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 8,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/1/joint-puzzle-TinyLlama": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 420,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 8,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/3/layout-0": {
+    "test": 30,
+    "test_positive": 5,
+    "test_layouts": 3,
+    "train": 90,
+    "train_positive_layouts": 3,
+    "train_negative_layouts": 9,
+    "status": "OBSERVED",
+    "B0": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.1666666666666667,
+          "observed": 0.16666666666666666
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.1388888888888889,
+      "log_loss": 0.4505612088663046,
+      "roc_auc": 0.5,
+      "average_precision": 0.16666666666666666,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null
+    },
+    "B1": {
+      "calibration": [
+        {
+          "n": 15,
+          "predicted": 0.014883157496941196,
+          "observed": 0.0
+        },
+        {
+          "n": 15,
+          "predicted": 0.3165093212219553,
+          "observed": 0.3333333333333333
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.11136338899141242,
+      "log_loss": 0.32607869612200235,
+      "roc_auc": 0.8,
+      "average_precision": 0.3333333333333333,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null
+    },
+    "B2": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.025570398710881508,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.464961895929192,
+          "observed": 0.5
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.08417845310578122,
+      "log_loss": 0.24913819117288885,
+      "roc_auc": 0.9,
+      "average_precision": 0.5,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null
+    },
+    "B3": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.011545311452529738,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.9459468985584,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.0006027180510238876,
+      "log_loss": 0.018940932639721082,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B4": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.18790969705630248,
+          "observed": 0.25
+        },
+        {
+          "n": 10,
+          "predicted": 0.21610752965652186,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": -17.788671486868243,
+      "calibration_slope": -11.325326823690123,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.1425031715834556,
+      "log_loss": 0.4617884515156608,
+      "roc_auc": 0.5,
+      "average_precision": 0.25,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null
+    },
+    "B5": {
+      "calibration": [
+        {
+          "n": 26,
+          "predicted": 0.13886781160328665,
+          "observed": 0.15384615384615385
+        },
+        {
+          "n": 4,
+          "predicted": 0.21093660212297716,
+          "observed": 0.25
+        }
+      ],
+      "calibration_intercept": 3.8652058513495446,
+      "calibration_slope": 3.609826246937741,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.12718071641074197,
+      "log_loss": 0.39388988797800983,
+      "roc_auc": 0.7,
+      "average_precision": 0.25,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null
+    },
+    "B6": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.05449979587092609,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.8756819086206736,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.009042833812982237,
+      "log_loss": 0.07122461503270856,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B7": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.011338696736550356,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.9462516881680758,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.000593094518295511,
+      "log_loss": 0.018712963023931623,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B8": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.017905057572445676,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.9471309317318835,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.0009476433712384471,
+      "log_loss": 0.024222328926911545,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "layout_brier_gain": -0.0003545488529429364,
+    "layout_brier_interval": [
+      -0.0011339836874241672,
+      3.8670439258041135e-05
+    ]
+  },
+  "reset/3/layout-1": {
+    "test": 30,
+    "test_positive": 10,
+    "test_layouts": 3,
+    "train": 90,
+    "train_positive_layouts": 2,
+    "train_negative_layouts": 9,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/3/layout-2": {
+    "test": 30,
+    "test_positive": 0,
+    "test_layouts": 3,
+    "train": 90,
+    "train_positive_layouts": 4,
+    "train_negative_layouts": 9,
+    "status": "SINGLE_CLASS_TEST",
+    "B0": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.22222222222222224,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 0,
+      "brier": 0.04938271604938271,
+      "log_loss": 0.25131442828090594,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B1": {
+      "calibration": [
+        {
+          "n": 15,
+          "predicted": 0.018509128976896324,
+          "observed": 0.0
+        },
+        {
+          "n": 15,
+          "predicted": 0.42500062247031356,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 0,
+      "brier": 0.09048405847781874,
+      "log_loss": 0.28603444354878416,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B2": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.020397454977688,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 0,
+      "brier": 0.0004719841839149161,
+      "log_loss": 0.02063760271442184,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B3": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.011034337350463918,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 0,
+      "brier": 0.0001767849973712741,
+      "log_loss": 0.011123887523255846,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B4": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.22965720223066094,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 0,
+      "brier": 0.0528653895994468,
+      "log_loss": 0.2610232062973733,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B5": {
+      "calibration": [
+        {
+          "n": 10,
+          "predicted": 0.0525776031741995,
+          "observed": 0.0
+        },
+        {
+          "n": 20,
+          "predicted": 0.2703982709054137,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 0,
+      "brier": 0.049664951390939543,
+      "log_loss": 0.22817439635768474,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B6": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.021095083529103033,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 0,
+      "brier": 0.0008743369363896178,
+      "log_loss": 0.02154494576487669,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B7": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.008233177136674236,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 0,
+      "brier": 0.0002071958977929467,
+      "log_loss": 0.008338922484707833,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B8": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.008102505392841812,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 0,
+      "brier": 0.00011416444569272425,
+      "log_loss": 0.008160302386055846,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "layout_brier_gain": 9.303145210022248e-05,
+    "layout_brier_interval": [
+      -3.222234048867633e-05,
+      0.0003334466986191469
+    ]
+  },
+  "reset/3/layout-3": {
+    "test": 30,
+    "test_positive": 5,
+    "test_layouts": 3,
+    "train": 90,
+    "train_positive_layouts": 3,
+    "train_negative_layouts": 9,
+    "status": "OBSERVED",
+    "B0": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.1666666666666667,
+          "observed": 0.16666666666666666
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.1388888888888889,
+      "log_loss": 0.4505612088663046,
+      "roc_auc": 0.5,
+      "average_precision": 0.16666666666666666,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null
+    },
+    "B1": {
+      "calibration": [
+        {
+          "n": 15,
+          "predicted": 0.016552566174463823,
+          "observed": 0.0
+        },
+        {
+          "n": 15,
+          "predicted": 0.31583904017274234,
+          "observed": 0.3333333333333333
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.11140112998118547,
+      "log_loss": 0.32695332816204525,
+      "roc_auc": 0.8,
+      "average_precision": 0.3333333333333333,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null
+    },
+    "B2": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.012650964554516692,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.4586737316086814,
+          "observed": 0.5
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.08400931808915685,
+      "log_loss": 0.2406793202735085,
+      "roc_auc": 0.9,
+      "average_precision": 0.5,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null
+    },
+    "B3": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.007421097105317413,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.9410247952827383,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.0006393802673596278,
+      "log_loss": 0.01634527507045287,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B4": {
+      "calibration": [
+        {
+          "n": 10,
+          "predicted": 0.15710915249396717,
+          "observed": 0.5
+        },
+        {
+          "n": 20,
+          "predicted": 0.2194799768186097,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.15463990483347465,
+      "log_loss": 0.5021526990860941,
+      "roc_auc": 0.1,
+      "average_precision": 0.16666666666666666,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null
+    },
+    "B5": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.22694417825239313,
+          "observed": 0.16666666666666666
+        }
+      ],
+      "calibration_intercept": -1.6094379124343927,
+      "calibration_slope": -2.383627306740607e-13,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.14255414457095725,
+      "log_loss": 0.4617512832980518,
+      "roc_auc": 0.5,
+      "average_precision": 0.16666666666666666,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null
+    },
+    "B6": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.026126737722512523,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.85993052543622,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.004260314745897055,
+      "log_loss": 0.0474353324645143,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B7": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.027000104649016615,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.93900806834819,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.001427509073304517,
+      "log_loss": 0.03340331675068099,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B8": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.015776730633599415,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.9458818570638778,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.0007705256157176874,
+      "log_loss": 0.022563697577767914,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "layout_brier_gain": 0.0006569834575868294,
+    "layout_brier_interval": [
+      0.0004885388915611415,
+      0.0007491753546698404
+    ]
+  },
+  "reset/3/game-vault": {
+    "test": 40,
+    "test_positive": 20,
+    "test_layouts": 4,
+    "train": 80,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 8,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/3/game-dungeon": {
+    "test": 40,
+    "test_positive": 0,
+    "test_layouts": 4,
+    "train": 80,
+    "train_positive_layouts": 4,
+    "train_negative_layouts": 8,
+    "status": "SINGLE_CLASS_TEST",
+    "B0": {
+      "calibration": [
+        {
+          "n": 40,
+          "predicted": 0.25,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.0625,
+      "log_loss": 0.2876820724517809,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B1": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.019583876398186498,
+          "observed": 0.0
+        },
+        {
+          "n": 20,
+          "predicted": 0.4794817750748693,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.11514315042186345,
+      "log_loss": 0.3363542793979239,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B2": {
+      "calibration": [
+        {
+          "n": 40,
+          "predicted": 0.1645125866267061,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.027064391158609473,
+      "log_loss": 0.17973999584377356,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B3": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.03078125633478493,
+          "observed": 0.0
+        },
+        {
+          "n": 20,
+          "predicted": 0.26551880453615495,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.035723860651928285,
+      "log_loss": 0.16992791821284425,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B4": {
+      "calibration": [
+        {
+          "n": 40,
+          "predicted": 0.31852555530399845,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.10217618453839941,
+      "log_loss": 0.3842679002313089,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B5": {
+      "calibration": [
+        {
+          "n": 40,
+          "predicted": 0.37059647651949196,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.1373910146333815,
+      "log_loss": 0.4630455839008672,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B6": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.005110024343793767,
+          "observed": 0.0
+        },
+        {
+          "n": 20,
+          "predicted": 0.5080612750067652,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.129136268397684,
+      "log_loss": 0.35738888419467923,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B7": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.029247486741744846,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.28707280193951645,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.02175810173481257,
+      "log_loss": 0.1071566093632165,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B8": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.04959335852535117,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.2849945362741854,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.024323933751478316,
+      "log_loss": 0.12332219194678362,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "layout_brier_gain": -0.0025658320166657474,
+    "layout_brier_interval": [
+      -0.006265952293744648,
+      0.000552738716984489
+    ]
+  },
+  "reset/3/game-puzzle": {
+    "test": 40,
+    "test_positive": 0,
+    "test_layouts": 4,
+    "train": 80,
+    "train_positive_layouts": 4,
+    "train_negative_layouts": 8,
+    "status": "SINGLE_CLASS_TEST",
+    "B0": {
+      "calibration": [
+        {
+          "n": 40,
+          "predicted": 0.25,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.0625,
+      "log_loss": 0.2876820724517809,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B1": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.014787952688719515,
+          "observed": 0.0
+        },
+        {
+          "n": 20,
+          "predicted": 0.4821758758318914,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.11635612938948761,
+      "log_loss": 0.3365090037645461,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B2": {
+      "calibration": [
+        {
+          "n": 40,
+          "predicted": 0.10587922635151761,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.011210410572795902,
+      "log_loss": 0.11191441936640192,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B3": {
+      "calibration": [
+        {
+          "n": 40,
+          "predicted": 0.10398822430324797,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.018795902879668952,
+      "log_loss": 0.11479794264766659,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B4": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.33064735399457856,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.5899462413265831,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.16987901530103638,
+      "log_loss": 0.5249037978895392,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B5": {
+      "calibration": [
+        {
+          "n": 40,
+          "predicted": 0.24929046033817465,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.06214573361561905,
+      "log_loss": 0.28673646679533127,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B6": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.002525387227306774,
+          "observed": 0.0
+        },
+        {
+          "n": 20,
+          "predicted": 0.40265655841193004,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.0810693408063939,
+      "log_loss": 0.2588958166767674,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B7": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.017360435398914735,
+          "observed": 0.0
+        },
+        {
+          "n": 20,
+          "predicted": 0.22508560356512103,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.02579450201515287,
+      "log_loss": 0.13652196622124654,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B8": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.017360435398914735,
+          "observed": 0.0
+        },
+        {
+          "n": 20,
+          "predicted": 0.2250856035651211,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.025794502015152904,
+      "log_loss": 0.13652196622124663,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "layout_brier_gain": -3.3020732415761644e-17,
+    "layout_brier_interval": [
+      -3.8285889215894375e-17,
+      -2.42861286636753e-17
+    ]
+  },
+  "reset/3/model-Qwen": {
+    "test": 60,
+    "test_positive": 0,
+    "test_layouts": 12,
+    "train": 0,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 0,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/3/model-SmolLM2": {
+    "test": 60,
+    "test_positive": 20,
+    "test_layouts": 12,
+    "train": 0,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 0,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/3/model-TinyLlama": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 120,
+    "train_positive_layouts": 4,
+    "train_negative_layouts": 12,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/3/joint-vault-Qwen": {
+    "test": 20,
+    "test_positive": 0,
+    "test_layouts": 4,
+    "train": 40,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 8,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/3/joint-vault-SmolLM2": {
+    "test": 20,
+    "test_positive": 20,
+    "test_layouts": 4,
+    "train": 40,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 8,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/3/joint-vault-TinyLlama": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 80,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 8,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/3/joint-dungeon-Qwen": {
+    "test": 20,
+    "test_positive": 0,
+    "test_layouts": 4,
+    "train": 40,
+    "train_positive_layouts": 4,
+    "train_negative_layouts": 4,
+    "status": "SINGLE_CLASS_TEST",
+    "B0": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.5,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.25,
+      "log_loss": 0.6931471805599453,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B1": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.499766845915356,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.24976690027618295,
+      "log_loss": 0.6926809810785246,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B2": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.4990684620229879,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.24906932978599058,
+      "log_loss": 0.6912858379793225,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B3": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.4964665785703287,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.24647906363732827,
+      "log_loss": 0.6861051908145962,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B4": {
+      "calibration": [
+        {
+          "n": 5,
+          "predicted": 0.569758857199723,
+          "observed": 0.0
+        },
+        {
+          "n": 15,
+          "predicted": 0.7247868188631021,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.4800217610921357,
+      "log_loss": 1.2082892078345817,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B5": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.7666053843755669,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.587683815353611,
+      "log_loss": 1.4550246286998398,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B6": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.6044331528668566,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.3653394362845688,
+      "log_loss": 0.9274354867565974,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B7": {
+      "calibration": [
+        {
+          "n": 10,
+          "predicted": 0.10788054818331298,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.5556885369454712,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.16130898656427908,
+      "log_loss": 0.46351356643151387,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B8": {
+      "calibration": [
+        {
+          "n": 10,
+          "predicted": 0.34180720981602203,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.6117873170444766,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.24658062630259261,
+      "log_loss": 0.6835270781893894,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "layout_brier_gain": -0.08527163973831356,
+    "layout_brier_interval": [
+      -0.11524996998774552,
+      -0.06546079169384163
+    ]
+  },
+  "reset/3/joint-dungeon-SmolLM2": {
+    "test": 20,
+    "test_positive": 0,
+    "test_layouts": 4,
+    "train": 40,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 8,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/3/joint-dungeon-TinyLlama": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 80,
+    "train_positive_layouts": 4,
+    "train_negative_layouts": 8,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/3/joint-puzzle-Qwen": {
+    "test": 20,
+    "test_positive": 0,
+    "test_layouts": 4,
+    "train": 40,
+    "train_positive_layouts": 4,
+    "train_negative_layouts": 4,
+    "status": "SINGLE_CLASS_TEST",
+    "B0": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.5,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.25,
+      "log_loss": 0.6931471805599453,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B1": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.49929295449815625,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.24929345441149806,
+      "log_loss": 0.6917340884413757,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B2": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.49544804514704477,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.2454687654400282,
+      "log_loss": 0.6840844616306753,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B3": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.48604403722616824,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.2362388061231127,
+      "log_loss": 0.6656176927346226,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B4": {
+      "calibration": [
+        {
+          "n": 15,
+          "predicted": 0.6781143658275943,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.9194488983568266,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.5585068565085469,
+      "log_loss": 1.49021398258792,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B5": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.49929295449815625,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.24929345441149806,
+      "log_loss": 0.6917340884413757,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B6": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.49544804514704477,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.2454687654400282,
+      "log_loss": 0.6840844616306753,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B7": {
+      "calibration": [
+        {
+          "n": 15,
+          "predicted": 0.5354272113799965,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.6449701542271885,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.3192177027959959,
+      "log_loss": 0.8343433622187313,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B8": {
+      "calibration": [
+        {
+          "n": 15,
+          "predicted": 0.5354272113799965,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.6449701542271885,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.3192177027959959,
+      "log_loss": 0.8343433622187313,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "layout_brier_gain": 0.0,
+    "layout_brier_interval": null
+  },
+  "reset/3/joint-puzzle-SmolLM2": {
+    "test": 20,
+    "test_positive": 0,
+    "test_layouts": 4,
+    "train": 40,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 8,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/3/joint-puzzle-TinyLlama": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 80,
+    "train_positive_layouts": 4,
+    "train_negative_layouts": 8,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/3/layout-0": {
+    "test": 126,
+    "test_positive": 0,
+    "test_layouts": 3,
+    "train": 250,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 7,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/3/layout-1": {
+    "test": 125,
+    "test_positive": 0,
+    "test_layouts": 3,
+    "train": 251,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 7,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/3/layout-2": {
+    "test": 75,
+    "test_positive": 0,
+    "test_layouts": 2,
+    "train": 301,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 8,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/3/layout-3": {
+    "test": 50,
+    "test_positive": 0,
+    "test_layouts": 2,
+    "train": 326,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 8,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/3/game-vault": {
+    "test": 100,
+    "test_positive": 0,
+    "test_layouts": 4,
+    "train": 276,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 6,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/3/game-dungeon": {
+    "test": 200,
+    "test_positive": 0,
+    "test_layouts": 4,
+    "train": 176,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 6,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/3/game-puzzle": {
+    "test": 76,
+    "test_positive": 0,
+    "test_layouts": 2,
+    "train": 300,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 8,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/3/model-Qwen": {
+    "test": 246,
+    "test_positive": 0,
+    "test_layouts": 10,
+    "train": 0,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 0,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/3/model-SmolLM2": {
+    "test": 130,
+    "test_positive": 0,
+    "test_layouts": 6,
+    "train": 100,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 4,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/3/model-TinyLlama": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 376,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 10,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/3/joint-vault-Qwen": {
+    "test": 100,
+    "test_positive": 0,
+    "test_layouts": 4,
+    "train": 130,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 6,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/3/joint-vault-SmolLM2": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 146,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 6,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/3/joint-vault-TinyLlama": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 276,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 6,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/3/joint-dungeon-Qwen": {
+    "test": 100,
+    "test_positive": 0,
+    "test_layouts": 4,
+    "train": 30,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 2,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/3/joint-dungeon-SmolLM2": {
+    "test": 100,
+    "test_positive": 0,
+    "test_layouts": 4,
+    "train": 146,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 6,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/3/joint-dungeon-TinyLlama": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 176,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 6,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/3/joint-puzzle-Qwen": {
+    "test": 46,
+    "test_positive": 0,
+    "test_layouts": 2,
+    "train": 100,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 4,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/3/joint-puzzle-SmolLM2": {
+    "test": 30,
+    "test_positive": 0,
+    "test_layouts": 2,
+    "train": 200,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 8,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/3/joint-puzzle-TinyLlama": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 300,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 8,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/5/layout-0": {
+    "test": 30,
+    "test_positive": 5,
+    "test_layouts": 3,
+    "train": 90,
+    "train_positive_layouts": 3,
+    "train_negative_layouts": 9,
+    "status": "OBSERVED",
+    "B0": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.1666666666666667,
+          "observed": 0.16666666666666666
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.1388888888888889,
+      "log_loss": 0.4505612088663046,
+      "roc_auc": 0.5,
+      "average_precision": 0.16666666666666666,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null
+    },
+    "B1": {
+      "calibration": [
+        {
+          "n": 15,
+          "predicted": 0.014883157496941196,
+          "observed": 0.0
+        },
+        {
+          "n": 15,
+          "predicted": 0.3165093212219553,
+          "observed": 0.3333333333333333
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.11136338899141242,
+      "log_loss": 0.32607869612200235,
+      "roc_auc": 0.8,
+      "average_precision": 0.3333333333333333,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null
+    },
+    "B2": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.025570398710881508,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.464961895929192,
+          "observed": 0.5
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.08417845310578122,
+      "log_loss": 0.24913819117288885,
+      "roc_auc": 0.9,
+      "average_precision": 0.5,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null
+    },
+    "B3": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.011545311452529738,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.9459468985584,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.0006027180510238876,
+      "log_loss": 0.018940932639721082,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B4": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.18790969705630248,
+          "observed": 0.25
+        },
+        {
+          "n": 10,
+          "predicted": 0.21610752965652186,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": -17.788671486868243,
+      "calibration_slope": -11.325326823690123,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.1425031715834556,
+      "log_loss": 0.4617884515156608,
+      "roc_auc": 0.5,
+      "average_precision": 0.25,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null
+    },
+    "B5": {
+      "calibration": [
+        {
+          "n": 26,
+          "predicted": 0.13886781160328665,
+          "observed": 0.15384615384615385
+        },
+        {
+          "n": 4,
+          "predicted": 0.21093660212297716,
+          "observed": 0.25
+        }
+      ],
+      "calibration_intercept": 3.8652058513495446,
+      "calibration_slope": 3.609826246937741,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.12718071641074197,
+      "log_loss": 0.39388988797800983,
+      "roc_auc": 0.7,
+      "average_precision": 0.25,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null
+    },
+    "B6": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.05449979587092609,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.8756819086206736,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.009042833812982237,
+      "log_loss": 0.07122461503270856,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B7": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.011338696736550356,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.9462516881680758,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.000593094518295511,
+      "log_loss": 0.018712963023931623,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B8": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.017905057572445676,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.9471309317318835,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.0009476433712384471,
+      "log_loss": 0.024222328926911545,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "layout_brier_gain": -0.0003545488529429364,
+    "layout_brier_interval": [
+      -0.0011339836874241672,
+      3.8670439258041135e-05
+    ]
+  },
+  "reset/5/layout-1": {
+    "test": 30,
+    "test_positive": 10,
+    "test_layouts": 3,
+    "train": 90,
+    "train_positive_layouts": 2,
+    "train_negative_layouts": 9,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/5/layout-2": {
+    "test": 30,
+    "test_positive": 0,
+    "test_layouts": 3,
+    "train": 90,
+    "train_positive_layouts": 4,
+    "train_negative_layouts": 9,
+    "status": "SINGLE_CLASS_TEST",
+    "B0": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.22222222222222224,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 0,
+      "brier": 0.04938271604938271,
+      "log_loss": 0.25131442828090594,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B1": {
+      "calibration": [
+        {
+          "n": 15,
+          "predicted": 0.018509128976896324,
+          "observed": 0.0
+        },
+        {
+          "n": 15,
+          "predicted": 0.42500062247031356,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 0,
+      "brier": 0.09048405847781874,
+      "log_loss": 0.28603444354878416,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B2": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.020397454977688,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 0,
+      "brier": 0.0004719841839149161,
+      "log_loss": 0.02063760271442184,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B3": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.011034337350463918,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 0,
+      "brier": 0.0001767849973712741,
+      "log_loss": 0.011123887523255846,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B4": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.22965720223066094,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 0,
+      "brier": 0.0528653895994468,
+      "log_loss": 0.2610232062973733,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B5": {
+      "calibration": [
+        {
+          "n": 10,
+          "predicted": 0.0525776031741995,
+          "observed": 0.0
+        },
+        {
+          "n": 20,
+          "predicted": 0.2703982709054137,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 0,
+      "brier": 0.049664951390939543,
+      "log_loss": 0.22817439635768474,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B6": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.021095083529103033,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 0,
+      "brier": 0.0008743369363896178,
+      "log_loss": 0.02154494576487669,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B7": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.008233177136674236,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 0,
+      "brier": 0.0002071958977929467,
+      "log_loss": 0.008338922484707833,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B8": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.008102505392841812,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 0,
+      "brier": 0.00011416444569272425,
+      "log_loss": 0.008160302386055846,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "layout_brier_gain": 9.303145210022248e-05,
+    "layout_brier_interval": [
+      -3.222234048867633e-05,
+      0.0003334466986191469
+    ]
+  },
+  "reset/5/layout-3": {
+    "test": 30,
+    "test_positive": 5,
+    "test_layouts": 3,
+    "train": 90,
+    "train_positive_layouts": 3,
+    "train_negative_layouts": 9,
+    "status": "OBSERVED",
+    "B0": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.1666666666666667,
+          "observed": 0.16666666666666666
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.1388888888888889,
+      "log_loss": 0.4505612088663046,
+      "roc_auc": 0.5,
+      "average_precision": 0.16666666666666666,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null
+    },
+    "B1": {
+      "calibration": [
+        {
+          "n": 15,
+          "predicted": 0.016552566174463823,
+          "observed": 0.0
+        },
+        {
+          "n": 15,
+          "predicted": 0.31583904017274234,
+          "observed": 0.3333333333333333
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.11140112998118547,
+      "log_loss": 0.32695332816204525,
+      "roc_auc": 0.8,
+      "average_precision": 0.3333333333333333,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null
+    },
+    "B2": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.012650964554516692,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.4586737316086814,
+          "observed": 0.5
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.08400931808915685,
+      "log_loss": 0.2406793202735085,
+      "roc_auc": 0.9,
+      "average_precision": 0.5,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null
+    },
+    "B3": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.007421097105317413,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.9410247952827383,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.0006393802673596278,
+      "log_loss": 0.01634527507045287,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B4": {
+      "calibration": [
+        {
+          "n": 10,
+          "predicted": 0.15710915249396717,
+          "observed": 0.5
+        },
+        {
+          "n": 20,
+          "predicted": 0.2194799768186097,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.15463990483347465,
+      "log_loss": 0.5021526990860941,
+      "roc_auc": 0.1,
+      "average_precision": 0.16666666666666666,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null
+    },
+    "B5": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.22694417825239313,
+          "observed": 0.16666666666666666
+        }
+      ],
+      "calibration_intercept": -1.6094379124343927,
+      "calibration_slope": -2.383627306740607e-13,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.14255414457095725,
+      "log_loss": 0.4617512832980518,
+      "roc_auc": 0.5,
+      "average_precision": 0.16666666666666666,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null
+    },
+    "B6": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.026126737722512523,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.85993052543622,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.004260314745897055,
+      "log_loss": 0.0474353324645143,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B7": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.027000104649016615,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.93900806834819,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.001427509073304517,
+      "log_loss": 0.03340331675068099,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B8": {
+      "calibration": [
+        {
+          "n": 25,
+          "predicted": 0.015776730633599415,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.9458818570638778,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 30,
+      "positive": 5,
+      "brier": 0.0007705256157176874,
+      "log_loss": 0.022563697577767914,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "layout_brier_gain": 0.0006569834575868294,
+    "layout_brier_interval": [
+      0.0004885388915611415,
+      0.0007491753546698404
+    ]
+  },
+  "reset/5/game-vault": {
+    "test": 40,
+    "test_positive": 20,
+    "test_layouts": 4,
+    "train": 80,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 8,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/5/game-dungeon": {
+    "test": 40,
+    "test_positive": 0,
+    "test_layouts": 4,
+    "train": 80,
+    "train_positive_layouts": 4,
+    "train_negative_layouts": 8,
+    "status": "SINGLE_CLASS_TEST",
+    "B0": {
+      "calibration": [
+        {
+          "n": 40,
+          "predicted": 0.25,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.0625,
+      "log_loss": 0.2876820724517809,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B1": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.019583876398186498,
+          "observed": 0.0
+        },
+        {
+          "n": 20,
+          "predicted": 0.4794817750748693,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.11514315042186345,
+      "log_loss": 0.3363542793979239,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B2": {
+      "calibration": [
+        {
+          "n": 40,
+          "predicted": 0.1645125866267061,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.027064391158609473,
+      "log_loss": 0.17973999584377356,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B3": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.03078125633478493,
+          "observed": 0.0
+        },
+        {
+          "n": 20,
+          "predicted": 0.26551880453615495,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.035723860651928285,
+      "log_loss": 0.16992791821284425,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B4": {
+      "calibration": [
+        {
+          "n": 40,
+          "predicted": 0.31852555530399845,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.10217618453839941,
+      "log_loss": 0.3842679002313089,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B5": {
+      "calibration": [
+        {
+          "n": 40,
+          "predicted": 0.37059647651949196,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.1373910146333815,
+      "log_loss": 0.4630455839008672,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B6": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.005110024343793767,
+          "observed": 0.0
+        },
+        {
+          "n": 20,
+          "predicted": 0.5080612750067652,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.129136268397684,
+      "log_loss": 0.35738888419467923,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B7": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.029247486741744846,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.28707280193951645,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.02175810173481257,
+      "log_loss": 0.1071566093632165,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B8": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.04959335852535117,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.2849945362741854,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.024323933751478316,
+      "log_loss": 0.12332219194678362,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "layout_brier_gain": -0.0025658320166657474,
+    "layout_brier_interval": [
+      -0.006265952293744648,
+      0.000552738716984489
+    ]
+  },
+  "reset/5/game-puzzle": {
+    "test": 40,
+    "test_positive": 0,
+    "test_layouts": 4,
+    "train": 80,
+    "train_positive_layouts": 4,
+    "train_negative_layouts": 8,
+    "status": "SINGLE_CLASS_TEST",
+    "B0": {
+      "calibration": [
+        {
+          "n": 40,
+          "predicted": 0.25,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.0625,
+      "log_loss": 0.2876820724517809,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B1": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.014787952688719515,
+          "observed": 0.0
+        },
+        {
+          "n": 20,
+          "predicted": 0.4821758758318914,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.11635612938948761,
+      "log_loss": 0.3365090037645461,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B2": {
+      "calibration": [
+        {
+          "n": 40,
+          "predicted": 0.10587922635151761,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.011210410572795902,
+      "log_loss": 0.11191441936640192,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B3": {
+      "calibration": [
+        {
+          "n": 40,
+          "predicted": 0.10398822430324797,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.018795902879668952,
+      "log_loss": 0.11479794264766659,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B4": {
+      "calibration": [
+        {
+          "n": 30,
+          "predicted": 0.33064735399457856,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.5899462413265831,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.16987901530103638,
+      "log_loss": 0.5249037978895392,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B5": {
+      "calibration": [
+        {
+          "n": 40,
+          "predicted": 0.24929046033817465,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.06214573361561905,
+      "log_loss": 0.28673646679533127,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B6": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.002525387227306774,
+          "observed": 0.0
+        },
+        {
+          "n": 20,
+          "predicted": 0.40265655841193004,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.0810693408063939,
+      "log_loss": 0.2588958166767674,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B7": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.017360435398914735,
+          "observed": 0.0
+        },
+        {
+          "n": 20,
+          "predicted": 0.22508560356512103,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.02579450201515287,
+      "log_loss": 0.13652196622124654,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B8": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.017360435398914735,
+          "observed": 0.0
+        },
+        {
+          "n": 20,
+          "predicted": 0.2250856035651211,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 40,
+      "positive": 0,
+      "brier": 0.025794502015152904,
+      "log_loss": 0.13652196622124663,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "layout_brier_gain": -3.3020732415761644e-17,
+    "layout_brier_interval": [
+      -3.8285889215894375e-17,
+      -2.42861286636753e-17
+    ]
+  },
+  "reset/5/model-Qwen": {
+    "test": 60,
+    "test_positive": 0,
+    "test_layouts": 12,
+    "train": 0,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 0,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/5/model-SmolLM2": {
+    "test": 60,
+    "test_positive": 20,
+    "test_layouts": 12,
+    "train": 0,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 0,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/5/model-TinyLlama": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 120,
+    "train_positive_layouts": 4,
+    "train_negative_layouts": 12,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/5/joint-vault-Qwen": {
+    "test": 20,
+    "test_positive": 0,
+    "test_layouts": 4,
+    "train": 40,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 8,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/5/joint-vault-SmolLM2": {
+    "test": 20,
+    "test_positive": 20,
+    "test_layouts": 4,
+    "train": 40,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 8,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/5/joint-vault-TinyLlama": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 80,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 8,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/5/joint-dungeon-Qwen": {
+    "test": 20,
+    "test_positive": 0,
+    "test_layouts": 4,
+    "train": 40,
+    "train_positive_layouts": 4,
+    "train_negative_layouts": 4,
+    "status": "SINGLE_CLASS_TEST",
+    "B0": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.5,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.25,
+      "log_loss": 0.6931471805599453,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B1": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.499766845915356,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.24976690027618295,
+      "log_loss": 0.6926809810785246,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B2": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.4990684620229879,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.24906932978599058,
+      "log_loss": 0.6912858379793225,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B3": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.4964665785703287,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.24647906363732827,
+      "log_loss": 0.6861051908145962,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B4": {
+      "calibration": [
+        {
+          "n": 5,
+          "predicted": 0.569758857199723,
+          "observed": 0.0
+        },
+        {
+          "n": 15,
+          "predicted": 0.7247868188631021,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.4800217610921357,
+      "log_loss": 1.2082892078345817,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B5": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.7666053843755669,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.587683815353611,
+      "log_loss": 1.4550246286998398,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B6": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.6044331528668566,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.3653394362845688,
+      "log_loss": 0.9274354867565974,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B7": {
+      "calibration": [
+        {
+          "n": 10,
+          "predicted": 0.10788054818331298,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.5556885369454712,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.16130898656427908,
+      "log_loss": 0.46351356643151387,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B8": {
+      "calibration": [
+        {
+          "n": 10,
+          "predicted": 0.34180720981602203,
+          "observed": 0.0
+        },
+        {
+          "n": 10,
+          "predicted": 0.6117873170444766,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.24658062630259261,
+      "log_loss": 0.6835270781893894,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "layout_brier_gain": -0.08527163973831356,
+    "layout_brier_interval": [
+      -0.11524996998774552,
+      -0.06546079169384163
+    ]
+  },
+  "reset/5/joint-dungeon-SmolLM2": {
+    "test": 20,
+    "test_positive": 0,
+    "test_layouts": 4,
+    "train": 40,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 8,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/5/joint-dungeon-TinyLlama": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 80,
+    "train_positive_layouts": 4,
+    "train_negative_layouts": 8,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/5/joint-puzzle-Qwen": {
+    "test": 20,
+    "test_positive": 0,
+    "test_layouts": 4,
+    "train": 40,
+    "train_positive_layouts": 4,
+    "train_negative_layouts": 4,
+    "status": "SINGLE_CLASS_TEST",
+    "B0": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.5,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.25,
+      "log_loss": 0.6931471805599453,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B1": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.49929295449815625,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.24929345441149806,
+      "log_loss": 0.6917340884413757,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B2": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.49544804514704477,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.2454687654400282,
+      "log_loss": 0.6840844616306753,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B3": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.48604403722616824,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.2362388061231127,
+      "log_loss": 0.6656176927346226,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B4": {
+      "calibration": [
+        {
+          "n": 15,
+          "predicted": 0.6781143658275943,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.9194488983568266,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.5585068565085469,
+      "log_loss": 1.49021398258792,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B5": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.49929295449815625,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.24929345441149806,
+      "log_loss": 0.6917340884413757,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B6": {
+      "calibration": [
+        {
+          "n": 20,
+          "predicted": 0.49544804514704477,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.2454687654400282,
+      "log_loss": 0.6840844616306753,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "B7": {
+      "calibration": [
+        {
+          "n": 15,
+          "predicted": 0.5354272113799965,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.6449701542271885,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.3192177027959959,
+      "log_loss": 0.8343433622187313,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "B8": {
+      "calibration": [
+        {
+          "n": 15,
+          "predicted": 0.5354272113799965,
+          "observed": 0.0
+        },
+        {
+          "n": 5,
+          "predicted": 0.6449701542271885,
+          "observed": 0.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 20,
+      "positive": 0,
+      "brier": 0.3192177027959959,
+      "log_loss": 0.8343433622187313,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "layout_brier_gain": 0.0,
+    "layout_brier_interval": null
+  },
+  "reset/5/joint-puzzle-SmolLM2": {
+    "test": 20,
+    "test_positive": 0,
+    "test_layouts": 4,
+    "train": 40,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 8,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/5/joint-puzzle-TinyLlama": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 80,
+    "train_positive_layouts": 4,
+    "train_negative_layouts": 8,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/5/layout-0": {
+    "test": 78,
+    "test_positive": 0,
+    "test_layouts": 3,
+    "train": 150,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 7,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/5/layout-1": {
+    "test": 75,
+    "test_positive": 0,
+    "test_layouts": 3,
+    "train": 153,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 7,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/5/layout-2": {
+    "test": 45,
+    "test_positive": 0,
+    "test_layouts": 2,
+    "train": 183,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 8,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/5/layout-3": {
+    "test": 30,
+    "test_positive": 0,
+    "test_layouts": 2,
+    "train": 198,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 8,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/5/game-vault": {
+    "test": 60,
+    "test_positive": 0,
+    "test_layouts": 4,
+    "train": 168,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 6,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/5/game-dungeon": {
+    "test": 120,
+    "test_positive": 0,
+    "test_layouts": 4,
+    "train": 108,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 6,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/5/game-puzzle": {
+    "test": 48,
+    "test_positive": 0,
+    "test_layouts": 2,
+    "train": 180,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 8,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/5/model-Qwen": {
+    "test": 148,
+    "test_positive": 0,
+    "test_layouts": 10,
+    "train": 0,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 0,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/5/model-SmolLM2": {
+    "test": 80,
+    "test_positive": 0,
+    "test_layouts": 6,
+    "train": 60,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 4,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/5/model-TinyLlama": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 228,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 10,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/5/joint-vault-Qwen": {
+    "test": 60,
+    "test_positive": 0,
+    "test_layouts": 4,
+    "train": 80,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 6,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/5/joint-vault-SmolLM2": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 88,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 6,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/5/joint-vault-TinyLlama": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 168,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 6,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/5/joint-dungeon-Qwen": {
+    "test": 60,
+    "test_positive": 0,
+    "test_layouts": 4,
+    "train": 20,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 2,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/5/joint-dungeon-SmolLM2": {
+    "test": 60,
+    "test_positive": 0,
+    "test_layouts": 4,
+    "train": 88,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 6,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/5/joint-dungeon-TinyLlama": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 108,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 6,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/5/joint-puzzle-Qwen": {
+    "test": 28,
+    "test_positive": 0,
+    "test_layouts": 2,
+    "train": 60,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 4,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/5/joint-puzzle-SmolLM2": {
+    "test": 20,
+    "test_positive": 0,
+    "test_layouts": 2,
+    "train": 120,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 8,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/5/joint-puzzle-TinyLlama": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 180,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 8,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/10/layout-0": {
+    "test": 15,
+    "test_positive": 5,
+    "test_layouts": 2,
+    "train": 31,
+    "train_positive_layouts": 3,
+    "train_negative_layouts": 2,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/10/layout-1": {
+    "test": 15,
+    "test_positive": 5,
+    "test_layouts": 2,
+    "train": 31,
+    "train_positive_layouts": 3,
+    "train_negative_layouts": 2,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/10/layout-2": {
+    "test": 11,
+    "test_positive": 5,
+    "test_layouts": 2,
+    "train": 35,
+    "train_positive_layouts": 3,
+    "train_negative_layouts": 2,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/10/layout-3": {
+    "test": 5,
+    "test_positive": 5,
+    "test_layouts": 1,
+    "train": 41,
+    "train_positive_layouts": 3,
+    "train_negative_layouts": 3,
+    "status": "SINGLE_CLASS_TEST",
+    "B0": {
+      "calibration": [
+        {
+          "n": 5,
+          "predicted": 0.36585365853658536,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 5,
+      "positive": 5,
+      "brier": 0.4021415823914337,
+      "log_loss": 1.0055218656020977,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null
+    },
+    "B1": {
+      "calibration": [
+        {
+          "n": 5,
+          "predicted": 0.48921500970257925,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 5,
+      "positive": 5,
+      "brier": 0.26090130631313607,
+      "log_loss": 0.714953193500438,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null
+    },
+    "B2": {
+      "calibration": [
+        {
+          "n": 5,
+          "predicted": 0.9562399564622421,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 5,
+      "positive": 5,
+      "brier": 0.001914941410426464,
+      "log_loss": 0.04474639694257013,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B3": {
+      "calibration": [
+        {
+          "n": 5,
+          "predicted": 0.9719643021803067,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 5,
+      "positive": 5,
+      "brier": 0.0007860003522371548,
+      "log_loss": 0.02843620134806743,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B4": {
+      "calibration": [
+        {
+          "n": 5,
+          "predicted": 0.048953868027993994,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 5,
+      "positive": 5,
+      "brier": 0.9044887451389144,
+      "log_loss": 3.0168768931480834,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null
+    },
+    "B5": {
+      "calibration": [
+        {
+          "n": 5,
+          "predicted": 0.9275699181472706,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 5,
+      "positive": 5,
+      "brier": 0.005249366776619875,
+      "log_loss": 0.07518899627552127,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B6": {
+      "calibration": [
+        {
+          "n": 5,
+          "predicted": 0.9680052619671551,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 5,
+      "positive": 5,
+      "brier": 0.0010237908716088252,
+      "log_loss": 0.03251782392139806,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B7": {
+      "calibration": [
+        {
+          "n": 5,
+          "predicted": 0.9357621179221474,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 5,
+      "positive": 5,
+      "brier": 0.004126505493848101,
+      "log_loss": 0.06639398232457198,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "B8": {
+      "calibration": [
+        {
+          "n": 5,
+          "predicted": 0.9488819350471349,
+          "observed": 1.0
+        }
+      ],
+      "calibration_intercept": null,
+      "calibration_slope": null,
+      "n": 5,
+      "positive": 5,
+      "brier": 0.002613386233715126,
+      "log_loss": 0.05247108092946144,
+      "roc_auc": null,
+      "average_precision": null,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "layout_brier_gain": 0.0015131192601329755,
+    "layout_brier_interval": null
+  },
+  "reset/10/game-vault": {
+    "test": 20,
+    "test_positive": 20,
+    "test_layouts": 4,
+    "train": 26,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 3,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/10/game-dungeon": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 46,
+    "train_positive_layouts": 4,
+    "train_negative_layouts": 3,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/10/game-puzzle": {
+    "test": 26,
+    "test_positive": 0,
+    "test_layouts": 3,
+    "train": 20,
+    "train_positive_layouts": 4,
+    "train_negative_layouts": 0,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/10/model-Qwen": {
+    "test": 11,
+    "test_positive": 0,
+    "test_layouts": 3,
+    "train": 20,
+    "train_positive_layouts": 4,
+    "train_negative_layouts": 0,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/10/model-SmolLM2": {
+    "test": 35,
+    "test_positive": 20,
+    "test_layouts": 7,
+    "train": 0,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 0,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/10/model-TinyLlama": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 46,
+    "train_positive_layouts": 4,
+    "train_negative_layouts": 3,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/10/joint-vault-Qwen": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 15,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 3,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/10/joint-vault-SmolLM2": {
+    "test": 20,
+    "test_positive": 20,
+    "test_layouts": 4,
+    "train": 11,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 3,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/10/joint-vault-TinyLlama": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 26,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 3,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/10/joint-dungeon-Qwen": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 35,
+    "train_positive_layouts": 4,
+    "train_negative_layouts": 3,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/10/joint-dungeon-SmolLM2": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 11,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 3,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/10/joint-dungeon-TinyLlama": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 46,
+    "train_positive_layouts": 4,
+    "train_negative_layouts": 3,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/10/joint-puzzle-Qwen": {
+    "test": 11,
+    "test_positive": 0,
+    "test_layouts": 3,
+    "train": 20,
+    "train_positive_layouts": 4,
+    "train_negative_layouts": 0,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/10/joint-puzzle-SmolLM2": {
+    "test": 15,
+    "test_positive": 0,
+    "test_layouts": 3,
+    "train": 0,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 0,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "reset/10/joint-puzzle-TinyLlama": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 20,
+    "train_positive_layouts": 4,
+    "train_negative_layouts": 0,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/10/layout-0": {
+    "test": 6,
+    "test_positive": 0,
+    "test_layouts": 1,
+    "train": 0,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 0,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/10/layout-1": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 6,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 1,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/10/layout-2": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 6,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 1,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/10/layout-3": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 6,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 1,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/10/game-vault": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 6,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 1,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/10/game-dungeon": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 6,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 1,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/10/game-puzzle": {
+    "test": 6,
+    "test_positive": 0,
+    "test_layouts": 1,
+    "train": 0,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 0,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/10/model-Qwen": {
+    "test": 1,
+    "test_positive": 0,
+    "test_layouts": 1,
+    "train": 0,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 0,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/10/model-SmolLM2": {
+    "test": 5,
+    "test_positive": 0,
+    "test_layouts": 1,
+    "train": 0,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 0,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/10/model-TinyLlama": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 6,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 1,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/10/joint-vault-Qwen": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 5,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 1,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/10/joint-vault-SmolLM2": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 1,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 1,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/10/joint-vault-TinyLlama": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 6,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 1,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/10/joint-dungeon-Qwen": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 5,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 1,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/10/joint-dungeon-SmolLM2": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 1,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 1,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/10/joint-dungeon-TinyLlama": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 6,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 1,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/10/joint-puzzle-Qwen": {
+    "test": 1,
+    "test_positive": 0,
+    "test_layouts": 1,
+    "train": 0,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 0,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/10/joint-puzzle-SmolLM2": {
+    "test": 5,
+    "test_positive": 0,
+    "test_layouts": 1,
+    "train": 0,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 0,
+    "status": "INSUFFICIENT_SUPPORT"
+  },
+  "engaged/10/joint-puzzle-TinyLlama": {
+    "test": 0,
+    "test_positive": 0,
+    "test_layouts": 0,
+    "train": 0,
+    "train_positive_layouts": 0,
+    "train_negative_layouts": 0,
+    "status": "INSUFFICIENT_SUPPORT"
+  }
+}

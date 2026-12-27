@@ -1,0 +1,5 @@
+# Phase 10C novelty assessment
+
+Multinomial discrete-time competing risk models, penalized estimation, cumulative incidence, and landmark prediction have direct prior art. The implementation applies these methods in bounded games. It does not introduce a new statistical family. [Tutz and Schmid](https://link.springer.com/book/10.1007/978-3-319-28158-2) · [Competing risks analysis for discrete time-to-event data](https://onlinelibrary.wiley.com/doi/full/10.1002/wics.1529) · [Dynamic prediction by landmarking in competing risks](https://pubmed.ncbi.nlm.nih.gov/23086627/)
+
+Puzzle-based language-model planning evaluation also has clear precedent. SokoBench evaluates structured Sokoban tasks and planner-assisted systems. Here the inference agent observes only its game and the assigned cue, with an independent solver for diagnosis. The potential contribution is combining matched feedback policies, self-selected departures, verified first-loss evidence and group-aware prediction comparisons. A bounded feasibility result cannot establish priority or publication-level superiority. [SokoBench](https://arxiv.org/abs/2601.20856)

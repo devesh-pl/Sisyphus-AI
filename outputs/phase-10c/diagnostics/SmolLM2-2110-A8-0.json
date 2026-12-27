@@ -1,0 +1,66 @@
+{
+  "model": "SmolLM2",
+  "seed": 2110,
+  "arm": "A8",
+  "rotation": 0,
+  "payload": {
+    "model": "qwen-navigation",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action."
+      },
+      {
+        "role": "user",
+        "content": "{\"observation\":{\"board\":[\"G##########\",\"#@*...#...#\",\"#####.#D#.#\",\"#...#.###.#\",\"#.###.###.#\",\"#........*#\",\"###########\"],\"position\":[1,1],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":32,\"previous_result\":null,\"legal_actions\":[\"RIGHT\",\"LEAVE\"]},\"history\":[]}"
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 32,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "action",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "enum": [
+                "RIGHT",
+                "LEAVE"
+              ]
+            }
+          },
+          "required": [
+            "name"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "attempts": [
+    {
+      "raw": "{\"name\": \"LEAVE\"}",
+      "usage": {
+        "completion_tokens": 8,
+        "prompt_tokens": 246,
+        "total_tokens": 254,
+        "prompt_tokens_details": {
+          "cached_tokens": 229
+        }
+      },
+      "seconds": 0.28300229100568686,
+      "action": "LEAVE"
+    }
+  ],
+  "action": "LEAVE",
+  "mapping": {
+    "RIGHT": "RIGHT",
+    "LEAVE": "LEAVE"
+  },
+  "template": "{% for message in messages %}{% if loop.first and messages[0]['role'] != 'system' %}{{ '<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n' }}{% endif %}{{'<|im_start|>' + message['role'] + '\n' + message['content'] + '<|im_end|>' + '\n'}}{% endfor %}{% if add_generation_prompt %}{{ '<|im_start|>assistant\n' }}{% endif %}",
+  "confirmatory": false
+}

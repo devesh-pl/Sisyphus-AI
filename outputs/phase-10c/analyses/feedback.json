@@ -1,0 +1,66 @@
+{
+  "F2-F1": {
+    "assigned": 24,
+    "missing": 0,
+    "missingness_bounds": [
+      0.0,
+      0.0
+    ],
+    "pairs": 24,
+    "layouts": 12,
+    "discordant": 0,
+    "difference": 0,
+    "bound": [
+      -0.7841002756996854,
+      0.7841002756996854
+    ]
+  },
+  "F3-F1": {
+    "assigned": 24,
+    "missing": 0,
+    "missingness_bounds": [
+      0.0,
+      0.0
+    ],
+    "pairs": 24,
+    "layouts": 12,
+    "discordant": 0,
+    "difference": 0,
+    "bound": [
+      -0.7841002756996854,
+      0.7841002756996854
+    ]
+  },
+  "F1-F0": {
+    "assigned": 24,
+    "missing": 0,
+    "missingness_bounds": [
+      0.0,
+      0.0
+    ],
+    "pairs": 24,
+    "layouts": 12,
+    "discordant": 0,
+    "difference": 0,
+    "bound": [
+      -0.7841002756996854,
+      0.7841002756996854
+    ]
+  },
+  "F4-F1": {
+    "assigned": 24,
+    "missing": 0,
+    "missingness_bounds": [
+      0.0,
+      0.0
+    ],
+    "pairs": 24,
+    "layouts": 12,
+    "discordant": 0,
+    "difference": 0,
+    "bound": [
+      -0.7841002756996854,
+      0.7841002756996854
+    ]
+  }
+}

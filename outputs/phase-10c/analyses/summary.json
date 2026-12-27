@@ -1,0 +1,13 @@
+{
+  "episodes": 120,
+  "actions": 644,
+  "calls": 644,
+  "outcomes": {
+    "E7": 74,
+    "E4": 16,
+    "E5": 10,
+    "E0": 20
+  },
+  "families": 12,
+  "confirmatory": false
+}

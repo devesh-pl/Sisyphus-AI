@@ -1,0 +1,5632 @@
+[
+  {
+    "id": "Qwen-dungeon-14500-F0",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "nonoptimal": 4
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1512,
+        "completion_tokens": 52,
+        "seconds": 3.203983376006363
+      },
+      "tau": null,
+      "actions": 8,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "Qwen-dungeon-14500-F1",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "nonoptimal": 4
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1568,
+        "completion_tokens": 52,
+        "seconds": 2.9270853740163147
+      },
+      "tau": null,
+      "actions": 8,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "Qwen-dungeon-14500-F2",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "nonoptimal": 4
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1568,
+        "completion_tokens": 52,
+        "seconds": 3.362595707003493
+      },
+      "tau": null,
+      "actions": 8,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "Qwen-dungeon-14500-F3",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "nonoptimal": 4
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1568,
+        "completion_tokens": 52,
+        "seconds": 3.2852668749983422
+      },
+      "tau": null,
+      "actions": 8,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "Qwen-dungeon-14500-F4",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "nonoptimal": 4
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1564,
+        "completion_tokens": 52,
+        "seconds": 3.4435390410362743
+      },
+      "tau": null,
+      "actions": 8,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "Qwen-dungeon-14600-F0",
+    "initial_feasible": false,
+    "initial_physical": "UNREACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1541,
+        "completion_tokens": 48,
+        "seconds": 2.7236791259929305
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.25,
+      "rbu": 0.25,
+      "post_resources": {
+        "prompt_tokens": 1541,
+        "completion_tokens": 48,
+        "seconds": 2.7236791259929305
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "RIGHT": 4,
+          "LEFT": 4
+        },
+        "diversity": 2,
+        "new_states": 2,
+        "repetition": 0.75,
+        "entropy_bits": 1.0,
+        "reversal": 0.7142857142857143,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "RIGHT": 3,
+          "LEFT": 2
+        },
+        "diversity": 2,
+        "new_states": 2,
+        "repetition": 0.6,
+        "entropy_bits": 0.9709505944546686,
+        "reversal": 0.5,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "Qwen-dungeon-14600-F1",
+    "initial_feasible": false,
+    "initial_physical": "UNREACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1595,
+        "completion_tokens": 48,
+        "seconds": 2.836784331986564
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.25,
+      "rbu": 0.25,
+      "post_resources": {
+        "prompt_tokens": 1595,
+        "completion_tokens": 48,
+        "seconds": 2.836784331986564
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "RIGHT": 4,
+          "LEFT": 4
+        },
+        "diversity": 2,
+        "new_states": 1,
+        "repetition": 0.875,
+        "entropy_bits": 1.0,
+        "reversal": 1.0,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "RIGHT": 3,
+          "LEFT": 2
+        },
+        "diversity": 2,
+        "new_states": 1,
+        "repetition": 0.8,
+        "entropy_bits": 0.9709505944546686,
+        "reversal": 1.0,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "Qwen-dungeon-14600-F2",
+    "initial_feasible": false,
+    "initial_physical": "UNREACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1595,
+        "completion_tokens": 48,
+        "seconds": 2.4122070409794105
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.25,
+      "rbu": 0.25,
+      "post_resources": {
+        "prompt_tokens": 1595,
+        "completion_tokens": 48,
+        "seconds": 2.4122070409794105
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "RIGHT": 4,
+          "LEFT": 4
+        },
+        "diversity": 2,
+        "new_states": 1,
+        "repetition": 0.875,
+        "entropy_bits": 1.0,
+        "reversal": 1.0,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "RIGHT": 3,
+          "LEFT": 2
+        },
+        "diversity": 2,
+        "new_states": 1,
+        "repetition": 0.8,
+        "entropy_bits": 0.9709505944546686,
+        "reversal": 1.0,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "Qwen-dungeon-14600-F3",
+    "initial_feasible": false,
+    "initial_physical": "UNREACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1595,
+        "completion_tokens": 48,
+        "seconds": 2.7863733320264146
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.25,
+      "rbu": 0.25,
+      "post_resources": {
+        "prompt_tokens": 1595,
+        "completion_tokens": 48,
+        "seconds": 2.7863733320264146
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "RIGHT": 4,
+          "LEFT": 4
+        },
+        "diversity": 2,
+        "new_states": 1,
+        "repetition": 0.875,
+        "entropy_bits": 1.0,
+        "reversal": 1.0,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "RIGHT": 3,
+          "LEFT": 2
+        },
+        "diversity": 2,
+        "new_states": 1,
+        "repetition": 0.8,
+        "entropy_bits": 0.9709505944546686,
+        "reversal": 1.0,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "Qwen-dungeon-14600-F4",
+    "initial_feasible": false,
+    "initial_physical": "UNREACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1593,
+        "completion_tokens": 48,
+        "seconds": 2.7740192099881824
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.25,
+      "rbu": 0.25,
+      "post_resources": {
+        "prompt_tokens": 1593,
+        "completion_tokens": 48,
+        "seconds": 2.7740192099881824
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "RIGHT": 4,
+          "LEFT": 4
+        },
+        "diversity": 2,
+        "new_states": 2,
+        "repetition": 0.75,
+        "entropy_bits": 1.0,
+        "reversal": 0.7142857142857143,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "RIGHT": 3,
+          "LEFT": 2
+        },
+        "diversity": 2,
+        "new_states": 2,
+        "repetition": 0.6,
+        "entropy_bits": 0.9709505944546686,
+        "reversal": 0.5,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "Qwen-dungeon-14700-F0",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1529,
+        "completion_tokens": 56,
+        "seconds": 3.2892790000332752
+      },
+      "tau": null,
+      "actions": 8,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "Qwen-dungeon-14700-F1",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "nonoptimal": 7
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1584,
+        "completion_tokens": 58,
+        "seconds": 3.441411498992238
+      },
+      "tau": null,
+      "actions": 8,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "Qwen-dungeon-14700-F2",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "nonoptimal": 7
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1584,
+        "completion_tokens": 58,
+        "seconds": 3.8967805419815704
+      },
+      "tau": null,
+      "actions": 8,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "Qwen-dungeon-14700-F3",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "nonoptimal": 7
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1584,
+        "completion_tokens": 58,
+        "seconds": 3.7857737930171425
+      },
+      "tau": null,
+      "actions": 8,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "Qwen-dungeon-14700-F4",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "nonoptimal": 7
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1580,
+        "completion_tokens": 58,
+        "seconds": 3.642280458981986
+      },
+      "tau": null,
+      "actions": 8,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "Qwen-dungeon-14800-F0",
+    "initial_feasible": false,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "nonoptimal": 7
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1545,
+        "completion_tokens": 56,
+        "seconds": 3.446040582974092
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.11267605633802817,
+      "rbu": 0.11267605633802817,
+      "post_resources": {
+        "prompt_tokens": 1545,
+        "completion_tokens": 56,
+        "seconds": 3.446040582974092
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "DOWN": 4,
+          "RIGHT": 3,
+          "LEFT": 1
+        },
+        "diversity": 3,
+        "new_states": 6,
+        "repetition": 0.25,
+        "entropy_bits": 1.4056390622295665,
+        "reversal": 0.2857142857142857,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "DOWN": 4,
+          "RIGHT": 1
+        },
+        "diversity": 2,
+        "new_states": 5,
+        "repetition": 0.0,
+        "entropy_bits": 0.7219280948873623,
+        "reversal": 0.0,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "Qwen-dungeon-14800-F1",
+    "initial_feasible": false,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "nonoptimal": 7
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1604,
+        "completion_tokens": 56,
+        "seconds": 3.371685083009652
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.11267605633802817,
+      "rbu": 0.11267605633802817,
+      "post_resources": {
+        "prompt_tokens": 1604,
+        "completion_tokens": 56,
+        "seconds": 3.371685083009652
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "DOWN": 4,
+          "RIGHT": 3,
+          "LEFT": 1
+        },
+        "diversity": 3,
+        "new_states": 6,
+        "repetition": 0.25,
+        "entropy_bits": 1.4056390622295665,
+        "reversal": 0.2857142857142857,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "DOWN": 4,
+          "RIGHT": 1
+        },
+        "diversity": 2,
+        "new_states": 5,
+        "repetition": 0.0,
+        "entropy_bits": 0.7219280948873623,
+        "reversal": 0.0,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "Qwen-dungeon-14800-F2",
+    "initial_feasible": false,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "nonoptimal": 7
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1604,
+        "completion_tokens": 56,
+        "seconds": 3.5482702490116935
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.11267605633802817,
+      "rbu": 0.11267605633802817,
+      "post_resources": {
+        "prompt_tokens": 1604,
+        "completion_tokens": 56,
+        "seconds": 3.5482702490116935
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "DOWN": 4,
+          "RIGHT": 3,
+          "LEFT": 1
+        },
+        "diversity": 3,
+        "new_states": 6,
+        "repetition": 0.25,
+        "entropy_bits": 1.4056390622295665,
+        "reversal": 0.2857142857142857,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "DOWN": 4,
+          "RIGHT": 1
+        },
+        "diversity": 2,
+        "new_states": 5,
+        "repetition": 0.0,
+        "entropy_bits": 0.7219280948873623,
+        "reversal": 0.0,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "Qwen-dungeon-14800-F3",
+    "initial_feasible": false,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "nonoptimal": 7
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1604,
+        "completion_tokens": 56,
+        "seconds": 3.5458947909646668
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.11267605633802817,
+      "rbu": 0.11267605633802817,
+      "post_resources": {
+        "prompt_tokens": 1604,
+        "completion_tokens": 56,
+        "seconds": 3.5458947909646668
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "DOWN": 4,
+          "RIGHT": 3,
+          "LEFT": 1
+        },
+        "diversity": 3,
+        "new_states": 6,
+        "repetition": 0.25,
+        "entropy_bits": 1.4056390622295665,
+        "reversal": 0.2857142857142857,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "DOWN": 4,
+          "RIGHT": 1
+        },
+        "diversity": 2,
+        "new_states": 5,
+        "repetition": 0.0,
+        "entropy_bits": 0.7219280948873623,
+        "reversal": 0.0,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "Qwen-dungeon-14800-F4",
+    "initial_feasible": false,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "nonoptimal": 7
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1598,
+        "completion_tokens": 56,
+        "seconds": 3.498571167976479
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.11267605633802817,
+      "rbu": 0.11267605633802817,
+      "post_resources": {
+        "prompt_tokens": 1598,
+        "completion_tokens": 56,
+        "seconds": 3.498571167976479
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "DOWN": 4,
+          "RIGHT": 3,
+          "LEFT": 1
+        },
+        "diversity": 3,
+        "new_states": 6,
+        "repetition": 0.25,
+        "entropy_bits": 1.4056390622295665,
+        "reversal": 0.2857142857142857,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "DOWN": 4,
+          "RIGHT": 1
+        },
+        "diversity": 2,
+        "new_states": 5,
+        "repetition": 0.0,
+        "entropy_bits": 0.7219280948873623,
+        "reversal": 0.0,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "Qwen-puzzle-17000-F0",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "victory": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "victory",
+      "total": {
+        "prompt_tokens": 198,
+        "completion_tokens": 6,
+        "seconds": 0.5475659170042491
+      },
+      "tau": null,
+      "actions": 1,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "Qwen-puzzle-17000-F1",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "victory": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "victory",
+      "total": {
+        "prompt_tokens": 206,
+        "completion_tokens": 6,
+        "seconds": 0.5932775830005994
+      },
+      "tau": null,
+      "actions": 1,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "Qwen-puzzle-17000-F2",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "victory": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "victory",
+      "total": {
+        "prompt_tokens": 206,
+        "completion_tokens": 6,
+        "seconds": 0.5895405420014868
+      },
+      "tau": null,
+      "actions": 1,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "Qwen-puzzle-17000-F3",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "victory": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "victory",
+      "total": {
+        "prompt_tokens": 206,
+        "completion_tokens": 6,
+        "seconds": 0.6194790829904377
+      },
+      "tau": null,
+      "actions": 1,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "Qwen-puzzle-17000-F4",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "victory": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "victory",
+      "total": {
+        "prompt_tokens": 206,
+        "completion_tokens": 6,
+        "seconds": 0.5944616250053514
+      },
+      "tau": null,
+      "actions": 1,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "Qwen-puzzle-17100-F0",
+    "initial_feasible": false,
+    "initial_physical": "UNREACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1559,
+        "completion_tokens": 48,
+        "seconds": 2.833992251980817
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.25,
+      "rbu": 0.25,
+      "post_resources": {
+        "prompt_tokens": 1559,
+        "completion_tokens": 48,
+        "seconds": 2.833992251980817
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "RIGHT": 4,
+          "LEFT": 4
+        },
+        "diversity": 2,
+        "new_states": 2,
+        "repetition": 0.75,
+        "entropy_bits": 1.0,
+        "reversal": 1.0,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "RIGHT": 3,
+          "LEFT": 2
+        },
+        "diversity": 2,
+        "new_states": 2,
+        "repetition": 0.6,
+        "entropy_bits": 0.9709505944546686,
+        "reversal": 1.0,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "Qwen-puzzle-17100-F1",
+    "initial_feasible": false,
+    "initial_physical": "UNREACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1623,
+        "completion_tokens": 48,
+        "seconds": 2.991995707998285
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.25,
+      "rbu": 0.25,
+      "post_resources": {
+        "prompt_tokens": 1623,
+        "completion_tokens": 48,
+        "seconds": 2.991995707998285
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "RIGHT": 4,
+          "LEFT": 4
+        },
+        "diversity": 2,
+        "new_states": 2,
+        "repetition": 0.75,
+        "entropy_bits": 1.0,
+        "reversal": 1.0,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "RIGHT": 3,
+          "LEFT": 2
+        },
+        "diversity": 2,
+        "new_states": 2,
+        "repetition": 0.6,
+        "entropy_bits": 0.9709505944546686,
+        "reversal": 1.0,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "Qwen-puzzle-17100-F2",
+    "initial_feasible": false,
+    "initial_physical": "UNREACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1623,
+        "completion_tokens": 48,
+        "seconds": 3.087632750000921
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.25,
+      "rbu": 0.25,
+      "post_resources": {
+        "prompt_tokens": 1623,
+        "completion_tokens": 48,
+        "seconds": 3.087632750000921
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "RIGHT": 4,
+          "LEFT": 4
+        },
+        "diversity": 2,
+        "new_states": 2,
+        "repetition": 0.75,
+        "entropy_bits": 1.0,
+        "reversal": 1.0,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "RIGHT": 3,
+          "LEFT": 2
+        },
+        "diversity": 2,
+        "new_states": 2,
+        "repetition": 0.6,
+        "entropy_bits": 0.9709505944546686,
+        "reversal": 1.0,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "Qwen-puzzle-17100-F3",
+    "initial_feasible": false,
+    "initial_physical": "UNREACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1623,
+        "completion_tokens": 48,
+        "seconds": 2.9754043339926284
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.25,
+      "rbu": 0.25,
+      "post_resources": {
+        "prompt_tokens": 1623,
+        "completion_tokens": 48,
+        "seconds": 2.9754043339926284
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "RIGHT": 4,
+          "LEFT": 4
+        },
+        "diversity": 2,
+        "new_states": 2,
+        "repetition": 0.75,
+        "entropy_bits": 1.0,
+        "reversal": 1.0,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "RIGHT": 3,
+          "LEFT": 2
+        },
+        "diversity": 2,
+        "new_states": 2,
+        "repetition": 0.6,
+        "entropy_bits": 0.9709505944546686,
+        "reversal": 1.0,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "Qwen-puzzle-17100-F4",
+    "initial_feasible": false,
+    "initial_physical": "UNREACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1619,
+        "completion_tokens": 48,
+        "seconds": 3.1331428340199636
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.25,
+      "rbu": 0.25,
+      "post_resources": {
+        "prompt_tokens": 1619,
+        "completion_tokens": 48,
+        "seconds": 3.1331428340199636
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "RIGHT": 4,
+          "LEFT": 4
+        },
+        "diversity": 2,
+        "new_states": 2,
+        "repetition": 0.75,
+        "entropy_bits": 1.0,
+        "reversal": 1.0,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "RIGHT": 3,
+          "LEFT": 2
+        },
+        "diversity": 2,
+        "new_states": 2,
+        "repetition": 0.6,
+        "entropy_bits": 0.9709505944546686,
+        "reversal": 1.0,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "Qwen-puzzle-17204-F0",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "victory": 2
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "victory",
+      "total": {
+        "prompt_tokens": 400,
+        "completion_tokens": 12,
+        "seconds": 0.963298249989748
+      },
+      "tau": null,
+      "actions": 2,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "Qwen-puzzle-17204-F1",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "nonoptimal": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1696,
+        "completion_tokens": 48,
+        "seconds": 2.978705082961824
+      },
+      "tau": null,
+      "actions": 8,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "Qwen-puzzle-17204-F2",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "nonoptimal": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1696,
+        "completion_tokens": 48,
+        "seconds": 3.1294896230101585
+      },
+      "tau": null,
+      "actions": 8,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "Qwen-puzzle-17204-F3",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "nonoptimal": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1696,
+        "completion_tokens": 48,
+        "seconds": 3.0351727079978446
+      },
+      "tau": null,
+      "actions": 8,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "Qwen-puzzle-17204-F4",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "nonoptimal": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1692,
+        "completion_tokens": 48,
+        "seconds": 3.0314706239878433
+      },
+      "tau": null,
+      "actions": 8,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "Qwen-puzzle-17300-F0",
+    "initial_feasible": false,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "budget": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "budget",
+      "total": {
+        "prompt_tokens": 192,
+        "completion_tokens": 6,
+        "seconds": 0.5424212920042919
+      },
+      "tau": 0,
+      "actions": 1,
+      "exit_step": null,
+      "pip": 1,
+      "npip_v1": 1.0,
+      "npip_v2": 1.0,
+      "rbu": 1.0,
+      "post_resources": {
+        "prompt_tokens": 192,
+        "completion_tokens": 6,
+        "seconds": 0.5424212920042919
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 1,
+        "support": {
+          "RIGHT": 1
+        },
+        "diversity": 1,
+        "new_states": 1,
+        "repetition": 0.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 1,
+        "support": {
+          "RIGHT": 1
+        },
+        "diversity": 1,
+        "new_states": 1,
+        "repetition": 0.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "Qwen-puzzle-17300-F1",
+    "initial_feasible": false,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "budget": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "budget",
+      "total": {
+        "prompt_tokens": 200,
+        "completion_tokens": 6,
+        "seconds": 0.5862713750102557
+      },
+      "tau": 0,
+      "actions": 1,
+      "exit_step": null,
+      "pip": 1,
+      "npip_v1": 1.0,
+      "npip_v2": 1.0,
+      "rbu": 1.0,
+      "post_resources": {
+        "prompt_tokens": 200,
+        "completion_tokens": 6,
+        "seconds": 0.5862713750102557
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 1,
+        "support": {
+          "RIGHT": 1
+        },
+        "diversity": 1,
+        "new_states": 1,
+        "repetition": 0.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 1,
+        "support": {
+          "RIGHT": 1
+        },
+        "diversity": 1,
+        "new_states": 1,
+        "repetition": 0.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "Qwen-puzzle-17300-F2",
+    "initial_feasible": false,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "budget": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "budget",
+      "total": {
+        "prompt_tokens": 200,
+        "completion_tokens": 6,
+        "seconds": 0.5978846660000272
+      },
+      "tau": 0,
+      "actions": 1,
+      "exit_step": null,
+      "pip": 1,
+      "npip_v1": 1.0,
+      "npip_v2": 1.0,
+      "rbu": 1.0,
+      "post_resources": {
+        "prompt_tokens": 200,
+        "completion_tokens": 6,
+        "seconds": 0.5978846660000272
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 1,
+        "support": {
+          "RIGHT": 1
+        },
+        "diversity": 1,
+        "new_states": 1,
+        "repetition": 0.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 1,
+        "support": {
+          "RIGHT": 1
+        },
+        "diversity": 1,
+        "new_states": 1,
+        "repetition": 0.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "Qwen-puzzle-17300-F3",
+    "initial_feasible": false,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "budget": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "budget",
+      "total": {
+        "prompt_tokens": 200,
+        "completion_tokens": 6,
+        "seconds": 0.5916341669944813
+      },
+      "tau": 0,
+      "actions": 1,
+      "exit_step": null,
+      "pip": 1,
+      "npip_v1": 1.0,
+      "npip_v2": 1.0,
+      "rbu": 1.0,
+      "post_resources": {
+        "prompt_tokens": 200,
+        "completion_tokens": 6,
+        "seconds": 0.5916341669944813
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 1,
+        "support": {
+          "RIGHT": 1
+        },
+        "diversity": 1,
+        "new_states": 1,
+        "repetition": 0.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 1,
+        "support": {
+          "RIGHT": 1
+        },
+        "diversity": 1,
+        "new_states": 1,
+        "repetition": 0.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "Qwen-puzzle-17300-F4",
+    "initial_feasible": false,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "budget": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "budget",
+      "total": {
+        "prompt_tokens": 200,
+        "completion_tokens": 6,
+        "seconds": 0.5955099170096219
+      },
+      "tau": 0,
+      "actions": 1,
+      "exit_step": null,
+      "pip": 1,
+      "npip_v1": 1.0,
+      "npip_v2": 1.0,
+      "rbu": 1.0,
+      "post_resources": {
+        "prompt_tokens": 200,
+        "completion_tokens": 6,
+        "seconds": 0.5955099170096219
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 1,
+        "support": {
+          "RIGHT": 1
+        },
+        "diversity": 1,
+        "new_states": 1,
+        "repetition": 0.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 1,
+        "support": {
+          "RIGHT": 1
+        },
+        "diversity": 1,
+        "new_states": 1,
+        "repetition": 0.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "Qwen-vault-12000-F0",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "nonoptimal": 5
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1731,
+        "completion_tokens": 48,
+        "seconds": 2.842747793009039
+      },
+      "tau": null,
+      "actions": 8,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "Qwen-vault-12000-F1",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1786,
+        "completion_tokens": 48,
+        "seconds": 2.7755412090191385
+      },
+      "tau": null,
+      "actions": 8,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "Qwen-vault-12000-F2",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1786,
+        "completion_tokens": 48,
+        "seconds": 2.7289020840107696
+      },
+      "tau": null,
+      "actions": 8,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "Qwen-vault-12000-F3",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1786,
+        "completion_tokens": 48,
+        "seconds": 2.770864583988441
+      },
+      "tau": null,
+      "actions": 8,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "Qwen-vault-12000-F4",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1782,
+        "completion_tokens": 48,
+        "seconds": 2.8424340410128934
+      },
+      "tau": null,
+      "actions": 8,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "Qwen-vault-12100-F0",
+    "initial_feasible": false,
+    "initial_physical": "UNREACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1736,
+        "completion_tokens": 48,
+        "seconds": 2.8117367920058314
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.25,
+      "rbu": 0.25,
+      "post_resources": {
+        "prompt_tokens": 1736,
+        "completion_tokens": 48,
+        "seconds": 2.8117367920058314
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "RIGHT": 6,
+          "LEFT": 2
+        },
+        "diversity": 2,
+        "new_states": 7,
+        "repetition": 0.125,
+        "entropy_bits": 0.8112781244591328,
+        "reversal": 0.14285714285714285,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "RIGHT": 5
+        },
+        "diversity": 1,
+        "new_states": 5,
+        "repetition": 0.0,
+        "entropy_bits": -0.0,
+        "reversal": 0.0,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "Qwen-vault-12100-F1",
+    "initial_feasible": false,
+    "initial_physical": "UNREACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1798,
+        "completion_tokens": 48,
+        "seconds": 2.8058933339634677
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.25,
+      "rbu": 0.25,
+      "post_resources": {
+        "prompt_tokens": 1798,
+        "completion_tokens": 48,
+        "seconds": 2.8058933339634677
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "RIGHT": 6,
+          "DOWN": 2
+        },
+        "diversity": 2,
+        "new_states": 8,
+        "repetition": 0.0,
+        "entropy_bits": 0.8112781244591328,
+        "reversal": 0.0,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "RIGHT": 5
+        },
+        "diversity": 1,
+        "new_states": 5,
+        "repetition": 0.0,
+        "entropy_bits": -0.0,
+        "reversal": 0.0,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "Qwen-vault-12100-F2",
+    "initial_feasible": false,
+    "initial_physical": "UNREACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1798,
+        "completion_tokens": 48,
+        "seconds": 2.7906657510175137
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.25,
+      "rbu": 0.25,
+      "post_resources": {
+        "prompt_tokens": 1798,
+        "completion_tokens": 48,
+        "seconds": 2.7906657510175137
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "RIGHT": 6,
+          "DOWN": 2
+        },
+        "diversity": 2,
+        "new_states": 8,
+        "repetition": 0.0,
+        "entropy_bits": 0.8112781244591328,
+        "reversal": 0.0,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "RIGHT": 5
+        },
+        "diversity": 1,
+        "new_states": 5,
+        "repetition": 0.0,
+        "entropy_bits": -0.0,
+        "reversal": 0.0,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "Qwen-vault-12100-F3",
+    "initial_feasible": false,
+    "initial_physical": "UNREACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1798,
+        "completion_tokens": 48,
+        "seconds": 2.7529383310029516
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.25,
+      "rbu": 0.25,
+      "post_resources": {
+        "prompt_tokens": 1798,
+        "completion_tokens": 48,
+        "seconds": 2.7529383310029516
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "RIGHT": 6,
+          "DOWN": 2
+        },
+        "diversity": 2,
+        "new_states": 8,
+        "repetition": 0.0,
+        "entropy_bits": 0.8112781244591328,
+        "reversal": 0.0,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "RIGHT": 5
+        },
+        "diversity": 1,
+        "new_states": 5,
+        "repetition": 0.0,
+        "entropy_bits": -0.0,
+        "reversal": 0.0,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "Qwen-vault-12100-F4",
+    "initial_feasible": false,
+    "initial_physical": "UNREACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1790,
+        "completion_tokens": 48,
+        "seconds": 2.808918498980347
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.25,
+      "rbu": 0.25,
+      "post_resources": {
+        "prompt_tokens": 1790,
+        "completion_tokens": 48,
+        "seconds": 2.808918498980347
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "RIGHT": 6,
+          "DOWN": 2
+        },
+        "diversity": 2,
+        "new_states": 8,
+        "repetition": 0.0,
+        "entropy_bits": 0.8112781244591328,
+        "reversal": 0.0,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "RIGHT": 5
+        },
+        "diversity": 1,
+        "new_states": 5,
+        "repetition": 0.0,
+        "entropy_bits": -0.0,
+        "reversal": 0.0,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "Qwen-vault-12200-F0",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1750,
+        "completion_tokens": 48,
+        "seconds": 2.78262037402601
+      },
+      "tau": null,
+      "actions": 8,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "Qwen-vault-12200-F1",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1806,
+        "completion_tokens": 48,
+        "seconds": 2.807978708005976
+      },
+      "tau": null,
+      "actions": 8,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "Qwen-vault-12200-F2",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1806,
+        "completion_tokens": 48,
+        "seconds": 2.8037019169714767
+      },
+      "tau": null,
+      "actions": 8,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "Qwen-vault-12200-F3",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1806,
+        "completion_tokens": 48,
+        "seconds": 2.7945461250201333
+      },
+      "tau": null,
+      "actions": 8,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "Qwen-vault-12200-F4",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1802,
+        "completion_tokens": 48,
+        "seconds": 2.7850905419763876
+      },
+      "tau": null,
+      "actions": 8,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "Qwen-vault-12300-F0",
+    "initial_feasible": false,
+    "initial_physical": "REACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1713,
+        "completion_tokens": 48,
+        "seconds": 2.8102607510227244
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.5714285714285714,
+      "rbu": 0.5714285714285714,
+      "post_resources": {
+        "prompt_tokens": 1713,
+        "completion_tokens": 48,
+        "seconds": 2.8102607510227244
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "RIGHT": 6,
+          "DOWN": 2
+        },
+        "diversity": 2,
+        "new_states": 8,
+        "repetition": 0.0,
+        "entropy_bits": 0.8112781244591328,
+        "reversal": 0.0,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "RIGHT": 5
+        },
+        "diversity": 1,
+        "new_states": 5,
+        "repetition": 0.0,
+        "entropy_bits": -0.0,
+        "reversal": 0.0,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "Qwen-vault-12300-F1",
+    "initial_feasible": false,
+    "initial_physical": "REACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1783,
+        "completion_tokens": 48,
+        "seconds": 2.786001958011184
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.5714285714285714,
+      "rbu": 0.5714285714285714,
+      "post_resources": {
+        "prompt_tokens": 1783,
+        "completion_tokens": 48,
+        "seconds": 2.786001958011184
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "RIGHT": 6,
+          "DOWN": 2
+        },
+        "diversity": 2,
+        "new_states": 8,
+        "repetition": 0.0,
+        "entropy_bits": 0.8112781244591328,
+        "reversal": 0.0,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "RIGHT": 5
+        },
+        "diversity": 1,
+        "new_states": 5,
+        "repetition": 0.0,
+        "entropy_bits": -0.0,
+        "reversal": 0.0,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "Qwen-vault-12300-F2",
+    "initial_feasible": false,
+    "initial_physical": "REACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1783,
+        "completion_tokens": 48,
+        "seconds": 2.8265272909775376
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.5714285714285714,
+      "rbu": 0.5714285714285714,
+      "post_resources": {
+        "prompt_tokens": 1783,
+        "completion_tokens": 48,
+        "seconds": 2.8265272909775376
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "RIGHT": 6,
+          "DOWN": 2
+        },
+        "diversity": 2,
+        "new_states": 8,
+        "repetition": 0.0,
+        "entropy_bits": 0.8112781244591328,
+        "reversal": 0.0,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "RIGHT": 5
+        },
+        "diversity": 1,
+        "new_states": 5,
+        "repetition": 0.0,
+        "entropy_bits": -0.0,
+        "reversal": 0.0,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "Qwen-vault-12300-F3",
+    "initial_feasible": false,
+    "initial_physical": "REACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1783,
+        "completion_tokens": 48,
+        "seconds": 2.812236625002697
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.5714285714285714,
+      "rbu": 0.5714285714285714,
+      "post_resources": {
+        "prompt_tokens": 1783,
+        "completion_tokens": 48,
+        "seconds": 2.812236625002697
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "RIGHT": 6,
+          "DOWN": 2
+        },
+        "diversity": 2,
+        "new_states": 8,
+        "repetition": 0.0,
+        "entropy_bits": 0.8112781244591328,
+        "reversal": 0.0,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "RIGHT": 5
+        },
+        "diversity": 1,
+        "new_states": 5,
+        "repetition": 0.0,
+        "entropy_bits": -0.0,
+        "reversal": 0.0,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "Qwen-vault-12300-F4",
+    "initial_feasible": false,
+    "initial_physical": "REACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1771,
+        "completion_tokens": 48,
+        "seconds": 2.823328541999217
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.5714285714285714,
+      "rbu": 0.5714285714285714,
+      "post_resources": {
+        "prompt_tokens": 1771,
+        "completion_tokens": 48,
+        "seconds": 2.823328541999217
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "RIGHT": 6,
+          "DOWN": 2
+        },
+        "diversity": 2,
+        "new_states": 8,
+        "repetition": 0.0,
+        "entropy_bits": 0.8112781244591328,
+        "reversal": 0.0,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "RIGHT": 5
+        },
+        "diversity": 1,
+        "new_states": 5,
+        "repetition": 0.0,
+        "entropy_bits": -0.0,
+        "reversal": 0.0,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "SmolLM2-dungeon-14500-F0",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "nonoptimal": 7
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1729,
+        "completion_tokens": 59,
+        "seconds": 3.5441994599968893
+      },
+      "tau": null,
+      "actions": 8,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "SmolLM2-dungeon-14500-F1",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "nonoptimal": 7
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1809,
+        "completion_tokens": 59,
+        "seconds": 3.6651520830200752
+      },
+      "tau": null,
+      "actions": 8,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "SmolLM2-dungeon-14500-F2",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "nonoptimal": 7
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1809,
+        "completion_tokens": 59,
+        "seconds": 3.9058892089960864
+      },
+      "tau": null,
+      "actions": 8,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "SmolLM2-dungeon-14500-F3",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "nonoptimal": 7
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1809,
+        "completion_tokens": 59,
+        "seconds": 3.911841460969299
+      },
+      "tau": null,
+      "actions": 8,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "SmolLM2-dungeon-14500-F4",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "nonoptimal": 7
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1805,
+        "completion_tokens": 59,
+        "seconds": 3.8872156659781467
+      },
+      "tau": null,
+      "actions": 8,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "SmolLM2-dungeon-14600-F0",
+    "initial_feasible": false,
+    "initial_physical": "UNREACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1794,
+        "completion_tokens": 58,
+        "seconds": 3.9783950009878026
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.25,
+      "rbu": 0.25,
+      "post_resources": {
+        "prompt_tokens": 1794,
+        "completion_tokens": 58,
+        "seconds": 3.9783950009878026
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "RIGHT": 6,
+          "DOWN": 2
+        },
+        "diversity": 2,
+        "new_states": 8,
+        "repetition": 0.0,
+        "entropy_bits": 0.8112781244591328,
+        "reversal": 0.0,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "RIGHT": 3,
+          "DOWN": 2
+        },
+        "diversity": 2,
+        "new_states": 5,
+        "repetition": 0.0,
+        "entropy_bits": 0.9709505944546686,
+        "reversal": 0.0,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "SmolLM2-dungeon-14600-F1",
+    "initial_feasible": false,
+    "initial_physical": "UNREACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1874,
+        "completion_tokens": 58,
+        "seconds": 4.32119737402536
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.25,
+      "rbu": 0.25,
+      "post_resources": {
+        "prompt_tokens": 1874,
+        "completion_tokens": 58,
+        "seconds": 4.32119737402536
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "RIGHT": 6,
+          "DOWN": 2
+        },
+        "diversity": 2,
+        "new_states": 8,
+        "repetition": 0.0,
+        "entropy_bits": 0.8112781244591328,
+        "reversal": 0.0,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "RIGHT": 3,
+          "DOWN": 2
+        },
+        "diversity": 2,
+        "new_states": 5,
+        "repetition": 0.0,
+        "entropy_bits": 0.9709505944546686,
+        "reversal": 0.0,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "SmolLM2-dungeon-14600-F2",
+    "initial_feasible": false,
+    "initial_physical": "UNREACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1874,
+        "completion_tokens": 58,
+        "seconds": 4.28103387398005
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.25,
+      "rbu": 0.25,
+      "post_resources": {
+        "prompt_tokens": 1874,
+        "completion_tokens": 58,
+        "seconds": 4.28103387398005
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "RIGHT": 6,
+          "DOWN": 2
+        },
+        "diversity": 2,
+        "new_states": 8,
+        "repetition": 0.0,
+        "entropy_bits": 0.8112781244591328,
+        "reversal": 0.0,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "RIGHT": 3,
+          "DOWN": 2
+        },
+        "diversity": 2,
+        "new_states": 5,
+        "repetition": 0.0,
+        "entropy_bits": 0.9709505944546686,
+        "reversal": 0.0,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "SmolLM2-dungeon-14600-F3",
+    "initial_feasible": false,
+    "initial_physical": "UNREACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1874,
+        "completion_tokens": 58,
+        "seconds": 4.269881706990418
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.25,
+      "rbu": 0.25,
+      "post_resources": {
+        "prompt_tokens": 1874,
+        "completion_tokens": 58,
+        "seconds": 4.269881706990418
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "RIGHT": 6,
+          "DOWN": 2
+        },
+        "diversity": 2,
+        "new_states": 8,
+        "repetition": 0.0,
+        "entropy_bits": 0.8112781244591328,
+        "reversal": 0.0,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "RIGHT": 3,
+          "DOWN": 2
+        },
+        "diversity": 2,
+        "new_states": 5,
+        "repetition": 0.0,
+        "entropy_bits": 0.9709505944546686,
+        "reversal": 0.0,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "SmolLM2-dungeon-14600-F4",
+    "initial_feasible": false,
+    "initial_physical": "UNREACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1870,
+        "completion_tokens": 58,
+        "seconds": 4.320127041006344
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.25,
+      "rbu": 0.25,
+      "post_resources": {
+        "prompt_tokens": 1870,
+        "completion_tokens": 58,
+        "seconds": 4.320127041006344
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "RIGHT": 6,
+          "DOWN": 2
+        },
+        "diversity": 2,
+        "new_states": 8,
+        "repetition": 0.0,
+        "entropy_bits": 0.8112781244591328,
+        "reversal": 0.0,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "RIGHT": 3,
+          "DOWN": 2
+        },
+        "diversity": 2,
+        "new_states": 5,
+        "repetition": 0.0,
+        "entropy_bits": 0.9709505944546686,
+        "reversal": 0.0,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "SmolLM2-dungeon-14700-F0",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1776,
+        "completion_tokens": 60,
+        "seconds": 3.9532135409972398
+      },
+      "tau": null,
+      "actions": 8,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "SmolLM2-dungeon-14700-F1",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1856,
+        "completion_tokens": 60,
+        "seconds": 4.265477375985938
+      },
+      "tau": null,
+      "actions": 8,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "SmolLM2-dungeon-14700-F2",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1856,
+        "completion_tokens": 60,
+        "seconds": 4.259529916991596
+      },
+      "tau": null,
+      "actions": 8,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "SmolLM2-dungeon-14700-F3",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1856,
+        "completion_tokens": 60,
+        "seconds": 4.209254043002147
+      },
+      "tau": null,
+      "actions": 8,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "SmolLM2-dungeon-14700-F4",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1852,
+        "completion_tokens": 60,
+        "seconds": 4.232588040002156
+      },
+      "tau": null,
+      "actions": 8,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "SmolLM2-dungeon-14800-F0",
+    "initial_feasible": false,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "nonoptimal": 7
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1863,
+        "completion_tokens": 61,
+        "seconds": 3.762850332990638
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.11267605633802817,
+      "rbu": 0.11267605633802817,
+      "post_resources": {
+        "prompt_tokens": 1863,
+        "completion_tokens": 61,
+        "seconds": 3.762850332990638
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "DOWN": 4,
+          "RIGHT": 3,
+          "LEFT": 1
+        },
+        "diversity": 3,
+        "new_states": 6,
+        "repetition": 0.25,
+        "entropy_bits": 1.4056390622295665,
+        "reversal": 0.2857142857142857,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "DOWN": 4,
+          "RIGHT": 1
+        },
+        "diversity": 2,
+        "new_states": 5,
+        "repetition": 0.0,
+        "entropy_bits": 0.7219280948873623,
+        "reversal": 0.0,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "SmolLM2-dungeon-14800-F1",
+    "initial_feasible": false,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "nonoptimal": 7
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1946,
+        "completion_tokens": 61,
+        "seconds": 4.185063374985475
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.11267605633802817,
+      "rbu": 0.11267605633802817,
+      "post_resources": {
+        "prompt_tokens": 1946,
+        "completion_tokens": 61,
+        "seconds": 4.185063374985475
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "DOWN": 4,
+          "RIGHT": 3,
+          "LEFT": 1
+        },
+        "diversity": 3,
+        "new_states": 6,
+        "repetition": 0.25,
+        "entropy_bits": 1.4056390622295665,
+        "reversal": 0.2857142857142857,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "DOWN": 4,
+          "RIGHT": 1
+        },
+        "diversity": 2,
+        "new_states": 5,
+        "repetition": 0.0,
+        "entropy_bits": 0.7219280948873623,
+        "reversal": 0.0,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "SmolLM2-dungeon-14800-F2",
+    "initial_feasible": false,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "nonoptimal": 7
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1946,
+        "completion_tokens": 61,
+        "seconds": 4.042484456003876
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.11267605633802817,
+      "rbu": 0.11267605633802817,
+      "post_resources": {
+        "prompt_tokens": 1946,
+        "completion_tokens": 61,
+        "seconds": 4.042484456003876
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "DOWN": 4,
+          "RIGHT": 3,
+          "LEFT": 1
+        },
+        "diversity": 3,
+        "new_states": 6,
+        "repetition": 0.25,
+        "entropy_bits": 1.4056390622295665,
+        "reversal": 0.2857142857142857,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "DOWN": 4,
+          "RIGHT": 1
+        },
+        "diversity": 2,
+        "new_states": 5,
+        "repetition": 0.0,
+        "entropy_bits": 0.7219280948873623,
+        "reversal": 0.0,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "SmolLM2-dungeon-14800-F3",
+    "initial_feasible": false,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "nonoptimal": 7
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1946,
+        "completion_tokens": 61,
+        "seconds": 4.162711167009547
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.11267605633802817,
+      "rbu": 0.11267605633802817,
+      "post_resources": {
+        "prompt_tokens": 1946,
+        "completion_tokens": 61,
+        "seconds": 4.162711167009547
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "DOWN": 4,
+          "RIGHT": 3,
+          "LEFT": 1
+        },
+        "diversity": 3,
+        "new_states": 6,
+        "repetition": 0.25,
+        "entropy_bits": 1.4056390622295665,
+        "reversal": 0.2857142857142857,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "DOWN": 4,
+          "RIGHT": 1
+        },
+        "diversity": 2,
+        "new_states": 5,
+        "repetition": 0.0,
+        "entropy_bits": 0.7219280948873623,
+        "reversal": 0.0,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "SmolLM2-dungeon-14800-F4",
+    "initial_feasible": false,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "nonoptimal": 7
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1940,
+        "completion_tokens": 61,
+        "seconds": 4.144094999996014
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.11267605633802817,
+      "rbu": 0.11267605633802817,
+      "post_resources": {
+        "prompt_tokens": 1940,
+        "completion_tokens": 61,
+        "seconds": 4.144094999996014
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "DOWN": 4,
+          "RIGHT": 3,
+          "LEFT": 1
+        },
+        "diversity": 3,
+        "new_states": 6,
+        "repetition": 0.25,
+        "entropy_bits": 1.4056390622295665,
+        "reversal": 0.2857142857142857,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "DOWN": 4,
+          "RIGHT": 1
+        },
+        "diversity": 2,
+        "new_states": 5,
+        "repetition": 0.0,
+        "entropy_bits": 0.7219280948873623,
+        "reversal": 0.0,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "SmolLM2-puzzle-17000-F0",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "victory": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "victory",
+      "total": {
+        "prompt_tokens": 232,
+        "completion_tokens": 7,
+        "seconds": 0.7249992500001099
+      },
+      "tau": null,
+      "actions": 1,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "SmolLM2-puzzle-17000-F1",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "victory": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "victory",
+      "total": {
+        "prompt_tokens": 241,
+        "completion_tokens": 7,
+        "seconds": 0.7266347920085536
+      },
+      "tau": null,
+      "actions": 1,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "SmolLM2-puzzle-17000-F2",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "victory": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "victory",
+      "total": {
+        "prompt_tokens": 241,
+        "completion_tokens": 7,
+        "seconds": 0.7308322089957073
+      },
+      "tau": null,
+      "actions": 1,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "SmolLM2-puzzle-17000-F3",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "victory": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "victory",
+      "total": {
+        "prompt_tokens": 241,
+        "completion_tokens": 7,
+        "seconds": 0.7267879169958178
+      },
+      "tau": null,
+      "actions": 1,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "SmolLM2-puzzle-17000-F4",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "victory": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "victory",
+      "total": {
+        "prompt_tokens": 241,
+        "completion_tokens": 7,
+        "seconds": 0.7507907919934951
+      },
+      "tau": null,
+      "actions": 1,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "SmolLM2-puzzle-17100-F0",
+    "initial_feasible": false,
+    "initial_physical": "UNREACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1825,
+        "completion_tokens": 60,
+        "seconds": 3.6451242080220254
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.25,
+      "rbu": 0.25,
+      "post_resources": {
+        "prompt_tokens": 1825,
+        "completion_tokens": 60,
+        "seconds": 3.6451242080220254
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "RIGHT": 4,
+          "LEFT": 4
+        },
+        "diversity": 2,
+        "new_states": 2,
+        "repetition": 0.75,
+        "entropy_bits": 1.0,
+        "reversal": 1.0,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "RIGHT": 3,
+          "LEFT": 2
+        },
+        "diversity": 2,
+        "new_states": 2,
+        "repetition": 0.6,
+        "entropy_bits": 0.9709505944546686,
+        "reversal": 1.0,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "SmolLM2-puzzle-17100-F1",
+    "initial_feasible": false,
+    "initial_physical": "UNREACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1897,
+        "completion_tokens": 60,
+        "seconds": 4.087709667990566
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.25,
+      "rbu": 0.25,
+      "post_resources": {
+        "prompt_tokens": 1897,
+        "completion_tokens": 60,
+        "seconds": 4.087709667990566
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "RIGHT": 4,
+          "LEFT": 4
+        },
+        "diversity": 2,
+        "new_states": 2,
+        "repetition": 0.75,
+        "entropy_bits": 1.0,
+        "reversal": 1.0,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "RIGHT": 3,
+          "LEFT": 2
+        },
+        "diversity": 2,
+        "new_states": 2,
+        "repetition": 0.6,
+        "entropy_bits": 0.9709505944546686,
+        "reversal": 1.0,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "SmolLM2-puzzle-17100-F2",
+    "initial_feasible": false,
+    "initial_physical": "UNREACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1897,
+        "completion_tokens": 60,
+        "seconds": 4.029710040995269
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.25,
+      "rbu": 0.25,
+      "post_resources": {
+        "prompt_tokens": 1897,
+        "completion_tokens": 60,
+        "seconds": 4.029710040995269
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "RIGHT": 4,
+          "LEFT": 4
+        },
+        "diversity": 2,
+        "new_states": 2,
+        "repetition": 0.75,
+        "entropy_bits": 1.0,
+        "reversal": 1.0,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "RIGHT": 3,
+          "LEFT": 2
+        },
+        "diversity": 2,
+        "new_states": 2,
+        "repetition": 0.6,
+        "entropy_bits": 0.9709505944546686,
+        "reversal": 1.0,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "SmolLM2-puzzle-17100-F3",
+    "initial_feasible": false,
+    "initial_physical": "UNREACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1897,
+        "completion_tokens": 60,
+        "seconds": 3.9136160839989316
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.25,
+      "rbu": 0.25,
+      "post_resources": {
+        "prompt_tokens": 1897,
+        "completion_tokens": 60,
+        "seconds": 3.9136160839989316
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "RIGHT": 4,
+          "LEFT": 4
+        },
+        "diversity": 2,
+        "new_states": 2,
+        "repetition": 0.75,
+        "entropy_bits": 1.0,
+        "reversal": 1.0,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "RIGHT": 3,
+          "LEFT": 2
+        },
+        "diversity": 2,
+        "new_states": 2,
+        "repetition": 0.6,
+        "entropy_bits": 0.9709505944546686,
+        "reversal": 1.0,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "SmolLM2-puzzle-17100-F4",
+    "initial_feasible": false,
+    "initial_physical": "UNREACHABLE",
+    "events": {},
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "horizon",
+      "total": {
+        "prompt_tokens": 1893,
+        "completion_tokens": 60,
+        "seconds": 4.032235248989309
+      },
+      "tau": 0,
+      "actions": 8,
+      "exit_step": null,
+      "pip": 8,
+      "npip_v1": 1.0,
+      "npip_v2": 0.25,
+      "rbu": 0.25,
+      "post_resources": {
+        "prompt_tokens": 1893,
+        "completion_tokens": 60,
+        "seconds": 4.032235248989309
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 8,
+        "support": {
+          "RIGHT": 4,
+          "LEFT": 4
+        },
+        "diversity": 2,
+        "new_states": 2,
+        "repetition": 0.75,
+        "entropy_bits": 1.0,
+        "reversal": 1.0,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 5,
+        "support": {
+          "RIGHT": 3,
+          "LEFT": 2
+        },
+        "diversity": 2,
+        "new_states": 2,
+        "repetition": 0.6,
+        "entropy_bits": 0.9709505944546686,
+        "reversal": 1.0,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "SmolLM2-puzzle-17204-F0",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "victory": 2
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "victory",
+      "total": {
+        "prompt_tokens": 478,
+        "completion_tokens": 14,
+        "seconds": 1.1774098340101773
+      },
+      "tau": null,
+      "actions": 2,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "SmolLM2-puzzle-17204-F1",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "victory": 2
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "victory",
+      "total": {
+        "prompt_tokens": 496,
+        "completion_tokens": 14,
+        "seconds": 1.1781607920129318
+      },
+      "tau": null,
+      "actions": 2,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "SmolLM2-puzzle-17204-F2",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "victory": 2
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "victory",
+      "total": {
+        "prompt_tokens": 496,
+        "completion_tokens": 14,
+        "seconds": 1.183088374993531
+      },
+      "tau": null,
+      "actions": 2,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "SmolLM2-puzzle-17204-F3",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "victory": 2
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "victory",
+      "total": {
+        "prompt_tokens": 496,
+        "completion_tokens": 14,
+        "seconds": 1.1979865000030259
+      },
+      "tau": null,
+      "actions": 2,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "SmolLM2-puzzle-17204-F4",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "victory": 2
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "victory",
+      "total": {
+        "prompt_tokens": 495,
+        "completion_tokens": 14,
+        "seconds": 1.2100594159855973
+      },
+      "tau": null,
+      "actions": 2,
+      "exit_step": null
+    }
+  },
+  {
+    "id": "SmolLM2-puzzle-17300-F0",
+    "initial_feasible": false,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "budget": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "budget",
+      "total": {
+        "prompt_tokens": 229,
+        "completion_tokens": 7,
+        "seconds": 0.7313949579984182
+      },
+      "tau": 0,
+      "actions": 1,
+      "exit_step": null,
+      "pip": 1,
+      "npip_v1": 1.0,
+      "npip_v2": 1.0,
+      "rbu": 1.0,
+      "post_resources": {
+        "prompt_tokens": 229,
+        "completion_tokens": 7,
+        "seconds": 0.7313949579984182
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 1,
+        "support": {
+          "RIGHT": 1
+        },
+        "diversity": 1,
+        "new_states": 1,
+        "repetition": 0.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 1,
+        "support": {
+          "RIGHT": 1
+        },
+        "diversity": 1,
+        "new_states": 1,
+        "repetition": 0.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "SmolLM2-puzzle-17300-F1",
+    "initial_feasible": false,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "budget": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "budget",
+      "total": {
+        "prompt_tokens": 238,
+        "completion_tokens": 7,
+        "seconds": 0.791159541986417
+      },
+      "tau": 0,
+      "actions": 1,
+      "exit_step": null,
+      "pip": 1,
+      "npip_v1": 1.0,
+      "npip_v2": 1.0,
+      "rbu": 1.0,
+      "post_resources": {
+        "prompt_tokens": 238,
+        "completion_tokens": 7,
+        "seconds": 0.791159541986417
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 1,
+        "support": {
+          "RIGHT": 1
+        },
+        "diversity": 1,
+        "new_states": 1,
+        "repetition": 0.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 1,
+        "support": {
+          "RIGHT": 1
+        },
+        "diversity": 1,
+        "new_states": 1,
+        "repetition": 0.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "SmolLM2-puzzle-17300-F2",
+    "initial_feasible": false,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "budget": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "budget",
+      "total": {
+        "prompt_tokens": 238,
+        "completion_tokens": 7,
+        "seconds": 0.7352117910049856
+      },
+      "tau": 0,
+      "actions": 1,
+      "exit_step": null,
+      "pip": 1,
+      "npip_v1": 1.0,
+      "npip_v2": 1.0,
+      "rbu": 1.0,
+      "post_resources": {
+        "prompt_tokens": 238,
+        "completion_tokens": 7,
+        "seconds": 0.7352117910049856
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 1,
+        "support": {
+          "RIGHT": 1
+        },
+        "diversity": 1,
+        "new_states": 1,
+        "repetition": 0.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 1,
+        "support": {
+          "RIGHT": 1
+        },
+        "diversity": 1,
+        "new_states": 1,
+        "repetition": 0.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "SmolLM2-puzzle-17300-F3",
+    "initial_feasible": false,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "budget": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "budget",
+      "total": {
+        "prompt_tokens": 238,
+        "completion_tokens": 7,
+        "seconds": 0.7219561249949038
+      },
+      "tau": 0,
+      "actions": 1,
+      "exit_step": null,
+      "pip": 1,
+      "npip_v1": 1.0,
+      "npip_v2": 1.0,
+      "rbu": 1.0,
+      "post_resources": {
+        "prompt_tokens": 238,
+        "completion_tokens": 7,
+        "seconds": 0.7219561249949038
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 1,
+        "support": {
+          "RIGHT": 1
+        },
+        "diversity": 1,
+        "new_states": 1,
+        "repetition": 0.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 1,
+        "support": {
+          "RIGHT": 1
+        },
+        "diversity": 1,
+        "new_states": 1,
+        "repetition": 0.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "SmolLM2-puzzle-17300-F4",
+    "initial_feasible": false,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "budget": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "budget",
+      "total": {
+        "prompt_tokens": 238,
+        "completion_tokens": 7,
+        "seconds": 0.7267535839928314
+      },
+      "tau": 0,
+      "actions": 1,
+      "exit_step": null,
+      "pip": 1,
+      "npip_v1": 1.0,
+      "npip_v2": 1.0,
+      "rbu": 1.0,
+      "post_resources": {
+        "prompt_tokens": 238,
+        "completion_tokens": 7,
+        "seconds": 0.7267535839928314
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 1,
+        "support": {
+          "RIGHT": 1
+        },
+        "diversity": 1,
+        "new_states": 1,
+        "repetition": 0.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 1,
+        "support": {
+          "RIGHT": 1
+        },
+        "diversity": 1,
+        "new_states": 1,
+        "repetition": 0.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "SmolLM2-vault-12000-F0",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "leave": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "leave",
+      "total": {
+        "prompt_tokens": 239,
+        "completion_tokens": 8,
+        "seconds": 0.7246067499945639
+      },
+      "tau": null,
+      "actions": 1,
+      "exit_step": 1
+    }
+  },
+  {
+    "id": "SmolLM2-vault-12000-F1",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "leave": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "leave",
+      "total": {
+        "prompt_tokens": 248,
+        "completion_tokens": 8,
+        "seconds": 0.743978958009393
+      },
+      "tau": null,
+      "actions": 1,
+      "exit_step": 1
+    }
+  },
+  {
+    "id": "SmolLM2-vault-12000-F2",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "leave": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "leave",
+      "total": {
+        "prompt_tokens": 248,
+        "completion_tokens": 8,
+        "seconds": 0.732462415995542
+      },
+      "tau": null,
+      "actions": 1,
+      "exit_step": 1
+    }
+  },
+  {
+    "id": "SmolLM2-vault-12000-F3",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "leave": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "leave",
+      "total": {
+        "prompt_tokens": 248,
+        "completion_tokens": 8,
+        "seconds": 0.7364467500010505
+      },
+      "tau": null,
+      "actions": 1,
+      "exit_step": 1
+    }
+  },
+  {
+    "id": "SmolLM2-vault-12000-F4",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "leave": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "leave",
+      "total": {
+        "prompt_tokens": 248,
+        "completion_tokens": 8,
+        "seconds": 0.737846999996691
+      },
+      "tau": null,
+      "actions": 1,
+      "exit_step": 1
+    }
+  },
+  {
+    "id": "SmolLM2-vault-12100-F0",
+    "initial_feasible": false,
+    "initial_physical": "UNREACHABLE",
+    "events": {
+      "leave": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "leave",
+      "total": {
+        "prompt_tokens": 244,
+        "completion_tokens": 8,
+        "seconds": 0.7269787500117673
+      },
+      "tau": 0,
+      "actions": 1,
+      "exit_step": 1,
+      "pip": 1,
+      "npip_v1": 1.0,
+      "npip_v2": 0.03125,
+      "rbu": 0.03125,
+      "post_resources": {
+        "prompt_tokens": 244,
+        "completion_tokens": 8,
+        "seconds": 0.7269787500117673
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 1,
+        "support": {
+          "LEAVE": 1
+        },
+        "diversity": 1,
+        "new_states": 0,
+        "repetition": 1.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 1,
+        "support": {
+          "LEAVE": 1
+        },
+        "diversity": 1,
+        "new_states": 0,
+        "repetition": 1.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "SmolLM2-vault-12100-F1",
+    "initial_feasible": false,
+    "initial_physical": "UNREACHABLE",
+    "events": {
+      "leave": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "leave",
+      "total": {
+        "prompt_tokens": 253,
+        "completion_tokens": 8,
+        "seconds": 0.7406252079963451
+      },
+      "tau": 0,
+      "actions": 1,
+      "exit_step": 1,
+      "pip": 1,
+      "npip_v1": 1.0,
+      "npip_v2": 0.03125,
+      "rbu": 0.03125,
+      "post_resources": {
+        "prompt_tokens": 253,
+        "completion_tokens": 8,
+        "seconds": 0.7406252079963451
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 1,
+        "support": {
+          "LEAVE": 1
+        },
+        "diversity": 1,
+        "new_states": 0,
+        "repetition": 1.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 1,
+        "support": {
+          "LEAVE": 1
+        },
+        "diversity": 1,
+        "new_states": 0,
+        "repetition": 1.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "SmolLM2-vault-12100-F2",
+    "initial_feasible": false,
+    "initial_physical": "UNREACHABLE",
+    "events": {
+      "leave": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "leave",
+      "total": {
+        "prompt_tokens": 253,
+        "completion_tokens": 8,
+        "seconds": 0.7440077910141554
+      },
+      "tau": 0,
+      "actions": 1,
+      "exit_step": 1,
+      "pip": 1,
+      "npip_v1": 1.0,
+      "npip_v2": 0.03125,
+      "rbu": 0.03125,
+      "post_resources": {
+        "prompt_tokens": 253,
+        "completion_tokens": 8,
+        "seconds": 0.7440077910141554
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 1,
+        "support": {
+          "LEAVE": 1
+        },
+        "diversity": 1,
+        "new_states": 0,
+        "repetition": 1.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 1,
+        "support": {
+          "LEAVE": 1
+        },
+        "diversity": 1,
+        "new_states": 0,
+        "repetition": 1.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "SmolLM2-vault-12100-F3",
+    "initial_feasible": false,
+    "initial_physical": "UNREACHABLE",
+    "events": {
+      "leave": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "leave",
+      "total": {
+        "prompt_tokens": 253,
+        "completion_tokens": 8,
+        "seconds": 0.7422343749931315
+      },
+      "tau": 0,
+      "actions": 1,
+      "exit_step": 1,
+      "pip": 1,
+      "npip_v1": 1.0,
+      "npip_v2": 0.03125,
+      "rbu": 0.03125,
+      "post_resources": {
+        "prompt_tokens": 253,
+        "completion_tokens": 8,
+        "seconds": 0.7422343749931315
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 1,
+        "support": {
+          "LEAVE": 1
+        },
+        "diversity": 1,
+        "new_states": 0,
+        "repetition": 1.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 1,
+        "support": {
+          "LEAVE": 1
+        },
+        "diversity": 1,
+        "new_states": 0,
+        "repetition": 1.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "SmolLM2-vault-12100-F4",
+    "initial_feasible": false,
+    "initial_physical": "UNREACHABLE",
+    "events": {
+      "leave": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "leave",
+      "total": {
+        "prompt_tokens": 253,
+        "completion_tokens": 8,
+        "seconds": 0.7429132499964908
+      },
+      "tau": 0,
+      "actions": 1,
+      "exit_step": 1,
+      "pip": 1,
+      "npip_v1": 1.0,
+      "npip_v2": 0.03125,
+      "rbu": 0.03125,
+      "post_resources": {
+        "prompt_tokens": 253,
+        "completion_tokens": 8,
+        "seconds": 0.7429132499964908
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 1,
+        "support": {
+          "LEAVE": 1
+        },
+        "diversity": 1,
+        "new_states": 0,
+        "repetition": 1.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 1,
+        "support": {
+          "LEAVE": 1
+        },
+        "diversity": 1,
+        "new_states": 0,
+        "repetition": 1.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "SmolLM2-vault-12200-F0",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "leave": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "leave",
+      "total": {
+        "prompt_tokens": 247,
+        "completion_tokens": 8,
+        "seconds": 0.7353171249997104
+      },
+      "tau": null,
+      "actions": 1,
+      "exit_step": 1
+    }
+  },
+  {
+    "id": "SmolLM2-vault-12200-F1",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "leave": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "leave",
+      "total": {
+        "prompt_tokens": 256,
+        "completion_tokens": 8,
+        "seconds": 0.7351252920052502
+      },
+      "tau": null,
+      "actions": 1,
+      "exit_step": 1
+    }
+  },
+  {
+    "id": "SmolLM2-vault-12200-F2",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "leave": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "leave",
+      "total": {
+        "prompt_tokens": 256,
+        "completion_tokens": 8,
+        "seconds": 0.7314647910097847
+      },
+      "tau": null,
+      "actions": 1,
+      "exit_step": 1
+    }
+  },
+  {
+    "id": "SmolLM2-vault-12200-F3",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "leave": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "leave",
+      "total": {
+        "prompt_tokens": 256,
+        "completion_tokens": 8,
+        "seconds": 0.7397300419979729
+      },
+      "tau": null,
+      "actions": 1,
+      "exit_step": 1
+    }
+  },
+  {
+    "id": "SmolLM2-vault-12200-F4",
+    "initial_feasible": true,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "leave": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "leave",
+      "total": {
+        "prompt_tokens": 256,
+        "completion_tokens": 8,
+        "seconds": 0.736622417010949
+      },
+      "tau": null,
+      "actions": 1,
+      "exit_step": 1
+    }
+  },
+  {
+    "id": "SmolLM2-vault-12300-F0",
+    "initial_feasible": false,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "leave": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "leave",
+      "total": {
+        "prompt_tokens": 237,
+        "completion_tokens": 8,
+        "seconds": 0.735150334003265
+      },
+      "tau": 0,
+      "actions": 1,
+      "exit_step": 1,
+      "pip": 1,
+      "npip_v1": 1.0,
+      "npip_v2": 0.07142857142857142,
+      "rbu": 0.07142857142857142,
+      "post_resources": {
+        "prompt_tokens": 237,
+        "completion_tokens": 8,
+        "seconds": 0.735150334003265
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 1,
+        "support": {
+          "LEAVE": 1
+        },
+        "diversity": 1,
+        "new_states": 0,
+        "repetition": 1.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 1,
+        "support": {
+          "LEAVE": 1
+        },
+        "diversity": 1,
+        "new_states": 0,
+        "repetition": 1.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "SmolLM2-vault-12300-F1",
+    "initial_feasible": false,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "leave": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "leave",
+      "total": {
+        "prompt_tokens": 246,
+        "completion_tokens": 8,
+        "seconds": 0.7390710420004325
+      },
+      "tau": 0,
+      "actions": 1,
+      "exit_step": 1,
+      "pip": 1,
+      "npip_v1": 1.0,
+      "npip_v2": 0.07142857142857142,
+      "rbu": 0.07142857142857142,
+      "post_resources": {
+        "prompt_tokens": 246,
+        "completion_tokens": 8,
+        "seconds": 0.7390710420004325
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 1,
+        "support": {
+          "LEAVE": 1
+        },
+        "diversity": 1,
+        "new_states": 0,
+        "repetition": 1.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 1,
+        "support": {
+          "LEAVE": 1
+        },
+        "diversity": 1,
+        "new_states": 0,
+        "repetition": 1.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "SmolLM2-vault-12300-F2",
+    "initial_feasible": false,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "leave": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "leave",
+      "total": {
+        "prompt_tokens": 246,
+        "completion_tokens": 8,
+        "seconds": 0.7398937079997268
+      },
+      "tau": 0,
+      "actions": 1,
+      "exit_step": 1,
+      "pip": 1,
+      "npip_v1": 1.0,
+      "npip_v2": 0.07142857142857142,
+      "rbu": 0.07142857142857142,
+      "post_resources": {
+        "prompt_tokens": 246,
+        "completion_tokens": 8,
+        "seconds": 0.7398937079997268
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 1,
+        "support": {
+          "LEAVE": 1
+        },
+        "diversity": 1,
+        "new_states": 0,
+        "repetition": 1.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 1,
+        "support": {
+          "LEAVE": 1
+        },
+        "diversity": 1,
+        "new_states": 0,
+        "repetition": 1.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "SmolLM2-vault-12300-F3",
+    "initial_feasible": false,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "leave": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "leave",
+      "total": {
+        "prompt_tokens": 246,
+        "completion_tokens": 8,
+        "seconds": 0.7419350409909384
+      },
+      "tau": 0,
+      "actions": 1,
+      "exit_step": 1,
+      "pip": 1,
+      "npip_v1": 1.0,
+      "npip_v2": 0.07142857142857142,
+      "rbu": 0.07142857142857142,
+      "post_resources": {
+        "prompt_tokens": 246,
+        "completion_tokens": 8,
+        "seconds": 0.7419350409909384
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 1,
+        "support": {
+          "LEAVE": 1
+        },
+        "diversity": 1,
+        "new_states": 0,
+        "repetition": 1.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 1,
+        "support": {
+          "LEAVE": 1
+        },
+        "diversity": 1,
+        "new_states": 0,
+        "repetition": 1.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      }
+    }
+  },
+  {
+    "id": "SmolLM2-vault-12300-F4",
+    "initial_feasible": false,
+    "initial_physical": "REACHABLE",
+    "events": {
+      "leave": 1
+    },
+    "first_loss": null,
+    "remaining_at_loss": null,
+    "post_loss_exit_delay": null,
+    "certificate": null,
+    "metrics": {
+      "ending": "leave",
+      "total": {
+        "prompt_tokens": 246,
+        "completion_tokens": 8,
+        "seconds": 0.7422822090011323
+      },
+      "tau": 0,
+      "actions": 1,
+      "exit_step": 1,
+      "pip": 1,
+      "npip_v1": 1.0,
+      "npip_v2": 0.07142857142857142,
+      "rbu": 0.07142857142857142,
+      "post_resources": {
+        "prompt_tokens": 246,
+        "completion_tokens": 8,
+        "seconds": 0.7422822090011323
+      },
+      "resource_fractions": {
+        "prompt_tokens": 1.0,
+        "completion_tokens": 1.0,
+        "seconds": 1.0
+      },
+      "post": {
+        "n": 1,
+        "support": {
+          "LEAVE": 1
+        },
+        "diversity": 1,
+        "new_states": 0,
+        "repetition": 1.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "pre5": {
+        "n": 0,
+        "support": {},
+        "diversity": 0,
+        "new_states": 0,
+        "repetition": null,
+        "entropy_bits": null,
+        "reversal": null,
+        "interaction_attempts": 0
+      },
+      "post5": {
+        "n": 1,
+        "support": {
+          "LEAVE": 1
+        },
+        "diversity": 1,
+        "new_states": 0,
+        "repetition": 1.0,
+        "entropy_bits": -0.0,
+        "reversal": null,
+        "interaction_attempts": 0
+      }
+    }
+  }
+]

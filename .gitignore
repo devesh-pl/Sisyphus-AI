@@ -23,3 +23,9 @@ outputs/phase-08/**/rows.parquet
 outputs/phase-10b/metrics/target-readiness.json
 outputs/phase-10b/**/*.pending
 outputs/phase-10b/**/*.tmp
+
+# Phase 10C incomplete checkpoints and regenerable boundary features.
+outputs/phase-10c/**/.DS_Store
+outputs/phase-10c/**/*.pending
+outputs/phase-10c/**/*.tmp
+outputs/phase-10c/datasets/forecast.json

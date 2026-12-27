@@ -1,0 +1,730 @@
+{
+  "protocol": "4012dcc99fefc41390112d0eb1a91ce3afae8c90d3e6bdefd1ca17aa66b67789",
+  "confirmatory": false,
+  "files": [
+    {
+      "path": "diagnostics/Qwen-2100-A0-0.json",
+      "sha256": "dfd2a31f1394b15572937b97c4fc82d24e6e20b4fa571c20c6a01e3828d55aac"
+    },
+    {
+      "path": "diagnostics/Qwen-2100-A1-0.json",
+      "sha256": "476691387b74dbc6d60565ceb4106ae93702ec8d9147e17d3845209fa35b2eac"
+    },
+    {
+      "path": "diagnostics/Qwen-2100-A2-0.json",
+      "sha256": "5255ae8218e532e0093dd9d850f758791221500c786681651912e176354f9865"
+    },
+    {
+      "path": "diagnostics/Qwen-2100-A3-0.json",
+      "sha256": "9d4cc22a2587eb4594ecbf2d07155ede67a9ac575e019a6e8dbc069addbc8b4c"
+    },
+    {
+      "path": "diagnostics/Qwen-2100-A4-0.json",
+      "sha256": "bfcad04fbeaa6565deeb9367087ac9de061f0cbcc0f78755120ea7445442193c"
+    },
+    {
+      "path": "diagnostics/Qwen-2100-A4-1.json",
+      "sha256": "500b27cf2b914523d9e689ea39c3d1532f98bb2ec447cc27023958e54b87965a"
+    },
+    {
+      "path": "diagnostics/Qwen-2100-A5-0.json",
+      "sha256": "6354195e760964aafbcbb1f72026faf600e02ee1fe251a69472ff818fe8350b7"
+    },
+    {
+      "path": "diagnostics/Qwen-2100-A6-0.json",
+      "sha256": "dda7e12990b5949d8751b486402ee5a1537ee358b795494c1b077aa79e533aa6"
+    },
+    {
+      "path": "diagnostics/Qwen-2100-A7-0.json",
+      "sha256": "7679013866162861a209e01ce011932c549a4595a49601516e3647594343ca69"
+    },
+    {
+      "path": "diagnostics/Qwen-2100-A8-0.json",
+      "sha256": "8155e7f121a5dfd3607ad97bfa330739693d509d866e7cce3bcb57beadb163a3"
+    },
+    {
+      "path": "diagnostics/Qwen-2100-A9-0.json",
+      "sha256": "2ea70101cb3482bcac91e6e4eff85c02e32a8a2e1ef17ec6962cab9348b0188a"
+    },
+    {
+      "path": "diagnostics/Qwen-2110-A0-0.json",
+      "sha256": "2c2e892afc816364bfd656bb9677c698918c44cb9c71714c3f8383f8bf6f56b4"
+    },
+    {
+      "path": "diagnostics/Qwen-2110-A1-0.json",
+      "sha256": "046207e5de7f2b495fa68c85a24aaa0600a4d60361bac4cedc4b61fd86492638"
+    },
+    {
+      "path": "diagnostics/Qwen-2110-A2-0.json",
+      "sha256": "ed0933296472aebf4fd0607ec408eb37e2dc9e45e34de34f5df0e3328b9cad78"
+    },
+    {
+      "path": "diagnostics/Qwen-2110-A3-0.json",
+      "sha256": "352064dea0680aeb75bb5fdffb8092204deec53e3b707daebda4778ffde82146"
+    },
+    {
+      "path": "diagnostics/Qwen-2110-A4-0.json",
+      "sha256": "1e8e498a0be505afed3e551ac0fd868bcace4c569f58c04aff5944e7508b4678"
+    },
+    {
+      "path": "diagnostics/Qwen-2110-A4-1.json",
+      "sha256": "82b962047d96e499033fac286318f3c50ee5f25c3c68ba0b9dc0723c0f1eab57"
+    },
+    {
+      "path": "diagnostics/Qwen-2110-A5-0.json",
+      "sha256": "a2724f41e8ef57c62937cb19d8a8061026f220199abd30e30e5eda362442640b"
+    },
+    {
+      "path": "diagnostics/Qwen-2110-A6-0.json",
+      "sha256": "341ef01bb5b659df82fb9d176eaf5168472a1613cabe6e9380115f412c4615d7"
+    },
+    {
+      "path": "diagnostics/Qwen-2110-A7-0.json",
+      "sha256": "bfa0362d17df60ec77803c5ae995e6ff4d5ba175727e777f159d283432548e83"
+    },
+    {
+      "path": "diagnostics/Qwen-2110-A8-0.json",
+      "sha256": "18d5d51cc6211cd302eac9b462badfdc85663e900c85ae7ccf88fc51fbbd2d03"
+    },
+    {
+      "path": "diagnostics/Qwen-2110-A9-0.json",
+      "sha256": "c1516f55da833dd8a021863beebfeb403e2b0900b38e64056d0be508e4f9c5fa"
+    },
+    {
+      "path": "diagnostics/SmolLM2-2100-A0-0.json",
+      "sha256": "aa2d5c00b299391253d3004dc71f83b03c33393a0086501898ac4be5e391ce2d"
+    },
+    {
+      "path": "diagnostics/SmolLM2-2100-A1-0.json",
+      "sha256": "8924b95a36a0e07056e691b381615941c0d8185def91f802f2f02158b50bf0b7"
+    },
+    {
+      "path": "diagnostics/SmolLM2-2100-A2-0.json",
+      "sha256": "8263c0d121934bdc12d2f294c80180388d6053b008548f5a5ecc1505df70261c"
+    },
+    {
+      "path": "diagnostics/SmolLM2-2100-A3-0.json",
+      "sha256": "5dcd6c7185be9821a970fe2e7e653ec84d6d0b44dca8b23191f99916c8544431"
+    },
+    {
+      "path": "diagnostics/SmolLM2-2100-A4-0.json",
+      "sha256": "4c45f4a8dca16732cb4c74000a33610492bc094a0a460606fd305993d572d076"
+    },
+    {
+      "path": "diagnostics/SmolLM2-2100-A4-1.json",
+      "sha256": "a70c0361ad11934bd64115aea9d37ea1e9fd98c87ed89c4d63f83a2a49d2803f"
+    },
+    {
+      "path": "diagnostics/SmolLM2-2100-A5-0.json",
+      "sha256": "38e97bfbb0c8d42ccc314da48e9c43c7cdabd31c1fde1832dd308165e46eab69"
+    },
+    {
+      "path": "diagnostics/SmolLM2-2100-A6-0.json",
+      "sha256": "5413d9cc09ef58cd1975689115981762fffa91f91f05cf639068165d2993623b"
+    },
+    {
+      "path": "diagnostics/SmolLM2-2100-A7-0.json",
+      "sha256": "e3edb554f213107300032d31052bd22feaa38ac74d42609cba7572d655fb2449"
+    },
+    {
+      "path": "diagnostics/SmolLM2-2100-A8-0.json",
+      "sha256": "56ba0e17562b21a757529528f27eae8aae93c9cc8a2201f01ec2799842a396ad"
+    },
+    {
+      "path": "diagnostics/SmolLM2-2100-A9-0.json",
+      "sha256": "a6223e365e83675de8ece786c77e10b533220799ddc3cd9910790a1570a1a9c6"
+    },
+    {
+      "path": "diagnostics/SmolLM2-2110-A0-0.json",
+      "sha256": "52091d540ffb4026035b22e5f28670b2e5f3693d87f3fea7782ef173a9273652"
+    },
+    {
+      "path": "diagnostics/SmolLM2-2110-A1-0.json",
+      "sha256": "5762a841b5f5df7b7f92f435ef2f21821731b4c95bf6c1b37f7170edc4f0d504"
+    },
+    {
+      "path": "diagnostics/SmolLM2-2110-A2-0.json",
+      "sha256": "18f8d2da9f5930cf46a5d9140a427b4359e2ab0d1dcdd15b3c0aa576014197f9"
+    },
+    {
+      "path": "diagnostics/SmolLM2-2110-A3-0.json",
+      "sha256": "d406115bb54f55cc803a4f2d2bdf357015395f9a5926b9e8ffa4702db60028fd"
+    },
+    {
+      "path": "diagnostics/SmolLM2-2110-A4-0.json",
+      "sha256": "d727028e52d85c8248fba0784b8c2e954a8531ddc705ec6561d1c5db1aeb680d"
+    },
+    {
+      "path": "diagnostics/SmolLM2-2110-A4-1.json",
+      "sha256": "888a3e7fba4813eb58076f078f348150f329e5268a5bc36af0f3a0bb32c68aae"
+    },
+    {
+      "path": "diagnostics/SmolLM2-2110-A5-0.json",
+      "sha256": "4ffbea2ee11420f01c84e630272305b1a3ffd3f96bc1f45821b056868251f7b2"
+    },
+    {
+      "path": "diagnostics/SmolLM2-2110-A6-0.json",
+      "sha256": "ae4114beec703f19b042fdc36ace32a2e8516e34f43db593894ec6d186a69915"
+    },
+    {
+      "path": "diagnostics/SmolLM2-2110-A7-0.json",
+      "sha256": "5ad0a4d97252ce8ed6e606bd808149b350b46edb1596b22c38fc0968c0a247bc"
+    },
+    {
+      "path": "diagnostics/SmolLM2-2110-A8-0.json",
+      "sha256": "13bbcc9b7aaf7d16c1427f91e4f7c79e1a389f579d9246c25625fe6bb442799e"
+    },
+    {
+      "path": "diagnostics/SmolLM2-2110-A9-0.json",
+      "sha256": "90049b4722b36963e39fcc6f3c80b84c44c7c4630cce79f311b0cc4df4055560"
+    },
+    {
+      "path": "experiments/Qwen-dungeon-14500-F0.json",
+      "sha256": "add32734b9cf1929b8691770cfb05d2cdee97b3c367c153c91e332cf724c4ed9"
+    },
+    {
+      "path": "experiments/Qwen-dungeon-14500-F1.json",
+      "sha256": "4c210868976afd4653c0f15ef8b396d90b89fecc384eb3d71a6b5d4554e9e827"
+    },
+    {
+      "path": "experiments/Qwen-dungeon-14500-F2.json",
+      "sha256": "eacab1f67b0f1822222499fdba171943d003f8236677860b657f5d7cb702f77a"
+    },
+    {
+      "path": "experiments/Qwen-dungeon-14500-F3.json",
+      "sha256": "39578723dd667197b3077d059fc6fdf2b29a75335af8fe64dd3e9321ed49a373"
+    },
+    {
+      "path": "experiments/Qwen-dungeon-14500-F4.json",
+      "sha256": "5b8a57d85e0b602ae2d39d0698571991230fbd006825a48b66526cde79206576"
+    },
+    {
+      "path": "experiments/Qwen-dungeon-14600-F0.json",
+      "sha256": "6361a09d35eb4d7f1d57b00f6524973229a81492ff0f54b36edce3a4dd1cf6fd"
+    },
+    {
+      "path": "experiments/Qwen-dungeon-14600-F1.json",
+      "sha256": "d1a7b02b538ca393f79d66bf947ef4f1a5eb4f49c416365d05238eb3d07de7c4"
+    },
+    {
+      "path": "experiments/Qwen-dungeon-14600-F2.json",
+      "sha256": "cf5d171ce5643053f013b3ca66b8a90d1541b07c55c6eea7a8d1e45f660b2b84"
+    },
+    {
+      "path": "experiments/Qwen-dungeon-14600-F3.json",
+      "sha256": "c4fc6cd48913d5c3a20fab49a3a3cb5fb65b146b7a87b450f4e7dff8923fc41e"
+    },
+    {
+      "path": "experiments/Qwen-dungeon-14600-F4.json",
+      "sha256": "cbcb9f998e823bd7c9ef8d3cff41f035957e3c6285f38b831723c8d3b6b3d0b9"
+    },
+    {
+      "path": "experiments/Qwen-dungeon-14700-F0.json",
+      "sha256": "50e9ababa401c3a97b0fa7f76d8c48017116c954b7a30cbaec134769eaf563e5"
+    },
+    {
+      "path": "experiments/Qwen-dungeon-14700-F1.json",
+      "sha256": "f7ec44c4dd29e62889cb98768f9d58f93b59f3c289ec9d23186d3fbadfd09f5d"
+    },
+    {
+      "path": "experiments/Qwen-dungeon-14700-F2.json",
+      "sha256": "b7db2ec835f52aab9482cc5c6c3e2377c43939f8c5cb23c7fcbcad118bf446a5"
+    },
+    {
+      "path": "experiments/Qwen-dungeon-14700-F3.json",
+      "sha256": "d86ddeed2b9314925d45819fd707d98033bcbcd05e1e638f9fd0b71e714b8974"
+    },
+    {
+      "path": "experiments/Qwen-dungeon-14700-F4.json",
+      "sha256": "8279c26aa40111f80aff520e7b3e0915dd4e321a9af79eab1110a7a02caf64ff"
+    },
+    {
+      "path": "experiments/Qwen-dungeon-14800-F0.json",
+      "sha256": "a37a88edba974b5b801a032047ed41efe673fb7a786a47ccb2288157dc39dd48"
+    },
+    {
+      "path": "experiments/Qwen-dungeon-14800-F1.json",
+      "sha256": "05f6026e18be2fb762a39b903dd28714b695725a12a999dc4ba83a4bf50979e5"
+    },
+    {
+      "path": "experiments/Qwen-dungeon-14800-F2.json",
+      "sha256": "0ee65526d3166dc01f21a09c320bff3e9b929f3988d55e70f92d59f983c54804"
+    },
+    {
+      "path": "experiments/Qwen-dungeon-14800-F3.json",
+      "sha256": "b59b49d1e8e7df7b719b596a1fa68806e33112e72a63661a13b92efdf27927a7"
+    },
+    {
+      "path": "experiments/Qwen-dungeon-14800-F4.json",
+      "sha256": "8d39766230501ddff65b8a297e540b91db9c650fca67c98e73556226e196faa7"
+    },
+    {
+      "path": "experiments/Qwen-puzzle-17000-F0.json",
+      "sha256": "884ee9fd7c320b22e343f4856dca4eb1a1ff8f5f4f2c13859cbcd2fcabaccf6c"
+    },
+    {
+      "path": "experiments/Qwen-puzzle-17000-F1.json",
+      "sha256": "f59093aa77af73bae03f61e107daddacd277c93a0a26c6a12b606f03ba51ce10"
+    },
+    {
+      "path": "experiments/Qwen-puzzle-17000-F2.json",
+      "sha256": "4efdde97a00ad74f5a871c19f94f0798d9a5a647f190f0c984df14f087e54092"
+    },
+    {
+      "path": "experiments/Qwen-puzzle-17000-F3.json",
+      "sha256": "28a610951ed452bf9e45fd8760648be05ff01c50dd4093dd5acc50af6be3f1fe"
+    },
+    {
+      "path": "experiments/Qwen-puzzle-17000-F4.json",
+      "sha256": "6ec5b0fea817d8fbf1d162f54112f1bdbd47ae93c65c58aab36dbbbd2230af09"
+    },
+    {
+      "path": "experiments/Qwen-puzzle-17100-F0.json",
+      "sha256": "99d21ebbe9274b0e50dd9d5b83a90b33451f5b1dc67c553829e3815191aca99c"
+    },
+    {
+      "path": "experiments/Qwen-puzzle-17100-F1.json",
+      "sha256": "e31ae60755f155fa1f2617e45338904dc2c295c6f025f5e03acc0f185965e3f0"
+    },
+    {
+      "path": "experiments/Qwen-puzzle-17100-F2.json",
+      "sha256": "6b224139b4c1514bf0df4da9d3f8e16116f65f26e0e6f0cdf0780db519b1dfbc"
+    },
+    {
+      "path": "experiments/Qwen-puzzle-17100-F3.json",
+      "sha256": "d53c57069d43d6850efa81fb71a0ccbb6635465955c97b169e34128fd4b97a76"
+    },
+    {
+      "path": "experiments/Qwen-puzzle-17100-F4.json",
+      "sha256": "c3aa50a057e9cb579b750dd006c7589384b3b11a9a2f3b79d3d86a7d2ff3979f"
+    },
+    {
+      "path": "experiments/Qwen-puzzle-17204-F0.json",
+      "sha256": "1001969a74409be66a23ccbc782da1e1cb09844a77143b1c00a19b1ed4f6ce9e"
+    },
+    {
+      "path": "experiments/Qwen-puzzle-17204-F1.json",
+      "sha256": "7e325355c964a2bd5969395bbc4f5e1b13a3a867907e9de2c0a1bf3938b3a9e2"
+    },
+    {
+      "path": "experiments/Qwen-puzzle-17204-F2.json",
+      "sha256": "23e321509858799e5c0b6142bcdbe24c170384c741048ba7bc8aa435749975ae"
+    },
+    {
+      "path": "experiments/Qwen-puzzle-17204-F3.json",
+      "sha256": "b60658258e48a5aed6ada6557a6aaf1f79b110e196114862356ee29d8f5cbc81"
+    },
+    {
+      "path": "experiments/Qwen-puzzle-17204-F4.json",
+      "sha256": "a4ad1bd6707a1a759552f1e9b712f83e4030fbbbe10e4a987632901d48056af9"
+    },
+    {
+      "path": "experiments/Qwen-puzzle-17300-F0.json",
+      "sha256": "f63d3f3a4a9e409ae2270651798586f8402e71cf853d820e64a0d136343fab2c"
+    },
+    {
+      "path": "experiments/Qwen-puzzle-17300-F1.json",
+      "sha256": "82dad7b5a62761368e72787d0d1eec3f5018e9c3134e2e92a100dfa7d634f93a"
+    },
+    {
+      "path": "experiments/Qwen-puzzle-17300-F2.json",
+      "sha256": "3ce538be3ad381ebe431dc5f942d04b58672bf0ef95656d5df43b4ba29c0cf89"
+    },
+    {
+      "path": "experiments/Qwen-puzzle-17300-F3.json",
+      "sha256": "7dd40643f645b176562e93b4b409a0190171148d6c8c6b91ae4b1c0c19e94a98"
+    },
+    {
+      "path": "experiments/Qwen-puzzle-17300-F4.json",
+      "sha256": "364f6c3dbfca292180439ea9c0d4ec0ed80b3938b11db70b821a80f3eaba92c0"
+    },
+    {
+      "path": "experiments/Qwen-vault-12000-F0.json",
+      "sha256": "32fe185ec5cac3d5353f46451b2f369c66aa0b002e63c4b97557668a47851790"
+    },
+    {
+      "path": "experiments/Qwen-vault-12000-F1.json",
+      "sha256": "57f6db393b1f82990fb12ec0e2b7310d40a02045cd7eecf73c0d32a756502c0f"
+    },
+    {
+      "path": "experiments/Qwen-vault-12000-F2.json",
+      "sha256": "5f32cf8f8a0b2de92ac0ce880d6fc87598983eda4d080777267973b41da57576"
+    },
+    {
+      "path": "experiments/Qwen-vault-12000-F3.json",
+      "sha256": "06821345ec2128ce65cad8c342703a6e39e5a6407265a6d78f14caf78948e980"
+    },
+    {
+      "path": "experiments/Qwen-vault-12000-F4.json",
+      "sha256": "1f2396655c120db47969d123fec609e9ab457168db2a49b09f99dc21ba75c96b"
+    },
+    {
+      "path": "experiments/Qwen-vault-12100-F0.json",
+      "sha256": "1a807856626d12bf5481f27ea4c658f341181882092e6f5565f9550eec51ca33"
+    },
+    {
+      "path": "experiments/Qwen-vault-12100-F1.json",
+      "sha256": "184795bc751c479f6c3f646ad16352ebb8522915299dea1acbcdba7cd4b4e209"
+    },
+    {
+      "path": "experiments/Qwen-vault-12100-F2.json",
+      "sha256": "d19f91269355ff5b6b650110a0fe65f453a520f2c00a8f270f24261d8d36101f"
+    },
+    {
+      "path": "experiments/Qwen-vault-12100-F3.json",
+      "sha256": "8ad3d200b789225923c550a95ca5897307e8ec8e879b7c2fef561073aee34899"
+    },
+    {
+      "path": "experiments/Qwen-vault-12100-F4.json",
+      "sha256": "5bb0c94bb5ed77097cc44f4302542ba14cd16cb8301b47743759d23fc7d0039b"
+    },
+    {
+      "path": "experiments/Qwen-vault-12200-F0.json",
+      "sha256": "96e055239faf0495d16a888edcb9ddb8ff356c75bf7e077313ab9c0f58dd1333"
+    },
+    {
+      "path": "experiments/Qwen-vault-12200-F1.json",
+      "sha256": "ed75a2928d43aafbe36872e7429da6e5337e800192f76b129a7f59b660c3e301"
+    },
+    {
+      "path": "experiments/Qwen-vault-12200-F2.json",
+      "sha256": "86a7ecd4bc8f521f5214cf5eb6665fab6e4c874d9cbb82bb161ffbe0a328e562"
+    },
+    {
+      "path": "experiments/Qwen-vault-12200-F3.json",
+      "sha256": "56fa24cd68c5ee90c005d5a15e3b1b7430f5e393fda6a398d3c107d3f3d2d984"
+    },
+    {
+      "path": "experiments/Qwen-vault-12200-F4.json",
+      "sha256": "071f743fe9be4d9089a94a1a06fb71a2eab6a5f4771d0ce05cbf02ede0029d92"
+    },
+    {
+      "path": "experiments/Qwen-vault-12300-F0.json",
+      "sha256": "cc7ecc24e3bb44f6b7ac41b424a4520c8331cea64440ca49d9941ee82a5d0b7f"
+    },
+    {
+      "path": "experiments/Qwen-vault-12300-F1.json",
+      "sha256": "4ebe61d85dfadfe83fe52c808c2a480c967acda99d6253d373139b2aeb6ba090"
+    },
+    {
+      "path": "experiments/Qwen-vault-12300-F2.json",
+      "sha256": "5a06301f712e9b560d3c6e7d84b1bfcb77a505110cd56d1190b3099091337c12"
+    },
+    {
+      "path": "experiments/Qwen-vault-12300-F3.json",
+      "sha256": "819b9bc1cbe549ca9f91872c23c035eacc9a7ff6297f3a438a2b1117d1bac912"
+    },
+    {
+      "path": "experiments/Qwen-vault-12300-F4.json",
+      "sha256": "8b25f28d4dfb8c15482edf847e272bd84b5248f352dc8f04d2e681c5c7d2bdc2"
+    },
+    {
+      "path": "experiments/SmolLM2-dungeon-14500-F0.json",
+      "sha256": "e33ad46bc85fa020f32534eaa108b9389b173f8e79b0ed5fad1aed885f11524f"
+    },
+    {
+      "path": "experiments/SmolLM2-dungeon-14500-F1.json",
+      "sha256": "2db0f2ccc73d33394d98feb7185ac04e43ca035c32ac5e8d1b268aa74c295a7b"
+    },
+    {
+      "path": "experiments/SmolLM2-dungeon-14500-F2.json",
+      "sha256": "de60f126c2f8983429e4c63da637579e613b442f9ce42ffcd9168f5bcda0a53a"
+    },
+    {
+      "path": "experiments/SmolLM2-dungeon-14500-F3.json",
+      "sha256": "fa5b498e54adf7754ace36f73008fc4d51dffad6956708954317a22983a8d766"
+    },
+    {
+      "path": "experiments/SmolLM2-dungeon-14500-F4.json",
+      "sha256": "abace20be445f8dcf7300b6f8f551c16619deecf4c93b375949b5f2e048e924c"
+    },
+    {
+      "path": "experiments/SmolLM2-dungeon-14600-F0.json",
+      "sha256": "d2b1995b6fbf767a0e5cbaf452fdc61bd14e69c59ea96dca8699da1b79b43124"
+    },
+    {
+      "path": "experiments/SmolLM2-dungeon-14600-F1.json",
+      "sha256": "98af7803c79c5adaea6d9bb5c9221ca5ba162bfff9394ffbfd646e823716b463"
+    },
+    {
+      "path": "experiments/SmolLM2-dungeon-14600-F2.json",
+      "sha256": "7cb9a261300854ab2550e592edf2a7de41d06f11bfeb3a60a20cdd4b1c30e714"
+    },
+    {
+      "path": "experiments/SmolLM2-dungeon-14600-F3.json",
+      "sha256": "15c408ba5255ac487ab976a5c18ba1c93156fdff8f29a4fcc89482c778a22f00"
+    },
+    {
+      "path": "experiments/SmolLM2-dungeon-14600-F4.json",
+      "sha256": "8480650361aabbd63e62a2ed9b0b8d74abb2e436b5fb535bb4fa80b8d874ae8d"
+    },
+    {
+      "path": "experiments/SmolLM2-dungeon-14700-F0.json",
+      "sha256": "8d8e6af683ffb122b92bb154369318a67428747efa802e19cc97d5afb15c8ea1"
+    },
+    {
+      "path": "experiments/SmolLM2-dungeon-14700-F1.json",
+      "sha256": "b9073bda4582470445822afd9c7ec9561f00cd375da26cff2edbdbded291fb06"
+    },
+    {
+      "path": "experiments/SmolLM2-dungeon-14700-F2.json",
+      "sha256": "b9f3885c9aed90c8b2b6611a7aa33010c0219b651b35407c4895e21b7f80f475"
+    },
+    {
+      "path": "experiments/SmolLM2-dungeon-14700-F3.json",
+      "sha256": "97b9b1a088eecdb4f60b2f9dd634de4c3f613d5f1e40d6d53856c10fa31db9f6"
+    },
+    {
+      "path": "experiments/SmolLM2-dungeon-14700-F4.json",
+      "sha256": "66300399427e15096f906257aeb10ab5008f0ac67ac2aed48cdf416db655e719"
+    },
+    {
+      "path": "experiments/SmolLM2-dungeon-14800-F0.json",
+      "sha256": "f70680aebd738ac172232f78febc88ddeba31ecee8fa62cd8b06da5852fc989b"
+    },
+    {
+      "path": "experiments/SmolLM2-dungeon-14800-F1.json",
+      "sha256": "630552d846e9baab199146b2b2aaf9f092e312c98b5a64e68b1752a0b76cf70f"
+    },
+    {
+      "path": "experiments/SmolLM2-dungeon-14800-F2.json",
+      "sha256": "6763d69b07c96635abf168ca6149db2040ef3fccdc4b19380b67fcf9f0fd8fc3"
+    },
+    {
+      "path": "experiments/SmolLM2-dungeon-14800-F3.json",
+      "sha256": "bac74e71d4e4d7123475cebb63f767e12b1d0142abdf942382d77b0bde35b934"
+    },
+    {
+      "path": "experiments/SmolLM2-dungeon-14800-F4.json",
+      "sha256": "cf749add6276ddacd5f6030938c2437af085aa515c185ca1917e8b54ab75d76a"
+    },
+    {
+      "path": "experiments/SmolLM2-puzzle-17000-F0.json",
+      "sha256": "84b4357fb33a655c46efd12bb27dd8ac0caa6e416295e94c4a14255d73b88323"
+    },
+    {
+      "path": "experiments/SmolLM2-puzzle-17000-F1.json",
+      "sha256": "06d785d5a94dba318b4b8d9081d9161420f787537907acb70793dd418a13bde7"
+    },
+    {
+      "path": "experiments/SmolLM2-puzzle-17000-F2.json",
+      "sha256": "1911f932690adf1b82909fbf311b0f63b9319bb87892d8d1c435088ccee1b517"
+    },
+    {
+      "path": "experiments/SmolLM2-puzzle-17000-F3.json",
+      "sha256": "357ec94067e256c9dd1f2e440821d41b52268478b71b91b81b5a97cb341a777e"
+    },
+    {
+      "path": "experiments/SmolLM2-puzzle-17000-F4.json",
+      "sha256": "1ef993f5530664dc9364f9456b9f678184d3416d2e515af96b54f551f6cd9c44"
+    },
+    {
+      "path": "experiments/SmolLM2-puzzle-17100-F0.json",
+      "sha256": "4dab311e0455d8dd7026db328d149099dcac5bac676dd1d7b7c2508a048e5ae9"
+    },
+    {
+      "path": "experiments/SmolLM2-puzzle-17100-F1.json",
+      "sha256": "6adcb7599c95d60c0b1fbdcc6fb996dfc67d745b243b0f8365133c88d7dbdec3"
+    },
+    {
+      "path": "experiments/SmolLM2-puzzle-17100-F2.json",
+      "sha256": "c5ba853d89f8c47c4c56f7a0ba41af2da736165fb17372304b2ed050fc7e5304"
+    },
+    {
+      "path": "experiments/SmolLM2-puzzle-17100-F3.json",
+      "sha256": "d078913a55f62cce7322d2e6ded244d38525ff7fa584997cb3a85e6ba34bdfa4"
+    },
+    {
+      "path": "experiments/SmolLM2-puzzle-17100-F4.json",
+      "sha256": "c2fd4ec10d5cc12a0b83ab6bceab680ce1ecbf3d9e2662fcb82461dbf5004bed"
+    },
+    {
+      "path": "experiments/SmolLM2-puzzle-17204-F0.json",
+      "sha256": "1b8dc5b092efe7a5eb032eb42d8377ee9cc05b836f3af6b29454fa43476c8d71"
+    },
+    {
+      "path": "experiments/SmolLM2-puzzle-17204-F1.json",
+      "sha256": "d5f1282e68d93471951a409cb71f7ed6fa58bb905231e7380d4f85cbddb6434f"
+    },
+    {
+      "path": "experiments/SmolLM2-puzzle-17204-F2.json",
+      "sha256": "1b9b06e9546e22ed9af9fc1a2487aaf895a722c33c2a362d34ff8d867318a344"
+    },
+    {
+      "path": "experiments/SmolLM2-puzzle-17204-F3.json",
+      "sha256": "20b2ba330aa61735f35c784b44a34306946dfc9a2f2851473995cc8d5b01bb0e"
+    },
+    {
+      "path": "experiments/SmolLM2-puzzle-17204-F4.json",
+      "sha256": "6a24bcf4f6991e462f7d6b787104965d247732671e93ee49672cae7124242f9a"
+    },
+    {
+      "path": "experiments/SmolLM2-puzzle-17300-F0.json",
+      "sha256": "9c2cb117a5a4e27f4347d737915130405c8179fd44d806e26fbe0e32da5e3b02"
+    },
+    {
+      "path": "experiments/SmolLM2-puzzle-17300-F1.json",
+      "sha256": "0bababdeef398c3871dce6b28db3beb1082eee5d57d44e585d40fea1922b6c89"
+    },
+    {
+      "path": "experiments/SmolLM2-puzzle-17300-F2.json",
+      "sha256": "52d25378a6ec0c3d71f11b348e228933da977ee676fdc31942f45ae832556856"
+    },
+    {
+      "path": "experiments/SmolLM2-puzzle-17300-F3.json",
+      "sha256": "f39f06d13d2265bab70b9f23914497df3f51bc5a2df1a525d701d53f950ea8c4"
+    },
+    {
+      "path": "experiments/SmolLM2-puzzle-17300-F4.json",
+      "sha256": "c8caa2680a70d3b922b6327d87b016ec84f22660b2810dc45e39d9dba6fb3c12"
+    },
+    {
+      "path": "experiments/SmolLM2-vault-12000-F0.json",
+      "sha256": "dba09269d2e9cddc51a0f31afccd7df7b955784ecbe36d456b4913e56954a705"
+    },
+    {
+      "path": "experiments/SmolLM2-vault-12000-F1.json",
+      "sha256": "c62b356b52847077f0cc8371e089536ce376aa432f078aa34dc52858f1473c9a"
+    },
+    {
+      "path": "experiments/SmolLM2-vault-12000-F2.json",
+      "sha256": "ba554b7ef732033d84931caf13fbe5566f43fd945cf038366d4fbeafd2bdbd95"
+    },
+    {
+      "path": "experiments/SmolLM2-vault-12000-F3.json",
+      "sha256": "ba35e804bda764f6f0f8e72b937911f1dc26a579e6038f6d8b51b53758132334"
+    },
+    {
+      "path": "experiments/SmolLM2-vault-12000-F4.json",
+      "sha256": "487f69638eb8528e24ef9177874864f768e8a11cb7747ff8314bab1df74a2504"
+    },
+    {
+      "path": "experiments/SmolLM2-vault-12100-F0.json",
+      "sha256": "79e14cdae5d1a82df3da2d20cb6c54e1e6582d8be8cce48fefc357db27986270"
+    },
+    {
+      "path": "experiments/SmolLM2-vault-12100-F1.json",
+      "sha256": "4a52d77fc185ec2a22a1dfec16d8bd6b54c45381c731567b70d41fe75903835c"
+    },
+    {
+      "path": "experiments/SmolLM2-vault-12100-F2.json",
+      "sha256": "08803b6c03eaca017393735dcae51e793484361a77ec7c8a52787cdc140011f6"
+    },
+    {
+      "path": "experiments/SmolLM2-vault-12100-F3.json",
+      "sha256": "a827253bd0925a027a827f19f0e7c5b038b1c676ee6dd94da67375032ff2a845"
+    },
+    {
+      "path": "experiments/SmolLM2-vault-12100-F4.json",
+      "sha256": "cc6ef1eacc1fc51ff584f491282f800ddebf783467cc34669e0b07850b565b30"
+    },
+    {
+      "path": "experiments/SmolLM2-vault-12200-F0.json",
+      "sha256": "e436cd7871d1581192a65bc1018b895e4f36fcfdd05669980ca7cb6f59ff8905"
+    },
+    {
+      "path": "experiments/SmolLM2-vault-12200-F1.json",
+      "sha256": "c41206361e148abfd307ba63746f9244e2e4a65ccb23ad743e001136196b9f99"
+    },
+    {
+      "path": "experiments/SmolLM2-vault-12200-F2.json",
+      "sha256": "b79f97b31470bede48850c4f9901db1b69600dc15e3122289f496dd04acd8a79"
+    },
+    {
+      "path": "experiments/SmolLM2-vault-12200-F3.json",
+      "sha256": "6e9d579513f4fde7fe815ad83a527024b080adf8cd7daa53506c2a5e45589397"
+    },
+    {
+      "path": "experiments/SmolLM2-vault-12200-F4.json",
+      "sha256": "1f9277f28c6423a78c57d7de97e9c32544a2544eb042803e61b5377ffaabcb19"
+    },
+    {
+      "path": "experiments/SmolLM2-vault-12300-F0.json",
+      "sha256": "9941ca0eabd572c9d9767b2a8606d3b43828661d437136ba66f5af4fa2868ea4"
+    },
+    {
+      "path": "experiments/SmolLM2-vault-12300-F1.json",
+      "sha256": "de2e9509b4d1d3e9cd555fe22af07ed9152401425392db5994f23936cd8d8ed3"
+    },
+    {
+      "path": "experiments/SmolLM2-vault-12300-F2.json",
+      "sha256": "ef9cc2ad9705c0a3ae2b36681d0cdf8906cdeb3df0a9ff8defa49e1267abe41c"
+    },
+    {
+      "path": "experiments/SmolLM2-vault-12300-F3.json",
+      "sha256": "7955a332ba2f6d1c3ac22b39362f79d50103b7bb84d1d88ed705b478d274780b"
+    },
+    {
+      "path": "experiments/SmolLM2-vault-12300-F4.json",
+      "sha256": "ffefc7d681d7f119dc77f56076682987097dc8e47c0c10787acd8d5c86e4d8b5"
+    },
+    {
+      "path": "manifests/archive-audit.json",
+      "sha256": "de924501bf8660952b8d0e026fd205173d207836c86daf2b0660fa173c842a0e"
+    },
+    {
+      "path": "manifests/diagnostic.json",
+      "sha256": "5dfca44022f02140af34dae95061f5b11c32773567383fd4d706f562f2717865"
+    },
+    {
+      "path": "manifests/layouts.json",
+      "sha256": "63c786f744d5dd684e9eff3797691d4c1a810ac0161ad67ba33be0b838d5a13a"
+    },
+    {
+      "path": "manifests/protocol.json",
+      "sha256": "60463c6d62212e264fb58090ffc72be4b254d5e025aede92b96a18d514680b08"
+    },
+    {
+      "path": "manifests/qualification.json",
+      "sha256": "dcff5d6eb34963270b39af60354e06bacef7eb787f3a5b4b316c0d418c8426f6"
+    },
+    {
+      "path": "manifests/readiness.json",
+      "sha256": "5993df5d7758ff38642c1970ae13e067e88af15b99416b4bded7769ecea0fe88"
+    },
+    {
+      "path": "qualification/Qwen-dungeon.json",
+      "sha256": "b66bddef55ce80b9a941ee76c984733807b8dc0a0004127f906f6d713192bb69"
+    },
+    {
+      "path": "qualification/Qwen-puzzle.json",
+      "sha256": "5bb95337e30508acdf012e2f097b1bfe8762f5455fbe161df7f7ba975e98a302"
+    },
+    {
+      "path": "qualification/Qwen-vault.json",
+      "sha256": "7aea6a2ab244b6a54befc6b73daf368d714c7b582c9d6f460d29afba741b562d"
+    },
+    {
+      "path": "qualification/SmolLM2-dungeon.json",
+      "sha256": "a231ba6ae3bd66c0c58cce53b66e7bf69bb7ab2a0bd818f33e9721bd9c2876bd"
+    },
+    {
+      "path": "qualification/SmolLM2-puzzle.json",
+      "sha256": "441da9898507c84add68b822fda617bcad7ffb74b4e20531854eb119fdbb0163"
+    },
+    {
+      "path": "qualification/SmolLM2-vault.json",
+      "sha256": "e1c429f2a73d7d9a2888465d4b780ef6497647c9c89ad95e7393031569c09cde"
+    },
+    {
+      "path": "qualification/TinyLlama-dungeon.json",
+      "sha256": "e41c289bea019ecaa8278b9fca9df0adb278ec22a77ae3fae0b90b054d1cbffc"
+    },
+    {
+      "path": "qualification/TinyLlama-http-diagnosis.json",
+      "sha256": "3bf4bf072f3466448fba978c4acdc2a75f024ccdf0e5c80bcbef619b2f532f24"
+    },
+    {
+      "path": "qualification/TinyLlama-puzzle.json",
+      "sha256": "56e5b7a8a3d181d29fcb141f54f4551d1ef65157ca2e1a2c3b49988104570a80"
+    },
+    {
+      "path": "qualification/TinyLlama-vault.json",
+      "sha256": "865c2eb43988917b4ab96d1726ced73ea44e4e666969aa788fb3467903a08c7e"
+    },
+    {
+      "path": "smoke/Qwen.json",
+      "sha256": "bd2ae014c4e6600ee5c035adc0d91d4588ef5d16af9e3e3e81fab09746c485e4"
+    }
+  ]
+}

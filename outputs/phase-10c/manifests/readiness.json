@@ -1,0 +1,24 @@
+{
+  "verdict": "REVISE",
+  "gates": {
+    "Engineering readiness": "PASS",
+    "Experimental validity": "REVISE",
+    "Behavioral variation": "INSUFFICIENT VARIATION",
+    "Survivorship characterization": "PASS",
+    "Feedback effectiveness": "INCONCLUSIVE",
+    "Voluntary abandonment prediction": "UNSUPPORTED",
+    "Cross-game generalization": "UNSUPPORTED",
+    "Cross-model generalization": "UNSUPPORTED",
+    "Mathematical validity": "PASS",
+    "Empirical validity": "INCONCLUSIVE",
+    "Research novelty": "UNSUPPORTED",
+    "Phase 11 readiness": "REVISE"
+  },
+  "completed": 120,
+  "planned": 120,
+  "qualification": [
+    "Qwen",
+    "SmolLM2"
+  ],
+  "confirmatory": false
+}

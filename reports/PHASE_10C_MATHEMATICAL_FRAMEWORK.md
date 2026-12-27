@@ -1,0 +1,7 @@
+# Discrete competing-risk framework
+
+Before decision t the risk set contains trajectories whose outcome has not occurred. A multinomial linear predictor gives one probability for continuation and one each for voluntary exit, victory, budget exhaustion and other genuine termination. Softmax normalizes the vector jointly. Ridge regularization applies to standardized coefficients with a free intercept. The observed cumulative incidence engine uses S(t) = S(t−1) p_continue(t) and CIF_j(t) = CIF_j(t−1) + S(t−1) p_j(t). Summed incidence and remaining survival equal one. A technical stop is visible in the observed termination curve and remains unknown for any prospective label lacking follow-up.
+
+The candidate B8 uses the B7 identity, interaction, time and budget variables plus separate public history features. Repetition uses repeated physical observations without the clock. Stagnation is measured since the latest observed progress increase. Exploration counts distinct observable states. A missing feedback indicator distinguishes unavailable from zero. Direct horizon labels at 3, 5 and 10 decisions fit an independent model using only the current boundary. They do not substitute realized future covariates into the next-step hazard.
+
+The numerical tests cover probability conservation, monotonicity, shifted logits, finite separation estimates and synthetic probability recovery. Empirical evidence, calibration, and held-out prediction are separate gates. A fitted model with inadequate positive held-out support is descriptive.

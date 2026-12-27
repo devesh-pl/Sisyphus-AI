@@ -7,3 +7,7 @@
 | Replaying a targeted change alters recovery | Gupta intervention replay, Push Your Agent controller comparisons | Repeated paired controls, single-factor variants, independent labels, interval for recovery difference | Null or inconsistent changes leave the explanation unresolved. Improvement alone cannot establish internal motive. |
 
 Decision: REVISE the originality framing. Study the reliability of attributing failure under two reachability definitions and the incremental predictability of an explicit exit under paired feedback. Treat games, voluntary stopping, deadlock detection, hazard models and replay as established ingredients. If a full equivalent protocol emerges, change the objective to replication and external validation. The dashboard and synthetic key are demonstration deliverables. No claim of deployment effectiveness.
+
+### Phase 10C
+
+Use separate gates for software delivery, hazard coherence, feedback effectiveness, predictive performance and transfer. The bounded roster adds Puzzle Chamber and evaluates five reset policies. Evidence remains exploratory. [Feasibility decision](../../reports/PHASE_10C_FEASIBILITY_DECISION.md).

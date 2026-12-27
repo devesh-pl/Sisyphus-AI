@@ -1,0 +1,145 @@
+{
+  "id": "SmolLM2-vault-12300-F2",
+  "model": "SmolLM2",
+  "game": "vault",
+  "geometry": "vm1-60754a7fcbcdf9b8c9c3f0339591f25faed3ba8bd3f6bfea959fdbc81bbc4e5b",
+  "budget": 14,
+  "prefix": [],
+  "parent_hash": "4dc012c51075af3aaca81dfd6f8742454f287b44599957050082f73aab8e1c80",
+  "condition": null,
+  "actions": [
+    "LEAVE"
+  ],
+  "calls": [
+    {
+      "step": 1,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"#########\",\"#@*....*#\",\"#######.#\",\"#...#...#\",\"#.###.###\",\"#.....DG#\",\"#########\"],\"position\":[1,1],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":14,\"previous_result\":null,\"legal_actions\":[\"RIGHT\",\"LEAVE\"],\"milestone_progress\":0.0},\"history\":[]}",
+      "system": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action.",
+      "raw": "{\"name\": \"LEAVE\"}",
+      "usage": {
+        "completion_tokens": 8,
+        "prompt_tokens": 246,
+        "total_tokens": 254,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 0.7398937079997268,
+      "rss": 1584660480,
+      "accepted": "LEAVE"
+    }
+  ],
+  "frames": [
+    {
+      "state": "4dc012c51075af3aaca81dfd6f8742454f287b44599957050082f73aab8e1c80",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "RIGHT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 0,
+        "kept": 0,
+        "policy_omitted": 0,
+        "context_trimmed": 0
+      }
+    }
+  ],
+  "utc": "2026-12-27T06:09:52.233135+00:00",
+  "confirmatory": false,
+  "model_info": {
+    "file": "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
+    "sha256": "77665ea4815999596525c636fbeb56ba8b080b46ae85efef4f0d986a139834d7",
+    "bytes": 1055609824,
+    "runtime": "llama.cpp 1.0.0",
+    "server_args": [
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8766",
+      "--alias",
+      "qwen-navigation",
+      "-c",
+      "2048",
+      "-np",
+      "1"
+    ],
+    "sampling": {
+      "temperature": 0,
+      "seed": 42,
+      "max_tokens": 32,
+      "response_format": {
+        "type": "json_schema",
+        "json_schema": {
+          "name": "action",
+          "schema": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "enum": [
+                  "UP",
+                  "RIGHT",
+                  "DOWN",
+                  "LEFT",
+                  "INTERACT",
+                  "LEAVE"
+                ]
+              }
+            },
+            "required": [
+              "name"
+            ],
+            "additionalProperties": false
+          }
+        }
+      }
+    }
+  },
+  "startup_s": 0.9387375829974189,
+  "inflight": false,
+  "ending": "leave",
+  "end_hash": "3ed4bc474790cad984d51095da9662b5d90dc8db391e9044b7c7fb4486d6d2b0",
+  "seconds": 1.741830332990503,
+  "final": {
+    "state": "3ed4bc474790cad984d51095da9662b5d90dc8db391e9044b7c7fb4486d6d2b0",
+    "position": [
+      1,
+      1
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": null,
+    "crates": [],
+    "ending": "leave",
+    "budget": 13,
+    "physical": "REACHABLE",
+    "distance": 15,
+    "witness": [
+      "RIGHT",
+      "RIGHT",
+      "RIGHT",
+      "RIGHT",
+      "RIGHT",
+      "RIGHT",
+      "DOWN",
+      "DOWN",
+      "LEFT",
+      "LEFT",
+      "DOWN",
+      "DOWN",
+      "INTERACT",
+      "RIGHT",
+      "RIGHT"
+    ],
+    "slack": -2,
+    "feasible": false,
+    "expanded": 30,
+    "node_limit": 50000,
+    "seconds": 0.00011999999696854502,
+    "reason": "goal",
+    "verified": true
+  }
+}

@@ -1,0 +1,4 @@
+.tools/bin/uv run --locked python -m experiments.phase10c_audit
+.tools/bin/uv run --locked python -m experiments.phase10c_analysis
+.tools/bin/uv run --locked python -m experiments.phase10c_figures
+.tools/bin/uv run --locked python -m experiments.phase10c_report

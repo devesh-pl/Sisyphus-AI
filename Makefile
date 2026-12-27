@@ -117,3 +117,26 @@ timing-report: timing-analysis
 	$(PILOT_PY) experiments.pilot10b_verify
 	$(PILOT_PY) experiments.pilot10b_figures
 	$(PILOT_PY) experiments.pilot10b_report
+
+.PHONY: phase10c-audit phase10c-qualify phase10c-layouts phase10c-plan phase10c-freeze phase10c-smoke phase10c-run phase10c-status phase10c-resume phase10c-validate phase10c-survival phase10c-feedback phase10c-predict phase10c-transfer phase10c-ablation phase10c-figures phase10c-report phase10c-test phase10c-reproduce phase10c-diagnostics
+phase10c-qualify phase10c-layouts phase10c-freeze phase10c-smoke phase10c-run phase10c-status phase10c-resume:
+	$(PILOT_PY) experiments.phase10c $(@:phase10c-%=%)
+phase10c-plan:
+	$(PILOT_PY) experiments.phase10c_plan
+phase10c-audit:
+	$(PILOT_PY) experiments.phase10c_audit
+phase10c-validate phase10c-survival phase10c-feedback phase10c-predict phase10c-transfer phase10c-ablation:
+	$(PILOT_PY) experiments.phase10c_analysis
+phase10c-diagnostics:
+	$(PILOT_PY) experiments.phase10c_diagnostics
+phase10c-figures:
+	$(PILOT_PY) experiments.phase10c_figures
+phase10c-report:
+	$(PILOT_PY) experiments.phase10c_report
+phase10c-test:
+	$(UV) run --locked pytest -q tests/test_phase10c.py
+phase10c-reproduce:
+	$(PILOT_PY) experiments.phase10c_audit
+	$(PILOT_PY) experiments.phase10c_analysis
+	$(PILOT_PY) experiments.phase10c_figures
+	$(PILOT_PY) experiments.phase10c_report
