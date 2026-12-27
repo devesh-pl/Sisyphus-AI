@@ -1,0 +1,9 @@
+category,value,denominator
+Qwen/dungeon/budget,4,24
+Qwen/puzzle/budget,2,24
+Qwen/puzzle/victory,2,24
+Qwen/vault/budget,4,24
+SmolLM2/dungeon/budget,4,24
+SmolLM2/puzzle/budget,1,24
+SmolLM2/puzzle/victory,3,24
+SmolLM2/vault/leave,4,24

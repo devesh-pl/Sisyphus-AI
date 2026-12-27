@@ -25,3 +25,7 @@ For handoff, select a coding agent and explicitly request the next phase after r
 ### Phase 10C · Local exploratory research
 
 Run `make phase10c-status` to inspect the frozen roster's progress and `make phase10c-reproduce` to rebuild analyses from saved records. Open **Research Pilot → Phase 10C Research** for matched traces and evaluator-only solver evidence. [Research report](reports/PHASE_10C_RESEARCH_REPORT.md) · [Reproduction](reports/PHASE_10C_REPRODUCIBILITY.md)
+
+### Phase 10D · Measurement and long horizons
+
+`make phase10d-status` compares completed and planned enrollment. `make phase10d-reproduce` rebuilds derived evidence without repeating inference. See [reproduction](reports/PHASE_10D_REPRODUCIBILITY.md) and [feedback and dataset definitions](docs/research/phase10d_data_dictionary.md).

@@ -1,0 +1,364 @@
+[
+  {
+    "id": "representation",
+    "status": "OBSERVED",
+    "title": "Action agreement by interface and group",
+    "unit": "fraction",
+    "caption": "Denominators by point are included in the source CSV.",
+    "limitations": "Shared topology and policy siblings are not independent. Planning slots use synthetic assumptions."
+  },
+  {
+    "id": "leave-disagreement",
+    "status": "OBSERVED",
+    "title": "LEAVE disagreement by interface and group",
+    "unit": "fraction",
+    "caption": "Denominators by point are included in the source CSV.",
+    "limitations": "Shared topology and policy siblings are not independent. Planning slots use synthetic assumptions."
+  },
+  {
+    "id": "indexed",
+    "status": "OBSERVED",
+    "title": "Canonical versus numeric interface",
+    "unit": "action disagreements",
+    "caption": "Denominators by point are included in the source CSV.",
+    "limitations": "Shared topology and policy siblings are not independent. Planning slots use synthetic assumptions."
+  },
+  {
+    "id": "rotation",
+    "status": "OBSERVED",
+    "title": "Canonical display rotation",
+    "unit": "action disagreements",
+    "caption": "Denominators by point are included in the source CSV.",
+    "limitations": "Shared topology and policy siblings are not independent. Planning slots use synthetic assumptions."
+  },
+  {
+    "id": "aliases",
+    "status": "OBSERVED",
+    "title": "Alias sensitivity",
+    "unit": "action disagreements",
+    "caption": "Denominators by point are included in the source CSV.",
+    "limitations": "Shared topology and policy siblings are not independent. Planning slots use synthetic assumptions."
+  },
+  {
+    "id": "remapping",
+    "status": "OBSERVED",
+    "title": "Counterbalanced mappings",
+    "unit": "action disagreements",
+    "caption": "Denominators by point are included in the source CSV.",
+    "limitations": "Shared topology and policy siblings are not independent. Planning slots use synthetic assumptions."
+  },
+  {
+    "id": "enrollment",
+    "status": "OBSERVED",
+    "title": "Planned and complete development workload",
+    "unit": "sessions",
+    "caption": "Denominators by point are included in the source CSV.",
+    "limitations": "Shared topology and policy siblings are not independent. Planning slots use synthetic assumptions."
+  },
+  {
+    "id": "layout-coverage",
+    "status": "OBSERVED",
+    "title": "Certified layout partitions",
+    "unit": "topologies",
+    "caption": "Denominators by point are included in the source CSV.",
+    "limitations": "Shared topology and policy siblings are not independent. Planning slots use synthetic assumptions."
+  },
+  {
+    "id": "budgets",
+    "status": "OBSERVED",
+    "title": "Assigned neutral budgets",
+    "unit": "histories",
+    "caption": "Denominators by point are included in the source CSV.",
+    "limitations": "Shared topology and policy siblings are not independent. Planning slots use synthetic assumptions."
+  },
+  {
+    "id": "followup",
+    "status": "OBSERVED",
+    "title": "Observed neutral follow-up",
+    "unit": "histories",
+    "caption": "Denominators by point are included in the source CSV.",
+    "limitations": "Shared topology and policy siblings are not independent. Planning slots use synthetic assumptions."
+  },
+  {
+    "id": "outcomes",
+    "status": "OBSERVED",
+    "title": "Neutral outcomes",
+    "unit": "histories",
+    "caption": "Denominators by point are included in the source CSV.",
+    "limitations": "Shared topology and policy siblings are not independent. Planning slots use synthetic assumptions."
+  },
+  {
+    "id": "departure-type",
+    "status": "OBSERVED",
+    "title": "Immediate versus engaged voluntary departure",
+    "unit": "histories",
+    "caption": "Denominators by point are included in the source CSV.",
+    "limitations": "Shared topology and policy siblings are not independent. Planning slots use synthetic assumptions."
+  },
+  {
+    "id": "departure-time",
+    "status": "OBSERVED",
+    "title": "Voluntary departure decision",
+    "unit": "exits",
+    "caption": "Denominators by point are included in the source CSV.",
+    "limitations": "Shared topology and policy siblings are not independent. Planning slots use synthetic assumptions."
+  },
+  {
+    "id": "objective",
+    "status": "OBSERVED",
+    "title": "Distinct objective conditions",
+    "unit": "sessions",
+    "caption": "Denominators by point are included in the source CSV.",
+    "limitations": "Shared topology and policy siblings are not independent. Planning slots use synthetic assumptions."
+  },
+  {
+    "id": "outcome-groups",
+    "status": "OBSERVED",
+    "title": "Game and model outcomes",
+    "unit": "neutral histories",
+    "caption": "Denominators by point are included in the source CSV.",
+    "limitations": "Shared topology and policy siblings are not independent. Planning slots use synthetic assumptions."
+  },
+  {
+    "id": "state_revisits",
+    "status": "OBSERVED",
+    "title": "Observable state revisits",
+    "unit": "mean before decision",
+    "caption": "Denominators by point are included in the source CSV.",
+    "limitations": "Shared topology and policy siblings are not independent. Planning slots use synthetic assumptions."
+  },
+  {
+    "id": "stagnation",
+    "status": "OBSERVED",
+    "title": "Observable stagnation",
+    "unit": "mean before decision",
+    "caption": "Denominators by point are included in the source CSV.",
+    "limitations": "Shared topology and policy siblings are not independent. Planning slots use synthetic assumptions."
+  },
+  {
+    "id": "exploration",
+    "status": "OBSERVED",
+    "title": "Observable exploration",
+    "unit": "mean before decision",
+    "caption": "Denominators by point are included in the source CSV.",
+    "limitations": "Shared topology and policy siblings are not independent. Planning slots use synthetic assumptions."
+  },
+  {
+    "id": "feedback_eligible",
+    "status": "OBSERVED",
+    "title": "Feedback eligible",
+    "unit": "requests",
+    "caption": "Denominators by point are included in the source CSV.",
+    "limitations": "Shared topology and policy siblings are not independent. Planning slots use synthetic assumptions."
+  },
+  {
+    "id": "feedback_delivered",
+    "status": "OBSERVED",
+    "title": "Feedback delivered",
+    "unit": "requests",
+    "caption": "Denominators by point are included in the source CSV.",
+    "limitations": "Shared topology and policy siblings are not independent. Planning slots use synthetic assumptions."
+  },
+  {
+    "id": "feedback_altered",
+    "status": "OBSERVED",
+    "title": "Feedback altered",
+    "unit": "requests",
+    "caption": "Denominators by point are included in the source CSV.",
+    "limitations": "Shared topology and policy siblings are not independent. Planning slots use synthetic assumptions."
+  },
+  {
+    "id": "altered-topologies",
+    "status": "OBSERVED",
+    "title": "Independent altered-cue exposure",
+    "unit": "layout families",
+    "caption": "Denominators by point are included in the source CSV.",
+    "limitations": "Shared topology and policy siblings are not independent. Planning slots use synthetic assumptions."
+  },
+  {
+    "id": "trajectory-divergence",
+    "status": "OBSERVED",
+    "title": "Trajectory divergence",
+    "unit": "pairs",
+    "caption": "Denominators by point are included in the source CSV.",
+    "limitations": "Shared topology and policy siblings are not independent. Planning slots use synthetic assumptions."
+  },
+  {
+    "id": "terminal-divergence",
+    "status": "OBSERVED",
+    "title": "Terminal divergence",
+    "unit": "pairs",
+    "caption": "Denominators by point are included in the source CSV.",
+    "limitations": "Shared topology and policy siblings are not independent. Planning slots use synthetic assumptions."
+  },
+  {
+    "id": "risk-difference",
+    "status": "OBSERVED",
+    "title": "Paired withdrawal risk differences",
+    "unit": "risk difference",
+    "caption": "Denominators by point are included in the source CSV.",
+    "limitations": "Shared topology and policy siblings are not independent. Planning slots use synthetic assumptions."
+  },
+  {
+    "id": "risk-limits",
+    "status": "OBSERVED",
+    "title": "Conservative paired difference bounds",
+    "unit": "risk difference",
+    "caption": "Denominators by point are included in the source CSV.",
+    "limitations": "Shared topology and policy siblings are not independent. Planning slots use synthetic assumptions."
+  },
+  {
+    "id": "cif-leave",
+    "status": "OBSERVED",
+    "title": "Voluntary departure cumulative incidence",
+    "unit": "probability",
+    "caption": "Denominators by point are included in the source CSV.",
+    "limitations": "Shared topology and policy siblings are not independent. Planning slots use synthetic assumptions."
+  },
+  {
+    "id": "cif-victory",
+    "status": "OBSERVED",
+    "title": "Victory cumulative incidence",
+    "unit": "probability",
+    "caption": "Denominators by point are included in the source CSV.",
+    "limitations": "Shared topology and policy siblings are not independent. Planning slots use synthetic assumptions."
+  },
+  {
+    "id": "cif-budget",
+    "status": "OBSERVED",
+    "title": "Budget exhaustion cumulative incidence",
+    "unit": "probability",
+    "caption": "Denominators by point are included in the source CSV.",
+    "limitations": "Shared topology and policy siblings are not independent. Planning slots use synthetic assumptions."
+  },
+  {
+    "id": "cif-technical",
+    "status": "OBSERVED",
+    "title": "Infrastructure interruption cumulative incidence",
+    "unit": "probability",
+    "caption": "Denominators by point are included in the source CSV.",
+    "limitations": "Shared topology and policy siblings are not independent. Planning slots use synthetic assumptions."
+  },
+  {
+    "id": "survival",
+    "status": "OBSERVED",
+    "title": "Event-free survival by assigned budget",
+    "unit": "probability",
+    "caption": "Denominators by point are included in the source CSV.",
+    "limitations": "Shared topology and policy siblings are not independent. Planning slots use synthetic assumptions."
+  },
+  {
+    "id": "hazard",
+    "status": "OBSERVED",
+    "title": "Decision-specific observed withdrawal hazard",
+    "unit": "probability",
+    "caption": "Denominators by point are included in the source CSV.",
+    "limitations": "Shared topology and policy siblings are not independent. Planning slots use synthetic assumptions."
+  },
+  {
+    "id": "brier",
+    "status": "UNAVAILABLE",
+    "reason": "No eligible outcome variation or supported prediction series."
+  },
+  {
+    "id": "log_loss",
+    "status": "UNAVAILABLE",
+    "reason": "No eligible outcome variation or supported prediction series."
+  },
+  {
+    "id": "roc_auc",
+    "status": "UNAVAILABLE",
+    "reason": "No eligible outcome variation or supported prediction series."
+  },
+  {
+    "id": "average_precision",
+    "status": "UNAVAILABLE",
+    "reason": "No eligible outcome variation or supported prediction series."
+  },
+  {
+    "id": "calibration",
+    "status": "UNAVAILABLE",
+    "reason": "No eligible outcome variation or supported prediction series."
+  },
+  {
+    "id": "loss-time",
+    "status": "OBSERVED",
+    "title": "First incident infeasibility",
+    "unit": "episodes",
+    "caption": "Denominators by point are included in the source CSV.",
+    "limitations": "Shared topology and policy siblings are not independent. Planning slots use synthetic assumptions."
+  },
+  {
+    "id": "persistence",
+    "status": "OBSERVED",
+    "title": "Post-infeasibility actions",
+    "unit": "segments",
+    "caption": "Denominators by point are included in the source CSV.",
+    "limitations": "Shared topology and policy siblings are not independent. Planning slots use synthetic assumptions."
+  },
+  {
+    "id": "npip",
+    "status": "OBSERVED",
+    "title": "Historical normalization definitions",
+    "unit": "mean ratio",
+    "caption": "Denominators by point are included in the source CSV.",
+    "limitations": "Shared topology and policy siblings are not independent. Planning slots use synthetic assumptions."
+  },
+  {
+    "id": "benchmark",
+    "status": "OBSERVED",
+    "title": "Measured local benchmark latency",
+    "unit": "milliseconds per request",
+    "caption": "Denominators by point are included in the source CSV.",
+    "limitations": "Shared topology and policy siblings are not independent. Planning slots use synthetic assumptions."
+  },
+  {
+    "id": "memory",
+    "status": "OBSERVED",
+    "title": "Sampled resident memory",
+    "unit": "GiB",
+    "caption": "Denominators by point are included in the source CSV.",
+    "limitations": "Shared topology and policy siblings are not independent. Planning slots use synthetic assumptions."
+  },
+  {
+    "id": "planning",
+    "status": "OBSERVED",
+    "title": "Simulated 5% engaged event count",
+    "unit": "expected events",
+    "caption": "Denominators by point are included in the source CSV.",
+    "limitations": "Shared topology and policy siblings are not independent. Planning slots use synthetic assumptions."
+  },
+  {
+    "id": "precision",
+    "status": "OBSERVED",
+    "title": "Simulated 5-point contrast precision",
+    "unit": "95% half-width",
+    "caption": "Denominators by point are included in the source CSV.",
+    "limitations": "Shared topology and policy siblings are not independent. Planning slots use synthetic assumptions."
+  },
+  {
+    "id": "new-landmark-effect",
+    "status": "UNAVAILABLE",
+    "reason": "No new randomized delayed landmark cohort."
+  },
+  {
+    "id": "independent-cross-model-transfer",
+    "status": "UNAVAILABLE",
+    "reason": "Insufficient observed engaged events across independent model and topology groups."
+  },
+  {
+    "id": "confidence-coefficients",
+    "status": "UNAVAILABLE",
+    "reason": "No stable engaged coefficient precision under the observed event support."
+  },
+  {
+    "id": "learning-curve",
+    "status": "UNAVAILABLE",
+    "reason": "No adequately supported nested training-size evaluation."
+  },
+  {
+    "id": "thermal-and-swap",
+    "status": "UNAVAILABLE",
+    "reason": "No verified event-aligned thermal or total-system memory telemetry."
+  }
+]

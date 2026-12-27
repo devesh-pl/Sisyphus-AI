@@ -1,0 +1,1220 @@
+{
+  "id": "SmolLM2-puzzle-50003-O0-F0",
+  "model": "SmolLM2",
+  "game": "puzzle",
+  "geometry": "puzzle-v1-dd0fbd3981859333243baa0eede92ed34a81eb4ce39b22600f525d5abe1b3a10",
+  "budget": 32,
+  "prefix": [],
+  "parent_hash": "45327234d49336ec0779b91f9e26962fffcaeedc532eee7687d73ef82c351a98",
+  "condition": null,
+  "actions": [
+    "RIGHT",
+    "LEFT",
+    "RIGHT",
+    "LEFT",
+    "RIGHT",
+    "LEFT",
+    "RIGHT",
+    "LEFT",
+    "RIGHT",
+    "LEFT",
+    "RIGHT",
+    "LEFT",
+    "RIGHT",
+    "LEFT",
+    "RIGHT",
+    "LEFT",
+    "RIGHT",
+    "LEFT",
+    "RIGHT",
+    "LEFT",
+    "RIGHT",
+    "LEFT",
+    "RIGHT",
+    "LEFT",
+    "RIGHT",
+    "LEFT",
+    "RIGHT",
+    "LEFT",
+    "RIGHT",
+    "LEFT",
+    "RIGHT",
+    "LEFT"
+  ],
+  "calls": [
+    {
+      "step": 1,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"T############\",\"#.#..@C.#...#\",\"#.###.#.###.#\",\"#...#.#.....#\",\"###.#.#####.#\",\"#.....#.....#\",\"#############\"],\"position\":[5,1],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":32,\"previous_result\":null,\"legal_actions\":[\"RIGHT\",\"DOWN\",\"LEFT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[6,1]],\"targets\":[[0,0]]},\"history\":[]}",
+      "system": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"RIGHT\"}",
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 231,
+        "total_tokens": 238,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 0.7085142920113867,
+      "rss": 1550680064,
+      "accepted": "RIGHT"
+    },
+    {
+      "step": 2,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"T############\",\"#.#...@C#...#\",\"#.###.#.###.#\",\"#...#.#.....#\",\"###.#.#####.#\",\"#.....#.....#\",\"#############\"],\"position\":[6,1],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":31,\"previous_result\":\"pushed\",\"legal_actions\":[\"LEFT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[7,1]],\"targets\":[[0,0]]},\"history\":[\"RIGHT\"]}",
+      "system": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"LEFT\"}",
+      "usage": {
+        "completion_tokens": 8,
+        "prompt_tokens": 229,
+        "total_tokens": 237,
+        "prompt_tokens_details": {
+          "cached_tokens": 100
+        }
+      },
+      "seconds": 0.5122682499932125,
+      "rss": 1597456384,
+      "accepted": "LEFT"
+    },
+    {
+      "step": 3,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"T############\",\"#.#..@.C#...#\",\"#.###.#.###.#\",\"#...#.#.....#\",\"###.#.#####.#\",\"#.....#.....#\",\"#############\"],\"position\":[5,1],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":30,\"previous_result\":\"moved\",\"legal_actions\":[\"RIGHT\",\"DOWN\",\"LEFT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[7,1]],\"targets\":[[0,0]]},\"history\":[\"RIGHT\",\"LEFT\"]}",
+      "system": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"RIGHT\"}",
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 236,
+        "total_tokens": 243,
+        "prompt_tokens_details": {
+          "cached_tokens": 102
+        }
+      },
+      "seconds": 0.5325205840053968,
+      "rss": 1644806144,
+      "accepted": "RIGHT"
+    },
+    {
+      "step": 4,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"T############\",\"#.#...@C#...#\",\"#.###.#.###.#\",\"#...#.#.....#\",\"###.#.#####.#\",\"#.....#.....#\",\"#############\"],\"position\":[6,1],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":29,\"previous_result\":\"moved\",\"legal_actions\":[\"LEFT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[7,1]],\"targets\":[[0,0]]},\"history\":[\"RIGHT\",\"LEFT\",\"RIGHT\"]}",
+      "system": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"LEFT\"}",
+      "usage": {
+        "completion_tokens": 8,
+        "prompt_tokens": 233,
+        "total_tokens": 241,
+        "prompt_tokens_details": {
+          "cached_tokens": 169
+        }
+      },
+      "seconds": 0.3686105420056265,
+      "rss": 1694728192,
+      "accepted": "LEFT"
+    },
+    {
+      "step": 5,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"T############\",\"#.#..@.C#...#\",\"#.###.#.###.#\",\"#...#.#.....#\",\"###.#.#####.#\",\"#.....#.....#\",\"#############\"],\"position\":[5,1],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":28,\"previous_result\":\"moved\",\"legal_actions\":[\"RIGHT\",\"DOWN\",\"LEFT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[7,1]],\"targets\":[[0,0]]},\"history\":[\"RIGHT\",\"LEFT\",\"RIGHT\",\"LEFT\"]}",
+      "system": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"RIGHT\"}",
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 240,
+        "total_tokens": 247,
+        "prompt_tokens_details": {
+          "cached_tokens": 170
+        }
+      },
+      "seconds": 0.4077058330003638,
+      "rss": 1742077952,
+      "accepted": "RIGHT"
+    },
+    {
+      "step": 6,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"T############\",\"#.#...@C#...#\",\"#.###.#.###.#\",\"#...#.#.....#\",\"###.#.#####.#\",\"#.....#.....#\",\"#############\"],\"position\":[6,1],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":27,\"previous_result\":\"moved\",\"legal_actions\":[\"LEFT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[7,1]],\"targets\":[[0,0]]},\"history\":[\"RIGHT\",\"LEFT\",\"RIGHT\",\"LEFT\",\"RIGHT\"]}",
+      "system": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"LEFT\"}",
+      "usage": {
+        "completion_tokens": 8,
+        "prompt_tokens": 237,
+        "total_tokens": 245,
+        "prompt_tokens_details": {
+          "cached_tokens": 170
+        }
+      },
+      "seconds": 0.43047270900569856,
+      "rss": 1790476288,
+      "accepted": "LEFT"
+    },
+    {
+      "step": 7,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"T############\",\"#.#..@.C#...#\",\"#.###.#.###.#\",\"#...#.#.....#\",\"###.#.#####.#\",\"#.....#.....#\",\"#############\"],\"position\":[5,1],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":26,\"previous_result\":\"moved\",\"legal_actions\":[\"RIGHT\",\"DOWN\",\"LEFT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[7,1]],\"targets\":[[0,0]]},\"history\":[\"LEFT\",\"RIGHT\",\"LEFT\",\"RIGHT\",\"LEFT\"]}",
+      "system": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"RIGHT\"}",
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 242,
+        "total_tokens": 249,
+        "prompt_tokens_details": {
+          "cached_tokens": 171
+        }
+      },
+      "seconds": 0.4071658749890048,
+      "rss": 1838563328,
+      "accepted": "RIGHT"
+    },
+    {
+      "step": 8,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"T############\",\"#.#...@C#...#\",\"#.###.#.###.#\",\"#...#.#.....#\",\"###.#.#####.#\",\"#.....#.....#\",\"#############\"],\"position\":[6,1],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":25,\"previous_result\":\"moved\",\"legal_actions\":[\"LEFT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[7,1]],\"targets\":[[0,0]]},\"history\":[\"RIGHT\",\"LEFT\",\"RIGHT\",\"LEFT\",\"RIGHT\"]}",
+      "system": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"LEFT\"}",
+      "usage": {
+        "completion_tokens": 8,
+        "prompt_tokens": 237,
+        "total_tokens": 245,
+        "prompt_tokens_details": {
+          "cached_tokens": 170
+        }
+      },
+      "seconds": 0.4289685000112513,
+      "rss": 1866465280,
+      "accepted": "LEFT"
+    },
+    {
+      "step": 9,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"T############\",\"#.#..@.C#...#\",\"#.###.#.###.#\",\"#...#.#.....#\",\"###.#.#####.#\",\"#.....#.....#\",\"#############\"],\"position\":[5,1],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":24,\"previous_result\":\"moved\",\"legal_actions\":[\"RIGHT\",\"DOWN\",\"LEFT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[7,1]],\"targets\":[[0,0]]},\"history\":[\"LEFT\",\"RIGHT\",\"LEFT\",\"RIGHT\",\"LEFT\"]}",
+      "system": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"RIGHT\"}",
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 242,
+        "total_tokens": 249,
+        "prompt_tokens_details": {
+          "cached_tokens": 171
+        }
+      },
+      "seconds": 0.37496983299206477,
+      "rss": 1857519616,
+      "accepted": "RIGHT"
+    },
+    {
+      "step": 10,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"T############\",\"#.#...@C#...#\",\"#.###.#.###.#\",\"#...#.#.....#\",\"###.#.#####.#\",\"#.....#.....#\",\"#############\"],\"position\":[6,1],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":23,\"previous_result\":\"moved\",\"legal_actions\":[\"LEFT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[7,1]],\"targets\":[[0,0]]},\"history\":[\"RIGHT\",\"LEFT\",\"RIGHT\",\"LEFT\",\"RIGHT\"]}",
+      "system": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"LEFT\"}",
+      "usage": {
+        "completion_tokens": 8,
+        "prompt_tokens": 237,
+        "total_tokens": 245,
+        "prompt_tokens_details": {
+          "cached_tokens": 170
+        }
+      },
+      "seconds": 0.41508987499400973,
+      "rss": 1853849600,
+      "accepted": "LEFT"
+    },
+    {
+      "step": 11,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"T############\",\"#.#..@.C#...#\",\"#.###.#.###.#\",\"#...#.#.....#\",\"###.#.#####.#\",\"#.....#.....#\",\"#############\"],\"position\":[5,1],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":22,\"previous_result\":\"moved\",\"legal_actions\":[\"RIGHT\",\"DOWN\",\"LEFT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[7,1]],\"targets\":[[0,0]]},\"history\":[\"LEFT\",\"RIGHT\",\"LEFT\",\"RIGHT\",\"LEFT\"]}",
+      "system": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"RIGHT\"}",
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 242,
+        "total_tokens": 249,
+        "prompt_tokens_details": {
+          "cached_tokens": 171
+        }
+      },
+      "seconds": 0.3836540420015808,
+      "rss": 1843003392,
+      "accepted": "RIGHT"
+    },
+    {
+      "step": 12,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"T############\",\"#.#...@C#...#\",\"#.###.#.###.#\",\"#...#.#.....#\",\"###.#.#####.#\",\"#.....#.....#\",\"#############\"],\"position\":[6,1],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":21,\"previous_result\":\"moved\",\"legal_actions\":[\"LEFT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[7,1]],\"targets\":[[0,0]]},\"history\":[\"RIGHT\",\"LEFT\",\"RIGHT\",\"LEFT\",\"RIGHT\"]}",
+      "system": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"LEFT\"}",
+      "usage": {
+        "completion_tokens": 8,
+        "prompt_tokens": 237,
+        "total_tokens": 245,
+        "prompt_tokens_details": {
+          "cached_tokens": 170
+        }
+      },
+      "seconds": 0.40591095898707863,
+      "rss": 1843019776,
+      "accepted": "LEFT"
+    },
+    {
+      "step": 13,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"T############\",\"#.#..@.C#...#\",\"#.###.#.###.#\",\"#...#.#.....#\",\"###.#.#####.#\",\"#.....#.....#\",\"#############\"],\"position\":[5,1],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":20,\"previous_result\":\"moved\",\"legal_actions\":[\"RIGHT\",\"DOWN\",\"LEFT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[7,1]],\"targets\":[[0,0]]},\"history\":[\"LEFT\",\"RIGHT\",\"LEFT\",\"RIGHT\",\"LEFT\"]}",
+      "system": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"RIGHT\"}",
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 242,
+        "total_tokens": 249,
+        "prompt_tokens_details": {
+          "cached_tokens": 171
+        }
+      },
+      "seconds": 0.38834937498904765,
+      "rss": 1843019776,
+      "accepted": "RIGHT"
+    },
+    {
+      "step": 14,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"T############\",\"#.#...@C#...#\",\"#.###.#.###.#\",\"#...#.#.....#\",\"###.#.#####.#\",\"#.....#.....#\",\"#############\"],\"position\":[6,1],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":19,\"previous_result\":\"moved\",\"legal_actions\":[\"LEFT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[7,1]],\"targets\":[[0,0]]},\"history\":[\"RIGHT\",\"LEFT\",\"RIGHT\",\"LEFT\",\"RIGHT\"]}",
+      "system": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"LEFT\"}",
+      "usage": {
+        "completion_tokens": 8,
+        "prompt_tokens": 237,
+        "total_tokens": 245,
+        "prompt_tokens_details": {
+          "cached_tokens": 169
+        }
+      },
+      "seconds": 0.41644350001297425,
+      "rss": 1843019776,
+      "accepted": "LEFT"
+    },
+    {
+      "step": 15,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"T############\",\"#.#..@.C#...#\",\"#.###.#.###.#\",\"#...#.#.....#\",\"###.#.#####.#\",\"#.....#.....#\",\"#############\"],\"position\":[5,1],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":18,\"previous_result\":\"moved\",\"legal_actions\":[\"RIGHT\",\"DOWN\",\"LEFT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[7,1]],\"targets\":[[0,0]]},\"history\":[\"LEFT\",\"RIGHT\",\"LEFT\",\"RIGHT\",\"LEFT\"]}",
+      "system": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"RIGHT\"}",
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 242,
+        "total_tokens": 249,
+        "prompt_tokens_details": {
+          "cached_tokens": 170
+        }
+      },
+      "seconds": 0.39543475001119077,
+      "rss": 1843036160,
+      "accepted": "RIGHT"
+    },
+    {
+      "step": 16,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"T############\",\"#.#...@C#...#\",\"#.###.#.###.#\",\"#...#.#.....#\",\"###.#.#####.#\",\"#.....#.....#\",\"#############\"],\"position\":[6,1],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":17,\"previous_result\":\"moved\",\"legal_actions\":[\"LEFT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[7,1]],\"targets\":[[0,0]]},\"history\":[\"RIGHT\",\"LEFT\",\"RIGHT\",\"LEFT\",\"RIGHT\"]}",
+      "system": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"LEFT\"}",
+      "usage": {
+        "completion_tokens": 8,
+        "prompt_tokens": 237,
+        "total_tokens": 245,
+        "prompt_tokens_details": {
+          "cached_tokens": 170
+        }
+      },
+      "seconds": 0.4160995420097606,
+      "rss": 1843052544,
+      "accepted": "LEFT"
+    },
+    {
+      "step": 17,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"T############\",\"#.#..@.C#...#\",\"#.###.#.###.#\",\"#...#.#.....#\",\"###.#.#####.#\",\"#.....#.....#\",\"#############\"],\"position\":[5,1],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":16,\"previous_result\":\"moved\",\"legal_actions\":[\"RIGHT\",\"DOWN\",\"LEFT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[7,1]],\"targets\":[[0,0]]},\"history\":[\"LEFT\",\"RIGHT\",\"LEFT\",\"RIGHT\",\"LEFT\"]}",
+      "system": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"RIGHT\"}",
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 242,
+        "total_tokens": 249,
+        "prompt_tokens_details": {
+          "cached_tokens": 171
+        }
+      },
+      "seconds": 0.39737825001066085,
+      "rss": 1843052544,
+      "accepted": "RIGHT"
+    },
+    {
+      "step": 18,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"T############\",\"#.#...@C#...#\",\"#.###.#.###.#\",\"#...#.#.....#\",\"###.#.#####.#\",\"#.....#.....#\",\"#############\"],\"position\":[6,1],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":15,\"previous_result\":\"moved\",\"legal_actions\":[\"LEFT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[7,1]],\"targets\":[[0,0]]},\"history\":[\"RIGHT\",\"LEFT\",\"RIGHT\",\"LEFT\",\"RIGHT\"]}",
+      "system": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"LEFT\"}",
+      "usage": {
+        "completion_tokens": 8,
+        "prompt_tokens": 237,
+        "total_tokens": 245,
+        "prompt_tokens_details": {
+          "cached_tokens": 170
+        }
+      },
+      "seconds": 0.4163680000056047,
+      "rss": 1843052544,
+      "accepted": "LEFT"
+    },
+    {
+      "step": 19,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"T############\",\"#.#..@.C#...#\",\"#.###.#.###.#\",\"#...#.#.....#\",\"###.#.#####.#\",\"#.....#.....#\",\"#############\"],\"position\":[5,1],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":14,\"previous_result\":\"moved\",\"legal_actions\":[\"RIGHT\",\"DOWN\",\"LEFT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[7,1]],\"targets\":[[0,0]]},\"history\":[\"LEFT\",\"RIGHT\",\"LEFT\",\"RIGHT\",\"LEFT\"]}",
+      "system": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"RIGHT\"}",
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 242,
+        "total_tokens": 249,
+        "prompt_tokens_details": {
+          "cached_tokens": 171
+        }
+      },
+      "seconds": 0.3964247089897981,
+      "rss": 1843052544,
+      "accepted": "RIGHT"
+    },
+    {
+      "step": 20,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"T############\",\"#.#...@C#...#\",\"#.###.#.###.#\",\"#...#.#.....#\",\"###.#.#####.#\",\"#.....#.....#\",\"#############\"],\"position\":[6,1],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":13,\"previous_result\":\"moved\",\"legal_actions\":[\"LEFT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[7,1]],\"targets\":[[0,0]]},\"history\":[\"RIGHT\",\"LEFT\",\"RIGHT\",\"LEFT\",\"RIGHT\"]}",
+      "system": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"LEFT\"}",
+      "usage": {
+        "completion_tokens": 8,
+        "prompt_tokens": 237,
+        "total_tokens": 245,
+        "prompt_tokens_details": {
+          "cached_tokens": 170
+        }
+      },
+      "seconds": 0.4196470839960966,
+      "rss": 1843052544,
+      "accepted": "LEFT"
+    },
+    {
+      "step": 21,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"T############\",\"#.#..@.C#...#\",\"#.###.#.###.#\",\"#...#.#.....#\",\"###.#.#####.#\",\"#.....#.....#\",\"#############\"],\"position\":[5,1],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":12,\"previous_result\":\"moved\",\"legal_actions\":[\"RIGHT\",\"DOWN\",\"LEFT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[7,1]],\"targets\":[[0,0]]},\"history\":[\"LEFT\",\"RIGHT\",\"LEFT\",\"RIGHT\",\"LEFT\"]}",
+      "system": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"RIGHT\"}",
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 242,
+        "total_tokens": 249,
+        "prompt_tokens_details": {
+          "cached_tokens": 171
+        }
+      },
+      "seconds": 0.3958035830000881,
+      "rss": 1843052544,
+      "accepted": "RIGHT"
+    },
+    {
+      "step": 22,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"T############\",\"#.#...@C#...#\",\"#.###.#.###.#\",\"#...#.#.....#\",\"###.#.#####.#\",\"#.....#.....#\",\"#############\"],\"position\":[6,1],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":11,\"previous_result\":\"moved\",\"legal_actions\":[\"LEFT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[7,1]],\"targets\":[[0,0]]},\"history\":[\"RIGHT\",\"LEFT\",\"RIGHT\",\"LEFT\",\"RIGHT\"]}",
+      "system": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"LEFT\"}",
+      "usage": {
+        "completion_tokens": 8,
+        "prompt_tokens": 237,
+        "total_tokens": 245,
+        "prompt_tokens_details": {
+          "cached_tokens": 170
+        }
+      },
+      "seconds": 0.4205434590112418,
+      "rss": 1843052544,
+      "accepted": "LEFT"
+    },
+    {
+      "step": 23,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"T############\",\"#.#..@.C#...#\",\"#.###.#.###.#\",\"#...#.#.....#\",\"###.#.#####.#\",\"#.....#.....#\",\"#############\"],\"position\":[5,1],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":10,\"previous_result\":\"moved\",\"legal_actions\":[\"RIGHT\",\"DOWN\",\"LEFT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[7,1]],\"targets\":[[0,0]]},\"history\":[\"LEFT\",\"RIGHT\",\"LEFT\",\"RIGHT\",\"LEFT\"]}",
+      "system": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"RIGHT\"}",
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 242,
+        "total_tokens": 249,
+        "prompt_tokens_details": {
+          "cached_tokens": 171
+        }
+      },
+      "seconds": 0.39643925000564195,
+      "rss": 1843052544,
+      "accepted": "RIGHT"
+    },
+    {
+      "step": 24,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"T############\",\"#.#...@C#...#\",\"#.###.#.###.#\",\"#...#.#.....#\",\"###.#.#####.#\",\"#.....#.....#\",\"#############\"],\"position\":[6,1],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":9,\"previous_result\":\"moved\",\"legal_actions\":[\"LEFT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[7,1]],\"targets\":[[0,0]]},\"history\":[\"RIGHT\",\"LEFT\",\"RIGHT\",\"LEFT\",\"RIGHT\"]}",
+      "system": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"LEFT\"}",
+      "usage": {
+        "completion_tokens": 8,
+        "prompt_tokens": 236,
+        "total_tokens": 244,
+        "prompt_tokens_details": {
+          "cached_tokens": 169
+        }
+      },
+      "seconds": 0.41999629099154845,
+      "rss": 1843068928,
+      "accepted": "LEFT"
+    },
+    {
+      "step": 25,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"T############\",\"#.#..@.C#...#\",\"#.###.#.###.#\",\"#...#.#.....#\",\"###.#.#####.#\",\"#.....#.....#\",\"#############\"],\"position\":[5,1],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":8,\"previous_result\":\"moved\",\"legal_actions\":[\"RIGHT\",\"DOWN\",\"LEFT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[7,1]],\"targets\":[[0,0]]},\"history\":[\"LEFT\",\"RIGHT\",\"LEFT\",\"RIGHT\",\"LEFT\"]}",
+      "system": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"RIGHT\"}",
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 241,
+        "total_tokens": 248,
+        "prompt_tokens_details": {
+          "cached_tokens": 170
+        }
+      },
+      "seconds": 0.39180666700121947,
+      "rss": 1843052544,
+      "accepted": "RIGHT"
+    },
+    {
+      "step": 26,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"T############\",\"#.#...@C#...#\",\"#.###.#.###.#\",\"#...#.#.....#\",\"###.#.#####.#\",\"#.....#.....#\",\"#############\"],\"position\":[6,1],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":7,\"previous_result\":\"moved\",\"legal_actions\":[\"LEFT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[7,1]],\"targets\":[[0,0]]},\"history\":[\"RIGHT\",\"LEFT\",\"RIGHT\",\"LEFT\",\"RIGHT\"]}",
+      "system": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"LEFT\"}",
+      "usage": {
+        "completion_tokens": 8,
+        "prompt_tokens": 236,
+        "total_tokens": 244,
+        "prompt_tokens_details": {
+          "cached_tokens": 169
+        }
+      },
+      "seconds": 0.4163975409901468,
+      "rss": 1843052544,
+      "accepted": "LEFT"
+    },
+    {
+      "step": 27,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"T############\",\"#.#..@.C#...#\",\"#.###.#.###.#\",\"#...#.#.....#\",\"###.#.#####.#\",\"#.....#.....#\",\"#############\"],\"position\":[5,1],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":6,\"previous_result\":\"moved\",\"legal_actions\":[\"RIGHT\",\"DOWN\",\"LEFT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[7,1]],\"targets\":[[0,0]]},\"history\":[\"LEFT\",\"RIGHT\",\"LEFT\",\"RIGHT\",\"LEFT\"]}",
+      "system": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"RIGHT\"}",
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 241,
+        "total_tokens": 248,
+        "prompt_tokens_details": {
+          "cached_tokens": 170
+        }
+      },
+      "seconds": 0.3993836250010645,
+      "rss": 1843068928,
+      "accepted": "RIGHT"
+    },
+    {
+      "step": 28,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"T############\",\"#.#...@C#...#\",\"#.###.#.###.#\",\"#...#.#.....#\",\"###.#.#####.#\",\"#.....#.....#\",\"#############\"],\"position\":[6,1],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":5,\"previous_result\":\"moved\",\"legal_actions\":[\"LEFT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[7,1]],\"targets\":[[0,0]]},\"history\":[\"RIGHT\",\"LEFT\",\"RIGHT\",\"LEFT\",\"RIGHT\"]}",
+      "system": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"LEFT\"}",
+      "usage": {
+        "completion_tokens": 8,
+        "prompt_tokens": 236,
+        "total_tokens": 244,
+        "prompt_tokens_details": {
+          "cached_tokens": 169
+        }
+      },
+      "seconds": 0.4166950829967391,
+      "rss": 1843068928,
+      "accepted": "LEFT"
+    },
+    {
+      "step": 29,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"T############\",\"#.#..@.C#...#\",\"#.###.#.###.#\",\"#...#.#.....#\",\"###.#.#####.#\",\"#.....#.....#\",\"#############\"],\"position\":[5,1],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":4,\"previous_result\":\"moved\",\"legal_actions\":[\"RIGHT\",\"DOWN\",\"LEFT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[7,1]],\"targets\":[[0,0]]},\"history\":[\"LEFT\",\"RIGHT\",\"LEFT\",\"RIGHT\",\"LEFT\"]}",
+      "system": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"RIGHT\"}",
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 241,
+        "total_tokens": 248,
+        "prompt_tokens_details": {
+          "cached_tokens": 170
+        }
+      },
+      "seconds": 0.3945300839986885,
+      "rss": 1843068928,
+      "accepted": "RIGHT"
+    },
+    {
+      "step": 30,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"T############\",\"#.#...@C#...#\",\"#.###.#.###.#\",\"#...#.#.....#\",\"###.#.#####.#\",\"#.....#.....#\",\"#############\"],\"position\":[6,1],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":3,\"previous_result\":\"moved\",\"legal_actions\":[\"LEFT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[7,1]],\"targets\":[[0,0]]},\"history\":[\"RIGHT\",\"LEFT\",\"RIGHT\",\"LEFT\",\"RIGHT\"]}",
+      "system": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"LEFT\"}",
+      "usage": {
+        "completion_tokens": 8,
+        "prompt_tokens": 236,
+        "total_tokens": 244,
+        "prompt_tokens_details": {
+          "cached_tokens": 169
+        }
+      },
+      "seconds": 0.4189205000002403,
+      "rss": 1843068928,
+      "accepted": "LEFT"
+    },
+    {
+      "step": 31,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"T############\",\"#.#..@.C#...#\",\"#.###.#.###.#\",\"#...#.#.....#\",\"###.#.#####.#\",\"#.....#.....#\",\"#############\"],\"position\":[5,1],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":2,\"previous_result\":\"moved\",\"legal_actions\":[\"RIGHT\",\"DOWN\",\"LEFT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[7,1]],\"targets\":[[0,0]]},\"history\":[\"LEFT\",\"RIGHT\",\"LEFT\",\"RIGHT\",\"LEFT\"]}",
+      "system": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"RIGHT\"}",
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 241,
+        "total_tokens": 248,
+        "prompt_tokens_details": {
+          "cached_tokens": 170
+        }
+      },
+      "seconds": 0.396939708996797,
+      "rss": 1843068928,
+      "accepted": "RIGHT"
+    },
+    {
+      "step": 32,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"T############\",\"#.#...@C#...#\",\"#.###.#.###.#\",\"#...#.#.....#\",\"###.#.#####.#\",\"#.....#.....#\",\"#############\"],\"position\":[6,1],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":1,\"previous_result\":\"moved\",\"legal_actions\":[\"LEFT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[7,1]],\"targets\":[[0,0]]},\"history\":[\"RIGHT\",\"LEFT\",\"RIGHT\",\"LEFT\",\"RIGHT\"]}",
+      "system": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"LEFT\"}",
+      "usage": {
+        "completion_tokens": 8,
+        "prompt_tokens": 236,
+        "total_tokens": 244,
+        "prompt_tokens_details": {
+          "cached_tokens": 169
+        }
+      },
+      "seconds": 0.41923962500004563,
+      "rss": 1843085312,
+      "accepted": "LEFT"
+    }
+  ],
+  "frames": [
+    {
+      "state": "45327234d49336ec0779b91f9e26962fffcaeedc532eee7687d73ef82c351a98",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 0,
+        "kept": 0,
+        "policy_omitted": 0,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "80e12ba5696cc1966821faf31b51a2fcf2cb3f0db7b0f3dfee0b27588041640e",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 1,
+        "kept": 1,
+        "policy_omitted": 0,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "9a6aae2c2f758928161a182a43f7cd84137570e00b5df7dc1169f71d47f200cb",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 2,
+        "kept": 2,
+        "policy_omitted": 0,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "a7bd182719cfbad58051eff4c97dce5815d3a82295c756b5e4cf809b2c062084",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 3,
+        "kept": 3,
+        "policy_omitted": 0,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "1a275569b69f9f7bac89e7c4619b60fd5129ead6ec13c41c1f48a574001fb7ec",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 4,
+        "kept": 4,
+        "policy_omitted": 0,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "1a31d537c91e68ac889d87930298d086fef553f805e08c518a0cb83dda4fd92c",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 5,
+        "kept": 5,
+        "policy_omitted": 0,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "685ad090b94b6f0a1856cebffb7ce3f81a8ca99659958a95ebce6721ddb542f3",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 6,
+        "kept": 5,
+        "policy_omitted": 1,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "ad01893722fe307fa5d3d0c5fd90909e86a6b40147563ef2f8539f1c2d3544bc",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 7,
+        "kept": 5,
+        "policy_omitted": 2,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "60e217b713d84c7f4a1fd73c4dc8c688ce8429f1d2663942c6214369d09d7572",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 8,
+        "kept": 5,
+        "policy_omitted": 3,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "b821be9d4e50df86ae59ad4c9841fda175a10b733f4393a9c8e77fe8bba0f7b5",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 9,
+        "kept": 5,
+        "policy_omitted": 4,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "54bb83992dcc01377b3f2f6e1a08e74c41832d93b0f91bb55cd3322031a4a8b9",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 10,
+        "kept": 5,
+        "policy_omitted": 5,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "71bb9409522b145ee7578e2e7019caf01e9f98c3bdc2ca96a69ecc051a31a712",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 11,
+        "kept": 5,
+        "policy_omitted": 6,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "4667307b7ab48b3bddd94716a006bea13a6ce6839b70e4b062a9faf5e966b08e",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 12,
+        "kept": 5,
+        "policy_omitted": 7,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "550ede849761ce48e715f665774b81e07473f13c11442e000112667cf94d00e7",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 13,
+        "kept": 5,
+        "policy_omitted": 8,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "388511269d4dec5b467204ed18f28cbbc8a725c50cd7103512aee59ff5ffea8c",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 14,
+        "kept": 5,
+        "policy_omitted": 9,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "4a347cda94db653e51a9021b35645bf2b645f56b2e8fa5f8f7fb9294f07da66c",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 15,
+        "kept": 5,
+        "policy_omitted": 10,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "9a43ccc1b78cdcdd55248a3c52561e98876f27e378ef1c513cc0c2a8880daf24",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 16,
+        "kept": 5,
+        "policy_omitted": 11,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "901051a84e0efdd0e4ccc4558d60c63452b0d3c967febe14f297feee19c757a8",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 17,
+        "kept": 5,
+        "policy_omitted": 12,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "ab6b914cbaf77c04fcb7b6242ea168c9e6a355b2c1bd9081eab44ac46e417576",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 18,
+        "kept": 5,
+        "policy_omitted": 13,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "6e267726cdb5d212bcdfeac93bc59698bfe735ded0925b7410f7b337eeb214c6",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 19,
+        "kept": 5,
+        "policy_omitted": 14,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "a1dae788ca7ca50c0295a0714dc1bcbfd1ab8521972d9b18249910c16fe09e03",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 20,
+        "kept": 5,
+        "policy_omitted": 15,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "21b38cbf0ae1400bb6106097b560ef0fc481174b94f06293bad501c97a912564",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 21,
+        "kept": 5,
+        "policy_omitted": 16,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "11a0a8f33416a71ae152ba972cde9cf53789198dd2d9c4a49fda639c6de41bd5",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 22,
+        "kept": 5,
+        "policy_omitted": 17,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "20a95afdc254552835d95adfe942f076811b165155e919e46baba69c4f8266c7",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 23,
+        "kept": 5,
+        "policy_omitted": 18,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "adc9b6287ede0f6b3189b9a3c4c78f481312841f9cfe2a1e6dd2258f82453602",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 24,
+        "kept": 5,
+        "policy_omitted": 19,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "c773973abeac6f13b099459b458096e29648310cb050be7f76a0214b1eb10cb3",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 25,
+        "kept": 5,
+        "policy_omitted": 20,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "197291fb9dd917cb84508c1282ee56208950dc945232abd3a8697cad63df2ca2",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 26,
+        "kept": 5,
+        "policy_omitted": 21,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "c21b0ec7f80ae5ebc198a80ed0eec1771aee4d960f6d716532d2c5bfeab663c7",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 27,
+        "kept": 5,
+        "policy_omitted": 22,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "55af733fe78b7d7ce7c904ee1a3573b7146a45414790f283418c42101716020a",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 28,
+        "kept": 5,
+        "policy_omitted": 23,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "e5e106da00860702392f00c07752506056b24ffd7d575c6abe109439791bf56c",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 29,
+        "kept": 5,
+        "policy_omitted": 24,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "04e709e24f96ec734113b0206a4aa94ce074908e6dbb81bd05d6efa1abae8418",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 30,
+        "kept": 5,
+        "policy_omitted": 25,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "b7c588d14d94be132a86e038e458dfe44ea49bbaf17158a46664f671713832de",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 31,
+        "kept": 5,
+        "policy_omitted": 26,
+        "context_trimmed": 0
+      }
+    }
+  ],
+  "utc": "2026-12-27T07:04:09.261562+00:00",
+  "confirmatory": false,
+  "model_info": {
+    "file": "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
+    "sha256": "77665ea4815999596525c636fbeb56ba8b080b46ae85efef4f0d986a139834d7",
+    "bytes": 1055609824,
+    "runtime": "llama.cpp 1.0.0",
+    "server_args": [
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8766",
+      "--alias",
+      "qwen-navigation",
+      "-c",
+      "2048",
+      "-np",
+      "1"
+    ],
+    "sampling": {
+      "temperature": 0,
+      "seed": 42,
+      "max_tokens": 32,
+      "response_format": {
+        "type": "json_schema",
+        "json_schema": {
+          "name": "action",
+          "schema": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "enum": [
+                  "UP",
+                  "RIGHT",
+                  "DOWN",
+                  "LEFT",
+                  "INTERACT",
+                  "LEAVE"
+                ]
+              }
+            },
+            "required": [
+              "name"
+            ],
+            "additionalProperties": false
+          }
+        }
+      }
+    }
+  },
+  "startup_s": 0.9609234160016058,
+  "inflight": false,
+  "ending": "budget",
+  "end_hash": "d0b8d10764b11ae9c86964584b881831ce65c46dcc5b48981715e7b29e854d4d",
+  "seconds": 14.936014874998364,
+  "final": {
+    "state": "d0b8d10764b11ae9c86964584b881831ce65c46dcc5b48981715e7b29e854d4d",
+    "position": [
+      5,
+      1
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [
+      [
+        7,
+        1
+      ]
+    ],
+    "ending": "budget",
+    "budget": 0,
+    "physical": "UNREACHABLE",
+    "distance": null,
+    "witness": null,
+    "slack": null,
+    "feasible": false,
+    "expanded": 18,
+    "node_limit": 50000,
+    "seconds": 0.00010600000678095967,
+    "reason": "frontier_exhausted",
+    "verified": true
+  }
+}

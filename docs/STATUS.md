@@ -19,3 +19,7 @@ The prospective 40-history schedule and evaluator framework are in place. The la
 ## Phase 10C · Feasibility redesign
 
 The bounded three-game intervention run, competing-risk estimator, grouped evaluation and evaluator reports are in place. [Phase 10C scope](phases/10c.md) · [Research report](../reports/PHASE_10C_RESEARCH_REPORT.md) · [Feasibility decision](../reports/PHASE_10C_FEASIBILITY_DECISION.md). The scientific decision is REVISE. All records are exploratory.
+
+## Phase 10D · Measurement and long horizons
+
+The Phase 10D development protocol and experimental results are separate from the proposed full enrollment and from all confirmatory data. See [phase record](phases/10d.md) and [feasibility decision](../reports/PHASE_10D_FEASIBILITY_DECISION.md).

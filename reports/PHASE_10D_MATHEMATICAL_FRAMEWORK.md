@@ -1,0 +1,3 @@
+# Competing-risk framework
+
+The multinomial next-step probability vector sums to one. At time t, event-free survival is S(t−1) times continuation probability and each cause incidence adds S(t−1) times its hazard. Initial departure and engaged departure have separate risk sets. Direct horizon labels use only current-boundary predictors. Technical truncation is unknown for unsupported forecast windows. Existing numerical tests cover stability, conservation, separation and synthetic recovery. Empirical calibration requires event support. With observed end E, first loss τ and assigned budget B, PIP = E−τ, historical observed-length NPIP = PIP/E, and budget-normalized NPIP = PIP/B. A zero denominator or unknown onset leaves the incident ratio undefined.

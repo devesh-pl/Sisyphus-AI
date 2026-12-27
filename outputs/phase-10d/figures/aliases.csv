@@ -1,0 +1,7 @@
+category,value,denominator
+Qwen/dungeon,3,6
+Qwen/puzzle,1,6
+Qwen/vault,2,6
+SmolLM2/dungeon,1,6
+SmolLM2/puzzle,0,6
+SmolLM2/vault,5,6

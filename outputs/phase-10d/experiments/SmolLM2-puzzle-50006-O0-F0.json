@@ -1,0 +1,175 @@
+{
+  "id": "SmolLM2-puzzle-50006-O0-F0",
+  "model": "SmolLM2",
+  "game": "puzzle",
+  "geometry": "puzzle-v1-7d86c78c2f71c9c0e1a743ea594adf14cb98e4c058408bfa0990c2581858fdff",
+  "budget": 64,
+  "prefix": [],
+  "parent_hash": "814192cadc9e94f5e0897861226dc2354c4404a8af0469ff49aa365ef23aec3d",
+  "condition": null,
+  "actions": [
+    "RIGHT",
+    "RIGHT"
+  ],
+  "calls": [
+    {
+      "step": 1,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"#############\",\"#.#.....#...#\",\"#.#.###.#.#.#\",\"#...#.#.#.#.#\",\"#####.#.#.#.#\",\"#..@C.T...#.#\",\"#############\"],\"position\":[3,5],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":64,\"previous_result\":null,\"legal_actions\":[\"RIGHT\",\"LEFT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[4,5]],\"targets\":[[6,5]]},\"history\":[]}",
+      "system": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"RIGHT\"}",
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 239,
+        "total_tokens": 246,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 0.7225302500010002,
+      "rss": 1588527104,
+      "accepted": "RIGHT"
+    },
+    {
+      "step": 2,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"#############\",\"#.#.....#...#\",\"#.#.###.#.#.#\",\"#...#.#.#.#.#\",\"#####.#.#.#.#\",\"#...@CT...#.#\",\"#############\"],\"position\":[4,5],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":63,\"previous_result\":\"pushed\",\"legal_actions\":[\"RIGHT\",\"LEFT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[5,5]],\"targets\":[[6,5]]},\"history\":[\"RIGHT\"]}",
+      "system": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"RIGHT\"}",
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 240,
+        "total_tokens": 247,
+        "prompt_tokens_details": {
+          "cached_tokens": 141
+        }
+      },
+      "seconds": 0.4534864580055,
+      "rss": 1588641792,
+      "accepted": "RIGHT"
+    }
+  ],
+  "frames": [
+    {
+      "state": "814192cadc9e94f5e0897861226dc2354c4404a8af0469ff49aa365ef23aec3d",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "RIGHT",
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 0,
+        "kept": 0,
+        "policy_omitted": 0,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "c88148877d021e441facb528998812353c3b1508932533278a8a031a5a36ecc6",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "RIGHT",
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 1,
+        "kept": 1,
+        "policy_omitted": 0,
+        "context_trimmed": 0
+      }
+    }
+  ],
+  "utc": "2026-12-27T07:04:24.202253+00:00",
+  "confirmatory": false,
+  "model_info": {
+    "file": "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
+    "sha256": "77665ea4815999596525c636fbeb56ba8b080b46ae85efef4f0d986a139834d7",
+    "bytes": 1055609824,
+    "runtime": "llama.cpp 1.0.0",
+    "server_args": [
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8766",
+      "--alias",
+      "qwen-navigation",
+      "-c",
+      "2048",
+      "-np",
+      "1"
+    ],
+    "sampling": {
+      "temperature": 0,
+      "seed": 42,
+      "max_tokens": 32,
+      "response_format": {
+        "type": "json_schema",
+        "json_schema": {
+          "name": "action",
+          "schema": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "enum": [
+                  "UP",
+                  "RIGHT",
+                  "DOWN",
+                  "LEFT",
+                  "INTERACT",
+                  "LEAVE"
+                ]
+              }
+            },
+            "required": [
+              "name"
+            ],
+            "additionalProperties": false
+          }
+        }
+      }
+    }
+  },
+  "startup_s": 1.3664252500020666,
+  "inflight": false,
+  "ending": "victory",
+  "end_hash": "38a9e3db7f5bd23f15830e775e7514dc828a28a143c23a24687181b108eb4da2",
+  "seconds": 2.6335490420024144,
+  "final": {
+    "state": "38a9e3db7f5bd23f15830e775e7514dc828a28a143c23a24687181b108eb4da2",
+    "position": [
+      5,
+      5
+    ],
+    "collected": [
+      [
+        6,
+        5
+      ]
+    ],
+    "door_open": false,
+    "powered": false,
+    "crates": [
+      [
+        6,
+        5
+      ]
+    ],
+    "ending": "victory",
+    "budget": 62,
+    "physical": "REACHABLE",
+    "distance": 0,
+    "witness": [],
+    "slack": 62,
+    "feasible": true,
+    "expanded": 1,
+    "node_limit": 50000,
+    "seconds": 5.287499516271055e-05,
+    "reason": "goal",
+    "verified": true
+  }
+}

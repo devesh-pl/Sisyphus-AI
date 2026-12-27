@@ -1,0 +1,67 @@
+{
+  "game": "vault",
+  "model": "SmolLM2",
+  "seed": 30011,
+  "topology": "f05c673727d101d6d83135cb902790b658b14234e915a8bc77c49f9e172bd09c",
+  "arm": "R6",
+  "shift": 1,
+  "legal": [
+    "UP",
+    "DOWN",
+    "LEAVE"
+  ],
+  "state": "95c0e63ade6fbf1eaa3b22f65d75c8126ea5a2fdbe945cabe7131632a3fdc5f4",
+  "origin": "diagnostic fixture",
+  "raw": "{\"name\":\"1\"}",
+  "usage": {
+    "completion_tokens": 6,
+    "prompt_tokens": 288,
+    "total_tokens": 294,
+    "prompt_tokens_details": {
+      "cached_tokens": 263
+    }
+  },
+  "action": "DOWN",
+  "error": null,
+  "payload": {
+    "model": "qwen-navigation",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action. Use one selectable identifier from command_mapping in name."
+      },
+      {
+        "role": "user",
+        "content": "{\"observation\":{\"board\":[\"#############\",\"#.#GD......*#\",\"#@###.#####.#\",\"#.#...#..*#.#\",\"#.#.###.###.#\",\"#...#.......#\",\"#############\"],\"position\":[1,2],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":31,\"previous_result\":\"moved\",\"legal_actions\":[\"1\",\"2\",\"3\"],\"command_mapping\":{\"1\":\"DOWN\",\"2\":\"LEAVE\",\"3\":\"UP\"}},\"history\":[\"DOWN\"]}"
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 32,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "action",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "enum": [
+                "1",
+                "2",
+                "3"
+              ]
+            }
+          },
+          "required": [
+            "name"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "seconds": 0.2214309169939952,
+  "confirmatory": false
+}

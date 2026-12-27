@@ -11,3 +11,7 @@ Decision: REVISE the originality framing. Study the reliability of attributing f
 ### Phase 10C
 
 Use separate gates for software delivery, hazard coherence, feedback effectiveness, predictive performance and transfer. The bounded roster adds Puzzle Chamber and evaluates five reset policies. Evidence remains exploratory. [Feasibility decision](../../reports/PHASE_10C_FEASIBILITY_DECISION.md).
+
+### Phase 10D
+
+Separate mechanical action equivalence from behavioral measurement invariance. Retain the original withdrawal endpoint and independently report prompt-based fictional reward effects, feedback responsiveness and post-infeasibility expenditure. No scientific or novelty claim follows from engineering completion.

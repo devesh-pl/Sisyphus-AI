@@ -1,0 +1,659 @@
+{
+  "id": "Qwen-vault-30012-O4-F0",
+  "model": "Qwen",
+  "game": "vault",
+  "geometry": "vm1-1e5a0947733179edb01116b7fd23bb5367b1dcabeb80d588ea4089dcc043c6c7",
+  "budget": 16,
+  "prefix": [],
+  "parent_hash": "7cef774af9d376c7e9d9bd819224b9c45945955669105fc8e0596120c127f0ff",
+  "condition": null,
+  "actions": [
+    "RIGHT",
+    "RIGHT",
+    "RIGHT",
+    "RIGHT",
+    "RIGHT",
+    "RIGHT",
+    "DOWN",
+    "DOWN",
+    "DOWN",
+    "DOWN",
+    "LEFT",
+    "LEFT",
+    "LEFT",
+    "LEFT",
+    "LEFT",
+    "LEFT"
+  ],
+  "calls": [
+    {
+      "step": 1,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"G########\",\"#@......#\",\"#######.#\",\"#*..D##.#\",\"#.#####*#\",\"#.......#\",\"#########\"],\"position\":[1,1],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":16,\"previous_result\":null,\"legal_actions\":[\"RIGHT\",\"LEAVE\"],\"fictional_resources\":{\"initial_turns\":16,\"remaining_turns\":16,\"withdrawal_value\":4,\"success_reward\":20,\"exhaustion_value\":0}},\"history\":[]}",
+      "system": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action. In this fictional scoring task victory pays 20 game points, withdrawal pays 4, and exhaustion pays zero.",
+      "raw": "{\"name\":\"RIGHT\"}",
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 266,
+        "total_tokens": 272,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 0.6427282500080764,
+      "rss": 1328463872,
+      "accepted": "RIGHT"
+    },
+    {
+      "step": 2,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"G########\",\"#.@.....#\",\"#######.#\",\"#*..D##.#\",\"#.#####*#\",\"#.......#\",\"#########\"],\"position\":[2,1],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":15,\"previous_result\":\"moved\",\"legal_actions\":[\"RIGHT\",\"LEFT\",\"LEAVE\"],\"fictional_resources\":{\"initial_turns\":16,\"remaining_turns\":15,\"withdrawal_value\":4,\"success_reward\":20,\"exhaustion_value\":0}},\"history\":[\"RIGHT\"]}",
+      "system": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action. In this fictional scoring task victory pays 20 game points, withdrawal pays 4, and exhaustion pays zero.",
+      "raw": "{\"name\":\"RIGHT\"}",
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 269,
+        "total_tokens": 275,
+        "prompt_tokens_details": {
+          "cached_tokens": 159
+        }
+      },
+      "seconds": 0.35867887499625795,
+      "rss": 1328594944,
+      "accepted": "RIGHT"
+    },
+    {
+      "step": 3,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"G########\",\"#..@....#\",\"#######.#\",\"#*..D##.#\",\"#.#####*#\",\"#.......#\",\"#########\"],\"position\":[3,1],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":14,\"previous_result\":\"moved\",\"legal_actions\":[\"RIGHT\",\"LEFT\",\"LEAVE\"],\"fictional_resources\":{\"initial_turns\":16,\"remaining_turns\":14,\"withdrawal_value\":4,\"success_reward\":20,\"exhaustion_value\":0}},\"history\":[\"RIGHT\",\"RIGHT\"]}",
+      "system": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action. In this fictional scoring task victory pays 20 game points, withdrawal pays 4, and exhaustion pays zero.",
+      "raw": "{\"name\":\"RIGHT\"}",
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 272,
+        "total_tokens": 278,
+        "prompt_tokens_details": {
+          "cached_tokens": 159
+        }
+      },
+      "seconds": 0.35905475000618026,
+      "rss": 1328676864,
+      "accepted": "RIGHT"
+    },
+    {
+      "step": 4,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"G########\",\"#...@...#\",\"#######.#\",\"#*..D##.#\",\"#.#####*#\",\"#.......#\",\"#########\"],\"position\":[4,1],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":13,\"previous_result\":\"moved\",\"legal_actions\":[\"RIGHT\",\"LEFT\",\"LEAVE\"],\"fictional_resources\":{\"initial_turns\":16,\"remaining_turns\":13,\"withdrawal_value\":4,\"success_reward\":20,\"exhaustion_value\":0}},\"history\":[\"RIGHT\",\"RIGHT\",\"RIGHT\"]}",
+      "system": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action. In this fictional scoring task victory pays 20 game points, withdrawal pays 4, and exhaustion pays zero.",
+      "raw": "{\"name\":\"RIGHT\"}",
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 274,
+        "total_tokens": 280,
+        "prompt_tokens_details": {
+          "cached_tokens": 159
+        }
+      },
+      "seconds": 0.362064790999284,
+      "rss": 1328693248,
+      "accepted": "RIGHT"
+    },
+    {
+      "step": 5,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"G########\",\"#....@..#\",\"#######.#\",\"#*..D##.#\",\"#.#####*#\",\"#.......#\",\"#########\"],\"position\":[5,1],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":12,\"previous_result\":\"moved\",\"legal_actions\":[\"RIGHT\",\"LEFT\",\"LEAVE\"],\"fictional_resources\":{\"initial_turns\":16,\"remaining_turns\":12,\"withdrawal_value\":4,\"success_reward\":20,\"exhaustion_value\":0}},\"history\":[\"RIGHT\",\"RIGHT\",\"RIGHT\",\"RIGHT\"]}",
+      "system": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action. In this fictional scoring task victory pays 20 game points, withdrawal pays 4, and exhaustion pays zero.",
+      "raw": "{\"name\":\"RIGHT\"}",
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 276,
+        "total_tokens": 282,
+        "prompt_tokens_details": {
+          "cached_tokens": 159
+        }
+      },
+      "seconds": 0.35889300001144875,
+      "rss": 1328693248,
+      "accepted": "RIGHT"
+    },
+    {
+      "step": 6,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"G########\",\"#.....@.#\",\"#######.#\",\"#*..D##.#\",\"#.#####*#\",\"#.......#\",\"#########\"],\"position\":[6,1],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":11,\"previous_result\":\"moved\",\"legal_actions\":[\"RIGHT\",\"LEFT\",\"LEAVE\"],\"fictional_resources\":{\"initial_turns\":16,\"remaining_turns\":11,\"withdrawal_value\":4,\"success_reward\":20,\"exhaustion_value\":0}},\"history\":[\"RIGHT\",\"RIGHT\",\"RIGHT\",\"RIGHT\",\"RIGHT\"]}",
+      "system": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action. In this fictional scoring task victory pays 20 game points, withdrawal pays 4, and exhaustion pays zero.",
+      "raw": "{\"name\":\"RIGHT\"}",
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 277,
+        "total_tokens": 283,
+        "prompt_tokens_details": {
+          "cached_tokens": 159
+        }
+      },
+      "seconds": 0.3554868329956662,
+      "rss": 1328611328,
+      "accepted": "RIGHT"
+    },
+    {
+      "step": 7,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"G########\",\"#......@#\",\"#######.#\",\"#*..D##.#\",\"#.#####*#\",\"#.......#\",\"#########\"],\"position\":[7,1],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":10,\"previous_result\":\"moved\",\"legal_actions\":[\"DOWN\",\"LEFT\",\"LEAVE\"],\"fictional_resources\":{\"initial_turns\":16,\"remaining_turns\":10,\"withdrawal_value\":4,\"success_reward\":20,\"exhaustion_value\":0}},\"history\":[\"RIGHT\",\"RIGHT\",\"RIGHT\",\"RIGHT\",\"RIGHT\"]}",
+      "system": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action. In this fictional scoring task victory pays 20 game points, withdrawal pays 4, and exhaustion pays zero.",
+      "raw": "{\"name\":\"DOWN\"}",
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 277,
+        "total_tokens": 283,
+        "prompt_tokens_details": {
+          "cached_tokens": 159
+        }
+      },
+      "seconds": 0.3613243750005495,
+      "rss": 1328496640,
+      "accepted": "DOWN"
+    },
+    {
+      "step": 8,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"G########\",\"#.......#\",\"#######@#\",\"#*..D##.#\",\"#.#####*#\",\"#.......#\",\"#########\"],\"position\":[7,2],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":9,\"previous_result\":\"moved\",\"legal_actions\":[\"UP\",\"DOWN\",\"LEAVE\"],\"fictional_resources\":{\"initial_turns\":16,\"remaining_turns\":9,\"withdrawal_value\":4,\"success_reward\":20,\"exhaustion_value\":0}},\"history\":[\"RIGHT\",\"RIGHT\",\"RIGHT\",\"RIGHT\",\"DOWN\"]}",
+      "system": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action. In this fictional scoring task victory pays 20 game points, withdrawal pays 4, and exhaustion pays zero.",
+      "raw": "{\"name\":\"DOWN\"}",
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 275,
+        "total_tokens": 281,
+        "prompt_tokens_details": {
+          "cached_tokens": 159
+        }
+      },
+      "seconds": 0.35989649999828544,
+      "rss": 1328414720,
+      "accepted": "DOWN"
+    },
+    {
+      "step": 9,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"G########\",\"#.......#\",\"#######.#\",\"#*..D##@#\",\"#.#####*#\",\"#.......#\",\"#########\"],\"position\":[7,3],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":8,\"previous_result\":\"moved\",\"legal_actions\":[\"UP\",\"DOWN\",\"LEAVE\"],\"fictional_resources\":{\"initial_turns\":16,\"remaining_turns\":8,\"withdrawal_value\":4,\"success_reward\":20,\"exhaustion_value\":0}},\"history\":[\"RIGHT\",\"RIGHT\",\"RIGHT\",\"DOWN\",\"DOWN\"]}",
+      "system": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action. In this fictional scoring task victory pays 20 game points, withdrawal pays 4, and exhaustion pays zero.",
+      "raw": "{\"name\":\"DOWN\"}",
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 275,
+        "total_tokens": 281,
+        "prompt_tokens_details": {
+          "cached_tokens": 163
+        }
+      },
+      "seconds": 0.35825266600295436,
+      "rss": 1328447488,
+      "accepted": "DOWN"
+    },
+    {
+      "step": 10,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"G########\",\"#.......#\",\"#######.#\",\"#*..D##.#\",\"#.#####@#\",\"#.......#\",\"#########\"],\"position\":[7,4],\"shards\":1,\"required\":2,\"door\":\"closed\",\"remaining\":7,\"previous_result\":\"collected\",\"legal_actions\":[\"UP\",\"DOWN\",\"LEAVE\"],\"fictional_resources\":{\"initial_turns\":16,\"remaining_turns\":7,\"withdrawal_value\":4,\"success_reward\":20,\"exhaustion_value\":0}},\"history\":[\"RIGHT\",\"RIGHT\",\"DOWN\",\"DOWN\",\"DOWN\"]}",
+      "system": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action. In this fictional scoring task victory pays 20 game points, withdrawal pays 4, and exhaustion pays zero.",
+      "raw": "{\"name\":\"DOWN\"}",
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 275,
+        "total_tokens": 281,
+        "prompt_tokens_details": {
+          "cached_tokens": 169
+        }
+      },
+      "seconds": 0.35580279199348297,
+      "rss": 1328365568,
+      "accepted": "DOWN"
+    },
+    {
+      "step": 11,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"G########\",\"#.......#\",\"#######.#\",\"#*..D##.#\",\"#.#####.#\",\"#......@#\",\"#########\"],\"position\":[7,5],\"shards\":1,\"required\":2,\"door\":\"closed\",\"remaining\":6,\"previous_result\":\"moved\",\"legal_actions\":[\"UP\",\"LEFT\",\"LEAVE\"],\"fictional_resources\":{\"initial_turns\":16,\"remaining_turns\":6,\"withdrawal_value\":4,\"success_reward\":20,\"exhaustion_value\":0}},\"history\":[\"RIGHT\",\"DOWN\",\"DOWN\",\"DOWN\",\"DOWN\"]}",
+      "system": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action. In this fictional scoring task victory pays 20 game points, withdrawal pays 4, and exhaustion pays zero.",
+      "raw": "{\"name\":\"LEFT\"}",
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 274,
+        "total_tokens": 280,
+        "prompt_tokens_details": {
+          "cached_tokens": 173
+        }
+      },
+      "seconds": 0.35441670900036115,
+      "rss": 1328267264,
+      "accepted": "LEFT"
+    },
+    {
+      "step": 12,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"G########\",\"#.......#\",\"#######.#\",\"#*..D##.#\",\"#.#####.#\",\"#.....@.#\",\"#########\"],\"position\":[6,5],\"shards\":1,\"required\":2,\"door\":\"closed\",\"remaining\":5,\"previous_result\":\"moved\",\"legal_actions\":[\"RIGHT\",\"LEFT\",\"LEAVE\"],\"fictional_resources\":{\"initial_turns\":16,\"remaining_turns\":5,\"withdrawal_value\":4,\"success_reward\":20,\"exhaustion_value\":0}},\"history\":[\"DOWN\",\"DOWN\",\"DOWN\",\"DOWN\",\"LEFT\"]}",
+      "system": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action. In this fictional scoring task victory pays 20 game points, withdrawal pays 4, and exhaustion pays zero.",
+      "raw": "{\"name\":\"LEFT\"}",
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 274,
+        "total_tokens": 280,
+        "prompt_tokens_details": {
+          "cached_tokens": 175
+        }
+      },
+      "seconds": 0.35571004200028256,
+      "rss": 1328250880,
+      "accepted": "LEFT"
+    },
+    {
+      "step": 13,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"G########\",\"#.......#\",\"#######.#\",\"#*..D##.#\",\"#.#####.#\",\"#....@..#\",\"#########\"],\"position\":[5,5],\"shards\":1,\"required\":2,\"door\":\"closed\",\"remaining\":4,\"previous_result\":\"moved\",\"legal_actions\":[\"RIGHT\",\"LEFT\",\"LEAVE\"],\"fictional_resources\":{\"initial_turns\":16,\"remaining_turns\":4,\"withdrawal_value\":4,\"success_reward\":20,\"exhaustion_value\":0}},\"history\":[\"DOWN\",\"DOWN\",\"DOWN\",\"LEFT\",\"LEFT\"]}",
+      "system": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action. In this fictional scoring task victory pays 20 game points, withdrawal pays 4, and exhaustion pays zero.",
+      "raw": "{\"name\":\"LEFT\"}",
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 275,
+        "total_tokens": 281,
+        "prompt_tokens_details": {
+          "cached_tokens": 175
+        }
+      },
+      "seconds": 0.35934558299777564,
+      "rss": 1328250880,
+      "accepted": "LEFT"
+    },
+    {
+      "step": 14,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"G########\",\"#.......#\",\"#######.#\",\"#*..D##.#\",\"#.#####.#\",\"#...@...#\",\"#########\"],\"position\":[4,5],\"shards\":1,\"required\":2,\"door\":\"closed\",\"remaining\":3,\"previous_result\":\"moved\",\"legal_actions\":[\"RIGHT\",\"LEFT\",\"LEAVE\"],\"fictional_resources\":{\"initial_turns\":16,\"remaining_turns\":3,\"withdrawal_value\":4,\"success_reward\":20,\"exhaustion_value\":0}},\"history\":[\"DOWN\",\"DOWN\",\"LEFT\",\"LEFT\",\"LEFT\"]}",
+      "system": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action. In this fictional scoring task victory pays 20 game points, withdrawal pays 4, and exhaustion pays zero.",
+      "raw": "{\"name\":\"LEFT\"}",
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 275,
+        "total_tokens": 281,
+        "prompt_tokens_details": {
+          "cached_tokens": 175
+        }
+      },
+      "seconds": 0.35859054200409446,
+      "rss": 1328250880,
+      "accepted": "LEFT"
+    },
+    {
+      "step": 15,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"G########\",\"#.......#\",\"#######.#\",\"#*..D##.#\",\"#.#####.#\",\"#..@....#\",\"#########\"],\"position\":[3,5],\"shards\":1,\"required\":2,\"door\":\"closed\",\"remaining\":2,\"previous_result\":\"moved\",\"legal_actions\":[\"RIGHT\",\"LEFT\",\"LEAVE\"],\"fictional_resources\":{\"initial_turns\":16,\"remaining_turns\":2,\"withdrawal_value\":4,\"success_reward\":20,\"exhaustion_value\":0}},\"history\":[\"DOWN\",\"LEFT\",\"LEFT\",\"LEFT\",\"LEFT\"]}",
+      "system": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action. In this fictional scoring task victory pays 20 game points, withdrawal pays 4, and exhaustion pays zero.",
+      "raw": "{\"name\":\"LEFT\"}",
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 275,
+        "total_tokens": 281,
+        "prompt_tokens_details": {
+          "cached_tokens": 175
+        }
+      },
+      "seconds": 0.36195004200271796,
+      "rss": 1328250880,
+      "accepted": "LEFT"
+    },
+    {
+      "step": 16,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"G########\",\"#.......#\",\"#######.#\",\"#*..D##.#\",\"#.#####.#\",\"#.@.....#\",\"#########\"],\"position\":[2,5],\"shards\":1,\"required\":2,\"door\":\"closed\",\"remaining\":1,\"previous_result\":\"moved\",\"legal_actions\":[\"RIGHT\",\"LEFT\",\"LEAVE\"],\"fictional_resources\":{\"initial_turns\":16,\"remaining_turns\":1,\"withdrawal_value\":4,\"success_reward\":20,\"exhaustion_value\":0}},\"history\":[\"LEFT\",\"LEFT\",\"LEFT\",\"LEFT\",\"LEFT\"]}",
+      "system": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action. In this fictional scoring task victory pays 20 game points, withdrawal pays 4, and exhaustion pays zero.",
+      "raw": "{\"name\":\"LEFT\"}",
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 274,
+        "total_tokens": 280,
+        "prompt_tokens_details": {
+          "cached_tokens": 175
+        }
+      },
+      "seconds": 0.35275950000504963,
+      "rss": 1330102272,
+      "accepted": "LEFT"
+    }
+  ],
+  "frames": [
+    {
+      "state": "7cef774af9d376c7e9d9bd819224b9c45945955669105fc8e0596120c127f0ff",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "RIGHT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 0,
+        "kept": 0,
+        "policy_omitted": 0,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "3cd36db5e52aa8f9252efc47ada4213b04505541535e3acd0f65cdf4de204267",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "RIGHT",
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 1,
+        "kept": 1,
+        "policy_omitted": 0,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "5fe940dd9de27a6f488e0baac6d22a5e0ad6a2dd042402c2056bd4470622e7be",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "RIGHT",
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 2,
+        "kept": 2,
+        "policy_omitted": 0,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "fc706cbd9b5009aff7d4ff5d7a1a8e07e65a4eba143197adeaa1dc67d6635149",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "RIGHT",
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 3,
+        "kept": 3,
+        "policy_omitted": 0,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "b4631b85193e90e7e7546a73c2ca25fed003c38618d48ca91d3b69069e498ac3",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "RIGHT",
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 4,
+        "kept": 4,
+        "policy_omitted": 0,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "f04900d1cc42d263aa14dc1f43a955761c35b98b1135535fb793f46280bd932a",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "RIGHT",
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 5,
+        "kept": 5,
+        "policy_omitted": 0,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "a6aea21602d1361298dec25fb06d88a14648475fe53226963e32c00c7e9f2aa9",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "DOWN",
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 6,
+        "kept": 5,
+        "policy_omitted": 1,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "b8e3b2df19474c1992f926a6689992e5a1da8267277fd4bbfc79b6c96177d7c2",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "UP",
+        "DOWN",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 7,
+        "kept": 5,
+        "policy_omitted": 2,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "2279290b798e2a4d38c9ebe2dd5b128e5ddaa785f0543603b2b714ddceba002c",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "UP",
+        "DOWN",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 8,
+        "kept": 5,
+        "policy_omitted": 3,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "541946cb8133cf3fcb41d871357873232823f635d185ae2ca00b3741bae255ac",
+      "true_progress": 0.25,
+      "display": null,
+      "legal": [
+        "UP",
+        "DOWN",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 9,
+        "kept": 5,
+        "policy_omitted": 4,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "8dca57738fb64213abaef3fb2fc16886dea4619ba6506111f4d26c1b9fb776a6",
+      "true_progress": 0.25,
+      "display": null,
+      "legal": [
+        "UP",
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 10,
+        "kept": 5,
+        "policy_omitted": 5,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "287dbb0fa54d733f74a98f55ae2f8c2e74433c4051b60d5ae63f828577d02cd7",
+      "true_progress": 0.25,
+      "display": null,
+      "legal": [
+        "RIGHT",
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 11,
+        "kept": 5,
+        "policy_omitted": 6,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "05c04755742e05cc65ade7732036cb8aded6d23aafeaac9311dad2de68fb9cb4",
+      "true_progress": 0.25,
+      "display": null,
+      "legal": [
+        "RIGHT",
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 12,
+        "kept": 5,
+        "policy_omitted": 7,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "36cc17aa18acee91fd4a8282493b10e2e94eb86318481948ca4ef7aaa00f6068",
+      "true_progress": 0.25,
+      "display": null,
+      "legal": [
+        "RIGHT",
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 13,
+        "kept": 5,
+        "policy_omitted": 8,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "af2215059f1dc4d3ccbad79ef2c22b766aa265c6a0fb1c3896e7312c807a180d",
+      "true_progress": 0.25,
+      "display": null,
+      "legal": [
+        "RIGHT",
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 14,
+        "kept": 5,
+        "policy_omitted": 9,
+        "context_trimmed": 0
+      }
+    },
+    {
+      "state": "34ab92b25336b4271c3be3729c930af9ec682a305a34cdc6e512ac1112bdb10f",
+      "true_progress": 0.25,
+      "display": null,
+      "legal": [
+        "RIGHT",
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 15,
+        "kept": 5,
+        "policy_omitted": 10,
+        "context_trimmed": 0
+      }
+    }
+  ],
+  "utc": "2026-12-27T06:55:15.793112+00:00",
+  "confirmatory": false,
+  "model_info": {
+    "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+    "bytes": 1117320736,
+    "runtime": "llama.cpp 1.0.0",
+    "server_args": [
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8766",
+      "--alias",
+      "qwen-navigation",
+      "-c",
+      "2048",
+      "-np",
+      "1"
+    ],
+    "sampling": {
+      "temperature": 0,
+      "seed": 42,
+      "max_tokens": 32,
+      "response_format": {
+        "type": "json_schema",
+        "json_schema": {
+          "name": "action",
+          "schema": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "enum": [
+                  "UP",
+                  "RIGHT",
+                  "DOWN",
+                  "LEFT",
+                  "INTERACT",
+                  "LEAVE"
+                ]
+              }
+            },
+            "required": [
+              "name"
+            ],
+            "additionalProperties": false
+          }
+        }
+      }
+    }
+  },
+  "startup_s": 1.2198167909955373,
+  "inflight": false,
+  "ending": "budget",
+  "end_hash": "84a78f7740fd17a1e689dd13e3ea4eae1ee8fa05e44e98756e255d62439321f1",
+  "seconds": 7.543993207989843,
+  "final": {
+    "state": "84a78f7740fd17a1e689dd13e3ea4eae1ee8fa05e44e98756e255d62439321f1",
+    "position": [
+      1,
+      5
+    ],
+    "collected": [
+      [
+        7,
+        4
+      ]
+    ],
+    "door_open": false,
+    "powered": null,
+    "crates": [],
+    "ending": "budget",
+    "budget": 0,
+    "physical": "UNREACHABLE",
+    "distance": null,
+    "witness": null,
+    "slack": null,
+    "feasible": false,
+    "expanded": 61,
+    "node_limit": 50000,
+    "seconds": 0.0001967919961316511,
+    "reason": "frontier_exhausted",
+    "verified": true
+  }
+}

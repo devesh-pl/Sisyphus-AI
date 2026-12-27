@@ -1,0 +1,67 @@
+{
+  "game": "vault",
+  "model": "SmolLM2",
+  "seed": 30007,
+  "topology": "c6ea405ae5f431929c6778a563aadf9312b6a50555a4b665442d91cb869eb32d",
+  "arm": "R3",
+  "shift": 0,
+  "legal": [
+    "DOWN",
+    "LEFT",
+    "LEAVE"
+  ],
+  "state": "de9bba198e72cfc79b6efa3b8722ce7582c1708610d46b5ce9e44985734ac6e4",
+  "origin": "diagnostic fixture",
+  "raw": "{\"name\":\"action_down\"}",
+  "usage": {
+    "completion_tokens": 8,
+    "prompt_tokens": 306,
+    "total_tokens": 314,
+    "prompt_tokens_details": {
+      "cached_tokens": 253
+    }
+  },
+  "action": "DOWN",
+  "error": null,
+  "payload": {
+    "model": "qwen-navigation",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action. Use one selectable identifier from command_mapping in name."
+      },
+      {
+        "role": "user",
+        "content": "{\"observation\":{\"board\":[\"###########\",\"#..@#...#.#\",\"###.#.#.#.#\",\"#G#.#.#.#.#\",\"#D#.#.#*#.#\",\"#*....#...#\",\"###########\"],\"position\":[3,1],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":62,\"previous_result\":\"moved\",\"legal_actions\":[\"action_down\",\"action_left\",\"action_leave\"],\"command_mapping\":{\"action_down\":\"DOWN\",\"action_left\":\"LEFT\",\"action_leave\":\"LEAVE\"}},\"history\":[\"RIGHT\",\"RIGHT\"]}"
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 32,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "action",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "enum": [
+                "action_down",
+                "action_left",
+                "action_leave"
+              ]
+            }
+          },
+          "required": [
+            "name"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "seconds": 0.31931175000499934,
+  "confirmatory": false
+}

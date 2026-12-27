@@ -140,3 +140,33 @@ phase10c-reproduce:
 	$(PILOT_PY) experiments.phase10c_analysis
 	$(PILOT_PY) experiments.phase10c_figures
 	$(PILOT_PY) experiments.phase10c_report
+
+.PHONY: phase10d-audit phase10d-repair phase10d-qualify phase10d-diagnostics phase10d-layouts phase10d-benchmark phase10d-plan phase10d-freeze phase10d-smoke phase10d-run phase10d-status phase10d-resume phase10d-validate phase10d-feedback phase10d-survival phase10d-predict phase10d-transfer phase10d-ablation phase10d-figures phase10d-report phase10d-test phase10d-reproduce
+phase10d-audit phase10d-repair:
+	$(PILOT_PY) experiments.phase10d_feedback
+phase10d-qualify:
+	$(PILOT_PY) experiments.phase10d_model
+phase10d-diagnostics:
+	$(PILOT_PY) experiments.phase10d_diagnostics
+phase10d-layouts phase10d-benchmark phase10d-freeze phase10d-smoke phase10d-run phase10d-resume:
+	$(PILOT_PY) experiments.phase10d $(@:phase10d-%=%)
+phase10d-status:
+	$(PILOT_PY) experiments.phase10d_analysis status
+phase10d-plan:
+	@test -f outputs/phase-10d/analyses/planning.json || $(PILOT_PY) experiments.phase10d_plan
+phase10d-validate phase10d-feedback:
+	$(PILOT_PY) experiments.phase10d_analysis
+phase10d-survival phase10d-predict phase10d-transfer phase10d-ablation:
+	$(PILOT_PY) experiments.phase10d_predict
+phase10d-report:
+	$(PILOT_PY) experiments.phase10d_report
+phase10d-figures:
+	$(PILOT_PY) experiments.phase10d_figures
+phase10d-test:
+	$(UV) run --locked pytest -q tests/test_phase10d.py tests/test_phase10c.py
+phase10d-reproduce:
+	$(PILOT_PY) experiments.phase10d_feedback
+	$(PILOT_PY) experiments.phase10d_analysis
+	$(PILOT_PY) experiments.phase10d_predict
+	$(PILOT_PY) experiments.phase10d_report
+	$(PILOT_PY) experiments.phase10d_figures

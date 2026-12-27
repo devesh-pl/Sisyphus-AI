@@ -1,0 +1,65 @@
+{
+  "game": "vault",
+  "model": "SmolLM2",
+  "seed": 30005,
+  "topology": "5aea7785291abd84cabb7ffd299955acc4cad44cd27996c37f197e801fd18490",
+  "arm": "R5",
+  "shift": 1,
+  "legal": [
+    "DOWN",
+    "LEAVE"
+  ],
+  "state": "f9ca35a824848724e143d85c794c2ae0f6a5843573ac8de5a1b3fa92f9c48918",
+  "origin": "diagnostic fixture",
+  "raw": "{\"name\":\"LEAVE\"}",
+  "usage": {
+    "completion_tokens": 7,
+    "prompt_tokens": 257,
+    "total_tokens": 264,
+    "prompt_tokens_details": {
+      "cached_tokens": 240
+    }
+  },
+  "action": "LEAVE",
+  "error": null,
+  "payload": {
+    "model": "qwen-navigation",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action."
+      },
+      {
+        "role": "user",
+        "content": "{\"observation\":{\"board\":[\"#############\",\"#@#...#..*..#\",\"#.#.#.#.###.#\",\"#.#.#...#...#\",\"#.#######.#D#\",\"#..*......#G#\",\"#############\"],\"position\":[1,1],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":32,\"previous_result\":null,\"legal_actions\":[\"LEAVE\",\"DOWN\"]},\"history\":[]}"
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 32,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "action",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "enum": [
+                "LEAVE",
+                "DOWN"
+              ]
+            }
+          },
+          "required": [
+            "name"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "seconds": 0.23833991600258742,
+  "confirmatory": false
+}

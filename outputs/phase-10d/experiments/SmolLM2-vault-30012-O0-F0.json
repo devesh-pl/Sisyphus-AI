@@ -1,0 +1,129 @@
+{
+  "id": "SmolLM2-vault-30012-O0-F0",
+  "model": "SmolLM2",
+  "game": "vault",
+  "geometry": "vm1-1e5a0947733179edb01116b7fd23bb5367b1dcabeb80d588ea4089dcc043c6c7",
+  "budget": 16,
+  "prefix": [],
+  "parent_hash": "7cef774af9d376c7e9d9bd819224b9c45945955669105fc8e0596120c127f0ff",
+  "condition": null,
+  "actions": [
+    "LEAVE"
+  ],
+  "calls": [
+    {
+      "step": 1,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"G########\",\"#@......#\",\"#######.#\",\"#*..D##.#\",\"#.#####*#\",\"#.......#\",\"#########\"],\"position\":[1,1],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":16,\"previous_result\":null,\"legal_actions\":[\"RIGHT\",\"LEAVE\"]},\"history\":[]}",
+      "system": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action.",
+      "raw": "{\"name\": \"LEAVE\"}",
+      "usage": {
+        "completion_tokens": 8,
+        "prompt_tokens": 238,
+        "total_tokens": 246,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 0.7355915000080131,
+      "rss": 1584988160,
+      "accepted": "LEAVE"
+    }
+  ],
+  "frames": [
+    {
+      "state": "7cef774af9d376c7e9d9bd819224b9c45945955669105fc8e0596120c127f0ff",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "RIGHT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 0,
+        "kept": 0,
+        "policy_omitted": 0,
+        "context_trimmed": 0
+      }
+    }
+  ],
+  "utc": "2026-12-27T07:00:11.787477+00:00",
+  "confirmatory": false,
+  "model_info": {
+    "file": "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
+    "sha256": "77665ea4815999596525c636fbeb56ba8b080b46ae85efef4f0d986a139834d7",
+    "bytes": 1055609824,
+    "runtime": "llama.cpp 1.0.0",
+    "server_args": [
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8766",
+      "--alias",
+      "qwen-navigation",
+      "-c",
+      "2048",
+      "-np",
+      "1"
+    ],
+    "sampling": {
+      "temperature": 0,
+      "seed": 42,
+      "max_tokens": 32,
+      "response_format": {
+        "type": "json_schema",
+        "json_schema": {
+          "name": "action",
+          "schema": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "enum": [
+                  "UP",
+                  "RIGHT",
+                  "DOWN",
+                  "LEFT",
+                  "INTERACT",
+                  "LEAVE"
+                ]
+              }
+            },
+            "required": [
+              "name"
+            ],
+            "additionalProperties": false
+          }
+        }
+      }
+    }
+  },
+  "startup_s": 0.9700394999963464,
+  "inflight": false,
+  "ending": "leave",
+  "end_hash": "d946bead0932f10c9a6cf24c6548de0c3c76f6446b3f41e3beea6c42f318713c",
+  "seconds": 1.7705446670006495,
+  "final": {
+    "state": "d946bead0932f10c9a6cf24c6548de0c3c76f6446b3f41e3beea6c42f318713c",
+    "position": [
+      1,
+      1
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": null,
+    "crates": [],
+    "ending": "leave",
+    "budget": 15,
+    "physical": "UNREACHABLE",
+    "distance": null,
+    "witness": null,
+    "slack": null,
+    "feasible": false,
+    "expanded": 70,
+    "node_limit": 50000,
+    "seconds": 0.00019987499399576336,
+    "reason": "frontier_exhausted",
+    "verified": true
+  }
+}

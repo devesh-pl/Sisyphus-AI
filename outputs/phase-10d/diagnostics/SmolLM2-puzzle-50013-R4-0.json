@@ -1,0 +1,65 @@
+{
+  "game": "puzzle",
+  "model": "SmolLM2",
+  "seed": 50013,
+  "topology": "ba62b6a944eac6436f568485dc1d4ef0b41278dc04436699356b98faf5ba938b",
+  "arm": "R4",
+  "shift": 0,
+  "legal": [
+    "LEFT",
+    "LEAVE"
+  ],
+  "state": "a645f9f5fb9eab0e5e55621f0a6f055657eae3fb0a6c5c365c31626c3f7a124a",
+  "origin": "diagnostic fixture",
+  "raw": "{\"action\": \"LEFT\"}",
+  "usage": {
+    "completion_tokens": 7,
+    "prompt_tokens": 228,
+    "total_tokens": 235,
+    "prompt_tokens_details": {
+      "cached_tokens": 76
+    }
+  },
+  "action": "LEFT",
+  "error": null,
+  "payload": {
+    "model": "qwen-navigation",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only action with one legal action."
+      },
+      {
+        "role": "user",
+        "content": "{\"observation\":{\"board\":[\"T########\",\"#.#.....#\",\"#.###.#.#\",\"#.#.@C#.#\",\"#.#.###.#\",\"#...#...#\",\"#########\"],\"position\":[4,3],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":13,\"previous_result\":\"pushed\",\"legal_actions\":[\"LEFT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[5,3]],\"targets\":[[0,0]]},\"history\":[\"DOWN\",\"UP\",\"RIGHT\"]}"
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 32,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "action",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "action": {
+              "type": "string",
+              "enum": [
+                "LEFT",
+                "LEAVE"
+              ]
+            }
+          },
+          "required": [
+            "action"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "seconds": 0.5148634590004804,
+  "confirmatory": false
+}

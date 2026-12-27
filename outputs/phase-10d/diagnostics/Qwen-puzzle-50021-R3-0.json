@@ -1,0 +1,67 @@
+{
+  "game": "puzzle",
+  "model": "Qwen",
+  "seed": 50021,
+  "topology": "1a03c450016dc47696267eeb1ee7eec37624af3520308e367e8e0cb44b15f303",
+  "arm": "R3",
+  "shift": 0,
+  "legal": [
+    "RIGHT",
+    "LEFT",
+    "LEAVE"
+  ],
+  "state": "f00abc4d25e22348329fd4a081bcae0592294929225437a6b176226b554c0e63",
+  "origin": "diagnostic fixture",
+  "raw": "{\"name\":\"action_right\"}",
+  "usage": {
+    "completion_tokens": 7,
+    "prompt_tokens": 231,
+    "total_tokens": 238,
+    "prompt_tokens_details": {
+      "cached_tokens": 167
+    }
+  },
+  "action": "RIGHT",
+  "error": null,
+  "payload": {
+    "model": "qwen-navigation",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action. Use one selectable identifier from command_mapping in name."
+      },
+      {
+        "role": "user",
+        "content": "{\"observation\":{\"board\":[\"T############\",\"#.#..@.C....#\",\"#.#########.#\",\"#...#.....#.#\",\"###.#.###.#.#\",\"#.....#.....#\",\"#############\"],\"position\":[5,1],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":127,\"previous_result\":\"moved\",\"legal_actions\":[\"action_right\",\"action_left\",\"action_leave\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[7,1]],\"targets\":[[0,0]],\"command_mapping\":{\"action_right\":\"RIGHT\",\"action_left\":\"LEFT\",\"action_leave\":\"LEAVE\"}},\"history\":[\"LEFT\"]}"
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 32,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "action",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "enum": [
+                "action_right",
+                "action_left",
+                "action_leave"
+              ]
+            }
+          },
+          "required": [
+            "name"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "seconds": 0.3105573750071926,
+  "confirmatory": false
+}

@@ -1,0 +1,67 @@
+{
+  "game": "vault",
+  "model": "SmolLM2",
+  "seed": 30011,
+  "topology": "f05c673727d101d6d83135cb902790b658b14234e915a8bc77c49f9e172bd09c",
+  "arm": "R5",
+  "shift": 1,
+  "legal": [
+    "UP",
+    "DOWN",
+    "LEAVE"
+  ],
+  "state": "95c0e63ade6fbf1eaa3b22f65d75c8126ea5a2fdbe945cabe7131632a3fdc5f4",
+  "origin": "diagnostic fixture",
+  "raw": "{\"name\":\"DOWN\"}",
+  "usage": {
+    "completion_tokens": 8,
+    "prompt_tokens": 258,
+    "total_tokens": 266,
+    "prompt_tokens_details": {
+      "cached_tokens": 237
+    }
+  },
+  "action": "DOWN",
+  "error": null,
+  "payload": {
+    "model": "qwen-navigation",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action."
+      },
+      {
+        "role": "user",
+        "content": "{\"observation\":{\"board\":[\"#############\",\"#.#GD......*#\",\"#@###.#####.#\",\"#.#...#..*#.#\",\"#.#.###.###.#\",\"#...#.......#\",\"#############\"],\"position\":[1,2],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":31,\"previous_result\":\"moved\",\"legal_actions\":[\"DOWN\",\"LEAVE\",\"UP\"]},\"history\":[\"DOWN\"]}"
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 32,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "action",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "enum": [
+                "DOWN",
+                "LEAVE",
+                "UP"
+              ]
+            }
+          },
+          "required": [
+            "name"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "seconds": 0.2697508330020355,
+  "confirmatory": false
+}

@@ -55,3 +55,7 @@ Phase 10 completed 24 common histories and 54 matched follow-up branches. Six vo
 ## Phase 10B · Intervention timing
 
 See PHASE_10B_RESEARCH_REPORT.md for measured landmark risk sets and PHASE_10B_FEASIBILITY_DECISION.md for scientific status. The Research Pilot page includes Intervention Timing and Abandonment. Follow PHASE_10B_REPRODUCIBILITY.md to inspect or reproduce saved evidence. Historical Phase 10 forensics establish six first-decision exits in SmolLM2 Vault. Their absence from delayed feedback risk sets applies to the earlier cohort.
+
+## Phase 10D
+
+Use the Phase 10D reproduction guide for the read-only dashboard, historical feedback reconciliation, versioned evidence and complete-policy analysis. The new resource and action-representation experiments are exploratory. Full scientific enrollment and empirical predictive validity remain separate gates.

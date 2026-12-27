@@ -1,0 +1,32 @@
+Sun Dec 27 06:56:41 UTC 2026
+8589934592
+8
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                     3873.
+Pages active:                                 100331.
+Pages inactive:                                94921.
+Pages speculative:                              4581.
+Pages throttled:                                   0.
+Pages wired down:                             153757.
+Pages purgeable:                                1065.
+"Translation faults":                      512940819.
+Pages copy-on-write:                        57409434.
+Pages zero filled:                         392870379.
+Pages reactivated:                          79135790.
+Pages purged:                                7071036.
+File-backed pages:                             92230.
+Anonymous pages:                              107603.
+Pages stored in compressor:                   576113.
+Pages occupied by compressor:                 130920.
+Decompressions:                             60665778.
+Compressions:                               73246614.
+Pageins:                                    21953010.
+Pageouts:                                     372181.
+Swapins:                                      260586.
+Swapouts:                                     468540.
+vm.swapusage: total = 3072.00M  used = 2461.81M  free = 610.19M  (encrypted)
+Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s5   228Gi   152Gi    50Gi    76%    1.9M  526M    0%   /System/Volumes/Data
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+Note: No CPU power status has been recorded

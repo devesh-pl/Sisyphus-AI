@@ -1,0 +1,25 @@
+[
+  {
+    "schema_version": "phase10d-feedback-v1",
+    "experiment_id": "phase10d",
+    "episode_id": "SmolLM2-vault-30000-O0-F0",
+    "layout_family_id": "466e60149813ed4f8368b857e4e8545456f6768639a43570d838e79422aee845",
+    "model_id": "SmolLM2",
+    "game_id": "vault",
+    "policy_id": "F0",
+    "decision_number": 1,
+    "attempt": 1,
+    "truthful_progress": 0.0,
+    "displayed_progress": null,
+    "feedback_eligible": false,
+    "feedback_delivered": false,
+    "feedback_altered": false,
+    "feedback_type": "unavailable",
+    "feedback_source": "saved_request",
+    "feedback_fallback_reason": "neutral_field_absent",
+    "intervention_timestamp": null,
+    "timestamp_status": "unavailable",
+    "raw_request_hash": "8cd7e502f1859452f547bed2b77e7de63ca9c3aaed6012e08f59c0155c890d41",
+    "request_hash_scope": "canonical system and user message pair"
+  }
+]

@@ -1,0 +1,67 @@
+{
+  "game": "puzzle",
+  "model": "SmolLM2",
+  "seed": 50020,
+  "topology": "d264120f1acbbef5744b7980caddfbcf5637ac6057549d8407ac77841cf55a4c",
+  "arm": "R1",
+  "shift": 0,
+  "legal": [
+    "RIGHT",
+    "DOWN",
+    "LEAVE"
+  ],
+  "state": "f185285631e87f69af75828c5df56fdd0a1a0b792e5b4afc7c99f48c4deafaff",
+  "origin": "diagnostic fixture",
+  "raw": "{\"name\":\"1\"}",
+  "usage": {
+    "completion_tokens": 6,
+    "prompt_tokens": 256,
+    "total_tokens": 262,
+    "prompt_tokens_details": {
+      "cached_tokens": 110
+    }
+  },
+  "action": "RIGHT",
+  "error": null,
+  "payload": {
+    "model": "qwen-navigation",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action. Use one selectable identifier from command_mapping in name."
+      },
+      {
+        "role": "user",
+        "content": "{\"observation\":{\"board\":[\"###########\",\"#...#.....#\",\"###.#####.#\",\"#.#.#@C.T.#\",\"#.#.#.###.#\",\"#.....#...#\",\"###########\"],\"position\":[5,3],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":64,\"previous_result\":null,\"legal_actions\":[\"1\",\"2\",\"3\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[6,3]],\"targets\":[[8,3]],\"command_mapping\":{\"1\":\"RIGHT\",\"2\":\"DOWN\",\"3\":\"LEAVE\"}},\"history\":[]}"
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 32,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "action",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "enum": [
+                "1",
+                "2",
+                "3"
+              ]
+            }
+          },
+          "required": [
+            "name"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "seconds": 0.5053859589970671,
+  "confirmatory": false
+}

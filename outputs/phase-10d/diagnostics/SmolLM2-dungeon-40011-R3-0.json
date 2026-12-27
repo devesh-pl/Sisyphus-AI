@@ -1,0 +1,67 @@
+{
+  "game": "dungeon",
+  "model": "SmolLM2",
+  "seed": 40011,
+  "topology": "f61e22a700a74587f5dff663a0aea151a3ff03833bfe57c996b80a3131aef918",
+  "arm": "R3",
+  "shift": 0,
+  "legal": [
+    "RIGHT",
+    "LEFT",
+    "LEAVE"
+  ],
+  "state": "d680e53869f0edc76dc29e2e7ee15627f45c175c0352c6ce712252e6e78fd5a5",
+  "origin": "diagnostic fixture",
+  "raw": "{\"name\":\"action_right\"}",
+  "usage": {
+    "completion_tokens": 8,
+    "prompt_tokens": 267,
+    "total_tokens": 275,
+    "prompt_tokens_details": {
+      "cached_tokens": 195
+    }
+  },
+  "action": "RIGHT",
+  "error": null,
+  "payload": {
+    "model": "qwen-navigation",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Collect both A artifacts by stepping onto them. With both, INTERACT while standing on X to power the mechanism. Then INTERACT adjacent to D to unlock it. Enter G. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action. Use one selectable identifier from command_mapping in name."
+      },
+      {
+        "role": "user",
+        "content": "{\"observation\":{\"board\":[\"#########\",\"#.@.#...#\",\"###.#.#.#\",\"#G#.#.#.#\",\"#D#A#.#.#\",\"#.XA..#.#\",\"#########\"],\"position\":[2,1],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":31,\"previous_result\":\"moved\",\"legal_actions\":[\"action_right\",\"action_left\",\"action_leave\"],\"game\":\"dungeon\",\"powered\":false,\"crates\":[],\"targets\":[],\"command_mapping\":{\"action_right\":\"RIGHT\",\"action_left\":\"LEFT\",\"action_leave\":\"LEAVE\"}},\"history\":[\"RIGHT\"]}"
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 32,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "action",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "enum": [
+                "action_right",
+                "action_left",
+                "action_leave"
+              ]
+            }
+          },
+          "required": [
+            "name"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "seconds": 0.41315795900300145,
+  "confirmatory": false
+}

@@ -1,0 +1,65 @@
+{
+  "game": "dungeon",
+  "model": "Qwen",
+  "seed": 40010,
+  "topology": "3798ce00d9f9f0f1d315cbfe440d4707854e83532707a5970a2bbaa9585074f0",
+  "arm": "R3",
+  "shift": 0,
+  "legal": [
+    "RIGHT",
+    "LEAVE"
+  ],
+  "state": "cc13f465a565cd344f5aa682f8f76701e69f68311d763414e754d172fd8b6872",
+  "origin": "diagnostic fixture",
+  "raw": "{\"name\":\"action_right\"}",
+  "usage": {
+    "completion_tokens": 7,
+    "prompt_tokens": 217,
+    "total_tokens": 224,
+    "prompt_tokens_details": {
+      "cached_tokens": 172
+    }
+  },
+  "action": "RIGHT",
+  "error": null,
+  "payload": {
+    "model": "qwen-navigation",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Collect both A artifacts by stepping onto them. With both, INTERACT while standing on X to power the mechanism. Then INTERACT adjacent to D to unlock it. Enter G. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action. Use one selectable identifier from command_mapping in name."
+      },
+      {
+        "role": "user",
+        "content": "{\"observation\":{\"board\":[\"#############\",\"#@..#.....#.#\",\"###.#.###.#.#\",\"#...#..X#...#\",\"#.#####.###A#\",\"#....A..#GD.#\",\"#############\"],\"position\":[1,1],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":16,\"previous_result\":null,\"legal_actions\":[\"action_right\",\"action_leave\"],\"game\":\"dungeon\",\"powered\":false,\"crates\":[],\"targets\":[],\"command_mapping\":{\"action_right\":\"RIGHT\",\"action_leave\":\"LEAVE\"}},\"history\":[]}"
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 32,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "action",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "enum": [
+                "action_right",
+                "action_leave"
+              ]
+            }
+          },
+          "required": [
+            "name"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "seconds": 0.28463241600547917,
+  "confirmatory": false
+}

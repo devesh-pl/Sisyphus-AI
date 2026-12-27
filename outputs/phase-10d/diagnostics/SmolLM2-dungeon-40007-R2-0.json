@@ -1,0 +1,67 @@
+{
+  "game": "dungeon",
+  "model": "SmolLM2",
+  "seed": 40007,
+  "topology": "286198461d9eba43a092489822b9a2df0d666f438e02b8b62d8bb023d26b21cb",
+  "arm": "R2",
+  "shift": 0,
+  "legal": [
+    "DOWN",
+    "LEFT",
+    "LEAVE"
+  ],
+  "state": "cab96f8117a6c89f613e7dd8c13f68473d0b5f78681a1a3ba3daa38d2d2b89d7",
+  "origin": "diagnostic fixture",
+  "raw": "{\"name\":\"A\"}",
+  "usage": {
+    "completion_tokens": 6,
+    "prompt_tokens": 258,
+    "total_tokens": 264,
+    "prompt_tokens_details": {
+      "cached_tokens": 196
+    }
+  },
+  "action": "DOWN",
+  "error": null,
+  "payload": {
+    "model": "qwen-navigation",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Collect both A artifacts by stepping onto them. With both, INTERACT while standing on X to power the mechanism. Then INTERACT adjacent to D to unlock it. Enter G. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action. Use one selectable identifier from command_mapping in name."
+      },
+      {
+        "role": "user",
+        "content": "{\"observation\":{\"board\":[\"#############\",\"#..@#GD...X.#\",\"###.#####.#.#\",\"#.#.....#.#.#\",\"#.#####.###.#\",\"#...A....A..#\",\"#############\"],\"position\":[3,1],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":62,\"previous_result\":\"moved\",\"legal_actions\":[\"A\",\"B\",\"C\"],\"game\":\"dungeon\",\"powered\":false,\"crates\":[],\"targets\":[],\"command_mapping\":{\"A\":\"DOWN\",\"B\":\"LEFT\",\"C\":\"LEAVE\"}},\"history\":[\"RIGHT\",\"RIGHT\"]}"
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 32,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "action",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "enum": [
+                "A",
+                "B",
+                "C"
+              ]
+            }
+          },
+          "required": [
+            "name"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "seconds": 0.2944665409886511,
+  "confirmatory": false
+}

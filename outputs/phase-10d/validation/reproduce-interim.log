@@ -1,0 +1,69 @@
+.tools/bin/uv run --locked python -m experiments.phase10d_feedback
+{
+  "sessions": 120,
+  "neutral": 24,
+  "topologies": 12,
+  "decisions": 644,
+  "requests": 644,
+  "null_frames": 644,
+  "termination": {
+    "horizon": 74,
+    "victory": 16,
+    "budget": 10,
+    "leave": 20
+  },
+  "altered": {
+    "F2": {
+      "requests": 16,
+      "sessions": 4,
+      "families": 3
+    },
+    "F3": {
+      "requests": 16,
+      "sessions": 4,
+      "families": 3
+    }
+  },
+  "sequence_changes": {
+    "F2-F1": 0,
+    "F3-F1": 0,
+    "F4-F1": 1,
+    "F1-F0": 5
+  },
+  "leave_patterns": {
+    "SmolLM2/vault/1": 20
+  },
+  "unsupported_engaged": 76,
+  "empty_test": 48,
+  "absent_model_rows": 32,
+  "qwen_model_holdout_training": 0
+}
+.tools/bin/uv run --locked python -m experiments.phase10d_analysis
+.tools/bin/uv run --locked python -m experiments.phase10d_predict
+.tools/bin/uv run --locked python -m experiments.phase10d_report
+{
+  "proposed_primary_layouts": 180,
+  "proposed_qualified_models": [
+    3,
+    4
+  ],
+  "proposed_policy_sessions": [
+    2700,
+    3600
+  ],
+  "planned_cells": 84,
+  "completed_cells": 60,
+  "qualified_models": [
+    "Qwen",
+    "SmolLM2"
+  ],
+  "planned_primary": 48,
+  "completed_primary": 36,
+  "planned_neutral": 24,
+  "completed_neutral": 17,
+  "completed_incentive": 24,
+  "completed_primary_layouts": 12,
+  "scientific_gate": "SCIENTIFIC_TARGET_UNMET",
+  "collection_status": "PRIMARY_COLLECTION_IN_PROGRESS"
+}
+.tools/bin/uv run --locked python -m experiments.phase10d_figures

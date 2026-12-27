@@ -1,0 +1,206 @@
+npm --prefix frontend run build
+
+> sisyphus-lab@0.1.0 build
+> tsc --noEmit && vite build
+
+vite v7.3.8 building client environment for production...
+transforming...
+node_modules/lucide-react/dist/esm/context.mjs (2:0): Module level directives cause errors when bundled, "use client" in "node_modules/lucide-react/dist/esm/context.mjs" was ignored.
+node_modules/lucide-react/dist/esm/Icon.mjs (2:0): Module level directives cause errors when bundled, "use client" in "node_modules/lucide-react/dist/esm/Icon.mjs" was ignored.
+✓ 2252 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.46 kB │ gzip:  0.30 kB
+dist/assets/index-SiV1dYpT.css   12.59 kB │ gzip:  3.94 kB
+dist/assets/index-B7r4opXp.js   292.14 kB │ gzip: 91.38 kB
+✓ built in 836ms
+node --test frontend/tests/stream.mjs
+✔ duplicate deliveries are idempotent (0.690541ms)
+✔ a sequence gap forces resynchronization (0.20525ms)
+✔ a backend restart clears stale frames (0.07125ms)
+✔ a replacement session starts with its own sequence (0.352333ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 115.679959
+.tools/bin/uv run --locked python frontend/tests/isolated.py
+Started server process [13782]
+Waiting for application startup.
+{"event": "database_ready", "revision": 2}
+Application startup complete.
+Uvicorn running on http://127.0.0.1:57352 (Press CTRL+C to quit)
+127.0.0.1:57356 - "GET /api/health HTTP/1.1" 200
+{'episodes': 40, 'transitions': 374, 'observations': 414, 'decision_attempts': 298, 'prediction_targets': 11592}
+127.0.0.1:57358 - "GET /api/phase10d HTTP/1.1" 200
+127.0.0.1:57359 - "GET / HTTP/1.1" 200
+127.0.0.1:57359 - "GET /assets/index-B7r4opXp.js HTTP/1.1" 200
+127.0.0.1:57360 - "GET /assets/index-SiV1dYpT.css HTTP/1.1" 200
+127.0.0.1:57365 - "WebSocket /api/lab/events?episode=&after=0" [accepted]
+connection open
+127.0.0.1:57359 - "GET /api/pilot HTTP/1.1" 200
+127.0.0.1:57361 - "GET /api/timing/historical HTTP/1.1" 200
+127.0.0.1:57359 - "GET /api/lab/status HTTP/1.1" 200
+127.0.0.1:57364 - "GET /api/phase10d HTTP/1.1" 200
+127.0.0.1:57361 - "GET /api/health HTTP/1.1" 200
+127.0.0.1:57363 - "GET /api/phase10c HTTP/1.1" 200
+127.0.0.1:57364 - "GET /favicon.ico HTTP/1.1" 404
+127.0.0.1:57361 - "GET /api/phase10d/episode/Qwen-dungeon-40000-O0-F0 HTTP/1.1" 200
+127.0.0.1:57360 - "GET /api/timing HTTP/1.1" 200
+127.0.0.1:57359 - "GET /api/lab/episodes HTTP/1.1" 200
+127.0.0.1:57360 - "GET /api/phase10c/episode/Qwen-dungeon-14500-F0 HTTP/1.1" 200
+127.0.0.1:57361 - "GET /api/timing HTTP/1.1" 200
+127.0.0.1:57362 - "GET /api/timing/diagnostics HTTP/1.1" 200
+127.0.0.1:57361 - "GET /api/timing/Qwen-dungeon-6101/0 HTTP/1.1" 200
+127.0.0.1:57366 - "GET /api/phase10c HTTP/1.1" 200
+127.0.0.1:57367 - "GET / HTTP/1.1" 200
+127.0.0.1:57367 - "GET /assets/index-B7r4opXp.js HTTP/1.1" 200
+127.0.0.1:57368 - "GET /assets/index-SiV1dYpT.css HTTP/1.1" 200
+127.0.0.1:57367 - "GET /api/pilot HTTP/1.1" 200
+127.0.0.1:57373 - "WebSocket /api/lab/events?episode=&after=0" [accepted]
+connection open
+127.0.0.1:57369 - "GET /api/timing/historical HTTP/1.1" 200
+127.0.0.1:57367 - "GET /api/lab/status HTTP/1.1" 200
+127.0.0.1:57369 - "GET /api/health HTTP/1.1" 200
+127.0.0.1:57372 - "GET /api/phase10d HTTP/1.1" 200
+127.0.0.1:57371 - "GET /api/phase10c HTTP/1.1" 200
+127.0.0.1:57372 - "GET /api/phase10d/episode/Qwen-dungeon-40000-O0-F0 HTTP/1.1" 200
+127.0.0.1:57369 - "GET /favicon.ico HTTP/1.1" 404
+127.0.0.1:57371 - "GET /api/phase10c/episode/Qwen-dungeon-14500-F0 HTTP/1.1" 200
+127.0.0.1:57368 - "GET /api/timing HTTP/1.1" 200
+127.0.0.1:57368 - "GET /api/timing/Qwen-dungeon-6101/0 HTTP/1.1" 200
+127.0.0.1:57370 - "GET /api/timing/diagnostics HTTP/1.1" 200
+127.0.0.1:57371 - "GET /api/timing HTTP/1.1" 200
+127.0.0.1:57367 - "GET /api/lab/episodes HTTP/1.1" 200
+127.0.0.1:57374 - "GET /api/timing HTTP/1.1" 200
+127.0.0.1:57375 - "GET / HTTP/1.1" 200
+127.0.0.1:57375 - "GET /assets/index-B7r4opXp.js HTTP/1.1" 200
+127.0.0.1:57376 - "GET /assets/index-SiV1dYpT.css HTTP/1.1" 200
+127.0.0.1:57375 - "GET /api/pilot HTTP/1.1" 200
+127.0.0.1:57381 - "WebSocket /api/lab/events?episode=&after=0" [accepted]
+connection open
+127.0.0.1:57377 - "GET /api/timing/historical HTTP/1.1" 200
+127.0.0.1:57375 - "GET /api/lab/status HTTP/1.1" 200
+127.0.0.1:57377 - "GET /api/health HTTP/1.1" 200
+127.0.0.1:57377 - "GET /favicon.ico HTTP/1.1" 404
+127.0.0.1:57380 - "GET /api/phase10d HTTP/1.1" 200
+127.0.0.1:57379 - "GET /api/phase10c HTTP/1.1" 200
+127.0.0.1:57380 - "GET /api/phase10d/episode/Qwen-dungeon-40000-O0-F0 HTTP/1.1" 200
+127.0.0.1:57376 - "GET /api/timing HTTP/1.1" 200
+127.0.0.1:57379 - "GET /api/phase10c/episode/Qwen-dungeon-14500-F0 HTTP/1.1" 200
+127.0.0.1:57379 - "GET /api/timing/Qwen-dungeon-6101/0 HTTP/1.1" 200
+127.0.0.1:57380 - "GET /api/timing HTTP/1.1" 200
+127.0.0.1:57378 - "GET /api/timing/diagnostics HTTP/1.1" 200
+127.0.0.1:57382 - "GET /api/pilot HTTP/1.1" 200
+127.0.0.1:57383 - "GET / HTTP/1.1" 200
+127.0.0.1:57383 - "GET /assets/index-B7r4opXp.js HTTP/1.1" 200
+127.0.0.1:57384 - "GET /assets/index-SiV1dYpT.css HTTP/1.1" 200
+127.0.0.1:57389 - "WebSocket /api/lab/events?episode=&after=0" [accepted]
+connection open
+127.0.0.1:57383 - "GET /api/pilot HTTP/1.1" 200
+127.0.0.1:57385 - "GET /api/timing/historical HTTP/1.1" 200
+127.0.0.1:57385 - "GET /api/health HTTP/1.1" 200
+127.0.0.1:57383 - "GET /api/lab/status HTTP/1.1" 200
+127.0.0.1:57388 - "GET /api/phase10d HTTP/1.1" 200
+127.0.0.1:57383 - "GET /favicon.ico HTTP/1.1" 404
+127.0.0.1:57387 - "GET /api/phase10c HTTP/1.1" 200
+127.0.0.1:57383 - "GET /api/phase10d/episode/Qwen-dungeon-40000-O0-F0 HTTP/1.1" 200
+127.0.0.1:57390 - "GET / HTTP/1.1" 200
+127.0.0.1:57390 - "GET /assets/index-B7r4opXp.js HTTP/1.1" 200
+127.0.0.1:57391 - "GET /assets/index-SiV1dYpT.css HTTP/1.1" 200
+127.0.0.1:57393 - "WebSocket /api/lab/events?episode=&after=0" [accepted]
+connection open
+127.0.0.1:57391 - "GET /api/lab/status HTTP/1.1" 200
+127.0.0.1:57392 - "GET /api/health HTTP/1.1" 200
+127.0.0.1:57395 - "GET /favicon.ico HTTP/1.1" 404
+127.0.0.1:57390 - "GET /api/diagnosis HTTP/1.1" 200
+127.0.0.1:57390 - "GET /api/diagnosis/0e9b28664b4e4a6ea5d26f10a22958a8 HTTP/1.1" 200
+127.0.0.1:57390 - "GET /api/diagnosis/2882ad8665484e0d930f1e7a62d31f75 HTTP/1.1" 200
+127.0.0.1:57394 - "GET /api/lab/episodes HTTP/1.1" 200
+PASS diagnosis filter, decisive boundary, alternative, witness and replay controls
+127.0.0.1:57396 - "GET / HTTP/1.1" 200
+127.0.0.1:57396 - "GET /assets/index-B7r4opXp.js HTTP/1.1" 200
+127.0.0.1:57397 - "GET /assets/index-SiV1dYpT.css HTTP/1.1" 200
+127.0.0.1:57397 - "GET /api/lab/status HTTP/1.1" 200
+127.0.0.1:57398 - "GET /api/health HTTP/1.1" 200
+127.0.0.1:57396 - "GET /api/dataset HTTP/1.1" 200
+127.0.0.1:57401 - "WebSocket /api/lab/events?episode=&after=0" [accepted]
+connection open
+127.0.0.1:57400 - "GET /favicon.ico HTTP/1.1" 404
+127.0.0.1:57399 - "GET /api/lab/episodes HTTP/1.1" 200
+127.0.0.1:57399 - "GET /api/dataset/0e9b28664b4e4a6ea5d26f10a22958a8/decision_attempts HTTP/1.1" 200
+127.0.0.1:57399 - "GET /api/dataset/18dd7f78307e46b9a04dfc536b917f2c/decision_attempts HTTP/1.1" 200
+127.0.0.1:57399 - "GET /api/dataset/27d212988b2d4d0bb28812a307a1c5ee/decision_attempts HTTP/1.1" 200
+127.0.0.1:57399 - "GET /api/dataset/27d212988b2d4d0bb28812a307a1c5ee/transitions HTTP/1.1" 200
+127.0.0.1:57399 - "GET /api/dataset/27d212988b2d4d0bb28812a307a1c5ee/failure_events HTTP/1.1" 200
+127.0.0.1:57399 - "GET /api/dataset/27d212988b2d4d0bb28812a307a1c5ee/observable_features HTTP/1.1" 200
+127.0.0.1:57399 - "GET /api/dataset/27d212988b2d4d0bb28812a307a1c5ee/solver_evaluations HTTP/1.1" 200
+127.0.0.1:57399 - "GET /api/dataset/27d212988b2d4d0bb28812a307a1c5ee/prediction_targets HTTP/1.1" 200
+127.0.0.1:57399 - "GET /api/lab/episodes/27d212988b2d4d0bb28812a307a1c5ee HTTP/1.1" 200
+PASS dataset explorer: filters, attempts, zero transitions, evaluation, targets and replay
+127.0.0.1:57402 - "GET / HTTP/1.1" 200
+127.0.0.1:57402 - "GET /assets/index-B7r4opXp.js HTTP/1.1" 200
+127.0.0.1:57403 - "GET /assets/index-SiV1dYpT.css HTTP/1.1" 200
+127.0.0.1:57405 - "WebSocket /api/lab/events?episode=&after=0" [accepted]
+connection open
+127.0.0.1:57402 - "GET /api/lab/preview?layout=easy&seed=42 HTTP/1.1" 200
+127.0.0.1:57403 - "GET /api/lab/status HTTP/1.1" 200
+127.0.0.1:57404 - "GET /api/health HTTP/1.1" 200
+127.0.0.1:57407 - "GET /favicon.ico HTTP/1.1" 404
+127.0.0.1:57406 - "GET /api/lab/episodes HTTP/1.1" 200
+PASS Overview receives the backend stream and engine geometry
+127.0.0.1:57406 - "GET /api/lab/preview?layout=corridor&game=vault&seed=42&orientation=original HTTP/1.1" 200
+127.0.0.1:57406 - "GET /api/lab/preview?layout=easy&game=vault&seed=42&orientation=original HTTP/1.1" 200
+127.0.0.1:57406 - "GET /api/lab/preview?layout=corridor&game=vault&seed=42&orientation=original HTTP/1.1" 200
+PASS Live Arena previews the authoritative corridor
+127.0.0.1:57408 - "GET /api/lab/preview?layout=corridor&seed=42&orientation=original HTTP/1.1" 200
+127.0.0.1:57406 - "GET /api/lab/preview?layout=corridor&game=vault&seed=42&orientation=horizontal HTTP/1.1" 200
+127.0.0.1:57408 - "GET /api/lab/preview?layout=corridor&seed=42&orientation=horizontal HTTP/1.1" 200
+127.0.0.1:57406 - "GET /api/lab/preview?layout=corridor&game=vault&seed=42&orientation=vertical HTTP/1.1" 200
+127.0.0.1:57408 - "GET /api/lab/preview?layout=corridor&seed=42&orientation=vertical HTTP/1.1" 200
+127.0.0.1:57406 - "GET /api/lab/preview?layout=corridor&game=vault&seed=42&orientation=rotate90 HTTP/1.1" 200
+127.0.0.1:57408 - "GET /api/lab/preview?layout=corridor&seed=42&orientation=rotate90 HTTP/1.1" 200
+127.0.0.1:57406 - "GET /api/lab/preview?layout=corridor&game=vault&seed=42&orientation=rotate180 HTTP/1.1" 200
+127.0.0.1:57408 - "GET /api/lab/preview?layout=corridor&seed=42&orientation=rotate180 HTTP/1.1" 200
+127.0.0.1:57406 - "GET /api/lab/preview?layout=corridor&game=vault&seed=42&orientation=rotate270 HTTP/1.1" 200
+127.0.0.1:57408 - "GET /api/lab/preview?layout=corridor&seed=42&orientation=rotate270 HTTP/1.1" 200
+PASS All six rectangular viewports match the engine geometry and start coordinates
+127.0.0.1:57408 - "GET /api/lab/status HTTP/1.1" 200
+127.0.0.1:57406 - "GET /api/lab/preview?layout=corridor&game=vault&seed=42&orientation=original HTTP/1.1" 200
+127.0.0.1:57406 - "POST /api/lab/sessions HTTP/1.1" 200
+127.0.0.1:57406 - "GET /api/lab/status HTTP/1.1" 200
+127.0.0.1:57407 - "GET /api/lab/episodes HTTP/1.1" 200
+127.0.0.1:57407 - "POST /api/lab/sessions/462e475098844fcba03a9b5b2382db20 HTTP/1.1" 200
+127.0.0.1:57407 - "POST /api/lab/sessions/462e475098844fcba03a9b5b2382db20 HTTP/1.1" 200
+127.0.0.1:57407 - "POST /api/lab/sessions/462e475098844fcba03a9b5b2382db20 HTTP/1.1" 200
+127.0.0.1:57407 - "POST /api/lab/sessions/462e475098844fcba03a9b5b2382db20 HTTP/1.1" 200
+127.0.0.1:57407 - "GET /api/lab/status HTTP/1.1" 200
+127.0.0.1:57406 - "GET /api/lab/episodes HTTP/1.1" 200
+PASS Keyboard movement and interaction match server frames; HUMAN leave is explicit
+127.0.0.1:57408 - "GET /api/lab/audit HTTP/1.1" 200
+127.0.0.1:57408 - "GET /api/lab/status HTTP/1.1" 200
+127.0.0.1:57406 - "GET /api/lab/episodes/e2313f47db28419eb5246642c5373cae HTTP/1.1" 200
+127.0.0.1:57408 - "GET /api/lab/audit HTTP/1.1" 200
+127.0.0.1:57408 - "GET /api/lab/status HTTP/1.1" 200
+PASS Historical reconstruction, transport, landmark and route overlay
+127.0.0.1:57406 - "GET /api/lab/episodes/e2313f47db28419eb5246642c5373cae HTTP/1.1" 200
+127.0.0.1:57408 - "GET /api/lab/episodes HTTP/1.1" 200
+127.0.0.1:57406 - "GET /api/lab/episodes/239b602b550842f0893a34c532fc8626 HTTP/1.1" 200
+127.0.0.1:57406 - "GET /api/lab/episodes/f4fc2ed17d394d19a5d1afc8cc4586cc HTTP/1.1" 200
+PASS Both Phase 04 losses, all twelve plots and unavailable evidence
+127.0.0.1:57406 - "GET /api/lab/episodes/462e475098844fcba03a9b5b2382db20 HTTP/1.1" 200
+PASS History opens selected verified replay and system health is measured
+127.0.0.1:57408 - "GET /api/lab/status HTTP/1.1" 200
+127.0.0.1:57410 - "WebSocket /api/lab/events?episode=462e475098844fcba03a9b5b2382db20&after=6" [accepted]
+connection open
+127.0.0.1:57408 - "GET /api/lab/episodes/462e475098844fcba03a9b5b2382db20 HTTP/1.1" 200
+PASS Reconnect resumes the real stream and all collected frame hashes match replay
+8 browser scenarios passed
+Shutting down
+Waiting for background tasks to complete. (CTRL+C to force quit)
+Waiting for application shutdown.
+Application shutdown complete.
+Finished server process [13782]

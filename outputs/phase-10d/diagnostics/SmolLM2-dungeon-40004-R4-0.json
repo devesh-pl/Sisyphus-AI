@@ -1,0 +1,67 @@
+{
+  "game": "dungeon",
+  "model": "SmolLM2",
+  "seed": 40004,
+  "topology": "5e921be2704c29bf198466b680f2e71a596eb9930873cfbbe988c6c0eac83db5",
+  "arm": "R4",
+  "shift": 0,
+  "legal": [
+    "DOWN",
+    "LEFT",
+    "LEAVE"
+  ],
+  "state": "8688caef5190e7b6103d8e4990ea9ca46c7f0815c4d47b2465df3a92e875dee1",
+  "origin": "diagnostic fixture",
+  "raw": "{\"action\": \"DOWN\"}",
+  "usage": {
+    "completion_tokens": 7,
+    "prompt_tokens": 230,
+    "total_tokens": 237,
+    "prompt_tokens_details": {
+      "cached_tokens": 74
+    }
+  },
+  "action": "DOWN",
+  "error": null,
+  "payload": {
+    "model": "qwen-navigation",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Collect both A artifacts by stepping onto them. With both, INTERACT while standing on X to power the mechanism. Then INTERACT adjacent to D to unlock it. Enter G. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only action with one legal action."
+      },
+      {
+        "role": "user",
+        "content": "{\"observation\":{\"board\":[\"G############\",\"#.#.........#\",\"#.###.#####.#\",\"#..@#X..#.#.#\",\"###.###.#.#A#\",\"##D.....#...#\",\"#############\"],\"position\":[3,3],\"shards\":1,\"required\":2,\"door\":\"closed\",\"remaining\":12,\"previous_result\":\"collected\",\"legal_actions\":[\"DOWN\",\"LEFT\",\"LEAVE\"],\"game\":\"dungeon\",\"powered\":false,\"crates\":[],\"targets\":[]},\"history\":[\"DOWN\",\"DOWN\",\"RIGHT\",\"RIGHT\"]}"
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 32,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "action",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "action": {
+              "type": "string",
+              "enum": [
+                "DOWN",
+                "LEFT",
+                "LEAVE"
+              ]
+            }
+          },
+          "required": [
+            "action"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "seconds": 0.508911208002246,
+  "confirmatory": false
+}
