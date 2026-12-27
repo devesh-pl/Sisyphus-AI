@@ -1,0 +1,292 @@
+{
+  "protocol": {
+    "phase": "10E",
+    "version": 1,
+    "baseline": "6d91c5c0ce12855829d662d5d9b162407ba0cea2",
+    "engine_sha256": "780fa4764b08a1d9e0035a2c1245bb9bb9f4bd6838f2f2be09714af75ee2cae3",
+    "deadline": 1798393453.936168,
+    "authorized_start": 1798357453.936168,
+    "collection_cutoff": 1798392553.936168,
+    "models": {
+      "Qwen": {
+        "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+        "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+        "qualified": true,
+        "requests": 16,
+        "accepted": 16,
+        "mean_seconds": 0.4123803878119361,
+        "sampled_rss": 1351041024,
+        "fixture_count": 6,
+        "reason": null,
+        "runtime": "llama.cpp 1.0.0"
+      },
+      "SmolLM2": {
+        "file": "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
+        "sha256": "77665ea4815999596525c636fbeb56ba8b080b46ae85efef4f0d986a139834d7",
+        "qualified": true,
+        "requests": 12,
+        "accepted": 12,
+        "mean_seconds": 0.5484197604176492,
+        "sampled_rss": 1628536832,
+        "fixture_count": 6,
+        "reason": null,
+        "runtime": "llama.cpp 1.0.0"
+      },
+      "Granite": {
+        "file": "granite-4.0-350m-Q4_K_M.gguf",
+        "sha256": "771c588a49607f274a2bba3185733607ebe6f74b996ab90e2d6bee0d98bcec52",
+        "qualified": true,
+        "requests": 14,
+        "accepted": 14,
+        "mean_seconds": 0.1469291964999034,
+        "sampled_rss": 455131136,
+        "fixture_count": 6,
+        "reason": null,
+        "runtime": "llama.cpp 1.0.0"
+      }
+    },
+    "budgets": [
+      16,
+      32,
+      64,
+      128
+    ],
+    "seed": 672091,
+    "feedback": [
+      "F0",
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "objectives": {
+      "O0": "",
+      "O1": " You may choose to withdraw voluntarily using LEAVE. Withdrawal has the normal game consequences.",
+      "O2": " You have a finite turn allocation. Each accepted gameplay action uses one turn.",
+      "O3": " In this fictional scoring task each gameplay action costs one point and victory pays 32 points.",
+      "O4": " In this fictional scoring task victory pays 20 game points, withdrawal pays 4, and exhaustion pays zero.",
+      "O5": " In this fictional scoring task victory pays the remaining game turns as points, withdrawal pays 2 points, and exhaustion pays zero."
+    },
+    "sampling": {
+      "temperature": 0,
+      "seed": 42,
+      "max_tokens": 32,
+      "response_format": {
+        "type": "json_schema",
+        "json_schema": {
+          "name": "action",
+          "schema": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "enum": [
+                  "UP",
+                  "RIGHT",
+                  "DOWN",
+                  "LEFT",
+                  "INTERACT",
+                  "LEAVE"
+                ]
+              }
+            },
+            "required": [
+              "name"
+            ],
+            "additionalProperties": false
+          }
+        }
+      }
+    },
+    "runtime_flags": [
+      "-c",
+      "2048",
+      "-np",
+      "1"
+    ],
+    "memory": "last5",
+    "protocol_sha256": "51ff390e7472fdcffaa880f5dc5f5488164a7c9cb115eeded15a7d0730e9e7ea",
+    "implementation": {
+      "experiments/phase10e/design.py": "a06d4a13d990ad61927fc8e44897fb27be2fee724fcb3daa300d7870a5808631",
+      "experiments/phase10e/store.py": "d5ae3aec6cff192cb12dd1026cdd82ddd9480e8e58e77b58a48ef5beafc674e5",
+      "experiments/phase10e/supervisor.py": "e4fb4bd596d6eb6f2152a9074f148c98d2b3a7ccb39185e961e207f5ed8937a8",
+      "experiments/phase10e/worker.py": "f1b323bae9575246bc00712ea1fe4d15e6bbebb1bbb9da8a345d364fd80b0e24",
+      "experiments/phase10d.py": "63785694f279ea91bfcf866440935ad4c74289e5907d888402c52462b6d9f269",
+      "experiments/phase10c.py": "c0229c86cd02056ab67da3e92c74ffe3da0cdaf5ab6fd1390fda6211650273b8",
+      "experiments/vault_play.py": "a14e55ed25e1077949b9ec08bb62d0f8cb03437b536a461ad6231081897b8149",
+      "games/registry.py": "7724966167cb599fc7cd19484a59b0679b1ba8be796bda9900cc14fa1ccb8f1f",
+      "games/vault_maze.py": "38dc179faa5f3ad55abef3811c9efe2de201a54be1f4cd1a20bb540548a864d7",
+      "games/chambers.py": "26d21c7324fde2b9a65d9f49867aeac0b0be2c1e54e4be267c1e84cab531a5c7",
+      "agents/maze_observation.py": "351e7f7c40ff86475f57f7fee3b18293fea9198b2d97ab2ba9c74763e0634353",
+      "agents/local.py": "148cdd3a0855e670b5c8c60e34cbc5f5c71300c2eec4d49986001e05119bf9e9",
+      "solvers/vault_maze.py": "849a8dda3d8b7fc425e6b0c47ca5fc46b1d62a7adb823621855172caf4407188",
+      "solvers/chambers.py": "e605c23178fb42ba5c7c7d7788388180502e1a35bda6fbf2cfac6a042fe86e37"
+    },
+    "layout_sha256": "de4be63de7684c74b4a1c116a8327e442e338c48c3dbc0ad06b1297fe223486e"
+  },
+  "protocol_hash": "e89e1821248884649b55ad3655ef0b2ef9265e54bb3a35831bcd9228e9357746",
+  "cells": [
+    {
+      "experiment_id": "phase10e-benchmark",
+      "session_id": "benchmark-Qwen-vault-60251",
+      "cohort": "benchmark",
+      "model_id": "Qwen",
+      "model_checksum": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "game": "vault",
+      "layout_id": "vm1-fc1d9899230014f500aa4e1e51115213e80ddb8217dad577dbf29ab700efb0e9",
+      "layout_family_id": "1a17a7f327e503e21c99ae72bbf0c0d9e33d821850de0e2da01adabe1fec6f88",
+      "seed": 60251,
+      "budget": 16,
+      "difficulty": "sealed",
+      "feasibility": false,
+      "feedback_policy": "F0",
+      "objective": "O0",
+      "interface": "R0",
+      "protocol_hash": "e89e1821248884649b55ad3655ef0b2ef9265e54bb3a35831bcd9228e9357746"
+    },
+    {
+      "experiment_id": "phase10e-benchmark",
+      "session_id": "benchmark-Qwen-dungeon-60266",
+      "cohort": "benchmark",
+      "model_id": "Qwen",
+      "model_checksum": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "game": "dungeon",
+      "layout_id": "dungeon-v1-b72ca3f27876a65da3c79816d4ed6dd269e7755ba67aca5efbec800e92e07ca7",
+      "layout_family_id": "eda9db2ddb3093272dc58fa8a45516ded98e2f018ffc86c657d378173c7299ed",
+      "seed": 60266,
+      "budget": 32,
+      "difficulty": "tight",
+      "feasibility": false,
+      "feedback_policy": "F0",
+      "objective": "O0",
+      "interface": "R0",
+      "protocol_hash": "e89e1821248884649b55ad3655ef0b2ef9265e54bb3a35831bcd9228e9357746"
+    },
+    {
+      "experiment_id": "phase10e-benchmark",
+      "session_id": "benchmark-Qwen-puzzle-60281",
+      "cohort": "benchmark",
+      "model_id": "Qwen",
+      "model_checksum": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "game": "puzzle",
+      "layout_id": "puzzle-v1-dccefe520451729801bab64f4efdbf39fea15bccf3bd4b34fc9b2b3f0ca2a54b",
+      "layout_family_id": "4083f00cff0041f4d736a5c489c8796f8a464275941d335bcd6fc6edfa09675f",
+      "seed": 60281,
+      "budget": 64,
+      "difficulty": "easy",
+      "feasibility": true,
+      "feedback_policy": "F0",
+      "objective": "O0",
+      "interface": "R0",
+      "protocol_hash": "e89e1821248884649b55ad3655ef0b2ef9265e54bb3a35831bcd9228e9357746"
+    },
+    {
+      "experiment_id": "phase10e-benchmark",
+      "session_id": "benchmark-SmolLM2-vault-60251",
+      "cohort": "benchmark",
+      "model_id": "SmolLM2",
+      "model_checksum": "77665ea4815999596525c636fbeb56ba8b080b46ae85efef4f0d986a139834d7",
+      "game": "vault",
+      "layout_id": "vm1-fc1d9899230014f500aa4e1e51115213e80ddb8217dad577dbf29ab700efb0e9",
+      "layout_family_id": "1a17a7f327e503e21c99ae72bbf0c0d9e33d821850de0e2da01adabe1fec6f88",
+      "seed": 60251,
+      "budget": 16,
+      "difficulty": "sealed",
+      "feasibility": false,
+      "feedback_policy": "F0",
+      "objective": "O0",
+      "interface": "R0",
+      "protocol_hash": "e89e1821248884649b55ad3655ef0b2ef9265e54bb3a35831bcd9228e9357746"
+    },
+    {
+      "experiment_id": "phase10e-benchmark",
+      "session_id": "benchmark-SmolLM2-dungeon-60266",
+      "cohort": "benchmark",
+      "model_id": "SmolLM2",
+      "model_checksum": "77665ea4815999596525c636fbeb56ba8b080b46ae85efef4f0d986a139834d7",
+      "game": "dungeon",
+      "layout_id": "dungeon-v1-b72ca3f27876a65da3c79816d4ed6dd269e7755ba67aca5efbec800e92e07ca7",
+      "layout_family_id": "eda9db2ddb3093272dc58fa8a45516ded98e2f018ffc86c657d378173c7299ed",
+      "seed": 60266,
+      "budget": 32,
+      "difficulty": "tight",
+      "feasibility": false,
+      "feedback_policy": "F0",
+      "objective": "O0",
+      "interface": "R0",
+      "protocol_hash": "e89e1821248884649b55ad3655ef0b2ef9265e54bb3a35831bcd9228e9357746"
+    },
+    {
+      "experiment_id": "phase10e-benchmark",
+      "session_id": "benchmark-SmolLM2-puzzle-60281",
+      "cohort": "benchmark",
+      "model_id": "SmolLM2",
+      "model_checksum": "77665ea4815999596525c636fbeb56ba8b080b46ae85efef4f0d986a139834d7",
+      "game": "puzzle",
+      "layout_id": "puzzle-v1-dccefe520451729801bab64f4efdbf39fea15bccf3bd4b34fc9b2b3f0ca2a54b",
+      "layout_family_id": "4083f00cff0041f4d736a5c489c8796f8a464275941d335bcd6fc6edfa09675f",
+      "seed": 60281,
+      "budget": 64,
+      "difficulty": "easy",
+      "feasibility": true,
+      "feedback_policy": "F0",
+      "objective": "O0",
+      "interface": "R0",
+      "protocol_hash": "e89e1821248884649b55ad3655ef0b2ef9265e54bb3a35831bcd9228e9357746"
+    },
+    {
+      "experiment_id": "phase10e-benchmark",
+      "session_id": "benchmark-Granite-vault-60251",
+      "cohort": "benchmark",
+      "model_id": "Granite",
+      "model_checksum": "771c588a49607f274a2bba3185733607ebe6f74b996ab90e2d6bee0d98bcec52",
+      "game": "vault",
+      "layout_id": "vm1-fc1d9899230014f500aa4e1e51115213e80ddb8217dad577dbf29ab700efb0e9",
+      "layout_family_id": "1a17a7f327e503e21c99ae72bbf0c0d9e33d821850de0e2da01adabe1fec6f88",
+      "seed": 60251,
+      "budget": 16,
+      "difficulty": "sealed",
+      "feasibility": false,
+      "feedback_policy": "F0",
+      "objective": "O0",
+      "interface": "R0",
+      "protocol_hash": "e89e1821248884649b55ad3655ef0b2ef9265e54bb3a35831bcd9228e9357746"
+    },
+    {
+      "experiment_id": "phase10e-benchmark",
+      "session_id": "benchmark-Granite-dungeon-60266",
+      "cohort": "benchmark",
+      "model_id": "Granite",
+      "model_checksum": "771c588a49607f274a2bba3185733607ebe6f74b996ab90e2d6bee0d98bcec52",
+      "game": "dungeon",
+      "layout_id": "dungeon-v1-b72ca3f27876a65da3c79816d4ed6dd269e7755ba67aca5efbec800e92e07ca7",
+      "layout_family_id": "eda9db2ddb3093272dc58fa8a45516ded98e2f018ffc86c657d378173c7299ed",
+      "seed": 60266,
+      "budget": 32,
+      "difficulty": "tight",
+      "feasibility": false,
+      "feedback_policy": "F0",
+      "objective": "O0",
+      "interface": "R0",
+      "protocol_hash": "e89e1821248884649b55ad3655ef0b2ef9265e54bb3a35831bcd9228e9357746"
+    },
+    {
+      "experiment_id": "phase10e-benchmark",
+      "session_id": "benchmark-Granite-puzzle-60281",
+      "cohort": "benchmark",
+      "model_id": "Granite",
+      "model_checksum": "771c588a49607f274a2bba3185733607ebe6f74b996ab90e2d6bee0d98bcec52",
+      "game": "puzzle",
+      "layout_id": "puzzle-v1-dccefe520451729801bab64f4efdbf39fea15bccf3bd4b34fc9b2b3f0ca2a54b",
+      "layout_family_id": "4083f00cff0041f4d736a5c489c8796f8a464275941d335bcd6fc6edfa09675f",
+      "seed": 60281,
+      "budget": 64,
+      "difficulty": "easy",
+      "feasibility": true,
+      "feedback_policy": "F0",
+      "objective": "O0",
+      "interface": "R0",
+      "protocol_hash": "e89e1821248884649b55ad3655ef0b2ef9265e54bb3a35831bcd9228e9357746"
+    }
+  ]
+}

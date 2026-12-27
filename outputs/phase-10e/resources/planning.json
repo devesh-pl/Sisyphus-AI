@@ -1,0 +1,2090 @@
+{
+  "seed": 813405,
+  "replicates": 5000,
+  "scenarios": [
+    {
+      "layouts": 60,
+      "models": 3,
+      "assumed_rate": 0,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 0.0,
+      "event_probabilities": {
+        "0": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 60,
+      "models": 3,
+      "assumed_rate": 0.005,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 0.721,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.5334,
+          "monte_carlo_se": 0.007055273772150873
+        },
+        "30": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 60,
+      "models": 3,
+      "assumed_rate": 0.01,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 1.4046,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.2876,
+          "monte_carlo_se": 0.006401347358173903
+        },
+        "30": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 60,
+      "models": 3,
+      "assumed_rate": 0.02,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 2.884,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0832,
+          "monte_carlo_se": 0.003905835634022507
+        },
+        "30": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 60,
+      "models": 3,
+      "assumed_rate": 0.05,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 7.1872,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0014,
+          "monte_carlo_se": 0.0005287797272967262
+        },
+        "30": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 60,
+      "models": 3,
+      "assumed_rate": 0.1,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 14.3742,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 0.0006,
+          "monte_carlo_se": 0.00034630622287218577
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 60,
+      "models": 3,
+      "assumed_rate": 0.15,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 21.698,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 0.062,
+          "monte_carlo_se": 0.003410454515163631
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 60,
+      "models": 3,
+      "assumed_rate": 0.2,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 28.8312,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 0.445,
+          "monte_carlo_se": 0.007028157653325657
+        },
+        "50": {
+          "probability": 0.0002,
+          "monte_carlo_se": 0.00019997999899989998
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 60,
+      "models": 4,
+      "assumed_rate": 0,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 0.0,
+      "event_probabilities": {
+        "0": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 60,
+      "models": 4,
+      "assumed_rate": 0.005,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 0.9624,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.4604,
+          "monte_carlo_se": 0.007048855793673183
+        },
+        "30": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 60,
+      "models": 4,
+      "assumed_rate": 0.01,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 1.9544,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.2092,
+          "monte_carlo_se": 0.0057521362988023845
+        },
+        "30": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 60,
+      "models": 4,
+      "assumed_rate": 0.02,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 3.762,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.043,
+          "monte_carlo_se": 0.0028688325151531584
+        },
+        "30": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 60,
+      "models": 4,
+      "assumed_rate": 0.05,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 9.6464,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0002,
+          "monte_carlo_se": 0.00019997999899989998
+        },
+        "30": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 60,
+      "models": 4,
+      "assumed_rate": 0.1,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 19.2118,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 0.035,
+          "monte_carlo_se": 0.002599038283673405
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 60,
+      "models": 4,
+      "assumed_rate": 0.15,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 28.7784,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 0.4336,
+          "monte_carlo_se": 0.007008438342455472
+        },
+        "50": {
+          "probability": 0.0016,
+          "monte_carlo_se": 0.0005652326954449822
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 60,
+      "models": 4,
+      "assumed_rate": 0.2,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 38.4948,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 0.9114,
+          "monte_carlo_se": 0.0040187072548271046
+        },
+        "50": {
+          "probability": 0.053,
+          "monte_carlo_se": 0.003168311853337673
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 120,
+      "models": 3,
+      "assumed_rate": 0,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 0.0,
+      "event_probabilities": {
+        "0": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 120,
+      "models": 3,
+      "assumed_rate": 0.005,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 1.4396,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.2824,
+          "monte_carlo_se": 0.0063663213867978736
+        },
+        "30": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 120,
+      "models": 3,
+      "assumed_rate": 0.01,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 2.881,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0844,
+          "monte_carlo_se": 0.00393132649369141
+        },
+        "30": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 120,
+      "models": 3,
+      "assumed_rate": 0.02,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 5.7454,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.007,
+          "monte_carlo_se": 0.0011790674280973078
+        },
+        "30": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 120,
+      "models": 3,
+      "assumed_rate": 0.05,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 14.3502,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 0.0004,
+          "monte_carlo_se": 0.00028278613827413816
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 120,
+      "models": 3,
+      "assumed_rate": 0.1,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 28.8644,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 0.4356,
+          "monte_carlo_se": 0.007012169992234929
+        },
+        "50": {
+          "probability": 0.0002,
+          "monte_carlo_se": 0.00019997999899989998
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 120,
+      "models": 3,
+      "assumed_rate": 0.15,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 43.099,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 0.9828,
+          "monte_carlo_se": 0.0018387038913321523
+        },
+        "50": {
+          "probability": 0.1804,
+          "monte_carlo_se": 0.005437937844440666
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 120,
+      "models": 3,
+      "assumed_rate": 0.2,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 57.497,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.8434,
+          "monte_carlo_se": 0.005139580527630635
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 120,
+      "models": 4,
+      "assumed_rate": 0,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 0.0,
+      "event_probabilities": {
+        "0": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 120,
+      "models": 4,
+      "assumed_rate": 0.005,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 1.9534,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.2102,
+          "monte_carlo_se": 0.005762221099541392
+        },
+        "30": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 120,
+      "models": 4,
+      "assumed_rate": 0.01,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 3.8326,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0424,
+          "monte_carlo_se": 0.0028496399772602854
+        },
+        "30": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 120,
+      "models": 4,
+      "assumed_rate": 0.02,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 7.693,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0028,
+          "monte_carlo_se": 0.0007472830788931326
+        },
+        "30": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 120,
+      "models": 4,
+      "assumed_rate": 0.05,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 19.0832,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 0.0338,
+          "monte_carlo_se": 0.002555682296374101
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 120,
+      "models": 4,
+      "assumed_rate": 0.1,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 38.4176,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 0.8934,
+          "monte_carlo_se": 0.004364319878285734
+        },
+        "50": {
+          "probability": 0.0644,
+          "monte_carlo_se": 0.003471387042667527
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 120,
+      "models": 4,
+      "assumed_rate": 0.15,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 57.6234,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 0.9998,
+          "monte_carlo_se": 0.00019997999899988897
+        },
+        "50": {
+          "probability": 0.8254,
+          "monte_carlo_se": 0.00536870263657804
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 120,
+      "models": 4,
+      "assumed_rate": 0.2,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 76.678,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.998,
+          "monte_carlo_se": 0.0006318227599572528
+        },
+        "100": {
+          "probability": 0.0116,
+          "monte_carlo_se": 0.0015142945552302563
+        }
+      }
+    },
+    {
+      "layouts": 180,
+      "models": 3,
+      "assumed_rate": 0,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 0.0,
+      "event_probabilities": {
+        "0": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 180,
+      "models": 3,
+      "assumed_rate": 0.005,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 2.0732,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.168,
+          "monte_carlo_se": 0.005287267725394658
+        },
+        "30": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 180,
+      "models": 3,
+      "assumed_rate": 0.01,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 4.3066,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0274,
+          "monte_carlo_se": 0.002308646356634121
+        },
+        "30": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 180,
+      "models": 3,
+      "assumed_rate": 0.02,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 8.6924,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0002,
+          "monte_carlo_se": 0.00019997999899989998
+        },
+        "30": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 180,
+      "models": 3,
+      "assumed_rate": 0.05,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 21.6198,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 0.074,
+          "monte_carlo_se": 0.003701999459751446
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 180,
+      "models": 3,
+      "assumed_rate": 0.1,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 43.1084,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 0.9738,
+          "monte_carlo_se": 0.0022589183252167398
+        },
+        "50": {
+          "probability": 0.1918,
+          "monte_carlo_se": 0.005567993534479005
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 180,
+      "models": 3,
+      "assumed_rate": 0.15,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 64.6336,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.969,
+          "monte_carlo_se": 0.0024510813939973525
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 180,
+      "models": 3,
+      "assumed_rate": 0.2,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 86.5466,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.1012,
+          "monte_carlo_se": 0.00426517432234604
+        }
+      }
+    },
+    {
+      "layouts": 180,
+      "models": 4,
+      "assumed_rate": 0,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 0.0,
+      "event_probabilities": {
+        "0": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 180,
+      "models": 4,
+      "assumed_rate": 0.005,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 2.8672,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.1036,
+          "monte_carlo_se": 0.004309687691701105
+        },
+        "30": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 180,
+      "models": 4,
+      "assumed_rate": 0.01,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 5.7272,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0076,
+          "monte_carlo_se": 0.0012281889105508158
+        },
+        "30": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 180,
+      "models": 4,
+      "assumed_rate": 0.02,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 11.5196,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 0.0002,
+          "monte_carlo_se": 0.00019997999899989998
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 180,
+      "models": 4,
+      "assumed_rate": 0.05,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 28.821,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 0.4384,
+          "monte_carlo_se": 0.007017199441372605
+        },
+        "50": {
+          "probability": 0.0022,
+          "monte_carlo_se": 0.0006625948988635515
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 180,
+      "models": 4,
+      "assumed_rate": 0.1,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 57.3294,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 0.9998,
+          "monte_carlo_se": 0.00019997999899988897
+        },
+        "50": {
+          "probability": 0.8178,
+          "monte_carlo_se": 0.00545899551199669
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 180,
+      "models": 4,
+      "assumed_rate": 0.15,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 86.5218,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.1122,
+          "monte_carlo_se": 0.004463432759659319
+        }
+      }
+    },
+    {
+      "layouts": 180,
+      "models": 4,
+      "assumed_rate": 0.2,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 115.317,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.916,
+          "monte_carlo_se": 0.0039228561023825475
+        }
+      }
+    },
+    {
+      "layouts": 240,
+      "models": 3,
+      "assumed_rate": 0,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 0.0,
+      "event_probabilities": {
+        "0": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 240,
+      "models": 3,
+      "assumed_rate": 0.005,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 2.883,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.083,
+          "monte_carlo_se": 0.003901563789046644
+        },
+        "30": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 240,
+      "models": 3,
+      "assumed_rate": 0.01,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 5.7808,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0084,
+          "monte_carlo_se": 0.001290692837200238
+        },
+        "30": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 240,
+      "models": 3,
+      "assumed_rate": 0.02,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 11.5626,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 240,
+      "models": 3,
+      "assumed_rate": 0.05,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 28.7654,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 0.4426,
+          "monte_carlo_se": 0.0070243183299164335
+        },
+        "50": {
+          "probability": 0.001,
+          "monte_carlo_se": 0.0004469899327725402
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 240,
+      "models": 3,
+      "assumed_rate": 0.1,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 57.6526,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.8304,
+          "monte_carlo_se": 0.005307275007006892
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 240,
+      "models": 3,
+      "assumed_rate": 0.15,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 86.4316,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.093,
+          "monte_carlo_se": 0.004107334902342393
+        }
+      }
+    },
+    {
+      "layouts": 240,
+      "models": 3,
+      "assumed_rate": 0.2,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 115.2304,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.9158,
+          "monte_carlo_se": 0.003927094600337508
+        }
+      }
+    },
+    {
+      "layouts": 240,
+      "models": 4,
+      "assumed_rate": 0,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 0.0,
+      "event_probabilities": {
+        "0": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 240,
+      "models": 4,
+      "assumed_rate": 0.005,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 3.8316,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0486,
+          "monte_carlo_se": 0.0030409879973455995
+        },
+        "30": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 240,
+      "models": 4,
+      "assumed_rate": 0.01,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 7.6634,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0016,
+          "monte_carlo_se": 0.0005652326954449822
+        },
+        "30": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 240,
+      "models": 4,
+      "assumed_rate": 0.02,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 15.3506,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 0.0038,
+          "monte_carlo_se": 0.0008701218305501822
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 240,
+      "models": 4,
+      "assumed_rate": 0.05,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 38.2254,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 0.8832,
+          "monte_carlo_se": 0.004542196825325825
+        },
+        "50": {
+          "probability": 0.0668,
+          "monte_carlo_se": 0.0035309420839203806
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 240,
+      "models": 4,
+      "assumed_rate": 0.1,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 76.8174,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.9976,
+          "monte_carlo_se": 0.0006919884392097831
+        },
+        "100": {
+          "probability": 0.014,
+          "monte_carlo_se": 0.0016615655268450895
+        }
+      }
+    },
+    {
+      "layouts": 240,
+      "models": 4,
+      "assumed_rate": 0.15,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 115.1468,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.9062,
+          "monte_carlo_se": 0.004123143461001569
+        }
+      }
+    },
+    {
+      "layouts": 240,
+      "models": 4,
+      "assumed_rate": 0.2,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 153.809,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 300,
+      "models": 3,
+      "assumed_rate": 0,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 0.0,
+      "event_probabilities": {
+        "0": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 300,
+      "models": 3,
+      "assumed_rate": 0.005,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 3.6316,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0478,
+          "monte_carlo_se": 0.003017123133052412
+        },
+        "30": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 300,
+      "models": 3,
+      "assumed_rate": 0.01,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 7.2076,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0022,
+          "monte_carlo_se": 0.0006625948988635515
+        },
+        "30": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 300,
+      "models": 3,
+      "assumed_rate": 0.02,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 14.4344,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 0.0006,
+          "monte_carlo_se": 0.00034630622287218577
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 300,
+      "models": 3,
+      "assumed_rate": 0.05,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 36.1262,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 0.8336,
+          "monte_carlo_se": 0.005267087240591331
+        },
+        "50": {
+          "probability": 0.0336,
+          "monte_carlo_se": 0.002548373598984262
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 300,
+      "models": 3,
+      "assumed_rate": 0.1,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 72.0256,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.9938,
+          "monte_carlo_se": 0.0011100954913880142
+        },
+        "100": {
+          "probability": 0.0038,
+          "monte_carlo_se": 0.0008701218305501822
+        }
+      }
+    },
+    {
+      "layouts": 300,
+      "models": 3,
+      "assumed_rate": 0.15,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 107.8874,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.7704,
+          "monte_carlo_se": 0.005947837253994094
+        }
+      }
+    },
+    {
+      "layouts": 300,
+      "models": 3,
+      "assumed_rate": 0.2,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 143.9258,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 300,
+      "models": 4,
+      "assumed_rate": 0,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 0.0,
+      "event_probabilities": {
+        "0": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 300,
+      "models": 4,
+      "assumed_rate": 0.005,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 4.8442,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0198,
+          "monte_carlo_se": 0.001970175626689154
+        },
+        "30": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 300,
+      "models": 4,
+      "assumed_rate": 0.01,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 9.645,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 300,
+      "models": 4,
+      "assumed_rate": 0.02,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 19.1204,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 0.0334,
+          "monte_carlo_se": 0.0025410407316688176
+        },
+        "50": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 300,
+      "models": 4,
+      "assumed_rate": 0.05,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 47.9854,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 0.993,
+          "monte_carlo_se": 0.0011790674280973083
+        },
+        "50": {
+          "probability": 0.4084,
+          "monte_carlo_se": 0.006951394680206268
+        },
+        "100": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 300,
+      "models": 4,
+      "assumed_rate": 0.1,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 95.9768,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 0.3726,
+          "monte_carlo_se": 0.0068376785534273255
+        }
+      }
+    },
+    {
+      "layouts": 300,
+      "models": 4,
+      "assumed_rate": 0.15,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 144.0674,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    },
+    {
+      "layouts": 300,
+      "models": 4,
+      "assumed_rate": 0.2,
+      "icc": 0.2,
+      "assumed_opportunity": 0.8,
+      "mean_events": 191.6068,
+      "event_probabilities": {
+        "0": {
+          "probability": 0.0,
+          "monte_carlo_se": 0.0
+        },
+        "30": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "50": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        },
+        "100": {
+          "probability": 1.0,
+          "monte_carlo_se": 0.0
+        }
+      }
+    }
+  ],
+  "upper_action_workload": 226800,
+  "budget_saturation_inference_hours": 32.05871694519514,
+  "expected_by_cutoff": 1134,
+  "forecast_assumption": "Budget saturation, measured request speed. Startup, outcome mix and solver validation alter actual throughput."
+}

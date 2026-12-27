@@ -1,0 +1,14 @@
+{
+  "start": "6d91c5c0ce12855829d662d5d9b162407ba0cea2",
+  "archive_files": 549,
+  "prior_sessions": 84,
+  "actions": 1578,
+  "calls": 1578,
+  "outcomes": {
+    "budget": 61,
+    "leave": 14,
+    "victory": 9
+  },
+  "diagnostic_calls": 376,
+  "corrected_phase10c_requests": 644
+}

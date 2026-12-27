@@ -34,3 +34,11 @@ outputs/phase-10c/datasets/forecast.json
 outputs/phase-10d/**/*.pending
 outputs/phase-10d/**/*.tmp
 outputs/phase-10d/datasets/prospective.json
+
+# Phase 10E local durable traces, live indexes, checkpoints and operational logs.
+outputs/phase-10e/checkpoints/
+outputs/phase-10e/smoke-checkpoints/
+outputs/phase-10e/benchmark-checkpoints/
+outputs/phase-10e/evidence/
+outputs/phase-10e/diagnostic-traces/
+outputs/phase-10e/counterfactual-traces/

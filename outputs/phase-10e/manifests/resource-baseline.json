@@ -1,0 +1,16 @@
+{
+  "authorized_start": 1798357453.936168,
+  "deadline": 1798393453.936168,
+  "repository_bytes": 3452534784,
+  "git_bytes": 27148288,
+  "model_bytes": 2844872704,
+  "data_bytes": 2870763520,
+  "outputs_bytes": 122105856,
+  "build_bytes": 315392,
+  "free_bytes": 53756780544,
+  "cache_bytes": {
+    "/Users/lakshminarayanapacha/Library/Caches/huggingface": 0,
+    "/Users/lakshminarayanapacha/Downloads/Sisyphus-AI/.pytest_cache": 32768,
+    "/Users/lakshminarayanapacha/Downloads/Sisyphus-AI/.venv": 249765888
+  }
+}

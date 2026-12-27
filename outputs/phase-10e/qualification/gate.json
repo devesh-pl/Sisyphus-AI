@@ -1,0 +1,38 @@
+{
+  "Qwen": {
+    "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+    "qualified": true,
+    "requests": 16,
+    "accepted": 16,
+    "mean_seconds": 0.4123803878119361,
+    "sampled_rss": 1351041024,
+    "fixture_count": 6,
+    "reason": null,
+    "runtime": "llama.cpp 1.0.0"
+  },
+  "SmolLM2": {
+    "file": "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
+    "sha256": "77665ea4815999596525c636fbeb56ba8b080b46ae85efef4f0d986a139834d7",
+    "qualified": true,
+    "requests": 12,
+    "accepted": 12,
+    "mean_seconds": 0.5484197604176492,
+    "sampled_rss": 1628536832,
+    "fixture_count": 6,
+    "reason": null,
+    "runtime": "llama.cpp 1.0.0"
+  },
+  "Granite": {
+    "file": "granite-4.0-350m-Q4_K_M.gguf",
+    "sha256": "771c588a49607f274a2bba3185733607ebe6f74b996ab90e2d6bee0d98bcec52",
+    "qualified": true,
+    "requests": 14,
+    "accepted": 14,
+    "mean_seconds": 0.1469291964999034,
+    "sampled_rss": 455131136,
+    "fixture_count": 6,
+    "reason": null,
+    "runtime": "llama.cpp 1.0.0"
+  }
+}

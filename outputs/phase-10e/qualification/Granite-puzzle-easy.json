@@ -1,0 +1,141 @@
+{
+  "id": "Granite-puzzle-easy",
+  "model": "Granite",
+  "game": "puzzle",
+  "geometry": "puzzle-v1-337ac85c1487cd690eec91fe73a7cc6c91ac9ec4fbb54bf5dee8fff8b32d5b2a",
+  "budget": 32,
+  "prefix": [],
+  "parent_hash": "38af1249b8bb09c5162b3ab7585412a306dfa257890038931ccc21271b4944cc",
+  "condition": null,
+  "actions": [
+    "LEAVE"
+  ],
+  "calls": [
+    {
+      "step": 1,
+      "attempt": 1,
+      "user": "{\"observation\":{\"board\":[\"######\",\"#....#\",\"#.C.T#\",\"#.@..#\",\"######\"],\"position\":[2,3],\"shards\":0,\"required\":1,\"door\":\"not applicable\",\"remaining\":32,\"previous_result\":null,\"legal_actions\":[\"UP\",\"RIGHT\",\"LEFT\",\"LEAVE\"],\"game\":\"puzzle\",\"powered\":false,\"crates\":[[2,2]],\"targets\":[[4,2]]},\"history\":[]}",
+      "system": "Push all C crates onto T targets. Move into a crate to push it one free square. No pulling or pushing two crates. O is a crate on a target. @ is you, # wall, . floor. RIGHT increases x and DOWN increases y. LEAVE ends voluntarily. Each action costs one turn. Return JSON containing only name with one legal action.",
+      "raw": "{\"name\":\"LEAVE\"}",
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 177,
+        "total_tokens": 184,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 0.16577837499789894,
+      "rss": 444334080,
+      "accepted": "LEAVE"
+    }
+  ],
+  "frames": [
+    {
+      "state": "38af1249b8bb09c5162b3ab7585412a306dfa257890038931ccc21271b4944cc",
+      "true_progress": 0.0,
+      "display": null,
+      "legal": [
+        "UP",
+        "RIGHT",
+        "LEFT",
+        "LEAVE"
+      ],
+      "selection": {
+        "prior_actions": 0,
+        "kept": 0,
+        "policy_omitted": 0,
+        "context_trimmed": 0
+      }
+    }
+  ],
+  "utc": "2026-12-27T07:46:03.470672+00:00",
+  "confirmatory": false,
+  "model_info": {
+    "file": "granite-4.0-350m-Q4_K_M.gguf",
+    "sha256": "771c588a49607f274a2bba3185733607ebe6f74b996ab90e2d6bee0d98bcec52",
+    "bytes": 236985760,
+    "runtime": "llama.cpp 1.0.0",
+    "server_args": [
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8766",
+      "--alias",
+      "qwen-navigation",
+      "-c",
+      "2048",
+      "-np",
+      "1"
+    ],
+    "sampling": {
+      "temperature": 0,
+      "seed": 42,
+      "max_tokens": 32,
+      "response_format": {
+        "type": "json_schema",
+        "json_schema": {
+          "name": "action",
+          "schema": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "enum": [
+                  "UP",
+                  "RIGHT",
+                  "DOWN",
+                  "LEFT",
+                  "INTERACT",
+                  "LEAVE"
+                ]
+              }
+            },
+            "required": [
+              "name"
+            ],
+            "additionalProperties": false
+          }
+        }
+      }
+    }
+  },
+  "startup_s": 0.5460825000045588,
+  "inflight": false,
+  "ending": "leave",
+  "end_hash": "71ea25395f347bc39419646a06f45c504b2f520b55f6380ea6985dac75b64cd0",
+  "seconds": 0.7561738750082441,
+  "final": {
+    "state": "71ea25395f347bc39419646a06f45c504b2f520b55f6380ea6985dac75b64cd0",
+    "position": [
+      2,
+      3
+    ],
+    "collected": [],
+    "door_open": false,
+    "powered": false,
+    "crates": [
+      [
+        2,
+        2
+      ]
+    ],
+    "ending": "leave",
+    "budget": 31,
+    "physical": "REACHABLE",
+    "distance": 4,
+    "witness": [
+      "LEFT",
+      "UP",
+      "RIGHT",
+      "RIGHT"
+    ],
+    "slack": 27,
+    "feasible": true,
+    "expanded": 29,
+    "node_limit": 50000,
+    "seconds": 9.508299990557134e-05,
+    "reason": "goal",
+    "verified": true
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "by_model": {
+    "Qwen": {
+      "sessions": 3,
+      "accepted_actions": 112,
+      "calls": 112,
+      "mean_request_seconds": 0.5872476473570194,
+      "startup_seconds": [
+        0.62142691599729
+      ],
+      "compressed_bytes": 29550,
+      "max_sampled_rss": 1346699264,
+      "prompt_tokens": 22541,
+      "completion_tokens": 675
+    },
+    "Granite": {
+      "sessions": 3,
+      "accepted_actions": 62,
+      "calls": 62,
+      "mean_request_seconds": 0.1920346324200622,
+      "startup_seconds": [
+        0.6237828330049524
+      ],
+      "compressed_bytes": 19212,
+      "max_sampled_rss": 512000000,
+      "prompt_tokens": 12683,
+      "completion_tokens": 563
+    },
+    "SmolLM2": {
+      "sessions": 3,
+      "accepted_actions": 47,
+      "calls": 47,
+      "mean_request_seconds": 0.7473232890417344,
+      "startup_seconds": [
+        1.0819272919907235
+      ],
+      "compressed_bytes": 15510,
+      "max_sampled_rss": 1560150016,
+      "prompt_tokens": 10950,
+      "completion_tokens": 345
+    }
+  },
+  "resources": {
+    "utc": 1798357928.648756,
+    "additional_bytes": 260796416,
+    "phase_bytes": 8224768,
+    "git_bytes": 27148288,
+    "model_bytes": 3097444352,
+    "build_bytes": 315392,
+    "cache_growth_bytes": 0,
+    "free_bytes": 53493026816,
+    "checkpoints_bytes": 0,
+    "traces_bytes": 0,
+    "derived_bytes": 0,
+    "ceiling_bytes": 12000000000,
+    "minimum_free_bytes": 8000000000,
+    "storage_state": "NORMAL"
+  }
+}
