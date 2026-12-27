@@ -1,0 +1,18 @@
+{
+  "Qwen": {
+    "decisions": 66,
+    "calls": 66,
+    "mean_request_seconds": 0.36287033403068286,
+    "startup_seconds": 1.206509943998147,
+    "max_sampled_rss": 1359642624,
+    "bytes": 113608
+  },
+  "SmolLM2": {
+    "decisions": 35,
+    "calls": 35,
+    "mean_request_seconds": 0.4130214773430323,
+    "startup_seconds": 1.0412588193333552,
+    "max_sampled_rss": 1792475136,
+    "bytes": 62409
+  }
+}

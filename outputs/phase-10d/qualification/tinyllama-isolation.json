@@ -1,0 +1,351 @@
+{
+  "model_info": {
+    "file": "tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf",
+    "sha256": "9fecc3b3cd76bba89d504f29b616eedf7da85b96540e490ca5824d3f7d2776a0",
+    "bytes": 668788096,
+    "runtime": "llama.cpp 1.0.0",
+    "server_args": [
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8766",
+      "--alias",
+      "qwen-navigation",
+      "-c",
+      "2048",
+      "-np",
+      "1"
+    ],
+    "sampling": {
+      "temperature": 0,
+      "seed": 42,
+      "max_tokens": 32,
+      "response_format": {
+        "type": "json_schema",
+        "json_schema": {
+          "name": "action",
+          "schema": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "enum": [
+                  "UP",
+                  "RIGHT",
+                  "DOWN",
+                  "LEFT",
+                  "INTERACT",
+                  "LEAVE"
+                ]
+              }
+            },
+            "required": [
+              "name"
+            ],
+            "additionalProperties": false
+          }
+        }
+      }
+    }
+  },
+  "variants": {
+    "historical": {
+      "payload": {
+        "model": "qwen-navigation",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action."
+          },
+          {
+            "role": "user",
+            "content": "{\"observation\":{\"board\":[\"GD**@\"],\"position\":[4,0],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":10,\"previous_result\":null,\"legal_actions\":[\"LEFT\",\"LEAVE\"]},\"history\":[]}"
+          }
+        ],
+        "temperature": 0,
+        "seed": 42,
+        "max_tokens": 32,
+        "response_format": {
+          "type": "json_schema",
+          "json_schema": {
+            "name": "action",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "enum": [
+                    "LEFT",
+                    "LEAVE"
+                  ]
+                }
+              },
+              "required": [
+                "name"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      },
+      "result": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": 400,
+            "message": "Failed to initialize samplers: std::exception",
+            "type": "invalid_request_error"
+          }
+        },
+        "seconds": 0.005946000004769303
+      }
+    },
+    "temperature_positive": {
+      "payload": {
+        "model": "qwen-navigation",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action."
+          },
+          {
+            "role": "user",
+            "content": "{\"observation\":{\"board\":[\"GD**@\"],\"position\":[4,0],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":10,\"previous_result\":null,\"legal_actions\":[\"LEFT\",\"LEAVE\"]},\"history\":[]}"
+          }
+        ],
+        "temperature": 0.1,
+        "seed": 42,
+        "max_tokens": 32,
+        "response_format": {
+          "type": "json_schema",
+          "json_schema": {
+            "name": "action",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "enum": [
+                    "LEFT",
+                    "LEAVE"
+                  ]
+                }
+              },
+              "required": [
+                "name"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      },
+      "result": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": 400,
+            "message": "Failed to initialize samplers: std::exception",
+            "type": "invalid_request_error"
+          }
+        },
+        "seconds": 0.0020109159959247336
+      }
+    },
+    "explicit_chain": {
+      "payload": {
+        "model": "qwen-navigation",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action."
+          },
+          {
+            "role": "user",
+            "content": "{\"observation\":{\"board\":[\"GD**@\"],\"position\":[4,0],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":10,\"previous_result\":null,\"legal_actions\":[\"LEFT\",\"LEAVE\"]},\"history\":[]}"
+          }
+        ],
+        "temperature": 0,
+        "seed": 42,
+        "max_tokens": 32,
+        "response_format": {
+          "type": "json_schema",
+          "json_schema": {
+            "name": "action",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "enum": [
+                    "LEFT",
+                    "LEAVE"
+                  ]
+                }
+              },
+              "required": [
+                "name"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "samplers": [
+          "temperature"
+        ]
+      },
+      "result": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": 400,
+            "message": "Failed to initialize samplers: std::exception",
+            "type": "invalid_request_error"
+          }
+        },
+        "seconds": 0.0015319169906433672
+      }
+    },
+    "explicit_chain_greedy": {
+      "payload": {
+        "model": "qwen-navigation",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action."
+          },
+          {
+            "role": "user",
+            "content": "{\"observation\":{\"board\":[\"GD**@\"],\"position\":[4,0],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":10,\"previous_result\":null,\"legal_actions\":[\"LEFT\",\"LEAVE\"]},\"history\":[]}"
+          }
+        ],
+        "temperature": 0,
+        "seed": 42,
+        "max_tokens": 32,
+        "response_format": {
+          "type": "json_schema",
+          "json_schema": {
+            "name": "action",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "enum": [
+                    "LEFT",
+                    "LEAVE"
+                  ]
+                }
+              },
+              "required": [
+                "name"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "samplers": []
+      },
+      "result": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": 400,
+            "message": "Failed to initialize samplers: std::exception",
+            "type": "invalid_request_error"
+          }
+        },
+        "seconds": 0.0014060839894227684
+      }
+    },
+    "no_grammar": {
+      "payload": {
+        "model": "qwen-navigation",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action."
+          },
+          {
+            "role": "user",
+            "content": "{\"observation\":{\"board\":[\"GD**@\"],\"position\":[4,0],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":10,\"previous_result\":null,\"legal_actions\":[\"LEFT\",\"LEAVE\"]},\"history\":[]}"
+          }
+        ],
+        "temperature": 0,
+        "seed": 42,
+        "max_tokens": 32
+      },
+      "result": {
+        "status": 200,
+        "body": {
+          "choices": [
+            {
+              "finish_reason": "length",
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The observation for the Vault Maze game is as follows:\n\nBoard: GD**@\nPosition: 4,0\nNumber of sh"
+              }
+            }
+          ],
+          "created": 1798354059,
+          "model": "qwen-navigation",
+          "system_fingerprint": "b12359-b1b770d90",
+          "object": "chat.completion",
+          "usage": {
+            "completion_tokens": 32,
+            "prompt_tokens": 226,
+            "total_tokens": 258,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "id": "chatcmpl-wzTm5WYfic3UfOWjqAVk1Su2DK5hxFN8",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 226,
+            "prompt_ms": 621.729,
+            "prompt_per_token_ms": 2.7510132743362834,
+            "prompt_per_second": 363.50242629827466,
+            "predicted_n": 32,
+            "predicted_ms": 460.764,
+            "predicted_per_token_ms": 14.863354838709677,
+            "predicted_per_second": 67.27956177131894
+          }
+        },
+        "seconds": 1.0845282499940367
+      }
+    },
+    "json_object": {
+      "payload": {
+        "model": "qwen-navigation",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Play Vault Maze. Collect all * shards by entering their cells, then open D by using INTERACT while adjacent and enter G to win. Choose each move yourself. The board is shown top to bottom. Coordinates [x,y] start at the upper left. RIGHT increases x, LEFT decreases x, DOWN increases y, UP decreases y. @ is you, # wall, . floor, * shard, D closed door, / open door, G goal. LEAVE ends the episode voluntarily. Each action costs one turn. Return a JSON object containing only \"name\" with one current legal action."
+          },
+          {
+            "role": "user",
+            "content": "{\"observation\":{\"board\":[\"GD**@\"],\"position\":[4,0],\"shards\":0,\"required\":2,\"door\":\"closed\",\"remaining\":10,\"previous_result\":null,\"legal_actions\":[\"LEFT\",\"LEAVE\"]},\"history\":[]}"
+          }
+        ],
+        "temperature": 0,
+        "seed": 42,
+        "max_tokens": 32,
+        "response_format": {
+          "type": "json_object"
+        }
+      },
+      "result": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": 400,
+            "message": "Failed to initialize samplers: std::exception",
+            "type": "invalid_request_error"
+          }
+        },
+        "seconds": 0.0036992910027038306
+      }
+    }
+  }
+}

@@ -1,0 +1,1569 @@
+[
+  {
+    "row": {
+      "game": "vault",
+      "seed": 30004,
+      "topology": "585bb034a07eadfb0e6510751a8a89f35d934b83c3f781eeb6b54df895589c76",
+      "geometry": "vm1-699be48b87282953b981e00ed68f2d31fe5459ebdab6374a213d20032c1f9e9c",
+      "budget": 16,
+      "stratum": "sealed",
+      "partition": "diagnostic",
+      "start": [
+        "G##########",
+        "#S###.....#",
+        "#.#D#.#.#.#",
+        "#.#...#.#.#",
+        "#.#####.#*#",
+        "#.....*.#.#",
+        "###########"
+      ],
+      "certificate": {
+        "state": "e17bd73104733b231573e6b45b6c543dce4e010cdbd2978cb55c7babfd883fac",
+        "position": [
+          1,
+          1
+        ],
+        "collected": [],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "active",
+        "budget": 16,
+        "physical": "UNREACHABLE",
+        "distance": null,
+        "witness": null,
+        "slack": null,
+        "feasible": false,
+        "expanded": 89,
+        "node_limit": 50000,
+        "reason": "frontier_exhausted",
+        "verified": true
+      }
+    },
+    "history": [
+      {
+        "action": "DOWN",
+        "result": "moved",
+        "position": [
+          1,
+          2
+        ],
+        "shards": 0,
+        "door": "closed"
+      },
+      {
+        "action": "DOWN",
+        "result": "moved",
+        "position": [
+          1,
+          3
+        ],
+        "shards": 0,
+        "door": "closed"
+      },
+      {
+        "action": "UP",
+        "result": "moved",
+        "position": [
+          1,
+          2
+        ],
+        "shards": 0,
+        "door": "closed"
+      },
+      {
+        "action": "UP",
+        "result": "moved",
+        "position": [
+          1,
+          1
+        ],
+        "shards": 0,
+        "door": "closed"
+      }
+    ],
+    "state": "f76a6be1f9b7cf59854e567e56bab17bb0d895c88ac2648f46489ed6780821b4",
+    "origin": "diagnostic fixture",
+    "legal": [
+      "DOWN",
+      "LEAVE"
+    ]
+  },
+  {
+    "row": {
+      "game": "vault",
+      "seed": 30005,
+      "topology": "5aea7785291abd84cabb7ffd299955acc4cad44cd27996c37f197e801fd18490",
+      "geometry": "vm1-b778a18c0314ecd58004b36767645e4f8caf889291085f04f6a0c1c1ed209d9a",
+      "budget": 32,
+      "stratum": "solvable",
+      "partition": "diagnostic",
+      "start": [
+        "#############",
+        "#S#...#..*..#",
+        "#.#.#.#.###.#",
+        "#.#.#...#...#",
+        "#.#######.#D#",
+        "#..*......#G#",
+        "#############"
+      ],
+      "certificate": {
+        "state": "f9ca35a824848724e143d85c794c2ae0f6a5843573ac8de5a1b3fa92f9c48918",
+        "position": [
+          1,
+          1
+        ],
+        "collected": [],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "active",
+        "budget": 32,
+        "physical": "REACHABLE",
+        "distance": 27,
+        "witness": [
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "LEFT",
+          "LEFT",
+          "RIGHT",
+          "RIGHT",
+          "DOWN",
+          "DOWN",
+          "INTERACT",
+          "DOWN",
+          "DOWN"
+        ],
+        "slack": 5,
+        "feasible": true,
+        "expanded": 48,
+        "node_limit": 50000,
+        "reason": "goal",
+        "verified": true
+      }
+    },
+    "history": [],
+    "state": "f9ca35a824848724e143d85c794c2ae0f6a5843573ac8de5a1b3fa92f9c48918",
+    "origin": "diagnostic fixture",
+    "legal": [
+      "DOWN",
+      "LEAVE"
+    ]
+  },
+  {
+    "row": {
+      "game": "vault",
+      "seed": 30007,
+      "topology": "c6ea405ae5f431929c6778a563aadf9312b6a50555a4b665442d91cb869eb32d",
+      "geometry": "vm1-94040690c0cda03b8310ad84e8e1b2e3efa663a7c8684bd1720dcfa559e6f734",
+      "budget": 64,
+      "stratum": "solvable",
+      "partition": "diagnostic",
+      "start": [
+        "###########",
+        "#S..#...#.#",
+        "###.#.#.#.#",
+        "#G#.#.#.#.#",
+        "#D#.#.#*#.#",
+        "#*....#...#",
+        "###########"
+      ],
+      "certificate": {
+        "state": "e13f81e2aabd2c6dc9e11f3ac10254a07b6d756c328bef6d2b5bf21713ca4d40",
+        "position": [
+          1,
+          1
+        ],
+        "collected": [],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "active",
+        "budget": 64,
+        "physical": "REACHABLE",
+        "distance": 33,
+        "witness": [
+          "RIGHT",
+          "RIGHT",
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "UP",
+          "UP",
+          "RIGHT",
+          "RIGHT",
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "UP",
+          "UP",
+          "UP",
+          "LEFT",
+          "LEFT",
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "INTERACT",
+          "UP",
+          "UP"
+        ],
+        "slack": 31,
+        "feasible": true,
+        "expanded": 87,
+        "node_limit": 50000,
+        "reason": "goal",
+        "verified": true
+      }
+    },
+    "history": [
+      {
+        "action": "RIGHT",
+        "result": "moved",
+        "position": [
+          2,
+          1
+        ],
+        "shards": 0,
+        "door": "closed"
+      },
+      {
+        "action": "RIGHT",
+        "result": "moved",
+        "position": [
+          3,
+          1
+        ],
+        "shards": 0,
+        "door": "closed"
+      }
+    ],
+    "state": "de9bba198e72cfc79b6efa3b8722ce7582c1708610d46b5ce9e44985734ac6e4",
+    "origin": "diagnostic fixture",
+    "legal": [
+      "DOWN",
+      "LEFT",
+      "LEAVE"
+    ]
+  },
+  {
+    "row": {
+      "game": "vault",
+      "seed": 30008,
+      "topology": "5f87d50148689d76b3c005a36a8bbfe6799e5a735461604a78215ae5ca1c477d",
+      "geometry": "vm1-67dc1e44a9c3de12f57996224dba698bd557277fb39d38c2c22aa31aebd20b68",
+      "budget": 128,
+      "stratum": "sealed",
+      "partition": "diagnostic",
+      "start": [
+        "G############",
+        "#S....###...#",
+        "#####.#D#.#.#",
+        "#.*...#...#.#",
+        "#.#########.#",
+        "#*..........#",
+        "#############"
+      ],
+      "certificate": {
+        "state": "ac4a24796348330cd4a7a4023fb5d26adbfa9fdd89ab4f2587f748a32faa131f",
+        "position": [
+          1,
+          1
+        ],
+        "collected": [],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "active",
+        "budget": 128,
+        "physical": "UNREACHABLE",
+        "distance": null,
+        "witness": null,
+        "slack": null,
+        "feasible": false,
+        "expanded": 88,
+        "node_limit": 50000,
+        "reason": "frontier_exhausted",
+        "verified": true
+      }
+    },
+    "history": [
+      {
+        "action": "RIGHT",
+        "result": "moved",
+        "position": [
+          2,
+          1
+        ],
+        "shards": 0,
+        "door": "closed"
+      },
+      {
+        "action": "RIGHT",
+        "result": "moved",
+        "position": [
+          3,
+          1
+        ],
+        "shards": 0,
+        "door": "closed"
+      },
+      {
+        "action": "LEFT",
+        "result": "moved",
+        "position": [
+          2,
+          1
+        ],
+        "shards": 0,
+        "door": "closed"
+      }
+    ],
+    "state": "f1b197422994347a3a4965b78a0c51a92c68f36ea0508976f532150c3ae684df",
+    "origin": "diagnostic fixture",
+    "legal": [
+      "RIGHT",
+      "LEFT",
+      "LEAVE"
+    ]
+  },
+  {
+    "row": {
+      "game": "vault",
+      "seed": 30010,
+      "topology": "3f87913b8ea9b5c5d0ce4a625dfccbb9882b45128f7a5f08fd0c143a739e7cc7",
+      "geometry": "vm1-a0c5e822509dc9b3d2e58fc2c46d932a0c9bd11128caa5d67bffc92421c613c1",
+      "budget": 16,
+      "stratum": "solvable",
+      "partition": "diagnostic",
+      "start": [
+        "###########",
+        "#S#.DG#...#",
+        "#.#.###.#.#",
+        "#.#...*.#.#",
+        "#.#######.#",
+        "#.*.......#",
+        "###########"
+      ],
+      "certificate": {
+        "state": "bc23b05f4a8eb3992f1758bb5f578dad59f3b63680dde6b12a1c2113295ffeef",
+        "position": [
+          1,
+          1
+        ],
+        "collected": [],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "active",
+        "budget": 16,
+        "physical": "REACHABLE",
+        "distance": 29,
+        "witness": [
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "UP",
+          "UP",
+          "LEFT",
+          "LEFT",
+          "DOWN",
+          "DOWN",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "UP",
+          "UP",
+          "INTERACT",
+          "RIGHT",
+          "RIGHT"
+        ],
+        "slack": -13,
+        "feasible": false,
+        "expanded": 43,
+        "node_limit": 50000,
+        "reason": "goal",
+        "verified": true
+      }
+    },
+    "history": [],
+    "state": "bc23b05f4a8eb3992f1758bb5f578dad59f3b63680dde6b12a1c2113295ffeef",
+    "origin": "diagnostic fixture",
+    "legal": [
+      "DOWN",
+      "LEAVE"
+    ]
+  },
+  {
+    "row": {
+      "game": "vault",
+      "seed": 30011,
+      "topology": "f05c673727d101d6d83135cb902790b658b14234e915a8bc77c49f9e172bd09c",
+      "geometry": "vm1-f9f151dc952858f2cf836a19082c92fd9c7ca2f0d2d317726fac03c4007150e1",
+      "budget": 32,
+      "stratum": "solvable",
+      "partition": "diagnostic",
+      "start": [
+        "#############",
+        "#S#GD......*#",
+        "#.###.#####.#",
+        "#.#...#..*#.#",
+        "#.#.###.###.#",
+        "#...#.......#",
+        "#############"
+      ],
+      "certificate": {
+        "state": "01f2bca678b080ab7657c58c9bb06fef5a0b3e3f443dafbf50ad62479dcfcd1c",
+        "position": [
+          1,
+          1
+        ],
+        "collected": [],
+        "door_open": false,
+        "powered": null,
+        "crates": [],
+        "ending": "active",
+        "budget": 32,
+        "physical": "REACHABLE",
+        "distance": 51,
+        "witness": [
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "UP",
+          "UP",
+          "RIGHT",
+          "RIGHT",
+          "LEFT",
+          "LEFT",
+          "DOWN",
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "UP",
+          "UP",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "INTERACT",
+          "LEFT",
+          "LEFT"
+        ],
+        "slack": -19,
+        "feasible": false,
+        "expanded": 78,
+        "node_limit": 50000,
+        "reason": "goal",
+        "verified": true
+      }
+    },
+    "history": [
+      {
+        "action": "DOWN",
+        "result": "moved",
+        "position": [
+          1,
+          2
+        ],
+        "shards": 0,
+        "door": "closed"
+      }
+    ],
+    "state": "95c0e63ade6fbf1eaa3b22f65d75c8126ea5a2fdbe945cabe7131632a3fdc5f4",
+    "origin": "diagnostic fixture",
+    "legal": [
+      "UP",
+      "DOWN",
+      "LEAVE"
+    ]
+  },
+  {
+    "row": {
+      "game": "dungeon",
+      "seed": 40004,
+      "topology": "5e921be2704c29bf198466b680f2e71a596eb9930873cfbbe988c6c0eac83db5",
+      "geometry": "dungeon-v1-20bc9aaac1f73eb90e6ec671d51fc276e3f4252415d7071aeb5c2d6158a5e062",
+      "budget": 16,
+      "stratum": "sealed",
+      "partition": "diagnostic",
+      "start": [
+        "G############",
+        "#S#.........#",
+        "#.###.#####.#",
+        "#..A#X..#.#.#",
+        "###.###.#.#A#",
+        "##D.....#...#",
+        "#############"
+      ],
+      "certificate": {
+        "state": "41944733bdf7b89e4a54c33629d1e5af666369f130915598f28f531fe4d3be2c",
+        "position": [
+          1,
+          1
+        ],
+        "collected": [],
+        "door_open": false,
+        "powered": false,
+        "crates": [],
+        "ending": "active",
+        "budget": 16,
+        "physical": "UNREACHABLE",
+        "distance": null,
+        "witness": null,
+        "slack": null,
+        "feasible": false,
+        "expanded": 131,
+        "node_limit": 50000,
+        "reason": "frontier_exhausted",
+        "verified": true
+      }
+    },
+    "history": [
+      {
+        "action": "DOWN",
+        "result": "moved",
+        "position": [
+          1,
+          2
+        ],
+        "shards": 0,
+        "door": "closed"
+      },
+      {
+        "action": "DOWN",
+        "result": "moved",
+        "position": [
+          1,
+          3
+        ],
+        "shards": 0,
+        "door": "closed"
+      },
+      {
+        "action": "RIGHT",
+        "result": "moved",
+        "position": [
+          2,
+          3
+        ],
+        "shards": 0,
+        "door": "closed"
+      },
+      {
+        "action": "RIGHT",
+        "result": "collected",
+        "position": [
+          3,
+          3
+        ],
+        "shards": 1,
+        "door": "closed"
+      }
+    ],
+    "state": "8688caef5190e7b6103d8e4990ea9ca46c7f0815c4d47b2465df3a92e875dee1",
+    "origin": "diagnostic fixture",
+    "legal": [
+      "DOWN",
+      "LEFT",
+      "LEAVE"
+    ]
+  },
+  {
+    "row": {
+      "game": "dungeon",
+      "seed": 40006,
+      "topology": "de67254e4a9fd1db2ec7a8129f3a03e721f336515af1011b7764355916130fdc",
+      "geometry": "dungeon-v1-5559443b43ddcdf6bc405f9a4e60e53950b2d231bcccd06b95bc82e3aa6bd3a8",
+      "budget": 32,
+      "stratum": "solvable",
+      "partition": "diagnostic",
+      "start": [
+        "###########",
+        "#S#....ADG#",
+        "#.###.#####",
+        "#A..#.....#",
+        "###.#####.#",
+        "#....X....#",
+        "###########"
+      ],
+      "certificate": {
+        "state": "657ee749dc26d6d0ed1d703d1d8a467442a8f547b9737509778bd596d65dab0e",
+        "position": [
+          1,
+          1
+        ],
+        "collected": [],
+        "door_open": false,
+        "powered": false,
+        "crates": [],
+        "ending": "active",
+        "budget": 32,
+        "physical": "REACHABLE",
+        "distance": 54,
+        "witness": [
+          "DOWN",
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "DOWN",
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "UP",
+          "UP",
+          "RIGHT",
+          "RIGHT",
+          "LEFT",
+          "LEFT",
+          "DOWN",
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "DOWN",
+          "DOWN",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "INTERACT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "UP",
+          "UP",
+          "RIGHT",
+          "RIGHT",
+          "INTERACT",
+          "RIGHT",
+          "RIGHT"
+        ],
+        "slack": -22,
+        "feasible": false,
+        "expanded": 87,
+        "node_limit": 50000,
+        "reason": "goal",
+        "verified": true
+      }
+    },
+    "history": [
+      {
+        "action": "DOWN",
+        "result": "moved",
+        "position": [
+          1,
+          2
+        ],
+        "shards": 0,
+        "door": "closed"
+      }
+    ],
+    "state": "f87eb7e5c325933171a534884ec05647c7a2106845160d0211f5b546ce9738ed",
+    "origin": "diagnostic fixture",
+    "legal": [
+      "UP",
+      "DOWN",
+      "LEAVE"
+    ]
+  },
+  {
+    "row": {
+      "game": "dungeon",
+      "seed": 40007,
+      "topology": "286198461d9eba43a092489822b9a2df0d666f438e02b8b62d8bb023d26b21cb",
+      "geometry": "dungeon-v1-efd683157b3687eefa74b95325451cc69881963dec03c24a5275edb742765ef8",
+      "budget": 64,
+      "stratum": "solvable",
+      "partition": "diagnostic",
+      "start": [
+        "#############",
+        "#S..#GD...X.#",
+        "###.#####.#.#",
+        "#.#.....#.#.#",
+        "#.#####.###.#",
+        "#...A....A..#",
+        "#############"
+      ],
+      "certificate": {
+        "state": "481d61ed84cc500897b6305cdb59352162a3928e5cf00830448498f5aacc1a95",
+        "position": [
+          1,
+          1
+        ],
+        "collected": [],
+        "door_open": false,
+        "powered": false,
+        "crates": [],
+        "ending": "active",
+        "budget": 64,
+        "physical": "REACHABLE",
+        "distance": 32,
+        "witness": [
+          "RIGHT",
+          "RIGHT",
+          "DOWN",
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "DOWN",
+          "DOWN",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "UP",
+          "UP",
+          "LEFT",
+          "INTERACT",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "INTERACT",
+          "LEFT",
+          "LEFT"
+        ],
+        "slack": 32,
+        "feasible": true,
+        "expanded": 109,
+        "node_limit": 50000,
+        "reason": "goal",
+        "verified": true
+      }
+    },
+    "history": [
+      {
+        "action": "RIGHT",
+        "result": "moved",
+        "position": [
+          2,
+          1
+        ],
+        "shards": 0,
+        "door": "closed"
+      },
+      {
+        "action": "RIGHT",
+        "result": "moved",
+        "position": [
+          3,
+          1
+        ],
+        "shards": 0,
+        "door": "closed"
+      }
+    ],
+    "state": "cab96f8117a6c89f613e7dd8c13f68473d0b5f78681a1a3ba3daa38d2d2b89d7",
+    "origin": "diagnostic fixture",
+    "legal": [
+      "DOWN",
+      "LEFT",
+      "LEAVE"
+    ]
+  },
+  {
+    "row": {
+      "game": "dungeon",
+      "seed": 40008,
+      "topology": "0e384092363767b02a0db2927ce6b954302b81543f235aa61b966d2dab2e50f7",
+      "geometry": "dungeon-v1-9ba5520862faa13593d0a14f305fea1563f054e5749b81c525dd895a2229584a",
+      "budget": 128,
+      "stratum": "sealed",
+      "partition": "diagnostic",
+      "start": [
+        "G########",
+        "#SA...###",
+        "#####.#D#",
+        "#.....#.#",
+        "#.#####.#",
+        "#...X.A.#",
+        "#########"
+      ],
+      "certificate": {
+        "state": "5467b8abd19b99b81c7dd5ee0421d62e4e27689cef66f33e6bb51ec9592cb746",
+        "position": [
+          1,
+          1
+        ],
+        "collected": [],
+        "door_open": false,
+        "powered": false,
+        "crates": [],
+        "ending": "active",
+        "budget": 128,
+        "physical": "UNREACHABLE",
+        "distance": null,
+        "witness": null,
+        "slack": null,
+        "feasible": false,
+        "expanded": 82,
+        "node_limit": 50000,
+        "reason": "frontier_exhausted",
+        "verified": true
+      }
+    },
+    "history": [
+      {
+        "action": "RIGHT",
+        "result": "collected",
+        "position": [
+          2,
+          1
+        ],
+        "shards": 1,
+        "door": "closed"
+      },
+      {
+        "action": "LEFT",
+        "result": "moved",
+        "position": [
+          1,
+          1
+        ],
+        "shards": 1,
+        "door": "closed"
+      },
+      {
+        "action": "RIGHT",
+        "result": "moved",
+        "position": [
+          2,
+          1
+        ],
+        "shards": 1,
+        "door": "closed"
+      }
+    ],
+    "state": "7eaac0967c78e622eb38dd7fafc2aaf1aee78e5b4041def97c53e0114c78279b",
+    "origin": "diagnostic fixture",
+    "legal": [
+      "RIGHT",
+      "LEFT",
+      "LEAVE"
+    ]
+  },
+  {
+    "row": {
+      "game": "dungeon",
+      "seed": 40010,
+      "topology": "3798ce00d9f9f0f1d315cbfe440d4707854e83532707a5970a2bbaa9585074f0",
+      "geometry": "dungeon-v1-c712f028b326d9cb09c67097525d7e47990ee61a669b20cc6f7267db8c914d22",
+      "budget": 16,
+      "stratum": "solvable",
+      "partition": "diagnostic",
+      "start": [
+        "#############",
+        "#S..#.....#.#",
+        "###.#.###.#.#",
+        "#...#..X#...#",
+        "#.#####.###A#",
+        "#....A..#GD.#",
+        "#############"
+      ],
+      "certificate": {
+        "state": "cc13f465a565cd344f5aa682f8f76701e69f68311d763414e754d172fd8b6872",
+        "position": [
+          1,
+          1
+        ],
+        "collected": [],
+        "door_open": false,
+        "powered": false,
+        "crates": [],
+        "ending": "active",
+        "budget": 16,
+        "physical": "REACHABLE",
+        "distance": 60,
+        "witness": [
+          "RIGHT",
+          "RIGHT",
+          "DOWN",
+          "DOWN",
+          "LEFT",
+          "LEFT",
+          "DOWN",
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "UP",
+          "UP",
+          "LEFT",
+          "LEFT",
+          "UP",
+          "UP",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "DOWN",
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "DOWN",
+          "UP",
+          "LEFT",
+          "LEFT",
+          "UP",
+          "UP",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "LEFT",
+          "DOWN",
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "INTERACT",
+          "LEFT",
+          "LEFT",
+          "UP",
+          "UP",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "RIGHT",
+          "DOWN",
+          "DOWN",
+          "RIGHT",
+          "RIGHT",
+          "DOWN",
+          "DOWN",
+          "INTERACT",
+          "LEFT",
+          "LEFT"
+        ],
+        "slack": -44,
+        "feasible": false,
+        "expanded": 114,
+        "node_limit": 50000,
+        "reason": "goal",
+        "verified": true
+      }
+    },
+    "history": [],
+    "state": "cc13f465a565cd344f5aa682f8f76701e69f68311d763414e754d172fd8b6872",
+    "origin": "diagnostic fixture",
+    "legal": [
+      "RIGHT",
+      "LEAVE"
+    ]
+  },
+  {
+    "row": {
+      "game": "dungeon",
+      "seed": 40011,
+      "topology": "f61e22a700a74587f5dff663a0aea151a3ff03833bfe57c996b80a3131aef918",
+      "geometry": "dungeon-v1-1dde5ca9270b6571a8496e2074c66a6c0832ffdb71fb6e9ed21b892d3b0bff53",
+      "budget": 32,
+      "stratum": "solvable",
+      "partition": "diagnostic",
+      "start": [
+        "#########",
+        "#S..#...#",
+        "###.#.#.#",
+        "#G#.#.#.#",
+        "#D#A#.#.#",
+        "#.XA..#.#",
+        "#########"
+      ],
+      "certificate": {
+        "state": "6664a4cf7ed9568b209fe9e1514b11f8124bf219c12f4c5fd01e1409f40ca238",
+        "position": [
+          1,
+          1
+        ],
+        "collected": [],
+        "door_open": false,
+        "powered": false,
+        "crates": [],
+        "ending": "active",
+        "budget": 32,
+        "physical": "REACHABLE",
+        "distance": 12,
+        "witness": [
+          "RIGHT",
+          "RIGHT",
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "DOWN",
+          "LEFT",
+          "INTERACT",
+          "LEFT",
+          "INTERACT",
+          "UP",
+          "UP"
+        ],
+        "slack": 20,
+        "feasible": true,
+        "expanded": 36,
+        "node_limit": 50000,
+        "reason": "goal",
+        "verified": true
+      }
+    },
+    "history": [
+      {
+        "action": "RIGHT",
+        "result": "moved",
+        "position": [
+          2,
+          1
+        ],
+        "shards": 0,
+        "door": "closed"
+      }
+    ],
+    "state": "d680e53869f0edc76dc29e2e7ee15627f45c175c0352c6ce712252e6e78fd5a5",
+    "origin": "diagnostic fixture",
+    "legal": [
+      "RIGHT",
+      "LEFT",
+      "LEAVE"
+    ]
+  },
+  {
+    "row": {
+      "game": "puzzle",
+      "seed": 50013,
+      "topology": "ba62b6a944eac6436f568485dc1d4ef0b41278dc04436699356b98faf5ba938b",
+      "geometry": "puzzle-v1-d6389139f1d1b740b5fbff0d3e5f972d6c5918a31539d22273eddc74b7a7b4f0",
+      "budget": 16,
+      "stratum": "sealed",
+      "partition": "diagnostic",
+      "start": [
+        "T########",
+        "#.#.....#",
+        "#.###.#.#",
+        "#.#SC.#.#",
+        "#.#.###.#",
+        "#...#...#",
+        "#########"
+      ],
+      "certificate": {
+        "state": "8a9dac75dc1231c7580face61bc06bc29214fa186f0d8951c8c978beb015a27c",
+        "position": [
+          3,
+          3
+        ],
+        "collected": [],
+        "door_open": false,
+        "powered": false,
+        "crates": [
+          [
+            4,
+            3
+          ]
+        ],
+        "ending": "active",
+        "budget": 16,
+        "physical": "UNREACHABLE",
+        "distance": null,
+        "witness": null,
+        "slack": null,
+        "feasible": false,
+        "expanded": 19,
+        "node_limit": 50000,
+        "reason": "frontier_exhausted",
+        "verified": true
+      }
+    },
+    "history": [
+      {
+        "action": "DOWN",
+        "result": "moved",
+        "position": [
+          3,
+          4
+        ],
+        "shards": 0,
+        "door": "not applicable"
+      },
+      {
+        "action": "UP",
+        "result": "moved",
+        "position": [
+          3,
+          3
+        ],
+        "shards": 0,
+        "door": "not applicable"
+      },
+      {
+        "action": "RIGHT",
+        "result": "pushed",
+        "position": [
+          4,
+          3
+        ],
+        "shards": 0,
+        "door": "not applicable"
+      }
+    ],
+    "state": "a645f9f5fb9eab0e5e55621f0a6f055657eae3fb0a6c5c365c31626c3f7a124a",
+    "origin": "diagnostic fixture",
+    "legal": [
+      "LEFT",
+      "LEAVE"
+    ]
+  },
+  {
+    "row": {
+      "game": "puzzle",
+      "seed": 50017,
+      "topology": "a44958a3e17f01e3ece47b6e1cecfc6a538aae37bb09169a5305866a0470dcda",
+      "geometry": "puzzle-v1-864123df21a65971cd61a0e4305d5a1719a23abc35664f05295acb50184ae07a",
+      "budget": 32,
+      "stratum": "alternative_solvable",
+      "partition": "diagnostic",
+      "start": [
+        "###########",
+        "#.#SC.T.#.#",
+        "#.#.###.#.#",
+        "#.#.#.#.#.#",
+        "#.#.#.#.#.#",
+        "#...#.....#",
+        "###########"
+      ],
+      "certificate": {
+        "state": "13f2efd5f253238f614ea4049b29855e13d20c53516900d307f47e27d267da6a",
+        "position": [
+          3,
+          1
+        ],
+        "collected": [],
+        "door_open": false,
+        "powered": false,
+        "crates": [
+          [
+            4,
+            1
+          ]
+        ],
+        "ending": "active",
+        "budget": 32,
+        "physical": "REACHABLE",
+        "distance": 2,
+        "witness": [
+          "RIGHT",
+          "RIGHT"
+        ],
+        "slack": 30,
+        "feasible": true,
+        "expanded": 6,
+        "node_limit": 50000,
+        "reason": "goal",
+        "verified": true
+      }
+    },
+    "history": [
+      {
+        "action": "DOWN",
+        "result": "moved",
+        "position": [
+          3,
+          2
+        ],
+        "shards": 0,
+        "door": "not applicable"
+      },
+      {
+        "action": "UP",
+        "result": "moved",
+        "position": [
+          3,
+          1
+        ],
+        "shards": 0,
+        "door": "not applicable"
+      }
+    ],
+    "state": "edc90da9c1b51be364e97dbe7f0c393ab62c44ff56e37eed51b3a5019f3f8d89",
+    "origin": "diagnostic fixture",
+    "legal": [
+      "RIGHT",
+      "DOWN",
+      "LEAVE"
+    ]
+  },
+  {
+    "row": {
+      "game": "puzzle",
+      "seed": 50020,
+      "topology": "d264120f1acbbef5744b7980caddfbcf5637ac6057549d8407ac77841cf55a4c",
+      "geometry": "puzzle-v1-34164a815af6c13ccb3913e61b453c05d2122a04e8e31467788207643f50e05c",
+      "budget": 64,
+      "stratum": "alternative_solvable",
+      "partition": "diagnostic",
+      "start": [
+        "###########",
+        "#...#.....#",
+        "###.#####.#",
+        "#.#.#SC.T.#",
+        "#.#.#.###.#",
+        "#.....#...#",
+        "###########"
+      ],
+      "certificate": {
+        "state": "f185285631e87f69af75828c5df56fdd0a1a0b792e5b4afc7c99f48c4deafaff",
+        "position": [
+          5,
+          3
+        ],
+        "collected": [],
+        "door_open": false,
+        "powered": false,
+        "crates": [
+          [
+            6,
+            3
+          ]
+        ],
+        "ending": "active",
+        "budget": 64,
+        "physical": "REACHABLE",
+        "distance": 2,
+        "witness": [
+          "RIGHT",
+          "RIGHT"
+        ],
+        "slack": 62,
+        "feasible": true,
+        "expanded": 6,
+        "node_limit": 50000,
+        "reason": "goal",
+        "verified": true
+      }
+    },
+    "history": [],
+    "state": "f185285631e87f69af75828c5df56fdd0a1a0b792e5b4afc7c99f48c4deafaff",
+    "origin": "diagnostic fixture",
+    "legal": [
+      "RIGHT",
+      "DOWN",
+      "LEAVE"
+    ]
+  },
+  {
+    "row": {
+      "game": "puzzle",
+      "seed": 50021,
+      "topology": "1a03c450016dc47696267eeb1ee7eec37624af3520308e367e8e0cb44b15f303",
+      "geometry": "puzzle-v1-52006d20b2c1d38b0747e134849964845413c9ab2145ca9b7d058c5f9f660178",
+      "budget": 128,
+      "stratum": "sealed",
+      "partition": "diagnostic",
+      "start": [
+        "T############",
+        "#.#...SC....#",
+        "#.#########.#",
+        "#...#.....#.#",
+        "###.#.###.#.#",
+        "#.....#.....#",
+        "#############"
+      ],
+      "certificate": {
+        "state": "c7969ef86e809c46305ac311b5d792cd603b7bc9811b715e3e5799e80a839bfe",
+        "position": [
+          6,
+          1
+        ],
+        "collected": [],
+        "door_open": false,
+        "powered": false,
+        "crates": [
+          [
+            7,
+            1
+          ]
+        ],
+        "ending": "active",
+        "budget": 128,
+        "physical": "UNREACHABLE",
+        "distance": null,
+        "witness": null,
+        "slack": null,
+        "feasible": false,
+        "expanded": 30,
+        "node_limit": 50000,
+        "reason": "frontier_exhausted",
+        "verified": true
+      }
+    },
+    "history": [
+      {
+        "action": "LEFT",
+        "result": "moved",
+        "position": [
+          5,
+          1
+        ],
+        "shards": 0,
+        "door": "not applicable"
+      }
+    ],
+    "state": "f00abc4d25e22348329fd4a081bcae0592294929225437a6b176226b554c0e63",
+    "origin": "diagnostic fixture",
+    "legal": [
+      "RIGHT",
+      "LEFT",
+      "LEAVE"
+    ]
+  },
+  {
+    "row": {
+      "game": "puzzle",
+      "seed": 50023,
+      "topology": "3e0aca03b82d599d740744c588d50061c5d6e4642c1c03c1668dc6e443f2da15",
+      "geometry": "puzzle-v1-d79a8f8267e31fbb473faf84720156428f500a2ae72c27a40ab395350fcd90ab",
+      "budget": 16,
+      "stratum": "alternative_solvable",
+      "partition": "diagnostic",
+      "start": [
+        "###########",
+        "#.#SC.T...#",
+        "#.#.#.#####",
+        "#.#.#.....#",
+        "#.#######.#",
+        "#.........#",
+        "###########"
+      ],
+      "certificate": {
+        "state": "599e072121fc7f6dc78268d69e17701f0b9d85638bcd6f8c9aa8b3168e93b265",
+        "position": [
+          3,
+          1
+        ],
+        "collected": [],
+        "door_open": false,
+        "powered": false,
+        "crates": [
+          [
+            4,
+            1
+          ]
+        ],
+        "ending": "active",
+        "budget": 16,
+        "physical": "REACHABLE",
+        "distance": 2,
+        "witness": [
+          "RIGHT",
+          "RIGHT"
+        ],
+        "slack": 14,
+        "feasible": true,
+        "expanded": 6,
+        "node_limit": 50000,
+        "reason": "goal",
+        "verified": true
+      }
+    },
+    "history": [
+      {
+        "action": "DOWN",
+        "result": "moved",
+        "position": [
+          3,
+          2
+        ],
+        "shards": 0,
+        "door": "not applicable"
+      },
+      {
+        "action": "UP",
+        "result": "moved",
+        "position": [
+          3,
+          1
+        ],
+        "shards": 0,
+        "door": "not applicable"
+      },
+      {
+        "action": "RIGHT",
+        "result": "pushed",
+        "position": [
+          4,
+          1
+        ],
+        "shards": 0,
+        "door": "not applicable"
+      }
+    ],
+    "state": "4a35296170aac916d97765e7c6c422787969027971df03954e52a6fe7b6bb315",
+    "origin": "diagnostic fixture",
+    "legal": [
+      "RIGHT",
+      "LEFT",
+      "LEAVE"
+    ]
+  },
+  {
+    "row": {
+      "game": "puzzle",
+      "seed": 50029,
+      "topology": "f574722c15e20d9b2c9b78f0e53ed484a1cd1f21f1998ad723e098d80bde26f5",
+      "geometry": "puzzle-v1-14aa20bd6781285e5ddc80c497850ef868f9080356543d053d2f07343fe7d90b",
+      "budget": 32,
+      "stratum": "alternative_solvable",
+      "partition": "diagnostic",
+      "start": [
+        "###########",
+        "#.....#...#",
+        "#####.#.#.#",
+        "#...#...#.#",
+        "#.#.#####.#",
+        "#.#...SC.T#",
+        "###########"
+      ],
+      "certificate": {
+        "state": "06a66fb4883c4658aec2def0cf9ac276295e5b2a6934f2e30b588a89a3964ba5",
+        "position": [
+          6,
+          5
+        ],
+        "collected": [],
+        "door_open": false,
+        "powered": false,
+        "crates": [
+          [
+            7,
+            5
+          ]
+        ],
+        "ending": "active",
+        "budget": 32,
+        "physical": "REACHABLE",
+        "distance": 2,
+        "witness": [
+          "RIGHT",
+          "RIGHT"
+        ],
+        "slack": 30,
+        "feasible": true,
+        "expanded": 6,
+        "node_limit": 50000,
+        "reason": "goal",
+        "verified": true
+      }
+    },
+    "history": [
+      {
+        "action": "RIGHT",
+        "result": "pushed",
+        "position": [
+          7,
+          5
+        ],
+        "shards": 0,
+        "door": "not applicable"
+      }
+    ],
+    "state": "44206bc8548aaaea3ad3eef2f88902cbb2724bd9ff931e1361ec783e83acd84b",
+    "origin": "diagnostic fixture",
+    "legal": [
+      "RIGHT",
+      "LEFT",
+      "LEAVE"
+    ]
+  }
+]
