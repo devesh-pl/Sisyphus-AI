@@ -204,7 +204,7 @@ def freeze():
     source_paths=[*sorted((ROOT/"experiments/phase10e").glob("*.py")),
                   *[ROOT/p for p in ("experiments/phase10d.py","experiments/phase10c.py","experiments/vault_play.py",
                                     "games/registry.py","games/vault_maze.py","games/chambers.py","agents/maze_observation.py","agents/local.py","solvers/vault_maze.py","solvers/chambers.py")]]
-    config=dict(phase="10E",version=1,baseline=START,engine_sha256=digest(Path(shutil.which('llama-server') or '/opt/homebrew/bin/llama-server')),deadline=baseline["deadline"],authorized_start=baseline["authorized_start"],
+    config=dict(phase="10E",version=2,baseline=START,engine_sha256=digest(Path(shutil.which('llama-server') or '/opt/homebrew/bin/llama-server')),deadline=baseline["deadline"],authorized_start=baseline["authorized_start"],
                 collection_cutoff=baseline["deadline"]-900,models=gate,
                 budgets=BUDGETS,seed=672091,feedback=ARMS,objectives=OBJECTIVES,sampling=SAMPLING,runtime_flags=['-c','2048','-np','1'],memory='last5',
                 protocol_sha256=digest(ROOT/"reports/PHASE_10E_EXPERIMENTAL_PROTOCOL.md"),

@@ -34,7 +34,10 @@ def stop(*_):
 
 
 def check(run,cutoff):
-    if HALT or (run/"paused.json").exists():
+    marker=run/"paused.json"
+    if marker.exists():
+        return base.read(marker)["reason"]
+    if HALT:
         return "RESOURCE_PAUSED"
     if time.time()>=cutoff:
         return "TIME_LIMIT_REACHED"
@@ -318,7 +321,7 @@ def run_worker(run,manifest_path,binary,smoke=False):
             if reason:
                 save(run/"paused.json",dict(utc=time.time(),reason=reason))
             write_status(db,run,manifest,reason)
-        if not smoke and time.time()<cfg["deadline"]-30:
+        if not smoke and reason in (None,"TIME_LIMIT_REACHED") and time.time()<cfg["deadline"]-30:
             from experiments.phase10e.analysis import finalize_analysis
             finalize_analysis(run,manifest,cfg["deadline"]-10)
 

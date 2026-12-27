@@ -42,3 +42,4 @@ outputs/phase-10e/benchmark-checkpoints/
 outputs/phase-10e/evidence/
 outputs/phase-10e/diagnostic-traces/
 outputs/phase-10e/counterfactual-traces/
+outputs/phase-10e/smoke-v2-checkpoints/

@@ -1,0 +1,3 @@
+# Phase 10E protocol amendment 01
+
+Before primary collection, preserve the documented reason in an existing pause marker and suppress post-collection analysis after manual, memory or storage pauses. This prevents a generic pause override and gives intentional pause immediate effect after the last accepted boundary. The original fingerprint and smoke proof remain under the superseded v1 manifest and durability-v1.json. The updated protocol preserves the absolute authorization interval, all 3,780 IDs and their order, three models, layouts, budgets, objective and feedback presentations and stored response policy. A separate v2 native smoke retests recovery before primary activation.

@@ -15,7 +15,7 @@ from experiments.phase10e.store import database, resource_snapshot, status
 
 DOMAIN=f"gui/{os.getuid()}"
 RUN=OUT/"checkpoints"
-SMOKE=OUT/"smoke-checkpoints"
+SMOKE=OUT/"smoke-v2-checkpoints"
 LOCK=OUT/"manifests/full_enrollment.json"
 BASE_LABEL="com.sisyphusai.phase10e"
 
