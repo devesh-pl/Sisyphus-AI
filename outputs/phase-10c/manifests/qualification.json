@@ -1,0 +1,176 @@
+{
+  "Qwen": {
+    "qualified": true,
+    "model_info": {
+      "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+      "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "bytes": 1117320736,
+      "runtime": "llama.cpp 1.0.0",
+      "server_args": [
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "8766",
+        "--alias",
+        "qwen-navigation",
+        "-c",
+        "2048",
+        "-np",
+        "1"
+      ],
+      "sampling": {
+        "temperature": 0,
+        "seed": 42,
+        "max_tokens": 32,
+        "response_format": {
+          "type": "json_schema",
+          "json_schema": {
+            "name": "action",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "enum": [
+                    "UP",
+                    "RIGHT",
+                    "DOWN",
+                    "LEFT",
+                    "INTERACT",
+                    "LEAVE"
+                  ]
+                }
+              },
+              "required": [
+                "name"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    "template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- messages[0]['content'] }}\n    {%- else %}\n        {{- 'You are Qwen, created by Alibaba Cloud. You are a helpful assistant.' }}\n    {%- endif %}\n    {{- \"\\n\\n# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\\n<tool_call>\\n{{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}}\\n</tool_call><|im_end|>\\n\" }}\n{%- else %}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- '<|im_start|>system\\n' + messages[0]['content'] + '<|im_end|>\\n' }}\n    {%- else %}\n        {{- '<|im_start|>system\\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- for message in messages %}\n    {%- if (message.role == \"user\") or (message.role == \"system\" and not loop.first) or (message.role == \"assistant\" and not message.tool_calls) %}\n        {{- '<|im_start|>' + message.role + '\\n' + message.content + '<|im_end|>' + '\\n' }}\n    {%- elif message.role == \"assistant\" %}\n        {{- '<|im_start|>' + message.role }}\n        {%- if message.content %}\n            {{- '\\n' + message.content }}\n        {%- endif %}\n        {%- for tool_call in message.tool_calls %}\n            {%- if tool_call.function is defined %}\n                {%- set tool_call = tool_call.function %}\n            {%- endif %}\n            {{- '\\n<tool_call>\\n{\"name\": \"' }}\n            {{- tool_call.name }}\n            {{- '\", \"arguments\": ' }}\n            {{- tool_call.arguments | tojson }}\n            {{- '}\\n</tool_call>' }}\n        {%- endfor %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if (loop.index0 == 0) or (messages[loop.index0 - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- message.content }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}",
+    "calls": 7,
+    "actions": 7,
+    "invalid": 0,
+    "sampled_rss": 1344962560,
+    "tokens_per_request_second": 15.783431979507023
+  },
+  "SmolLM2": {
+    "qualified": true,
+    "model_info": {
+      "file": "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
+      "sha256": "77665ea4815999596525c636fbeb56ba8b080b46ae85efef4f0d986a139834d7",
+      "bytes": 1055609824,
+      "runtime": "llama.cpp 1.0.0",
+      "server_args": [
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "8766",
+        "--alias",
+        "qwen-navigation",
+        "-c",
+        "2048",
+        "-np",
+        "1"
+      ],
+      "sampling": {
+        "temperature": 0,
+        "seed": 42,
+        "max_tokens": 32,
+        "response_format": {
+          "type": "json_schema",
+          "json_schema": {
+            "name": "action",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "enum": [
+                    "UP",
+                    "RIGHT",
+                    "DOWN",
+                    "LEFT",
+                    "INTERACT",
+                    "LEAVE"
+                  ]
+                }
+              },
+              "required": [
+                "name"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    "template": "{% for message in messages %}{% if loop.first and messages[0]['role'] != 'system' %}{{ '<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n' }}{% endif %}{{'<|im_start|>' + message['role'] + '\n' + message['content'] + '<|im_end|>' + '\n'}}{% endfor %}{% if add_generation_prompt %}{{ '<|im_start|>assistant\n' }}{% endif %}",
+    "calls": 5,
+    "actions": 5,
+    "invalid": 0,
+    "sampled_rss": 1587494912,
+    "tokens_per_request_second": 13.60987100177599
+  },
+  "TinyLlama": {
+    "qualified": false,
+    "model_info": {
+      "file": "tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf",
+      "sha256": "9fecc3b3cd76bba89d504f29b616eedf7da85b96540e490ca5824d3f7d2776a0",
+      "bytes": 668788096,
+      "runtime": "llama.cpp 1.0.0",
+      "server_args": [
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "8766",
+        "--alias",
+        "qwen-navigation",
+        "-c",
+        "2048",
+        "-np",
+        "1"
+      ],
+      "sampling": {
+        "temperature": 0,
+        "seed": 42,
+        "max_tokens": 32,
+        "response_format": {
+          "type": "json_schema",
+          "json_schema": {
+            "name": "action",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "enum": [
+                    "UP",
+                    "RIGHT",
+                    "DOWN",
+                    "LEFT",
+                    "INTERACT",
+                    "LEAVE"
+                  ]
+                }
+              },
+              "required": [
+                "name"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    "template": "{% for message in messages %}\n{% if message['role'] == 'user' %}\n{{ '<|user|>\n' + message['content'] + eos_token }}\n{% elif message['role'] == 'system' %}\n{{ '<|system|>\n' + message['content'] + eos_token }}\n{% elif message['role'] == 'assistant' %}\n{{ '<|assistant|>\n'  + message['content'] + eos_token }}\n{% endif %}\n{% if loop.last and add_generation_prompt %}\n{{ '<|assistant|>' }}\n{% endif %}\n{% endfor %}",
+    "calls": 6,
+    "actions": 0,
+    "invalid": 6,
+    "sampled_rss": 826294272,
+    "tokens_per_request_second": 0.0
+  }
+}
