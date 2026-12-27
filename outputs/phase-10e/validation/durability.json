@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "original_worker": 32947,
+  "restarted_worker": 33069,
+  "checkpoint_actions_before_kill": 3,
+  "validated": 2,
+  "interrupted": 1,
+  "caffeinate_assertion": "pid 32948(caffeinate): [0x0001765d00018eaf] 00:00:06 PreventUserIdleSystemSleep named: \"caffeinate command-line tool\"",
+  "terminal_detached": true,
+  "launchd_completed": true,
+  "completion": {
+    "utc": 1798371218.379395,
+    "verdict": "FULL_ENROLLMENT_VERIFIED",
+    "counts": {
+      "states": {
+        "VALIDATED": 2
+      },
+      "cohorts": {
+        "smoke/Qwen": {
+          "planned": 2,
+          "validated": 2,
+          "blocked": 0,
+          "accepted_actions": 48
+        }
+      },
+      "current": null,
+      "planned": 2,
+      "validated": 2,
+      "outstanding": 0
+    }
+  },
+  "log": "smoke-v2-checkpoints/launchd.stderr.log"
+}

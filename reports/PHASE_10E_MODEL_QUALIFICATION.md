@@ -1,0 +1,3 @@
+# Phase 10E model qualification
+
+Qwen2.5-1.5B-Instruct, SmolLM2-1.7B-Instruct and IBM Granite 4.0 350M qualified on six local game fixtures each. The gate used genuine accepted action responses, supported structured decoding and sampled RSS. The original Qwen and SmolLM2 files are unchanged. Granite uses the official Q4_K_M GGUF pinned by the source revision and its published LFS hash. Qualification evidence and digests are under outputs/phase-10e/qualification. The previously incompatible TinyLlama configuration remains excluded. [IBM Granite GGUF release](https://huggingface.co/ibm-granite/granite-4.0-350m-GGUF)

@@ -170,3 +170,15 @@ phase10d-reproduce:
 	$(PILOT_PY) experiments.phase10d_predict
 	$(PILOT_PY) experiments.phase10d_report
 	$(PILOT_PY) experiments.phase10d_figures
+
+.PHONY: phase10e-install phase10e-start phase10e-status phase10e-monitor phase10e-logs phase10e-health phase10e-pause phase10e-resume phase10e-stop phase10e-verify phase10e-missing phase10e-reproduce phase10e-uninstall phase10e-resources phase10e-deadline phase10e-storage phase10e-estimate phase10e-audit phase10e-test phase10e-diagnostics
+phase10e-install phase10e-start phase10e-status phase10e-monitor phase10e-logs phase10e-health phase10e-pause phase10e-resume phase10e-stop phase10e-missing phase10e-uninstall phase10e-resources phase10e-deadline phase10e-storage phase10e-estimate:
+	$(PILOT_PY) experiments.phase10e.manage $(@:phase10e-%=%)
+phase10e-verify phase10e-reproduce:
+	$(PILOT_PY) experiments.phase10e.analysis $(@:phase10e-%=%)
+phase10e-audit:
+	$(PILOT_PY) experiments.phase10e.preflight audit
+phase10e-diagnostics:
+	$(PILOT_PY) experiments.phase10e.diagnostics
+phase10e-test:
+	$(UV) run --locked pytest -q tests/test_phase10e.py

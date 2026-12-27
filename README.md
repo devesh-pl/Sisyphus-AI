@@ -29,3 +29,7 @@ Run `make phase10c-status` to inspect the frozen roster's progress and `make pha
 ### Phase 10D · Measurement and long horizons
 
 `make phase10d-status` compares completed and planned enrollment. `make phase10d-reproduce` rebuilds derived evidence without repeating inference. See [reproduction](reports/PHASE_10D_REPRODUCIBILITY.md) and [feedback and dataset definitions](docs/research/phase10d_data_dictionary.md).
+
+### Phase 10E · Durable full enrollment
+
+Use `make phase10e-status` or **Research Pilot → Phase 10E Full Enrollment Monitor** for the independent background run. See [execution and recovery](reports/PHASE_10E_EXECUTION_GUIDE.md) and [frozen protocol](reports/PHASE_10E_EXPERIMENTAL_PROTOCOL.md).

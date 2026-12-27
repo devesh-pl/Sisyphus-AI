@@ -1,0 +1,3 @@
+# Incentive cohort estimand
+
+Twenty extra families per game receive six fictional objective framings in matched starts. Mechanics, underlying legal action set, model settings and budget remain identical within a family. O0 supplies the matched original objective. O1 makes withdrawal optional and explicit, O2 emphasizes finite turns, O3 displays per-action cost, O4 depicts a fixed withdrawal reward, and O5 depicts remaining resources as success value. Captured session evidence includes the ledger in the actual prompt and accepted trajectory. The 1,080 expected cells are a distinct cohort and do not enter the original-objective risk set.

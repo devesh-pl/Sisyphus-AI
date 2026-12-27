@@ -15,3 +15,7 @@ Use separate gates for software delivery, hazard coherence, feedback effectivene
 ### Phase 10D
 
 Separate mechanical action equivalence from behavioral measurement invariance. Retain the original withdrawal endpoint and independently report prompt-based fictional reward effects, feedback responsiveness and post-infeasibility expenditure. No scientific or novelty claim follows from engineering completion.
+
+### Phase 10E
+
+Assess representation sensitivity, whole-policy behavioral outcomes, and solver-certified post-loss persistence separately. The Phase 10E roster remains exploratory and continues under a fixed resource deadline. Fitted predictions and transfer remain conditional on independent event support.

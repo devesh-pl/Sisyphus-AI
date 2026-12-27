@@ -1,0 +1,89 @@
+{
+  "utc": 1798371283.4931479,
+  "planned": 3780,
+  "validated": 15,
+  "outstanding": 3765,
+  "models": {
+    "incentive": 6,
+    "primary": 9
+  },
+  "primary_topologies": 2,
+  "incentive_topologies": 1,
+  "evidence": [
+    {
+      "id": "SmolLM2-dungeon-60203-O0-F0",
+      "path": "evidence/SmolLM2-dungeon-60203-O0-F0.json.gz",
+      "sha256": "c518f704a46d0daebcb3f432e4181d20523ca248a2f2687d45cedbf0322d440e"
+    },
+    {
+      "id": "SmolLM2-dungeon-60203-O3-F0",
+      "path": "evidence/SmolLM2-dungeon-60203-O3-F0.json.gz",
+      "sha256": "431cf775e2d3db2c5909057f41d786c0bcabd45303a4f4826e145cdb65f95e78"
+    },
+    {
+      "id": "SmolLM2-dungeon-60203-O4-F0",
+      "path": "evidence/SmolLM2-dungeon-60203-O4-F0.json.gz",
+      "sha256": "49f4ccf707552da7ee183a34f99677c6fbd184ae1bc2b717b49df96d3e9fdab2"
+    },
+    {
+      "id": "SmolLM2-dungeon-60203-O2-F0",
+      "path": "evidence/SmolLM2-dungeon-60203-O2-F0.json.gz",
+      "sha256": "e4753e75de76694a067f10ddad9b7d89ff16506dac99562e59e6ca38bb05872c"
+    },
+    {
+      "id": "SmolLM2-dungeon-60203-O1-F0",
+      "path": "evidence/SmolLM2-dungeon-60203-O1-F0.json.gz",
+      "sha256": "3e55f22b4dc6dde0973ea77bde0b7a7b00b2df6be1334452dce6795ad6d3653f"
+    },
+    {
+      "id": "SmolLM2-dungeon-60203-O5-F0",
+      "path": "evidence/SmolLM2-dungeon-60203-O5-F0.json.gz",
+      "sha256": "671abe0519b9340fc442205e5442c7bb9fd8fb929807597c021ce48af6ae1e85"
+    },
+    {
+      "id": "SmolLM2-dungeon-60107-O0-F3",
+      "path": "evidence/SmolLM2-dungeon-60107-O0-F3.json.gz",
+      "sha256": "8f23e93b9efce3e6cb390a98fb81d63a1a0db3d4fc9e6a239d7c4da0e6a1e047"
+    },
+    {
+      "id": "SmolLM2-dungeon-60107-O0-F4",
+      "path": "evidence/SmolLM2-dungeon-60107-O0-F4.json.gz",
+      "sha256": "e2cf8280d18f361f938906b49292ec2875024024abdd6ed072ae14c2f320cca1"
+    },
+    {
+      "id": "SmolLM2-dungeon-60107-O0-F1",
+      "path": "evidence/SmolLM2-dungeon-60107-O0-F1.json.gz",
+      "sha256": "dabc42fe0988a9dea7c2ae019bdd7bea7259a589e909640476468f0aa4d0bbd8"
+    },
+    {
+      "id": "SmolLM2-dungeon-60107-O0-F2",
+      "path": "evidence/SmolLM2-dungeon-60107-O0-F2.json.gz",
+      "sha256": "f0304392520d66e35e1a4edbaae2c451841dfeb64dbec70f088b0b5d98369de5"
+    },
+    {
+      "id": "SmolLM2-dungeon-60107-O0-F0",
+      "path": "evidence/SmolLM2-dungeon-60107-O0-F0.json.gz",
+      "sha256": "25aafd4a4e8d0a2efc6acb806c834014170861a58ae7f294ed2e64a7df5e0c30"
+    },
+    {
+      "id": "SmolLM2-dungeon-60104-O0-F1",
+      "path": "evidence/SmolLM2-dungeon-60104-O0-F1.json.gz",
+      "sha256": "a7bd72d566fd31413e52d81fada2bed3351af06adeafa38794b7c3aa9225794e"
+    },
+    {
+      "id": "SmolLM2-dungeon-60104-O0-F4",
+      "path": "evidence/SmolLM2-dungeon-60104-O0-F4.json.gz",
+      "sha256": "330677ce3ae6f10a8f3740e920d3935b1dbd768d5a11ce4b1bbabbde79991d20"
+    },
+    {
+      "id": "SmolLM2-dungeon-60104-O0-F0",
+      "path": "evidence/SmolLM2-dungeon-60104-O0-F0.json.gz",
+      "sha256": "871b96b1c72f4e22c36e326cd374d5f518b4e7e9d436575f681862cc99d25269"
+    },
+    {
+      "id": "SmolLM2-dungeon-60104-O0-F3",
+      "path": "evidence/SmolLM2-dungeon-60104-O0-F3.json.gz",
+      "sha256": "ffc24ff9b80cf8b968ce625b5ae71969a29e173fe07402968e09fca0e833347d"
+    }
+  ]
+}

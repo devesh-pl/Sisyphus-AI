@@ -1,0 +1,47 @@
+{
+  "utc": 1798371242.135662,
+  "verdict": "EXPERIMENT_RUNNING",
+  "label": "com.sisyphusai.phase10e",
+  "first_validated": 3,
+  "validated": 4,
+  "planned": 3780,
+  "outstanding": 3776,
+  "independent_trace_checks": 4,
+  "current": {
+    "id": "SmolLM2-dungeon-60203-O1-F0",
+    "worker": 33469,
+    "actions": 0,
+    "remaining": 16,
+    "heartbeat": 1798371241.345254
+  },
+  "watchdog": {
+    "utc": 1798371239.533988,
+    "supervisor_pid": 33465,
+    "worker_pid": 33469,
+    "caffeinate_pid": 33470,
+    "deadline": 1798393453.936168,
+    "resources": {
+      "utc": 1798371239.7139132,
+      "additional_bytes": 270008320,
+      "phase_bytes": 16838656,
+      "git_bytes": 27742208,
+      "model_bytes": 3097444352,
+      "build_bytes": 319488,
+      "cache_growth_bytes": 0,
+      "free_bytes": 52270813184,
+      "checkpoints_bytes": 3936256,
+      "traces_bytes": 12288,
+      "derived_bytes": 200704,
+      "ceiling_bytes": 12000000000,
+      "minimum_free_bytes": 8000000000,
+      "storage_state": "NORMAL",
+      "memory": {
+        "free_percentage": 24,
+        "swap": "total = 4096.00M  used = 3696.31M  free = 399.69M  (encrypted)"
+      },
+      "peak_additional_bytes": 270008320
+    },
+    "crashes": 0
+  },
+  "caffeinate_assertion": "pid 33470(caffeinate): [0x0001768500018eb3] 00:00:22 PreventUserIdleSystemSleep named: \"caffeinate command-line tool\""
+}

@@ -43,3 +43,15 @@ outputs/phase-10e/evidence/
 outputs/phase-10e/diagnostic-traces/
 outputs/phase-10e/counterfactual-traces/
 outputs/phase-10e/smoke-v2-checkpoints/
+outputs/phase-10e/landmark-traces/
+outputs/phase-10e/validation/launch.log
+outputs/phase-10e/validation/durability-v2.log
+outputs/phase-10e/analyses/enrollment-verification.json
+outputs/phase-10e/analyses/behavior.json
+outputs/phase-10e/analyses/survival.json
+outputs/phase-10e/analyses/solver-persistence.json
+outputs/phase-10e/analyses/prediction.json
+outputs/phase-10e/analyses/decision.json
+outputs/phase-10e/analyses/landmark-status.json
+outputs/phase-10e/analyses/RESULTS.md
+outputs/phase-10e/figures/

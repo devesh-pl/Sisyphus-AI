@@ -23,3 +23,7 @@ The bounded three-game intervention run, competing-risk estimator, grouped evalu
 ## Phase 10D · Measurement and long horizons
 
 The Phase 10D development protocol and experimental results are separate from the proposed full enrollment and from all confirmatory data. See [phase record](phases/10d.md) and [feasibility decision](../reports/PHASE_10D_FEASIBILITY_DECISION.md).
+
+## Phase 10E · Full exploratory enrollment
+
+The locked 3,780-cell roster and ten-hour hard limit are implemented. Consult the local runtime status for observed progress. [Phase scope](phases/10e.md) · [Execution and recovery](../reports/PHASE_10E_EXECUTION_GUIDE.md). No Phase 11 or confirmatory work is authorized by this phase.

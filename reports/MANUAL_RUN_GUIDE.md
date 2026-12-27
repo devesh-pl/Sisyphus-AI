@@ -220,3 +220,7 @@ See PHASE_10B_RESEARCH_REPORT.md for measured landmark risk sets and PHASE_10B_F
 ## Phase 10D
 
 Use the Phase 10D reproduction guide for the read-only dashboard, historical feedback reconciliation, versioned evidence and complete-policy analysis. The new resource and action-representation experiments are exploratory. Full scientific enrollment and empirical predictive validity remain separate gates.
+
+## Phase 10E local supervision
+
+Use the Phase 10E execution guide for native LaunchAgent installation, verified progress, checkpoint and resume, and independent evidence verification. The watchdog enforces a fixed deadline. Closing Sisyphus Lab does not close the user LaunchAgent.

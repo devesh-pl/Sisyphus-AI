@@ -1,0 +1,3 @@
+# Phase 10E feedback and replay schema
+
+Each attempt stores the complete saved public request and its SHA-256, accepted canonical action when present, raw response, transport status, actual send timestamp, selection metadata, and before/after state hashes. The nested feedback record derives truthful and displayed progress from the exact payload, and records policy, eligibility, delivered flag, altered flag, and reason for fallback or omission. A numeric zero is measured delivery. Neutral omission and intermittent off-steps are distinct. Every validated trace replays and checks the request and feedback record. No response or hidden conversation state is reused across cells.

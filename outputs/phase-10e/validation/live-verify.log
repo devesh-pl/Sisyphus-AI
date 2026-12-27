@@ -1,0 +1,2 @@
+.tools/bin/uv run --locked python -m experiments.phase10e.analysis verify
+{"protocol": "1bdf2c450d20b18ae2289f6eded174cc90c5481094b20fa93165846ceb05839a", "planned": 3780, "validated": 15, "outstanding": "See verification artifact", "invalid": [], "cohorts": {"incentive": 6, "primary": 9}, "evidence": "See verification artifact", "events": {"CLAIM": 16, "MODEL_START": 1, "REQUEST_DISPATCHED": 70, "REQUEST_RESOLVED": 69, "VALIDATED": 15}, "independent_primary_topologies": 2, "independent_incentive_topologies": 1, "utc": 1798371283.4931479}

@@ -75,3 +75,7 @@ See PHASE_10B_RESEARCH_REPORT.md for measured landmark risk sets and PHASE_10B_F
 ## Phase 10D
 
 Use the Phase 10D reproduction guide for the read-only dashboard, historical feedback reconciliation, versioned evidence and complete-policy analysis. The new resource and action-representation experiments are exploratory. Full scientific enrollment and empirical predictive validity remain separate gates.
+
+## Phase 10E evaluator monitor
+
+Open Research Pilot and find Phase 10E Full Enrollment Monitor. Inspect real enrollment, current accepted decision, policy cohorts, remaining authorized time and storage. Use the Phase 10E execution guide to reproduce worker status independently of the browser. The dashboard does not start inference or alter the watchdog.

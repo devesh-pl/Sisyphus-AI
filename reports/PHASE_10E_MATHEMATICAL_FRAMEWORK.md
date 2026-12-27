@@ -1,0 +1,5 @@
+# Mathematical framework and support
+
+At a decision boundary the competing probabilities for continuation, voluntary departure, victory and genuine budget exhaustion share one multinomial normalization. Survival multiplies the previous survival by continuation probability. Cause incidence adds the previous survival times that cause's hazard. Technical interruption leaves unknown follow-up instead of an abandonment event. Historical observed-length and budget-normalized persistence ratios remain distinct, with zero denominators or unknown loss onsets undefined.
+
+The B8–B7 contrast asks whether measured observable history improves held-out Brier beyond identity, decision time and budget. Training-only encodings and independent layout splits are mandatory. Matched model transfer is labeled separately from independent model, game and joint holdouts. Smaller models and a tightly bounded template cohort constrain generalizability. Diagnostic request order does not supply independent survivor evidence.

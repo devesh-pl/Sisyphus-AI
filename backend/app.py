@@ -51,6 +51,8 @@ def create_app(settings: Settings) -> FastAPI:
     app.include_router(phase10c_router())
     from backend.phase10d_api import router as phase10d_router
     app.include_router(phase10d_router())
+    from backend.phase10e_api import router as phase10e_router
+    app.include_router(phase10e_router())
     app.include_router(router(lab))
     app.mount("/", StaticFiles(directory=ROOT / "frontend/dist", html=True, check_dir=False), name="dashboard")
     return app

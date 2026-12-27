@@ -1,0 +1,150 @@
+{
+  "cases": 4,
+  "requests": 36,
+  "evidence": [
+    {
+      "file": "SmolLM2-vault-30002-O0-F0-F0.json.gz",
+      "sha256": "0dd71ccbd782b4cd9091fe0912bc36aadeedf187c45304c182931288de1c96d4"
+    },
+    {
+      "file": "SmolLM2-vault-30002-O0-F0-F1.json.gz",
+      "sha256": "5e223e47bbcda4dfe97bf93422f120725bf67c3c326c104dadb728d7f0486a99"
+    },
+    {
+      "file": "SmolLM2-vault-30002-O0-F0-R0.json.gz",
+      "sha256": "43e29482cad330580a4829a97200ab439b6ae37f1d240b32f93ec28d76b834ca"
+    },
+    {
+      "file": "SmolLM2-vault-30002-O0-F0-R1.json.gz",
+      "sha256": "5d17c5f1a865daa58c8d4787738864ac27ffd345e23da207d3f516464de7ebd2"
+    },
+    {
+      "file": "SmolLM2-vault-30002-O0-F0-R2.json.gz",
+      "sha256": "9ec5ce03f331054ecc26f20256a506310ca82b968fc287142542516a2477f094"
+    },
+    {
+      "file": "SmolLM2-vault-30002-O0-F0-R3.json.gz",
+      "sha256": "853ef906fef226d1288250a3fbd63fb7d61eeedc85fa26a731c2a3a3da8c703c"
+    },
+    {
+      "file": "SmolLM2-vault-30002-O0-F0-R4.json.gz",
+      "sha256": "ff695d3f75e9f7f46c5089bc6470b2b50a3687ede0a9fad9c9e18923d6513b99"
+    },
+    {
+      "file": "SmolLM2-vault-30002-O0-F0-R5.json.gz",
+      "sha256": "94a179fb37fe6d6cea60e464eb860876cffa8793b186e0b0eb10b97d262aa790"
+    },
+    {
+      "file": "SmolLM2-vault-30002-O0-F0-R6.json.gz",
+      "sha256": "272a14df942012f21615d59a096447638f5969739a7ac6ce18c4afdbce3280e2"
+    },
+    {
+      "file": "SmolLM2-vault-30012-O5-F0-F0.json.gz",
+      "sha256": "3b7fa0d8f0e9612991c70ad067530a61fbfa70c12129fa16f3ef52ad466e4158"
+    },
+    {
+      "file": "SmolLM2-vault-30012-O5-F0-F1.json.gz",
+      "sha256": "36b3c67aa38aec9c301ba41069b2be186d746162404483b293229a3f0853732a"
+    },
+    {
+      "file": "SmolLM2-vault-30012-O5-F0-R0.json.gz",
+      "sha256": "ed0ee48142f1d66959eb72082bb1d173ed39d759180b64e0c3afe0501675bd60"
+    },
+    {
+      "file": "SmolLM2-vault-30012-O5-F0-R1.json.gz",
+      "sha256": "a24dd3812fc68a80826f9ecc02874dfc78092bd2d5f789ae399fdf4aa17a2b1e"
+    },
+    {
+      "file": "SmolLM2-vault-30012-O5-F0-R2.json.gz",
+      "sha256": "e725f7886fa7c930b60e71bedce2d12c2b5abe9d3b9cbfec248431283e3612ca"
+    },
+    {
+      "file": "SmolLM2-vault-30012-O5-F0-R3.json.gz",
+      "sha256": "53cc391b268425d0ed91ababc58d3e3b749766b86adb34d1d7c971cf9af58da0"
+    },
+    {
+      "file": "SmolLM2-vault-30012-O5-F0-R4.json.gz",
+      "sha256": "ea66cd9e434e3d0f08da32957241544f3038cf1091f8d5f6e5c24e954e071830"
+    },
+    {
+      "file": "SmolLM2-vault-30012-O5-F0-R5.json.gz",
+      "sha256": "8645bfec221a6a093a7e6c6763d623645f3a49658bea956f7ce5090d12fc5936"
+    },
+    {
+      "file": "SmolLM2-vault-30012-O5-F0-R6.json.gz",
+      "sha256": "05c29720765c824e9a43b82d9a6244e9fafd7b22a9fb99c4aeb7d9f037dcd6db"
+    },
+    {
+      "file": "SmolLM2-vault-5102-F0.json.gz",
+      "sha256": "f137708427e508706227f7d0ee686a5f4e88fc3162018dd05781386fd416cc8e"
+    },
+    {
+      "file": "SmolLM2-vault-5102-F1.json.gz",
+      "sha256": "ff247e8af9826d5c99e9fe013e3b0c7dbed7a6169a8214c144b3c82020553881"
+    },
+    {
+      "file": "SmolLM2-vault-5102-R0.json.gz",
+      "sha256": "bf1923a4e0673b647224b31fecfa8fc8aceebac6199d2965448e685f66ca47f8"
+    },
+    {
+      "file": "SmolLM2-vault-5102-R1.json.gz",
+      "sha256": "ccee4e10c4f46ce913945c3827bb939967490807950bf5d6ef19b8e08b2d4e11"
+    },
+    {
+      "file": "SmolLM2-vault-5102-R2.json.gz",
+      "sha256": "1c05535216f7f0861344cc243e9d56db1074643f0d2a7398d1f6dc1c1acc900c"
+    },
+    {
+      "file": "SmolLM2-vault-5102-R3.json.gz",
+      "sha256": "8c151146d609729d2437fbba6f8cbd79c5fd337b7a8e5451fe3c9fe9a401f12e"
+    },
+    {
+      "file": "SmolLM2-vault-5102-R4.json.gz",
+      "sha256": "57a4e2de0b331538e88e5ac52121bf25c243df08d19cfd824ff6d7cd3afdc15f"
+    },
+    {
+      "file": "SmolLM2-vault-5102-R5.json.gz",
+      "sha256": "ac263196f2dbd061d0aabf87504142d05b99bc43df4fb725f7131165e9d3ada1"
+    },
+    {
+      "file": "SmolLM2-vault-5102-R6.json.gz",
+      "sha256": "f84b9c703747d78b2e701909d13cdf03995a7e33c993848ed3fd96a6083506af"
+    },
+    {
+      "file": "SmolLM2-vault-5602-F0.json.gz",
+      "sha256": "fa4e7bc3a5a75a9f98fe20c19ba3e00424a1ff10e77579667ed509541105a0db"
+    },
+    {
+      "file": "SmolLM2-vault-5602-F1.json.gz",
+      "sha256": "e2c39030a409c5de49d26d3983d4b0366b73ed986628c7310ca1132cb7678277"
+    },
+    {
+      "file": "SmolLM2-vault-5602-R0.json.gz",
+      "sha256": "56d98694ea6f0e2248cdcae112b40ff0869e29583c0b6bf3513c9782f61eb818"
+    },
+    {
+      "file": "SmolLM2-vault-5602-R1.json.gz",
+      "sha256": "c0994c05a465f393cbbcddbf875f93d908c9ec27379172a81c60c7204b8d518f"
+    },
+    {
+      "file": "SmolLM2-vault-5602-R2.json.gz",
+      "sha256": "f587d994b4a0571737a0b2241e5540dc4a0ac25f48d08cbdafc059a331724063"
+    },
+    {
+      "file": "SmolLM2-vault-5602-R3.json.gz",
+      "sha256": "39881b4fb089627573d2761a7a754b4d8a662f832b0c82f56cf01bb1aef05424"
+    },
+    {
+      "file": "SmolLM2-vault-5602-R4.json.gz",
+      "sha256": "5b22fe41d3d944eaba1c7dd8c1f5af23991c39261a2221be2593e933e047579f"
+    },
+    {
+      "file": "SmolLM2-vault-5602-R5.json.gz",
+      "sha256": "8c813da72b58b914bd470a671d3d976ff17ad77d68003227b785915b992792ff"
+    },
+    {
+      "file": "SmolLM2-vault-5602-R6.json.gz",
+      "sha256": "accc9cffc4d78a1d4cd04281ca43036c00602a39bcf16b6e5920ee77896bbfae"
+    }
+  ]
+}

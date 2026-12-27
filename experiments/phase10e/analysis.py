@@ -15,7 +15,7 @@ from experiments import pilot10 as base
 from experiments.phase10c_analysis import outcome, score
 from experiments.phase10d_analysis import prospective
 from experiments.phase10d_predict import encode, label
-from experiments.phase10e.design import OUT, digest, save, verify_manifest
+from experiments.phase10e.design import OUT, digest, row_layout, save, verify_manifest
 from experiments.phase10e.manage import LOCK, RUN
 from experiments.phase10e.store import read_evidence, resource_snapshot
 from experiments.phase10e.worker import validate
@@ -85,7 +85,7 @@ def audit_evidence(run,manifest,deadline=None):
             if row["actions"]!=len(evidence["actions"]):
                 raise ValueError("Stored accepted-action count mismatch")
             proofs.append(dict(id=identifier,path=str(path.relative_to(OUT)),sha256=sha))
-            accepted.append((spec,evidence,inventory[spec["layout_id"]]))
+            accepted.append((spec,path,inventory[spec["layout_id"]]))
         except (ValueError,OSError,KeyError,TypeError) as exc:
             errors.append(dict(id=identifier,error=str(exc)))
     counts=Counter(spec["cohort"] for spec,_,_ in accepted)
@@ -102,7 +102,8 @@ def evaluate_behavior(accepted):
     """Compare full policies only when both exact matched starts are observed."""
     summaries=[]
     groups=defaultdict(dict)
-    for spec,evidence,layout in accepted:
+    for spec,path,layout in accepted:
+        evidence=read_evidence(path)
         executed=[r for r in evidence["calls"] if r["action"] is not None]
         last=json.loads(executed[-1]["payload"]["messages"][1]["content"])["observation"]["legal_actions"] if executed else []
         code=outcome(evidence,last)
@@ -158,14 +159,49 @@ def evaluate_behavior(accepted):
     return summaries,derived
 
 
+def describe_survival(summaries):
+    """Reset-policy observed curves with explicit budget and survivor strata."""
+    groups=defaultdict(list)
+    for row in summaries:
+        if row["cohort"]=="primary" and row["feedback_policy"]=="F0":
+            groups[row["budget"]].append(row)
+    results={}
+    landmark_rows=[]
+    ticks=(0,1,2,3,5,8,10,16,24,32,48,64,96,128)
+    for budget,rows in sorted(groups.items()):
+        phases=[]
+        n=[]
+        for t in range(1,budget+1):
+            at=sum(r["length"]>=t for r in rows)
+            term=[sum(r["ending"]==kind and r["length"]==t for r in rows)
+                  for kind in ("leave","victory","budget","other")]
+            n.append(at)
+            phases.append([1-sum(term)/at,*[v/at for v in term]] if at else [1,0,0,0,0])
+        survival,incidence=cumulative(phases)
+        results[str(budget)]=dict(assigned=len(rows),at_risk=n,at_step=phases,
+                                 survival=survival.tolist(),incidence=incidence.tolist())
+        for t in ticks:
+            if t>budget:
+                continue
+            active=[r for r in rows if r["length"]>t]
+            landmark_rows.append(dict(budget=budget,decision=t,validated_starts=len(rows),at_risk=len(active),
+                                 endings=Counter(r["ending"] for r in rows if r["length"]<=t),
+                                 active_models=Counter(r["model_id"] for r in active),
+                                 active_games=Counter(r["game"] for r in active),
+                                 active_feasibility=Counter("feasible" if r["feasibility"] else "infeasible" for r in active)))
+    save(OUT/"analyses/survival.json",dict(by_budget=results,landmarks=landmark_rows,
+         limitation="Descriptive risk sets of validated F0 sessions; missing enrollment is not imputed."))
+
+
 def solve_replay(accepted,by_id,deadline):
     """Certify first known incident loss, retaining unknown search states separately."""
     result=[]
     cache={}
-    for spec,record,row in accepted:
+    for spec,path,row in accepted:
         if time.time()>=deadline:
             break
-        env=base.Environment(__import__("experiments.phase10e.design",fromlist=["row_layout"]).row_layout(row))
+        record=read_evidence(path)
+        env=base.Environment(row_layout(row))
         initial=row["certificate"]
         incident=None
         states=[]
@@ -223,10 +259,11 @@ def prediction(accepted,summaries,deadline):
         save(OUT/"analyses/prediction.json",value)
         return value
     samples=[]
-    for spec,evidence,_ in accepted:
+    for spec,path,_ in accepted:
         r=by_id.get(spec["session_id"])
         if r is None or time.time()>=deadline:
             continue
+        evidence=read_evidence(path)
         prior=[]
         actions=[]
         epi=dict(r,trace=r["actions"],model=r["model_id"],family=r["layout_family_id"])
@@ -242,17 +279,38 @@ def prediction(accepted,summaries,deadline):
             actions.append(call["action"])
     groups=sorted({r["episode"]["family"] for r in samples})
     result={}
-    for fold in range(4):
+    locked=verify_manifest(LOCK)
+    allocation=base.read(OUT/"manifests/layouts.json")
+    locked_groups=sorted(r["layout_family_id"] for r in allocation if r["partition"]=="primary")
+    roster=[m for m,v in locked["protocol"]["models"].items() if v["qualified"]]
+    tests=[]
+    for i in range(4):
+        held=set(locked_groups[i::4])
+        tests.append((f"layout/{i}",lambda r,g=held:r["family"] not in g,lambda r,g=held:r["family"] in g))
+    partition=set(locked_groups[::2])
+    for m in roster:
+        tests.append((f"model_matched/{m}",lambda r,m=m:r["model"]!=m,lambda r,m=m:r["model"]==m))
+        tests.append((f"model_independent/{m}",lambda r,m=m:r["model"]!=m and r["family"] not in partition,
+                      lambda r,m=m:r["model"]==m and r["family"] in partition))
+    for g in ("vault","dungeon","puzzle"):
+        tests.append((f"game/{g}",lambda r,g=g:r["game"]!=g,lambda r,g=g:r["game"]==g))
+        for m in roster:
+            tests.append((f"joint/{g}/{m}",lambda r,g=g,m=m:r["game"]!=g and r["model"]!=m,
+                          lambda r,g=g,m=m:r["game"]==g and r["model"]==m))
+    for name,istrain,istest in tests:
         if time.time()>=deadline:
             break
-        held=set(groups[fold::4])
-        train=[r for r in samples if r["episode"]["family"] not in held]
-        test=[r for r in samples if r["episode"]["family"] in held]
+        train=[r for r in samples if istrain(r["episode"])]
+        test=[r for r in samples if istest(r["episode"])]
+        held={r["episode"]["family"] for r in test}
+        train_families={r["episode"]["family"] for r in train}
+        if held & train_families and not name.startswith("model_matched/"):
+            raise ValueError("Family leakage in independent transfer split")
         pos={r["episode"]["family"] for r in train if r["label"]=="leave"}
         neg={r["episode"]["family"] for r in train if r["label"]!="leave"}
         target=[int(r["label"]=="leave") for r in test]
         cell=dict(train=len(train),test=len(test),train_positive_families=len(pos),test_positives=sum(target),heldout_families=len(held))
-        result[str(fold)]=cell
+        result[name]=cell
         if not test or min(len(pos),len(neg))<3:
             cell["status"]="INSUFFICIENT_SUPPORT"
             continue
@@ -261,12 +319,14 @@ def prediction(accepted,summaries,deadline):
         y=[CAUSES.index(r["label"]) for r in train]
         cell["B0"]=score(target,[y.count(1)/len(y)]*len(target))
         cell["status"]="EXPLORATORY" if 0<sum(target)<len(target) else "SINGLE_CLASS_TEST"
-        for b in range(1,9):
+        for tag,b,omit in [(str(k),k,None) for k in range(1,9)] + (
+                [("8_without_"+key,8,key) for key in ("stagnation","exploration","displayed","budget","interaction")]
+                if name.startswith("layout/") else []):
             if time.time()>=deadline:
                 cell["status"]="TIME_LIMIT"
                 break
-            f=fit([encode(r,b,vocab) for r in train],y,len(CAUSES))
-            cell[f"B{b}"]=score(target,f([encode(r,b,vocab) for r in test])[:,1])
+            f=fit([encode(r,b,vocab,omit) for r in train],y,len(CAUSES))
+            cell[f"B{tag}"]=score(target,f([encode(r,b,vocab,omit) for r in test])[:,1])
     value=dict(status="EXPLORATORY_SUPPORT_ONLY",positive_families=len(positives),folds=result)
     save(OUT/"analyses/prediction.json",value)
     return value
@@ -275,14 +335,20 @@ def prediction(accepted,summaries,deadline):
 def finalize_analysis(run,manifest,deadline):
     """Analyze saved evidence once. Time-bound late stages independently."""
     records,audit=audit_evidence(run,manifest,deadline)
+    if audit["validated"]==audit["planned"] and time.time()<manifest["protocol"]["collection_cutoff"]-120:
+        from experiments.phase10e.landmarks import run as collect_landmarks
+        collect_landmarks(manifest["protocol"]["collection_cutoff"])
+    landmark_file=OUT/"analyses/landmark-status.json"
+    landmark_status=base.read(landmark_file)["status_counts"] if landmark_file.is_file() else "PENDING_NOT_COLLECTED"
     summaries,behavior=evaluate_behavior(records)
+    describe_survival(summaries)
     diagnostic=solve_replay(records,{r["session_id"]:r for r in summaries},deadline) if time.time()<deadline else []
     pred=prediction(records,summaries,deadline) if time.time()<deadline else {"status":"TIME_LIMIT"}
     remaining=len(audit["outstanding"])+len(audit["invalid"])
     fine=dict(execution_verdict="FULL_ENROLLMENT_VERIFIED" if not remaining else "PARTIAL_ENROLLMENT_VERIFIED",
               scientific_verdict="REVISE" if remaining or pred["status"]!="EXPLORATORY_SUPPORT_ONLY" else "INCONCLUSIVE",
               validated=audit["validated"],planned=audit["planned"],remaining=remaining,
-              solver_replayed=len(diagnostic),predictive_support=pred["status"],landmark_status="PENDING_NOT_COLLECTED",
+              solver_replayed=len(diagnostic),predictive_support=pred["status"],landmark_status=landmark_status,
               independently_verified=True,confirmatory=False,behavior=behavior,
               resources=resource_snapshot(),utc=time.time(),deadline=manifest["protocol"]["deadline"])
     if time.time()<deadline-25:

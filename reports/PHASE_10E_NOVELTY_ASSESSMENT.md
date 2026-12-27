@@ -1,0 +1,3 @@
+# Phase 10E novelty assessment
+
+Prior work has measured action-label analogues and order sensitivity in multiple-choice models, and solver-assisted planning in controlled puzzles. Standard discrete competing-risk models already provide survival and cumulative incidence. The candidate contribution here is their joint evaluation on longitudinal autonomous game trajectories, with an independently audited action instrument and verified post-loss expenditure. Priority, model-internal reasons and generalizable intervention effects remain unestablished. [Order and token sensitivity](https://aclanthology.org/2024.findings-acl.333/) · [SokoBench](https://arxiv.org/abs/2601.20856) · [Discrete competing risks](https://doi.org/10.1002/wics.1529)

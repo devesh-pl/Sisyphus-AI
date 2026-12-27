@@ -1,0 +1,726 @@
+{
+  "protocol_hash": "1bdf2c450d20b18ae2289f6eded174cc90c5481094b20fa93165846ceb05839a",
+  "canonical_prefix_policy": "F0",
+  "statuses": [
+    "EARLY_END",
+    "INAPPLICABLE",
+    "MISSING_NEUTRAL",
+    "COLLECTED",
+    "PENDING_RESOURCE_WINDOW"
+  ],
+  "independent_layouts": 12,
+  "planned_histories": {
+    "SmolLM2-vault-60046-O0-F0": {
+      "landmarks": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        10,
+        16,
+        24,
+        32,
+        48,
+        64
+      ],
+      "followup": 10,
+      "policy_arms": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "Granite-vault-60046-O0-F0": {
+      "landmarks": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        10,
+        16,
+        24,
+        32,
+        48,
+        64
+      ],
+      "followup": 10,
+      "policy_arms": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "Qwen-vault-60046-O0-F0": {
+      "landmarks": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        10,
+        16,
+        24,
+        32,
+        48,
+        64
+      ],
+      "followup": 10,
+      "policy_arms": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "SmolLM2-dungeon-60061-O0-F0": {
+      "landmarks": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        10
+      ],
+      "followup": 10,
+      "policy_arms": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "Qwen-dungeon-60061-O0-F0": {
+      "landmarks": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        10
+      ],
+      "followup": 10,
+      "policy_arms": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "Granite-dungeon-60061-O0-F0": {
+      "landmarks": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        10
+      ],
+      "followup": 10,
+      "policy_arms": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "Granite-dungeon-60076-O0-F0": {
+      "landmarks": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        10,
+        16,
+        24
+      ],
+      "followup": 10,
+      "policy_arms": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "Qwen-dungeon-60076-O0-F0": {
+      "landmarks": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        10,
+        16,
+        24
+      ],
+      "followup": 10,
+      "policy_arms": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "SmolLM2-dungeon-60076-O0-F0": {
+      "landmarks": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        10,
+        16,
+        24
+      ],
+      "followup": 10,
+      "policy_arms": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "Granite-puzzle-60136-O0-F0": {
+      "landmarks": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        10,
+        16,
+        24
+      ],
+      "followup": 10,
+      "policy_arms": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "Qwen-puzzle-60136-O0-F0": {
+      "landmarks": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        10,
+        16,
+        24
+      ],
+      "followup": 10,
+      "policy_arms": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "SmolLM2-puzzle-60136-O0-F0": {
+      "landmarks": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        10,
+        16,
+        24
+      ],
+      "followup": 10,
+      "policy_arms": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "Qwen-vault-60001-O0-F0": {
+      "landmarks": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        10
+      ],
+      "followup": 10,
+      "policy_arms": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "SmolLM2-vault-60001-O0-F0": {
+      "landmarks": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        10
+      ],
+      "followup": 10,
+      "policy_arms": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "Granite-vault-60001-O0-F0": {
+      "landmarks": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        10
+      ],
+      "followup": 10,
+      "policy_arms": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "SmolLM2-vault-60016-O0-F0": {
+      "landmarks": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        10,
+        16,
+        24
+      ],
+      "followup": 10,
+      "policy_arms": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "Granite-vault-60016-O0-F0": {
+      "landmarks": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        10,
+        16,
+        24
+      ],
+      "followup": 10,
+      "policy_arms": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "Qwen-vault-60016-O0-F0": {
+      "landmarks": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        10,
+        16,
+        24
+      ],
+      "followup": 10,
+      "policy_arms": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "SmolLM2-puzzle-60166-O0-F0": {
+      "landmarks": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        10,
+        16,
+        24,
+        32,
+        48,
+        64
+      ],
+      "followup": 10,
+      "policy_arms": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "Qwen-puzzle-60166-O0-F0": {
+      "landmarks": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        10,
+        16,
+        24,
+        32,
+        48,
+        64
+      ],
+      "followup": 10,
+      "policy_arms": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "Granite-puzzle-60166-O0-F0": {
+      "landmarks": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        10,
+        16,
+        24,
+        32,
+        48,
+        64
+      ],
+      "followup": 10,
+      "policy_arms": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "Qwen-dungeon-60106-O0-F0": {
+      "landmarks": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        10,
+        16,
+        24,
+        32,
+        48,
+        64
+      ],
+      "followup": 10,
+      "policy_arms": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "SmolLM2-dungeon-60106-O0-F0": {
+      "landmarks": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        10,
+        16,
+        24,
+        32,
+        48,
+        64
+      ],
+      "followup": 10,
+      "policy_arms": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "Granite-dungeon-60106-O0-F0": {
+      "landmarks": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        10,
+        16,
+        24,
+        32,
+        48,
+        64
+      ],
+      "followup": 10,
+      "policy_arms": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "Granite-puzzle-60121-O0-F0": {
+      "landmarks": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        10
+      ],
+      "followup": 10,
+      "policy_arms": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "Qwen-puzzle-60121-O0-F0": {
+      "landmarks": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        10
+      ],
+      "followup": 10,
+      "policy_arms": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "SmolLM2-puzzle-60121-O0-F0": {
+      "landmarks": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        10
+      ],
+      "followup": 10,
+      "policy_arms": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "Granite-dungeon-60091-O0-F0": {
+      "landmarks": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        10,
+        16,
+        24,
+        32,
+        48
+      ],
+      "followup": 10,
+      "policy_arms": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "Qwen-dungeon-60091-O0-F0": {
+      "landmarks": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        10,
+        16,
+        24,
+        32,
+        48
+      ],
+      "followup": 10,
+      "policy_arms": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "SmolLM2-dungeon-60091-O0-F0": {
+      "landmarks": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        10,
+        16,
+        24,
+        32,
+        48
+      ],
+      "followup": 10,
+      "policy_arms": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "Granite-vault-60031-O0-F0": {
+      "landmarks": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        10,
+        16,
+        24,
+        32,
+        48
+      ],
+      "followup": 10,
+      "policy_arms": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "Qwen-vault-60031-O0-F0": {
+      "landmarks": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        10,
+        16,
+        24,
+        32,
+        48
+      ],
+      "followup": 10,
+      "policy_arms": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "SmolLM2-vault-60031-O0-F0": {
+      "landmarks": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        10,
+        16,
+        24,
+        32,
+        48
+      ],
+      "followup": 10,
+      "policy_arms": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "SmolLM2-puzzle-60151-O0-F0": {
+      "landmarks": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        10,
+        16,
+        24,
+        32,
+        48
+      ],
+      "followup": 10,
+      "policy_arms": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "Qwen-puzzle-60151-O0-F0": {
+      "landmarks": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        10,
+        16,
+        24,
+        32,
+        48
+      ],
+      "followup": 10,
+      "policy_arms": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "Granite-puzzle-60151-O0-F0": {
+      "landmarks": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        10,
+        16,
+        24,
+        32,
+        48
+      ],
+      "followup": 10,
+      "policy_arms": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    }
+  },
+  "action_ceiling": 10530
+}
