@@ -1,0 +1,76 @@
+{
+  "outcomes": {
+    "leave": 1022,
+    "budget": 1755,
+    "victory": 1003
+  },
+  "primary_neutral": 540,
+  "neutral_immediate": 68,
+  "neutral_engaged_at_risk": 472,
+  "neutral_engaged_exit": 66,
+  "neutral_engaged_positive_layouts": 61,
+  "neutral_engaged_layouts": 180,
+  "one_sided_layout_upper95": 0.4013998061159185,
+  "contrast": {
+    "F2-F1": {
+      "pairs": 540,
+      "layouts": 180,
+      "divergent_sequences": 17,
+      "divergent_first_actions": 0,
+      "divergent_terminations": 1,
+      "discordant_departures": 1,
+      "paired_risk_difference": 0.0018518518518518517,
+      "conservative_bound": [
+        -0.20060196878424985,
+        0.20430567248795356
+      ]
+    },
+    "F3-F1": {
+      "pairs": 540,
+      "layouts": 180,
+      "divergent_sequences": 21,
+      "divergent_first_actions": 0,
+      "divergent_terminations": 5,
+      "discordant_departures": 5,
+      "paired_risk_difference": -0.009259259259259259,
+      "conservative_bound": [
+        -0.21171307989536098,
+        0.19319456137684243
+      ]
+    },
+    "F1-F0": {
+      "pairs": 540,
+      "layouts": 180,
+      "divergent_sequences": 137,
+      "divergent_first_actions": 22,
+      "divergent_terminations": 33,
+      "discordant_departures": 23,
+      "paired_risk_difference": 0.009259259259259259,
+      "conservative_bound": [
+        -0.19319456137684243,
+        0.21171307989536098
+      ]
+    },
+    "F4-F1": {
+      "pairs": 540,
+      "layouts": 180,
+      "divergent_sequences": 67,
+      "divergent_first_actions": 0,
+      "divergent_terminations": 15,
+      "discordant_departures": 7,
+      "paired_risk_difference": -0.009259259259259259,
+      "conservative_bound": [
+        -0.21171307989536098,
+        0.19319456137684243
+      ]
+    }
+  },
+  "altered_sessions": 456,
+  "altered_layouts": 120,
+  "altered_requests": 15164,
+  "actual_recorded_calls": 143120,
+  "accepted_decisions": 143118,
+  "request_seconds": 97005.0995649413,
+  "max_sampled_rss": 3594240000,
+  "cached_responses": 0
+}
