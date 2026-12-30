@@ -27,3 +27,7 @@ The Phase 10D development protocol and experimental results are separate from th
 ## Phase 10E · Full exploratory enrollment
 
 The locked 3,780-cell roster and ten-hour hard limit are implemented. Consult the local runtime status for observed progress. [Phase scope](phases/10e.md) · [Execution and recovery](../reports/PHASE_10E_EXECUTION_GUIDE.md). No Phase 11 or confirmatory work is authorized by this phase.
+
+### Phase 10E closeout
+
+Original enrollment, independent raw replay, representation collection and landmark collection are complete. The scientific verdict remains **INCONCLUSIVE** and Phase 11 readiness is **REVISE**. See the [final closeout](../reports/PHASE_10E_FINAL_CLOSEOUT_REPORT.md) for evidence, test scope and pending engineering items.

@@ -5,7 +5,7 @@ import math
 import numpy as np
 
 from experiments.phase10c_analysis import score
-from experiments.phase10d_predict import HISTORY
+from experiments.phase10d_analysis import stable_certificate
 from experiments.phase10e.closeout_data import DATA,DERIVED,distribution
 from experiments.phase10e.closeout_predict import PRED, SEED, cluster_interval, evaluate, samples, uncertainty
 from experiments.phase10e.closeout_verify import CLOSE,read,write
@@ -125,7 +125,8 @@ def extra(s):
     eps=read(DERIVED/"solver-persistence.json")["episodes"]
     first={}
     for e in sorted(eps,key=lambda r:r["id"]):
-        first.setdefault(e["category"],e)
+        normalized=e|dict(incident=stable_certificate(e["incident"]))
+        first.setdefault(e["category"],normalized)
     write(DERIVED/"certified-examples.json",dict(rule="Lexicographically first session identifier in each reproduced solver category",examples=first))
 
 

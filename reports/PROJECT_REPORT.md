@@ -59,3 +59,7 @@ See PHASE_10B_RESEARCH_REPORT.md for measured landmark risk sets and PHASE_10B_F
 ## Phase 10D
 
 Use the Phase 10D reproduction guide for the read-only dashboard, historical feedback reconciliation, versioned evidence and complete-policy analysis. The new resource and action-representation experiments are exploratory. Full scientific enrollment and empirical predictive validity remain separate gates.
+
+## Phase 10E final closeout
+
+See [verification, results and decision](PHASE_10E_FINAL_CLOSEOUT_REPORT.md).

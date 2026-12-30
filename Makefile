@@ -174,7 +174,7 @@ phase10d-reproduce:
 .PHONY: phase10e-install phase10e-start phase10e-status phase10e-monitor phase10e-logs phase10e-health phase10e-pause phase10e-resume phase10e-stop phase10e-verify phase10e-missing phase10e-reproduce phase10e-uninstall phase10e-resources phase10e-deadline phase10e-storage phase10e-estimate phase10e-audit phase10e-test phase10e-diagnostics
 phase10e-install phase10e-start phase10e-status phase10e-monitor phase10e-logs phase10e-health phase10e-pause phase10e-resume phase10e-stop phase10e-missing phase10e-uninstall phase10e-resources phase10e-deadline phase10e-storage phase10e-estimate:
 	$(PILOT_PY) experiments.phase10e.manage $(@:phase10e-%=%)
-phase10e-verify phase10e-reproduce:
+phase10e-verify:
 	$(PILOT_PY) experiments.phase10e.analysis $(@:phase10e-%=%)
 phase10e-audit:
 	$(PILOT_PY) experiments.phase10e.preflight audit
@@ -182,3 +182,26 @@ phase10e-diagnostics:
 	$(PILOT_PY) experiments.phase10e.diagnostics
 phase10e-test:
 	$(UV) run --locked pytest -q tests/test_phase10e.py
+
+.PHONY: phase10e-closeout-verify phase10e-closeout-dataset phase10e-closeout-predict phase10e-closeout-interventions phase10e-closeout-figures phase10e-closeout-reproduce phase10e-closeout-test
+phase10e-closeout-verify:
+	$(PILOT_PY) experiments.phase10e.closeout_verify
+phase10e-closeout-dataset:
+	$(PILOT_PY) experiments.phase10e.closeout_data
+phase10e-closeout-predict:
+	$(PILOT_PY) experiments.phase10e.closeout_predict $(ARGS)
+	$(PILOT_PY) experiments.phase10e.closeout_sensitivity
+phase10e-closeout-interventions:
+	$(PILOT_PY) experiments.phase10e.closeout_interventions
+phase10e-closeout-figures:
+	$(PILOT_PY) experiments.phase10e.closeout_figures
+phase10e-closeout-test:
+	$(UV) run --locked pytest -q tests/test_phase10e.py tests/test_phase10e_closeout.py
+phase10e-closeout-reproduce:
+	$(MAKE) phase10e-closeout-verify
+	$(MAKE) phase10e-closeout-dataset
+	$(MAKE) phase10e-closeout-predict ARGS=--force
+	$(MAKE) phase10e-closeout-interventions
+	$(MAKE) phase10e-closeout-figures
+
+phase10e-reproduce: phase10e-closeout-reproduce

@@ -1,4 +1,5 @@
 """Native user LaunchAgent lifecycle and independently queryable progress."""
+from contextlib import closing
 from datetime import datetime, timezone
 import json
 import os
@@ -11,7 +12,7 @@ import time
 
 from experiments import pilot10 as base
 from experiments.phase10e.design import OUT, ROOT, save, verify_manifest
-from experiments.phase10e.store import database, resource_snapshot, status
+from experiments.phase10e.store import resource_snapshot, status
 
 DOMAIN=f"gui/{os.getuid()}"
 RUN=OUT/"checkpoints"
@@ -153,7 +154,8 @@ def report(command):
     if not (RUN/"execution.sqlite").is_file():
         print("Execution database has not been initialized")
         return
-    with database(RUN) as db:
+    from experiments.phase10e.analysis import reader
+    with closing(reader(RUN)) as db:
         if command=="missing":
             for r in db.execute("SELECT id,state FROM cells WHERE state!='VALIDATED' ORDER BY ordinal"):
                 print(r["id"],r["state"])

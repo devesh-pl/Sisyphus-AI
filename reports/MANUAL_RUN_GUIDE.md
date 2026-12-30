@@ -224,3 +224,7 @@ Use the Phase 10D reproduction guide for the read-only dashboard, historical fee
 ## Phase 10E local supervision
 
 Use the Phase 10E execution guide for native LaunchAgent installation, verified progress, checkpoint and resume, and independent evidence verification. The watchdog enforces a fixed deadline. Closing Sisyphus Lab does not close the user LaunchAgent.
+
+## Phase 10E final results
+
+Run `make start`, open the Pilot view and scroll to Phase 10E Final Results. Select a figure or open the recorded decision inspector. `make phase10e-verify` replays saved evidence offline. See the [closeout report](PHASE_10E_FINAL_CLOSEOUT_REPORT.md).
