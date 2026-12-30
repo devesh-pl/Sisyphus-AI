@@ -31,3 +31,7 @@ The locked 3,780-cell roster and ten-hour hard limit are implemented. Consult th
 ### Phase 10E closeout
 
 Original enrollment, independent raw replay, representation collection and landmark collection are complete. The scientific verdict remains **INCONCLUSIVE** and Phase 11 readiness is **REVISE**. See the [final closeout](../reports/PHASE_10E_FINAL_CLOSEOUT_REPORT.md) for evidence, test scope and pending engineering items.
+
+### Phase 10E final offline audit
+
+The [final research report](../reports/PHASE_10E_FINAL_RESEARCH_REPORT.md) and [requirements register](../reports/PHASE_10E_FINAL_REQUIREMENTS_MATRIX.md) supersede the engineering status summary while preserving prior evidence. The offline stage added no model requests. Existing experimental workers remain idle and Phase 11 remains unstarted.

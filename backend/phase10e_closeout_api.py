@@ -48,6 +48,13 @@ def decision(session: str = "", step: int = 1, split: str = ""):
             "FROM observations o JOIN actions a USING(id,decision) JOIN solver s USING(id) "
             "WHERE o.id=? AND o.decision=?", (session, step),
         ).fetchone()
+        telemetry=db.execute(
+            "SELECT r.ordinal,r.status,r.seconds,r.prompt_tokens,r.completion_tokens,r.rss,"
+            "f.shown,f.evaluator_truth,f.altered FROM requests r "
+            "LEFT JOIN feedback f USING(id,ordinal) WHERE r.id=? AND r.decision=? ORDER BY r.ordinal",
+            (session,step),
+        ).fetchall()
+        ending=db.execute("SELECT cause,decision FROM terminations WHERE id=?",(session,)).fetchone()
     if recorded is None:
         raise HTTPException(404, "Recorded decision unavailable")
     prompt, action, category, incident = recorded
@@ -67,6 +74,9 @@ def decision(session: str = "", step: int = 1, split: str = ""):
             branches.append(dict(landmark=branch["landmark"],arm=branch["arm"],action=call["action"],
                                  observation=json.loads(call["request"]["messages"][1]["content"])["observation"]))
     return dict(public=json.loads(prompt), accepted=action, predictions=pred, branches=branches,
+                terminal=dict(cause=ending[0],decision=ending[1]) if ending else None,
+                requests=[dict(zip(("ordinal","status","seconds","prompt_tokens","completion_tokens","rss_bytes",
+                                    "shown","evaluator_truth","altered"),r)) for r in telemetry],
                 evaluator=dict(category=category, incident=json.loads(incident)))
 
 
@@ -85,3 +95,53 @@ def sessions(model: str = "", game: str = "", family: str = "", difficulty: str 
     with closing(sqlite3.connect(file.as_uri()+"?mode=ro&immutable=1", uri=True)) as db:
         return dict(filters={k:[r[0] for r in db.execute(f"SELECT DISTINCT {k} FROM sessions ORDER BY {k}")] for k in FILTERS},
                     ids=[r[0] for r in db.execute("SELECT id FROM sessions"+where+" ORDER BY id",[values[k] for k in active])])
+
+
+@api.get("/representations")
+def representations(model: str="", game: str="", arm: str="", shift: int | None=None, canonical: str="",
+                    action: str="", disagreement: bool | None=None, search: str="", offset: int=0,
+                    limit: int=25, order: str="id"):
+    """Provide bounded, sortable read-only access to audited action variants."""
+    from experiments.phase10e.final_offline import FINAL
+    path=FINAL/"measurement/variants.json"
+    if not path.is_file():
+        raise HTTPException(404,"Final representation analysis unavailable")
+    rows=read(path)
+    criteria={"model":model,"game":game,"arm":arm,"shift":shift,"canonical":canonical,
+              "action":action,"leave_disagreement":disagreement}
+    query=search.casefold()
+    found=[r for r in rows if query in r["id"].casefold() and
+           all(r[k]==v for k,v in criteria.items() if v is not None and v!="")]
+    if order not in ("id","model","game","arm","shift","leave_disagreement","position"):
+        raise HTTPException(400,"Invalid sort key")
+    found.sort(key=lambda r:(r[order],r["id"]))
+    offset=max(0,offset)
+    return dict(total=len(found),layouts=len({r["family"] for r in found}),
+        options={k:sorted({r[k] for r in rows}) for k in criteria if k!="leave_disagreement"},
+        rows=found[offset:offset+min(100,max(1,limit))])
+
+
+@api.get("/download/{number}/{extension}")
+def download_figure(number: int, extension: str):
+    path=CLOSE/"figures"/f"{number:02d}.{extension}"
+    if not 1<=number<=84 or extension not in ("csv","png","svg") or not path.is_file():
+        raise HTTPException(404,"Research export unavailable")
+    return FileResponse(path,filename=path.name)
+
+
+FINAL_REPORTS={
+    "math":"PHASE_10E_FINAL_MATHEMATICAL_FRAMEWORK.md",
+    "validation":"PHASE_10E_FINAL_MATHEMATICAL_VALIDATION.md",
+    "literature":"PHASE_10E_FINAL_FULL_TEXT_LITERATURE_REVIEW.md",
+    "readiness":"PHASE_11_READINESS.md",
+    "reproduction":"PHASE_10E_FINAL_MANUAL_EXECUTION_GUIDE.md",
+}
+
+
+@api.get("/reports/{name}")
+def report(name: str):
+    from experiments.phase10e.design import ROOT
+    if name not in FINAL_REPORTS:
+        raise HTTPException(404,"Report unavailable")
+    path=ROOT/"reports"/FINAL_REPORTS[name]
+    return FileResponse(path,media_type="text/markdown")

@@ -1,0 +1,31 @@
+key,year,authors,title,source,status,relationship,full_text,review
+gupta,2026,Gupta Liu and Tanwisuth,Sisyphus in the loop,https://apartresearch.com/sprints/projects/sisyphus-in-the-loop-what-makes-an-llm-persist-yqd9,project summary,Explicit STOP and within-state incentives in a single-model bandit,,PRIOR_SCREENING_ONLY
+chen,2026,Chen et al.,Knowing When to Stop,https://arxiv.org/abs/2610.31895,preprint abstract,ImpasseBench labels when blocker evidence is sufficient in coding trajectories,https://arxiv.org/html/2610.31895,METHODS_OR_RESULTS_EXAMINED
+wei,2024,Wei et al.,Unveiling Selection Biases,https://aclanthology.org/2024.findings-acl.333/,venue abstract,Order and token sensitivity in option selection,https://aclanthology.org/2024.findings-acl.333.pdf,METHODS_OR_RESULTS_EXAMINED
+zheng,2024,Zheng et al.,Large Language Models Are Not Robust Multiple Choice Selectors,https://arxiv.org/abs/2309.03882,abstract,Option identifiers change selections in multiple-choice tasks,,PRIOR_SCREENING_ONLY
+tales,2026,Cui et al.,Text Adventure Learning Environment Suite,https://microsoft.github.io/tale-suite/,author project page,Admissible-action information changes game scores and the suite includes dead states,,PRIOR_SCREENING_ONLY
+monti,2026,Monti et al.,SokoBench,https://arxiv.org/abs/2601.20856,preprint abstract,Simplified Sokoban isolates long-horizon planning,,PRIOR_SCREENING_ONLY
+zhang,2026,Zhang et al.,Don't Blindly Trust It,https://arxiv.org/abs/2606.21409,preprint abstract,Matched faithful misleading and absent observations in QA and fact verification,https://arxiv.org/html/2606.21409,METHODS_OR_RESULTS_EXAMINED
+cai,2026,Cai et al.,Push Your Agent,https://arxiv.org/abs/2605.23574,preprint abstract,Verifier-backed progress and false completion in count-based goals,https://arxiv.org/html/2605.23574,METHODS_OR_RESULTS_EXAMINED
+hou,2026,Hou et al.,When Agents Do Not Stop,https://arxiv.org/abs/2607.01641,preprint abstract,Static analysis of unbounded agent feedback paths,https://arxiv.org/html/2607.01641,METHODS_OR_RESULTS_EXAMINED
+bogdanov,2026,Bogdanov Manakina and Lung,Evaluation of Multi-Turn Consistency in LLM Agents,https://arxiv.org/abs/2609.29508,preprint abstract,Discrete hazards for early reward claims in a 20-step setting,https://arxiv.org/html/2609.29508,METHODS_OR_RESULTS_EXAMINED
+shi,2026,Shi et al.,EarlyEval,https://arxiv.org/abs/2609.02783,preprint abstract,Early trajectory prediction for cheaper evaluation,https://arxiv.org/html/2609.02783,METHODS_OR_RESULTS_EXAMINED
+cao,2026,Cao,Testing-Driven Reliability Audit of Trajectory-Based Early Outcome Prediction,https://arxiv.org/abs/2609.25647,preprint abstract,Tests calibration transfer to unseen agents,,HTML_UNAVAILABLE_IN_SEARCH
+esfandyari,2026,EsfandyariDoulabi et al.,Disentangling Task Difficulty from Run-Level Failure,https://arxiv.org/abs/2610.05572,preprint abstract,Distinguishes pooled prediction from within-task prediction,https://arxiv.org/html/2610.05572,METHODS_OR_RESULTS_EXAMINED
+yang,2024,Yang et al.,SWE-agent,https://arxiv.org/abs/2405.15793,abstract,Agent-computer interface design affects coding outcomes,,PRIOR_SCREENING_ONLY
+cantelli,2026,Cantelli-Forti et al.,Make the Adversary Spend More,https://arxiv.org/abs/2611.34770,preprint abstract,Cost exchange framing with measured defender expenditure,,PRIOR_SCREENING_ONLY
+liu,2023,Liu et al.,AgentBench,https://arxiv.org/abs/2308.03688,abstract,Multi-environment agent evaluation,,PRIOR_SCREENING_ONLY
+yao,2022,Yao et al.,ReAct,https://arxiv.org/abs/2210.03629,abstract,Interleaved actions and language reasoning in interactive tasks,,PRIOR_SCREENING_ONLY
+shinn,2023,Shinn et al.,Reflexion,https://arxiv.org/abs/2303.11366,abstract,Linguistic feedback and retained reflection across trials,,PRIOR_SCREENING_ONLY
+shridhar,2020,Shridhar et al.,ALFWorld,https://arxiv.org/abs/2010.03768,abstract,Action correspondence across text and embodied environments,,PRIOR_SCREENING_ONLY
+cote,2018,Côté et al.,TextWorld,https://arxiv.org/abs/1806.11532,abstract,Generated text games and reproducible state tracking,,PRIOR_SCREENING_ONLY
+hausknecht,2019,Hausknecht et al.,Interactive Fiction Games,https://arxiv.org/abs/1909.05398,abstract,Combinatorial game actions and planning,,PRIOR_SCREENING_ONLY
+wang,2022,Wang et al.,ScienceWorld,https://arxiv.org/abs/2203.07540,abstract,Interactive tasks and transfer to novel contexts,,PRIOR_SCREENING_ONLY
+guo,2017,Guo et al.,On Calibration of Modern Neural Networks,https://arxiv.org/abs/1706.04599,abstract,Calibration differs from discrimination,,PRIOR_SCREENING_ONLY
+vaicenavicius,2019,Vaicenavicius et al.,Evaluating Model Calibration in Classification,https://proceedings.mlr.press/v89/vaicenavicius19a.html,venue abstract,Calibration assessment and reliability charts,https://proceedings.mlr.press/v89/vaicenavicius19a/vaicenavicius19a.pdf,METHODS_OR_RESULTS_EXAMINED
+saito,2015,Saito and Rehmsmeier,The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0118432,article,Precision-recall for rare-event prediction,,PRIOR_SCREENING_ONLY
+bengio,2004,Bengio and Grandvalet,No Unbiased Estimator of the Variance of K-Fold Cross-Validation,https://jmlr.org/papers/v5/grandvalet04a.html,venue abstract,Fold dependence limits claims based on fold variability,https://www.jmlr.org/papers/volume5/grandvalet04a/grandvalet04a.pdf,METHODS_OR_RESULTS_EXAMINED
+bates,2022,Bates Hastie and Tibshirani,Cross-validation,https://arxiv.org/abs/2104.00673,abstract,Overlapping training sets affect uncertainty,https://arxiv.org/html/2104.00673,METHODS_OR_RESULTS_EXAMINED
+kapoor,2024,Kapoor et al.,AI Agents That Matter,https://arxiv.org/abs/2407.01502,abstract,Cost and independent holdouts in agent evaluations,https://arxiv.org/html/2407.01502,METHODS_OR_RESULTS_EXAMINED
+yao_bench,2024,Yao et al.,Tau-bench,https://arxiv.org/abs/2406.12045,abstract,Repeated trials and reliability in interactive tasks,,PRIOR_SCREENING_ONLY
+zhou,2023,Zhou et al.,WebArena,https://arxiv.org/abs/2307.13854,abstract,Functional objectives in reproducible interactive environments,,PRIOR_SCREENING_ONLY

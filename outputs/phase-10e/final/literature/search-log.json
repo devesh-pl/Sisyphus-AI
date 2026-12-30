@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-30",
+  "primary_records_screened": 30,
+  "inspected_full_text_sections": 12,
+  "sources": [
+    "arXiv HTML",
+    "ACL Anthology PDF",
+    "JMLR PDF",
+    "PMLR PDF"
+  ],
+  "search_terms": [
+    "agent stopping",
+    "feedback reliability",
+    "selection bias",
+    "layout dependence",
+    "predictive calibration",
+    "competing risks",
+    "agent resource consumption"
+  ],
+  "selection": "Prioritize explicit withdrawal, certified feasibility, action representation, intervention or prediction methods.",
+  "deduplication": "Existing source keys and primary URLs",
+  "limitations": "Other records retain prior screening status. No exhaustive search or global priority claim."
+}

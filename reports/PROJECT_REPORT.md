@@ -63,3 +63,7 @@ Use the Phase 10D reproduction guide for the read-only dashboard, historical fee
 ## Phase 10E final closeout
 
 See [verification, results and decision](PHASE_10E_FINAL_CLOSEOUT_REPORT.md).
+
+## Phase 10E final offline review
+
+See the [final research report](PHASE_10E_FINAL_RESEARCH_REPORT.md) for the final statistical interpretation, reproducibility checks, literature comparisons and remaining requirements.

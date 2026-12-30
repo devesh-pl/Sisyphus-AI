@@ -228,3 +228,7 @@ Use the Phase 10E execution guide for native LaunchAgent installation, verified 
 ## Phase 10E final results
 
 Run `make start`, open the Pilot view and scroll to Phase 10E Final Results. Select a figure or open the recorded decision inspector. `make phase10e-verify` replays saved evidence offline. See the [closeout report](PHASE_10E_FINAL_CLOSEOUT_REPORT.md).
+
+## Phase 10E final reviewed results
+
+The [final manual](PHASE_10E_FINAL_MANUAL_EXECUTION_GUIDE.md) explains the read-only evaluator, original evidence requirements, independent regeneration and final gate commands.

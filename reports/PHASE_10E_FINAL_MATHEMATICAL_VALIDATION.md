@@ -1,0 +1,5 @@
+# Mathematical validation
+
+The regression suite exercises exact competing-event paths, empty and invalid numerics, probability conservation, single-cohort immediate exits, extreme logits, constant or perfect scores, sparse discordance, repeated-layout weighting, historical normalization, missing telemetry and horizon indexing. The closing replay independently checked conservation and monotonicity in all four neutral budget strata. A fixed-seed synthetic small-sample test checks parameter recovery. Prior tests check prospective prefix invariance and holdout-family separation.
+
+A degenerate empirical interval under identical pairs reflects the observed sample. It cannot establish equivalence with sparse support. The final reproduction tests compare primary fold loss differences to the earlier closeout at absolute tolerance 1e-12 and compare the two final namespaces at exact serialized value equality after excluding run-specific verification timestamps. Numerical tests and scientific identifiability are separate. The exhaustive per-condition boundary matrix remains open in the [requirements matrix](PHASE_10E_FINAL_REQUIREMENTS_MATRIX.md).

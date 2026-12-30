@@ -205,3 +205,20 @@ phase10e-closeout-reproduce:
 	$(MAKE) phase10e-closeout-figures
 
 phase10e-reproduce: phase10e-closeout-reproduce
+
+.PHONY: phase10e-final-status phase10e-final-audit phase10e-final-verify phase10e-final-analyze phase10e-final-reproduce phase10e-final-resources phase10e-final-all phase10e-final-test phase10e-final-dashboard-test
+phase10e-final-status phase10e-final-audit phase10e-final-verify phase10e-final-analyze phase10e-final-resources phase10e-final-all:
+	PYTHONDONTWRITEBYTECODE=1 VECLIB_MAXIMUM_THREADS=1 $(PILOT_PY) experiments.phase10e.final_offline $(@:phase10e-final-%=%)
+phase10e-final-reproduce: phase10e-final-all
+	PYTHONDONTWRITEBYTECODE=1 VECLIB_MAXIMUM_THREADS=1 $(PILOT_PY) experiments.phase10e.final_offline all --clean
+phase10e-final-test:
+	$(UV) run --locked pytest -q tests/test_phase10e.py tests/test_phase10e_closeout.py tests/test_phase10e_final.py
+phase10e-final-dashboard-test: browser-test
+
+.PHONY: phase10e-final-figures phase10e-final-reports phase10e-final-gates
+phase10e-final-figures:
+	$(UV) run --locked python -c 'from experiments.phase10e.final_publication import figure_audit; figure_audit()'
+phase10e-final-reports:
+	$(UV) run --locked python -c 'from experiments.phase10e.final_publication import brief,index; brief(); index()'
+phase10e-final-gates:
+	$(PILOT_PY) experiments.phase10e.final_gates

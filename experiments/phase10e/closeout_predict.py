@@ -64,7 +64,7 @@ def loss(y,p):
     return (p-y)**2,-y*np.log(p)-(1-y)*np.log1p(-p)
 
 
-def evaluate(name,train,test,h,tags):
+def evaluate(name,train,test,h,tags,deadline=None):
     ys=[CAUSES.index(label(r["episode"],r["features"]["decision"],h)) for r in train]
     target=np.array([label(r["episode"],r["features"]["decision"],h)=="leave" for r in test],dtype=int)
     groups={r["episode"]["family"] for r in train}
@@ -80,8 +80,10 @@ def evaluate(name,train,test,h,tags):
         return out|dict(status="INSUFFICIENT_SUPPORT"),[]
     vocab={k:sorted({r["episode"][k] for r in train}) for k in ("model","game")}
     vocab["interaction"]=sorted({(r["episode"]["model"],r["episode"]["game"]) for r in train})
+    if deadline is None:
+        deadline=read(CLOSE/"manifests/authorization.json")["deadline"]
     for tag,b,omit in tags:
-        if time.time()>=read(CLOSE/"manifests/authorization.json")["deadline"]-60:
+        if time.time()>=deadline-60:
             raise InterruptedError("Closeout deadline")
         if b==0:
             p=np.full(len(test),ys.count(1)/len(ys))

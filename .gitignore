@@ -66,3 +66,9 @@ outputs/phase-10e/closeout/analyses/solver-persistence.json
 outputs/phase-10e/closeout/manifests/opportunities.json
 outputs/phase-10e/closeout/verification/attempts/
 outputs/phase-10e/closeout/*.log
+
+# Local offline execution state and clean regeneration.
+outputs/phase-10e/final/audit/worker.lock
+outputs/phase-10e/final/verification/attempts/
+outputs/phase-10e/final/clean/
+outputs/phase-10e/final/*.log
