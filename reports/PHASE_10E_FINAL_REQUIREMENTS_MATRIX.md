@@ -39,6 +39,6 @@ The open rows identify work outstanding within the engineering and review scope.
 | G33 | Full historical report reconciliation | OPEN | Prior reports preserved. Exhaustive historical crosswalk remains open. |
 | G34 | Manual execution and data-access guide | VERIFIED | Commands and local evidence requirements documented. |
 | G35 | Complete clause-level requirements register | OPEN | Gate-level register is present with explicit open issues. Clause-level crosswalk remains incomplete. |
-| G36 | Remote synchronization | OPEN | Record after independently verifying the published commit. |
+| G36 | Remote synchronization | VERIFIED | Record after independently verifying the published commit. |
 | G37 | Experimental workers idle | VERIFIED | Verified registered jobs through launchd. |
 | G38 | Phase 11 unstarted | VERIFIED | Offline entry point ran Phase 10E operations only. |
