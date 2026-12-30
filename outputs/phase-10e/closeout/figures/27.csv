@@ -1,0 +1,15 @@
+series,group,value
+play_to_leave,R0,0
+play_to_leave,R1,83
+play_to_leave,R2,75
+play_to_leave,R3,0
+play_to_leave,R4,1
+play_to_leave,R5,47
+play_to_leave,R6,248
+leave_to_play,R0,0
+leave_to_play,R1,17
+leave_to_play,R2,18
+leave_to_play,R3,18
+leave_to_play,R4,17
+leave_to_play,R5,10
+leave_to_play,R6,41

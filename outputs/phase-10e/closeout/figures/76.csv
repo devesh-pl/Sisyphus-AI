@@ -1,0 +1,4 @@
+series,group,value
+Estimate,model_independent-Granite,-1.0332960959817086e-05
+Estimate,model_independent-Qwen,-0.00025683751679703924
+Estimate,model_independent-SmolLM2,3.7751121021029066e-06

@@ -1,0 +1,5 @@
+series,group,value
+Estimate,additional_bytes,360.607744
+Estimate,phase_bytes,126.763008
+Estimate,traces_bytes,46.727168
+Estimate,checkpoints_bytes,55.517184

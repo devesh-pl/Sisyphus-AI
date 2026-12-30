@@ -1,3 +1,4 @@
+import {CloseoutResults} from "./CloseoutResults";
 import {useEffect,useState} from "react";
 import {useRead} from "./lab";
 
@@ -53,5 +54,6 @@ export function Phase10E(){
     {p?.cohorts&&<table><caption>Frozen cohort enrollment</caption><thead><tr><th>Group</th><th>Validated</th><th>Planned</th><th>Blocked</th><th>Accepted actions</th></tr></thead>
       <tbody>{Object.entries(p.cohorts).map(([g,c])=><tr key={g}><th>{g}</th><td>{c.validated}</td><td>{c.planned}</td><td>{c.blocked}</td><td>{c.accepted_actions}</td></tr>)}</tbody>
     </table>}
+    <CloseoutResults />
   </section>;
 }

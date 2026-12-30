@@ -1,0 +1,10 @@
+series,group,value
+Estimate,joint-dungeon-Granite,-7.682707696141745e-06
+Estimate,joint-dungeon-Qwen,-0.000133076476468583
+Estimate,joint-dungeon-SmolLM2,1.1904617955228736e-05
+Estimate,joint-puzzle-Granite,-1.562575353288927e-05
+Estimate,joint-puzzle-Qwen,-0.00019558405975317347
+Estimate,joint-puzzle-SmolLM2,-8.052070551113308e-07
+Estimate,joint-vault-Granite,4.244037574503874e-07
+Estimate,joint-vault-Qwen,-1.2822713992590918e-05
+Estimate,joint-vault-SmolLM2,-4.907043836661906e-06

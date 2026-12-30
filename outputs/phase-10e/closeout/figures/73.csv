@@ -1,0 +1,8 @@
+series,group,value
+Estimate,feasible,6.0993968663637885e-05
+Estimate,layout,7.570072368796079e-05
+Estimate,without_dominant,-1.5194386984251227e-06
+Estimate,without_dungeon,2.4964461867313875e-06
+Estimate,without_sealed,5.678455502849502e-05
+Estimate,without_smol,-2.426899947929811e-06
+Estimate,without_tight,8.776416718106894e-05

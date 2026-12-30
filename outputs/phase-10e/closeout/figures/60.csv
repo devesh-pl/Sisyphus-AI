@@ -1,0 +1,10 @@
+series,group,value
+Estimate,Granite / dungeon,26.8133971291866
+Estimate,Granite / puzzle,34.07142857142857
+Estimate,Granite / vault,46.339285714285715
+Estimate,Qwen / dungeon,42.09405940594059
+Estimate,Qwen / puzzle,45.15942028985507
+Estimate,Qwen / vault,60.96629213483146
+Estimate,SmolLM2 / dungeon,14.875
+Estimate,SmolLM2 / puzzle,60
+Estimate,SmolLM2 / vault,11.124293785310735
