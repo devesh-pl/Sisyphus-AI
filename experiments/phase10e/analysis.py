@@ -102,7 +102,7 @@ def audit_evidence(run,manifest,deadline=None):
                 independent_primary_topologies=len({spec["layout_family_id"] for spec,_,_ in accepted if spec["cohort"]=="primary"}),
                 independent_incentive_topologies=len({spec["layout_family_id"] for spec,_,_ in accepted if spec["cohort"]=="incentive"}),
                 utc=time.time())
-    save(OUT/"analyses/enrollment-verification.json",result)
+    save(OUT/"closeout/verification"/f"analysis-{time.time_ns()}.json",result)
     return accepted,result
 
 
@@ -375,11 +375,8 @@ def finalize_analysis(run,manifest,deadline):
 if __name__=="__main__":
     manifest=verify_manifest(LOCK)
     command=sys.argv[1]
-    cfg=manifest["protocol"]
-    if (RUN/"window-2.json").is_file():
-        from experiments.phase10e.execution_window import load_window
-        cfg=load_window(RUN,manifest)
     if command=="verify":
-        print(json.dumps(audit_evidence(RUN,manifest,cfg["deadline"]-10)[1]|{"evidence":"See verification artifact","outstanding":"See verification artifact"},default=str))
+        from experiments.phase10e.closeout_verify import verify
+        print(json.dumps(verify()))
     else:
-        finalize_analysis(RUN,manifest,cfg["deadline"]-10)
+        raise SystemExit("Use the offline closeout reproduction entry point for completed enrollment.")

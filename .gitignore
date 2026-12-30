@@ -55,3 +55,14 @@ outputs/phase-10e/analyses/decision.json
 outputs/phase-10e/analyses/landmark-status.json
 outputs/phase-10e/analyses/RESULTS.md
 outputs/phase-10e/figures/
+
+# Raw and regenerable closeout records remain on the experimental host.
+outputs/phase-10e/closeout/collection/
+outputs/phase-10e/closeout/representation/
+outputs/phase-10e/closeout/landmark/
+outputs/phase-10e/closeout/datasets/
+outputs/phase-10e/closeout/predictions/*.json.gz
+outputs/phase-10e/closeout/analyses/solver-persistence.json
+outputs/phase-10e/closeout/manifests/opportunities.json
+outputs/phase-10e/closeout/verification/attempts/
+outputs/phase-10e/closeout/*.log
