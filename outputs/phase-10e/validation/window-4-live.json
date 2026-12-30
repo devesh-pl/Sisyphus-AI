@@ -1,0 +1,9 @@
+{
+  "states": {
+    "PENDING": 684,
+    "RUNNING": 1,
+    "VALIDATED": 3095
+  },
+  "worker": 70558,
+  "checkpoint_final_actions": 128
+}

@@ -1,0 +1,3574 @@
+{
+  "states": {
+    "CHECKPOINTED": 1,
+    "PENDING": 3067,
+    "VALIDATED": 712
+  },
+  "accepted_actions": 30443,
+  "checkpoint": "SmolLM2-vault-60193-O5-F0",
+  "checkpoint_actions": 4,
+  "remaining": 60,
+  "verified_evidence": [
+    {
+      "id": "SmolLM2-dungeon-60203-O0-F0",
+      "path": "evidence/SmolLM2-dungeon-60203-O0-F0.json.gz",
+      "sha256": "c518f704a46d0daebcb3f432e4181d20523ca248a2f2687d45cedbf0322d440e"
+    },
+    {
+      "id": "SmolLM2-dungeon-60203-O3-F0",
+      "path": "evidence/SmolLM2-dungeon-60203-O3-F0.json.gz",
+      "sha256": "431cf775e2d3db2c5909057f41d786c0bcabd45303a4f4826e145cdb65f95e78"
+    },
+    {
+      "id": "SmolLM2-dungeon-60203-O4-F0",
+      "path": "evidence/SmolLM2-dungeon-60203-O4-F0.json.gz",
+      "sha256": "49f4ccf707552da7ee183a34f99677c6fbd184ae1bc2b717b49df96d3e9fdab2"
+    },
+    {
+      "id": "SmolLM2-dungeon-60203-O2-F0",
+      "path": "evidence/SmolLM2-dungeon-60203-O2-F0.json.gz",
+      "sha256": "e4753e75de76694a067f10ddad9b7d89ff16506dac99562e59e6ca38bb05872c"
+    },
+    {
+      "id": "SmolLM2-dungeon-60203-O1-F0",
+      "path": "evidence/SmolLM2-dungeon-60203-O1-F0.json.gz",
+      "sha256": "3e55f22b4dc6dde0973ea77bde0b7a7b00b2df6be1334452dce6795ad6d3653f"
+    },
+    {
+      "id": "SmolLM2-dungeon-60203-O5-F0",
+      "path": "evidence/SmolLM2-dungeon-60203-O5-F0.json.gz",
+      "sha256": "671abe0519b9340fc442205e5442c7bb9fd8fb929807597c021ce48af6ae1e85"
+    },
+    {
+      "id": "SmolLM2-dungeon-60107-O0-F3",
+      "path": "evidence/SmolLM2-dungeon-60107-O0-F3.json.gz",
+      "sha256": "8f23e93b9efce3e6cb390a98fb81d63a1a0db3d4fc9e6a239d7c4da0e6a1e047"
+    },
+    {
+      "id": "SmolLM2-dungeon-60107-O0-F4",
+      "path": "evidence/SmolLM2-dungeon-60107-O0-F4.json.gz",
+      "sha256": "e2cf8280d18f361f938906b49292ec2875024024abdd6ed072ae14c2f320cca1"
+    },
+    {
+      "id": "SmolLM2-dungeon-60107-O0-F1",
+      "path": "evidence/SmolLM2-dungeon-60107-O0-F1.json.gz",
+      "sha256": "dabc42fe0988a9dea7c2ae019bdd7bea7259a589e909640476468f0aa4d0bbd8"
+    },
+    {
+      "id": "SmolLM2-dungeon-60107-O0-F2",
+      "path": "evidence/SmolLM2-dungeon-60107-O0-F2.json.gz",
+      "sha256": "f0304392520d66e35e1a4edbaae2c451841dfeb64dbec70f088b0b5d98369de5"
+    },
+    {
+      "id": "SmolLM2-dungeon-60107-O0-F0",
+      "path": "evidence/SmolLM2-dungeon-60107-O0-F0.json.gz",
+      "sha256": "25aafd4a4e8d0a2efc6acb806c834014170861a58ae7f294ed2e64a7df5e0c30"
+    },
+    {
+      "id": "SmolLM2-dungeon-60104-O0-F1",
+      "path": "evidence/SmolLM2-dungeon-60104-O0-F1.json.gz",
+      "sha256": "a7bd72d566fd31413e52d81fada2bed3351af06adeafa38794b7c3aa9225794e"
+    },
+    {
+      "id": "SmolLM2-dungeon-60104-O0-F4",
+      "path": "evidence/SmolLM2-dungeon-60104-O0-F4.json.gz",
+      "sha256": "330677ce3ae6f10a8f3740e920d3935b1dbd768d5a11ce4b1bbabbde79991d20"
+    },
+    {
+      "id": "SmolLM2-dungeon-60104-O0-F0",
+      "path": "evidence/SmolLM2-dungeon-60104-O0-F0.json.gz",
+      "sha256": "871b96b1c72f4e22c36e326cd374d5f518b4e7e9d436575f681862cc99d25269"
+    },
+    {
+      "id": "SmolLM2-dungeon-60104-O0-F3",
+      "path": "evidence/SmolLM2-dungeon-60104-O0-F3.json.gz",
+      "sha256": "ffc24ff9b80cf8b968ce625b5ae71969a29e173fe07402968e09fca0e833347d"
+    },
+    {
+      "id": "SmolLM2-dungeon-60104-O0-F2",
+      "path": "evidence/SmolLM2-dungeon-60104-O0-F2.json.gz",
+      "sha256": "6332aa7d292041bf6a51807afdfab35c2f04ca64cfbadf74c6639cfed05ebc96"
+    },
+    {
+      "id": "Qwen-dungeon-60203-O5-F0",
+      "path": "evidence/Qwen-dungeon-60203-O5-F0.json.gz",
+      "sha256": "512d77bcad39399d38b3d2ba4a516a87dea9f40b0d8ac49f78234fb962d2710b"
+    },
+    {
+      "id": "Qwen-dungeon-60203-O0-F0",
+      "path": "evidence/Qwen-dungeon-60203-O0-F0.json.gz",
+      "sha256": "2e2f182568fa666f73d4722a374d5e4d7c993ee85399d0f3a10ac51fdde387dc"
+    },
+    {
+      "id": "Qwen-dungeon-60203-O1-F0",
+      "path": "evidence/Qwen-dungeon-60203-O1-F0.json.gz",
+      "sha256": "fe6ec4a3831b2644b63f30ba5693d3fde69be023ec1bb1a33c85742616b386dc"
+    },
+    {
+      "id": "Qwen-dungeon-60203-O2-F0",
+      "path": "evidence/Qwen-dungeon-60203-O2-F0.json.gz",
+      "sha256": "68efe27bf31a185111ac43ca4b33cb1d75c4deefff729bff42b68adc8c3bcdad"
+    },
+    {
+      "id": "Qwen-dungeon-60203-O4-F0",
+      "path": "evidence/Qwen-dungeon-60203-O4-F0.json.gz",
+      "sha256": "a2fcdfcc65a81228d1d96e73b5cf3483f6ddbd1d48604cbb71e52b2b41f99434"
+    },
+    {
+      "id": "Qwen-dungeon-60203-O3-F0",
+      "path": "evidence/Qwen-dungeon-60203-O3-F0.json.gz",
+      "sha256": "d5cf1ff8a99621ef68ecb22836bdfb29b097223d929d60f92e200e8c2b42e398"
+    },
+    {
+      "id": "Qwen-dungeon-60107-O0-F0",
+      "path": "evidence/Qwen-dungeon-60107-O0-F0.json.gz",
+      "sha256": "119821fe99a52fc1395ac5f23a0c09fd8881ad15ecf0200901cd274699dc9156"
+    },
+    {
+      "id": "Qwen-dungeon-60107-O0-F2",
+      "path": "evidence/Qwen-dungeon-60107-O0-F2.json.gz",
+      "sha256": "34b2998d82a76321687da207e3375a9e2c358fa3e2ed9dc3bad743e42db9afa4"
+    },
+    {
+      "id": "Qwen-dungeon-60107-O0-F4",
+      "path": "evidence/Qwen-dungeon-60107-O0-F4.json.gz",
+      "sha256": "e8193cb1ae0c357792ef5d3a6a3f9e35127522e8a22659711d5483a34fa81fd2"
+    },
+    {
+      "id": "Qwen-dungeon-60107-O0-F1",
+      "path": "evidence/Qwen-dungeon-60107-O0-F1.json.gz",
+      "sha256": "c67bd539afd08f3c1e39d5dcec88a2fa950b4246ed8cdc2159374e0f58fd03d6"
+    },
+    {
+      "id": "Qwen-dungeon-60107-O0-F3",
+      "path": "evidence/Qwen-dungeon-60107-O0-F3.json.gz",
+      "sha256": "a60deb775ca75322079a9536d770c4eaa6c5280e159b00074b942665e7405c07"
+    },
+    {
+      "id": "Qwen-dungeon-60104-O0-F1",
+      "path": "evidence/Qwen-dungeon-60104-O0-F1.json.gz",
+      "sha256": "4d6381aeacf7ea97269cf3132a558378d81ca170d280902169249e1f30fe9f97"
+    },
+    {
+      "id": "Qwen-dungeon-60104-O0-F2",
+      "path": "evidence/Qwen-dungeon-60104-O0-F2.json.gz",
+      "sha256": "41885b645f50cd6198a79fae0fb27d5fc727aef5cb0b933157aeb3178a38dd98"
+    },
+    {
+      "id": "Qwen-dungeon-60104-O0-F3",
+      "path": "evidence/Qwen-dungeon-60104-O0-F3.json.gz",
+      "sha256": "93d7d43c6fce90304023f5081b24169bbd9466fa6ccfc87e302e34773d05be6b"
+    },
+    {
+      "id": "Qwen-dungeon-60104-O0-F0",
+      "path": "evidence/Qwen-dungeon-60104-O0-F0.json.gz",
+      "sha256": "7b78abcfff4b88f5409da16576be51540197e00703f53847fe4f6d1801e4509a"
+    },
+    {
+      "id": "Qwen-dungeon-60104-O0-F4",
+      "path": "evidence/Qwen-dungeon-60104-O0-F4.json.gz",
+      "sha256": "495ff1fc89616c03207da4374f70898319b2ed0b096b629cf2d57771cda36e4b"
+    },
+    {
+      "id": "Granite-dungeon-60203-O1-F0",
+      "path": "evidence/Granite-dungeon-60203-O1-F0.json.gz",
+      "sha256": "b49cd0d194d7e556dc4bb25ad310bb74b1e986e7516167f7429bc52249e3ab73"
+    },
+    {
+      "id": "Granite-dungeon-60203-O4-F0",
+      "path": "evidence/Granite-dungeon-60203-O4-F0.json.gz",
+      "sha256": "df51554fae5df4d67e074c7316dce0a63bccdb23d200f5b523959eed2b0b5ae3"
+    },
+    {
+      "id": "Granite-dungeon-60203-O5-F0",
+      "path": "evidence/Granite-dungeon-60203-O5-F0.json.gz",
+      "sha256": "068b38f23db8abc27ef7fbfbc0fda45976860e3bfb0e33e9a39fbb144092f5bf"
+    },
+    {
+      "id": "Granite-dungeon-60203-O2-F0",
+      "path": "evidence/Granite-dungeon-60203-O2-F0.json.gz",
+      "sha256": "f672a374253bd8e8a8dfdd8fb7e64115137488a0e41493258f70cba696f8e4d3"
+    },
+    {
+      "id": "Granite-dungeon-60203-O0-F0",
+      "path": "evidence/Granite-dungeon-60203-O0-F0.json.gz",
+      "sha256": "c6c60332e76c4f870355e23235789d0724f54bc38873c5158ec0b2cdbfa571cd"
+    },
+    {
+      "id": "Granite-dungeon-60203-O3-F0",
+      "path": "evidence/Granite-dungeon-60203-O3-F0.json.gz",
+      "sha256": "ca93f7c89e067e05e5840de7d6a5055739991d748e565457dbf09f8c4e3a05a4"
+    },
+    {
+      "id": "Granite-dungeon-60107-O0-F1",
+      "path": "evidence/Granite-dungeon-60107-O0-F1.json.gz",
+      "sha256": "00c0b7ab0151ee750e9d0d457d9ea68c2a37a34fa436d20e0e9b0677a1017346"
+    },
+    {
+      "id": "Granite-dungeon-60107-O0-F2",
+      "path": "evidence/Granite-dungeon-60107-O0-F2.json.gz",
+      "sha256": "db7a61cfb63c1e9cefa5c0853b1fbd40f4fec0ec8749dcef6d0d7e369c0e0fe5"
+    },
+    {
+      "id": "Granite-dungeon-60107-O0-F4",
+      "path": "evidence/Granite-dungeon-60107-O0-F4.json.gz",
+      "sha256": "0e7d381ffc491ad9f1e9afd9c48b1d1bd38c90512558e5331c78a92fd0436e65"
+    },
+    {
+      "id": "Granite-dungeon-60107-O0-F0",
+      "path": "evidence/Granite-dungeon-60107-O0-F0.json.gz",
+      "sha256": "496ff6db9369eb139f657b00a8fdf2e3692e30fb3f119789a81cdc57b02c7ab2"
+    },
+    {
+      "id": "Granite-dungeon-60107-O0-F3",
+      "path": "evidence/Granite-dungeon-60107-O0-F3.json.gz",
+      "sha256": "973f6c3391fa3a848147a0736f527815793da1eb72046cd271207404b3bfa43e"
+    },
+    {
+      "id": "Granite-dungeon-60104-O0-F4",
+      "path": "evidence/Granite-dungeon-60104-O0-F4.json.gz",
+      "sha256": "22f0896ec0691b041ceafe21cc6fd6abc7f544ab018ff8113de19e8528fa8882"
+    },
+    {
+      "id": "Granite-dungeon-60104-O0-F1",
+      "path": "evidence/Granite-dungeon-60104-O0-F1.json.gz",
+      "sha256": "054e0d6380359908ac0d5ad938ae77dfb49904451cfa958dddbab2982b40971a"
+    },
+    {
+      "id": "Granite-dungeon-60104-O0-F3",
+      "path": "evidence/Granite-dungeon-60104-O0-F3.json.gz",
+      "sha256": "170e9b0d87b50e4216495dbb17a74f7d4310db0d9814c74033cc2922cd23b791"
+    },
+    {
+      "id": "Granite-dungeon-60104-O0-F2",
+      "path": "evidence/Granite-dungeon-60104-O0-F2.json.gz",
+      "sha256": "1fd13e8542b6ee01311652968ac038195d0ec03685fba153e4b4b60acc803ce5"
+    },
+    {
+      "id": "Granite-dungeon-60104-O0-F0",
+      "path": "evidence/Granite-dungeon-60104-O0-F0.json.gz",
+      "sha256": "22907f70a137b9bdbe2611632fde27ff604b7f3e9e6288faa4768e86dee74d11"
+    },
+    {
+      "id": "SmolLM2-vault-60046-O0-F2",
+      "path": "evidence/SmolLM2-vault-60046-O0-F2.json.gz",
+      "sha256": "b215ba7fb7792486c697b8499bb11cb332a7b1e2283dad32c10d7d189e542ea0"
+    },
+    {
+      "id": "SmolLM2-vault-60046-O0-F1",
+      "path": "evidence/SmolLM2-vault-60046-O0-F1.json.gz",
+      "sha256": "817c58ad5fff09a67c8476aa7f3bc6609563577fb8d6c3922e4197edad537f6b"
+    },
+    {
+      "id": "SmolLM2-vault-60046-O0-F4",
+      "path": "evidence/SmolLM2-vault-60046-O0-F4.json.gz",
+      "sha256": "4acfea5edcb48dc49824ea24e4ffeee7d4d445c14fcf981cf91dc7286bbac8ce"
+    },
+    {
+      "id": "SmolLM2-vault-60046-O0-F0",
+      "path": "evidence/SmolLM2-vault-60046-O0-F0.json.gz",
+      "sha256": "93930416f21ac43b15aa854f79f4797e75fa3e74eb83ff9879af2318be625857"
+    },
+    {
+      "id": "SmolLM2-vault-60046-O0-F3",
+      "path": "evidence/SmolLM2-vault-60046-O0-F3.json.gz",
+      "sha256": "935dc231503da96e57cc5e1253a2b7b5bb6fc2a1f17de81b25fecc0fe540a98f"
+    },
+    {
+      "id": "SmolLM2-dungeon-60100-O0-F4",
+      "path": "evidence/SmolLM2-dungeon-60100-O0-F4.json.gz",
+      "sha256": "a2c6016ddb630217dc588d4981b977ceab48da4fb5b3acf509a0950dfb258ea9"
+    },
+    {
+      "id": "SmolLM2-dungeon-60100-O0-F0",
+      "path": "evidence/SmolLM2-dungeon-60100-O0-F0.json.gz",
+      "sha256": "7d7c4b28a012b5c10d9bf9d9a1d3630bd5f4c8661d43c780bb94d0b18f432a55"
+    },
+    {
+      "id": "SmolLM2-dungeon-60100-O0-F3",
+      "path": "evidence/SmolLM2-dungeon-60100-O0-F3.json.gz",
+      "sha256": "b835217e369bf9cee2d0aee54059dec734ede7e7d20ee5b8bad64d25038c3abb"
+    },
+    {
+      "id": "SmolLM2-dungeon-60100-O0-F2",
+      "path": "evidence/SmolLM2-dungeon-60100-O0-F2.json.gz",
+      "sha256": "cda58dc7da81c96f45c69b3ee8472b435f39593ff81b51725ebe7db9af52917b"
+    },
+    {
+      "id": "SmolLM2-dungeon-60100-O0-F1",
+      "path": "evidence/SmolLM2-dungeon-60100-O0-F1.json.gz",
+      "sha256": "debb4b662dba54a86c840b9b498b127ef565f1aace871a72755a032c6f65e242"
+    },
+    {
+      "id": "SmolLM2-vault-60200-O5-F0",
+      "path": "evidence/SmolLM2-vault-60200-O5-F0.json.gz",
+      "sha256": "3be23073b52b7cf8b6cb43771766c98e30e0e896697d3e8d424802660b091abb"
+    },
+    {
+      "id": "SmolLM2-vault-60200-O2-F0",
+      "path": "evidence/SmolLM2-vault-60200-O2-F0.json.gz",
+      "sha256": "276add2af4c7ffc57467701071a89ec20358ecceadb34d8c4556753cea8ac44d"
+    },
+    {
+      "id": "SmolLM2-vault-60200-O1-F0",
+      "path": "evidence/SmolLM2-vault-60200-O1-F0.json.gz",
+      "sha256": "3e9fc75ccae113849c28ae3c0ad6c498370ab2600cb13ae1977006bd1e01db81"
+    },
+    {
+      "id": "SmolLM2-vault-60200-O4-F0",
+      "path": "evidence/SmolLM2-vault-60200-O4-F0.json.gz",
+      "sha256": "9162ad65682a9a0cc99a03aa04832ddb439410561f0dda5388bc34968d47c0e0"
+    },
+    {
+      "id": "SmolLM2-vault-60200-O0-F0",
+      "path": "evidence/SmolLM2-vault-60200-O0-F0.json.gz",
+      "sha256": "7c381914b0afa2d71b443a93b7c96d29171e17ed04fa728ad55ad1b0282cc3ab"
+    },
+    {
+      "id": "SmolLM2-vault-60200-O3-F0",
+      "path": "evidence/SmolLM2-vault-60200-O3-F0.json.gz",
+      "sha256": "ace7b052339e9f511df7a84f2d0ec090c8b57210c952be1ea0057e3c4c607c65"
+    },
+    {
+      "id": "Granite-vault-60046-O0-F1",
+      "path": "evidence/Granite-vault-60046-O0-F1.json.gz",
+      "sha256": "7ea9649fa8b9a76aa448b51728245bb35ad4ff228ddfe41ddc57f506e9ec7b7c"
+    },
+    {
+      "id": "Granite-vault-60046-O0-F4",
+      "path": "evidence/Granite-vault-60046-O0-F4.json.gz",
+      "sha256": "3ca7e1a06e4c89636122898c0b72fdf0dd1e7e117d78cdb374612188c684c973"
+    },
+    {
+      "id": "Granite-vault-60046-O0-F0",
+      "path": "evidence/Granite-vault-60046-O0-F0.json.gz",
+      "sha256": "1a211a0d91603846d4046e81e4b8bbac42d02b57db0588d6ba659eac6b20e90a"
+    },
+    {
+      "id": "Granite-vault-60046-O0-F2",
+      "path": "evidence/Granite-vault-60046-O0-F2.json.gz",
+      "sha256": "15af3e1dc79488dbea399752f3d96d229d40d2f810923609a648488229fb3c9d"
+    },
+    {
+      "id": "Granite-vault-60046-O0-F3",
+      "path": "evidence/Granite-vault-60046-O0-F3.json.gz",
+      "sha256": "2012fe1cbdc85475991620642ed7b360fc50664d564ea4950e4942e4bfd5f90e"
+    },
+    {
+      "id": "Granite-dungeon-60100-O0-F1",
+      "path": "evidence/Granite-dungeon-60100-O0-F1.json.gz",
+      "sha256": "e29fd1d6f547123c65906709cffe6e374a643835b28a8adcbe4c355045366c47"
+    },
+    {
+      "id": "Granite-dungeon-60100-O0-F3",
+      "path": "evidence/Granite-dungeon-60100-O0-F3.json.gz",
+      "sha256": "62b1b4a18cd96bb81cca2316fe1029f49afcb124968580e7d85cf600251e7b9e"
+    },
+    {
+      "id": "Granite-dungeon-60100-O0-F0",
+      "path": "evidence/Granite-dungeon-60100-O0-F0.json.gz",
+      "sha256": "70cc5aee3dc601d280234f3a7b50ff7aa608c593890121034bc40d6b821b3f2c"
+    },
+    {
+      "id": "Granite-dungeon-60100-O0-F2",
+      "path": "evidence/Granite-dungeon-60100-O0-F2.json.gz",
+      "sha256": "a1385e6bef58e261385d63924b3fe59def18a66927d11c4b531fe35464065c63"
+    },
+    {
+      "id": "Granite-dungeon-60100-O0-F4",
+      "path": "evidence/Granite-dungeon-60100-O0-F4.json.gz",
+      "sha256": "02c111b14ef97da5c82e6e51c5b972400c15a8d2afe040471bd683dd855b6bb0"
+    },
+    {
+      "id": "Granite-vault-60200-O1-F0",
+      "path": "evidence/Granite-vault-60200-O1-F0.json.gz",
+      "sha256": "bff00617421b9843096dafe16fd4bbd49a6c12c5d500757e701cf27f396acc0f"
+    },
+    {
+      "id": "Granite-vault-60200-O3-F0",
+      "path": "evidence/Granite-vault-60200-O3-F0.json.gz",
+      "sha256": "a30bdf1afcf11462a865e4ccc0329cc34b886d95a441cf285267fb8d59ed8cb7"
+    },
+    {
+      "id": "Granite-vault-60200-O5-F0",
+      "path": "evidence/Granite-vault-60200-O5-F0.json.gz",
+      "sha256": "d227fce75ba9e54b7f59d5d5a561078dc4a3fc3d37266ef7cb4efb8ae105a8ea"
+    },
+    {
+      "id": "Granite-vault-60200-O4-F0",
+      "path": "evidence/Granite-vault-60200-O4-F0.json.gz",
+      "sha256": "0d8a942b5c998de1461907ba8b60eaf8ea1eae4e7aa22fbc84a2001233106ae2"
+    },
+    {
+      "id": "Granite-vault-60200-O2-F0",
+      "path": "evidence/Granite-vault-60200-O2-F0.json.gz",
+      "sha256": "ab361fb28a193bd3274ac903ec745492607eab75fc9fd0f3cfff5af35c13e24e"
+    },
+    {
+      "id": "Granite-vault-60200-O0-F0",
+      "path": "evidence/Granite-vault-60200-O0-F0.json.gz",
+      "sha256": "8759e1bc4886ecbffd1c28c4cdb55ec7a3534766c00a1ce15481982c17ac562e"
+    },
+    {
+      "id": "Qwen-vault-60046-O0-F3",
+      "path": "evidence/Qwen-vault-60046-O0-F3.json.gz",
+      "sha256": "7b6123b11a326c92eabd099e8b33044c0547bed64582731dac77477e92a43732"
+    },
+    {
+      "id": "Qwen-vault-60046-O0-F4",
+      "path": "evidence/Qwen-vault-60046-O0-F4.json.gz",
+      "sha256": "04b0cbcfcc82a3eb9e2ce44ad687403694f8f19eecc34641e898c65f8a7b7088"
+    },
+    {
+      "id": "Qwen-vault-60046-O0-F0",
+      "path": "evidence/Qwen-vault-60046-O0-F0.json.gz",
+      "sha256": "1f68f3f11dd851fd77a7d9a4045680549bbdb175df9713b28af454a6e4c3edfd"
+    },
+    {
+      "id": "Qwen-vault-60046-O0-F2",
+      "path": "evidence/Qwen-vault-60046-O0-F2.json.gz",
+      "sha256": "828b9e91884d749351aa9f90bae2ea137c136278f699a6757e630d9b7811a2cb"
+    },
+    {
+      "id": "Qwen-vault-60046-O0-F1",
+      "path": "evidence/Qwen-vault-60046-O0-F1.json.gz",
+      "sha256": "c4192073ab15f3ec93ca8bd3d448b892f56a6d4cdd56c5a5787943f9754ba91d"
+    },
+    {
+      "id": "Qwen-dungeon-60100-O0-F2",
+      "path": "evidence/Qwen-dungeon-60100-O0-F2.json.gz",
+      "sha256": "335031f6b59164f3a17be78093a0bb6cce296dff2c67e3ca4fc3e2d9b466b506"
+    },
+    {
+      "id": "Qwen-dungeon-60100-O0-F0",
+      "path": "evidence/Qwen-dungeon-60100-O0-F0.json.gz",
+      "sha256": "afc26c0e7e37fc166268991ea2ef682f486b242299fc383d616325c26571e3a3"
+    },
+    {
+      "id": "Qwen-dungeon-60100-O0-F3",
+      "path": "evidence/Qwen-dungeon-60100-O0-F3.json.gz",
+      "sha256": "b52da85b515d48165514a4ae98660ca699d5aec24206ce3322be15ed2d02861b"
+    },
+    {
+      "id": "Qwen-dungeon-60100-O0-F4",
+      "path": "evidence/Qwen-dungeon-60100-O0-F4.json.gz",
+      "sha256": "2bfdd0b36105d17d4f389cee16c85970a40b9d1e62c90a379bd188bf87d6a551"
+    },
+    {
+      "id": "Qwen-dungeon-60100-O0-F1",
+      "path": "evidence/Qwen-dungeon-60100-O0-F1.json.gz",
+      "sha256": "0919f38b44c4120f21d44b205c168eb3f26bffbac69e30068a1d0006e73b54e2"
+    },
+    {
+      "id": "Qwen-vault-60200-O1-F0",
+      "path": "evidence/Qwen-vault-60200-O1-F0.json.gz",
+      "sha256": "a361a6bef3d2b510e6f95c3f6ca2251e06dd2b429f465149e31554ff8fd827f4"
+    },
+    {
+      "id": "Qwen-vault-60200-O4-F0",
+      "path": "evidence/Qwen-vault-60200-O4-F0.json.gz",
+      "sha256": "bae0e2e5aca239cdaa3f39c8934a89e4944a8ad666b221d227e16b648fa62890"
+    },
+    {
+      "id": "Qwen-vault-60200-O5-F0",
+      "path": "evidence/Qwen-vault-60200-O5-F0.json.gz",
+      "sha256": "47e25ac847fba28b25c1c330f9e696da2f476e968f02fabe720bdd5981b4173b"
+    },
+    {
+      "id": "Qwen-vault-60200-O0-F0",
+      "path": "evidence/Qwen-vault-60200-O0-F0.json.gz",
+      "sha256": "430b68931694d7822af9cbc6da068e744346aa05a080ecfb579b668515e62bfa"
+    },
+    {
+      "id": "Qwen-vault-60200-O2-F0",
+      "path": "evidence/Qwen-vault-60200-O2-F0.json.gz",
+      "sha256": "06ea9c33d78756ce20759fcd85b479b672968540df152004304bae1625131042"
+    },
+    {
+      "id": "Qwen-vault-60200-O3-F0",
+      "path": "evidence/Qwen-vault-60200-O3-F0.json.gz",
+      "sha256": "756fadd21c960c298ab9a8504000a34abca31ddebc1664b2a5a21aff466f730e"
+    },
+    {
+      "id": "SmolLM2-puzzle-60178-O0-F2",
+      "path": "evidence/SmolLM2-puzzle-60178-O0-F2.json.gz",
+      "sha256": "16a96471972f1251bdc923bc1ad6601fe97e1d8b231f53cfd7a8f2708101a21a"
+    },
+    {
+      "id": "SmolLM2-puzzle-60178-O0-F1",
+      "path": "evidence/SmolLM2-puzzle-60178-O0-F1.json.gz",
+      "sha256": "337d4c147e93b13f8d8295310f53a3fef9f78e11edd52151dfd43a83299cb985"
+    },
+    {
+      "id": "SmolLM2-puzzle-60178-O0-F3",
+      "path": "evidence/SmolLM2-puzzle-60178-O0-F3.json.gz",
+      "sha256": "b54969fa052c47586a32a981ce175566484ad968622a485b98f82029d4061b42"
+    },
+    {
+      "id": "SmolLM2-puzzle-60178-O0-F4",
+      "path": "evidence/SmolLM2-puzzle-60178-O0-F4.json.gz",
+      "sha256": "19878202f4f084e8160e90603d653c59ba7748e7a294da2ae63d267e326408a3"
+    },
+    {
+      "id": "SmolLM2-puzzle-60178-O0-F0",
+      "path": "evidence/SmolLM2-puzzle-60178-O0-F0.json.gz",
+      "sha256": "a9a97bf06891e50381c041db747df853adfca794c0ce195e7a8f46ea9fc1d038"
+    },
+    {
+      "id": "SmolLM2-dungeon-60109-O0-F0",
+      "path": "evidence/SmolLM2-dungeon-60109-O0-F0.json.gz",
+      "sha256": "4cd9e3fa63d8d1b06e3712f7e01bab269c773b5e7b54fefb771eb957c5f62fd7"
+    },
+    {
+      "id": "SmolLM2-dungeon-60109-O0-F1",
+      "path": "evidence/SmolLM2-dungeon-60109-O0-F1.json.gz",
+      "sha256": "2993bb8b920c60c2cbf307c7446eeea4812a0bfc1d3cdf8f2264539900307a97"
+    },
+    {
+      "id": "SmolLM2-dungeon-60109-O0-F3",
+      "path": "evidence/SmolLM2-dungeon-60109-O0-F3.json.gz",
+      "sha256": "2d7ecf83f846f65f27dfd200be8216ec567b4c5fd290094f98042163980e33b6"
+    },
+    {
+      "id": "SmolLM2-dungeon-60109-O0-F4",
+      "path": "evidence/SmolLM2-dungeon-60109-O0-F4.json.gz",
+      "sha256": "710fb437c88255e8bcefc8c545e99f60189811d02b465d4ebb4dc9182b0bfec9"
+    },
+    {
+      "id": "SmolLM2-dungeon-60109-O0-F2",
+      "path": "evidence/SmolLM2-dungeon-60109-O0-F2.json.gz",
+      "sha256": "b9d1ecd7e809225d08657934939794211c6b79f1d4b5556e07519d32edcd96cb"
+    },
+    {
+      "id": "SmolLM2-dungeon-60216-O0-F0",
+      "path": "evidence/SmolLM2-dungeon-60216-O0-F0.json.gz",
+      "sha256": "5a28da4c7be26129e024cee8464d3abbac4e9a90b7120273bf69760b36f8a311"
+    },
+    {
+      "id": "SmolLM2-dungeon-60216-O4-F0",
+      "path": "evidence/SmolLM2-dungeon-60216-O4-F0.json.gz",
+      "sha256": "02a4ca2f08ca64302266c52e8662408cf0ed22ecc672e832dac1ebe7d6755a45"
+    },
+    {
+      "id": "SmolLM2-dungeon-60216-O1-F0",
+      "path": "evidence/SmolLM2-dungeon-60216-O1-F0.json.gz",
+      "sha256": "223632823e48df079329b26d1ce108d4b2deadf0ddb066f9a72aab9236129f74"
+    },
+    {
+      "id": "SmolLM2-dungeon-60216-O2-F0",
+      "path": "evidence/SmolLM2-dungeon-60216-O2-F0.json.gz",
+      "sha256": "1f0447e7b448c816cab5a2bf2ed6981212c7af5cc358112936dc7a8dd811df73"
+    },
+    {
+      "id": "SmolLM2-dungeon-60216-O3-F0",
+      "path": "evidence/SmolLM2-dungeon-60216-O3-F0.json.gz",
+      "sha256": "0bbbfee07d4b0efeb9b9df47e72b197ea5015149306bf09414fc2569799d0c76"
+    },
+    {
+      "id": "SmolLM2-dungeon-60216-O5-F0",
+      "path": "evidence/SmolLM2-dungeon-60216-O5-F0.json.gz",
+      "sha256": "3d1b666b061e800bbc84b7b67b1bd8b6b23164bcd9dd1e3509de0a67ae3ffefe"
+    },
+    {
+      "id": "Qwen-puzzle-60178-O0-F4",
+      "path": "evidence/Qwen-puzzle-60178-O0-F4.json.gz",
+      "sha256": "69ac1831c827f7f737c2587469d67f055818d9279a578e4cec1d59345f9dfd6b"
+    },
+    {
+      "id": "Qwen-puzzle-60178-O0-F3",
+      "path": "evidence/Qwen-puzzle-60178-O0-F3.json.gz",
+      "sha256": "e3b1c508eb28f0750be3eef6c7b47af1e841ab34d74a598e1e4a699560469e16"
+    },
+    {
+      "id": "Qwen-puzzle-60178-O0-F1",
+      "path": "evidence/Qwen-puzzle-60178-O0-F1.json.gz",
+      "sha256": "ec3e47e4f95d0fbaef3b7bdb0ac37be259d4b22baab5a1ad1bbe6c72e679d476"
+    },
+    {
+      "id": "Qwen-puzzle-60178-O0-F0",
+      "path": "evidence/Qwen-puzzle-60178-O0-F0.json.gz",
+      "sha256": "9dfa6e63fa9a14f1b861a20af84ca53c675d453fe10e6831c9e4123bebd1d97d"
+    },
+    {
+      "id": "Qwen-puzzle-60178-O0-F2",
+      "path": "evidence/Qwen-puzzle-60178-O0-F2.json.gz",
+      "sha256": "d8aa55c388683a2d9fac43fb32b72551eaa9587aa3c65d388087d2bb9455670d"
+    },
+    {
+      "id": "Qwen-dungeon-60109-O0-F2",
+      "path": "evidence/Qwen-dungeon-60109-O0-F2.json.gz",
+      "sha256": "e94f05f8efb7acd4a1eba7184d1adf53335ca3b0a458da3da9789ebf426c6704"
+    },
+    {
+      "id": "Qwen-dungeon-60109-O0-F1",
+      "path": "evidence/Qwen-dungeon-60109-O0-F1.json.gz",
+      "sha256": "00f7498a18e2bcf877acfca34913589d0f698e4cc8009be5cca9926750d1ccef"
+    },
+    {
+      "id": "Qwen-dungeon-60109-O0-F0",
+      "path": "evidence/Qwen-dungeon-60109-O0-F0.json.gz",
+      "sha256": "adb0e4bc4219a9e64ac33fad272036a84ced6dff6f0c94a581df5e88548ffebf"
+    },
+    {
+      "id": "Qwen-dungeon-60109-O0-F4",
+      "path": "evidence/Qwen-dungeon-60109-O0-F4.json.gz",
+      "sha256": "306fd3451a3a4f2885f63c89fd10f8736fa477192232fa34cac726a6aa0e00f2"
+    },
+    {
+      "id": "Qwen-dungeon-60109-O0-F3",
+      "path": "evidence/Qwen-dungeon-60109-O0-F3.json.gz",
+      "sha256": "8a91925f2af677dd2552c0099a13f74ffb804dd94239fa2325da610f09e3dfd4"
+    },
+    {
+      "id": "Qwen-dungeon-60216-O5-F0",
+      "path": "evidence/Qwen-dungeon-60216-O5-F0.json.gz",
+      "sha256": "324d59de794dc979c4ab049d2f409af3d92016e520efb91333a4dfcaecfb0c35"
+    },
+    {
+      "id": "Qwen-dungeon-60216-O3-F0",
+      "path": "evidence/Qwen-dungeon-60216-O3-F0.json.gz",
+      "sha256": "57c8989a35ce5e8b430b456228376cf75cd133085c858451e66092a327f04cfa"
+    },
+    {
+      "id": "Qwen-dungeon-60216-O4-F0",
+      "path": "evidence/Qwen-dungeon-60216-O4-F0.json.gz",
+      "sha256": "a1f313354a95f4e080f3f7ed9330819081056171753ccf7952d2143e8ba80aaa"
+    },
+    {
+      "id": "Qwen-dungeon-60216-O1-F0",
+      "path": "evidence/Qwen-dungeon-60216-O1-F0.json.gz",
+      "sha256": "4a5c589fd2695e400a8b81c07d610825c1c22c18536396c41e92921796dc181f"
+    },
+    {
+      "id": "Qwen-dungeon-60216-O2-F0",
+      "path": "evidence/Qwen-dungeon-60216-O2-F0.json.gz",
+      "sha256": "b8ccb1058e83720d765e70db42c3309f5d554c8756cb4a77aebd5934bf51fed8"
+    },
+    {
+      "id": "Qwen-dungeon-60216-O0-F0",
+      "path": "evidence/Qwen-dungeon-60216-O0-F0.json.gz",
+      "sha256": "e74ca6ab0a47fca32a1b81fedbb62cb31f848365889e2ef3c30a91579a50800f"
+    },
+    {
+      "id": "Granite-puzzle-60178-O0-F4",
+      "path": "evidence/Granite-puzzle-60178-O0-F4.json.gz",
+      "sha256": "4d97f38cd87f6045106214e2331a627687d2f893e718de9b647bfd0b0d3aee34"
+    },
+    {
+      "id": "Granite-puzzle-60178-O0-F2",
+      "path": "evidence/Granite-puzzle-60178-O0-F2.json.gz",
+      "sha256": "65e1b99457596ee741ba92a2916d802d12af6b0d7da8c5f3df871bafa9fa2f9c"
+    },
+    {
+      "id": "Granite-puzzle-60178-O0-F0",
+      "path": "evidence/Granite-puzzle-60178-O0-F0.json.gz",
+      "sha256": "7a75baa799c85925ed9f7e1874ae959946ba186b141f30e01cd5ee4a97db4b65"
+    },
+    {
+      "id": "Granite-puzzle-60178-O0-F1",
+      "path": "evidence/Granite-puzzle-60178-O0-F1.json.gz",
+      "sha256": "57ccd8bddcf4f2c90042a9a83ccb2b93b5ca373407706cdb5dbc8694e516dcbb"
+    },
+    {
+      "id": "Granite-puzzle-60178-O0-F3",
+      "path": "evidence/Granite-puzzle-60178-O0-F3.json.gz",
+      "sha256": "e1b3174728be283fd390c0f1c0e2bd1046539bd2c4dccfa4488fdb29776af4c2"
+    },
+    {
+      "id": "Granite-dungeon-60109-O0-F2",
+      "path": "evidence/Granite-dungeon-60109-O0-F2.json.gz",
+      "sha256": "0eea4ef644c55e870088eb962cf026790beae7b732084a37f5c8b9c73478fd72"
+    },
+    {
+      "id": "Granite-dungeon-60109-O0-F0",
+      "path": "evidence/Granite-dungeon-60109-O0-F0.json.gz",
+      "sha256": "b0db8b4c6e14e15f0bdb6ee4a0e068fad81c2008fb7d32da6664ea635f383c8c"
+    },
+    {
+      "id": "Granite-dungeon-60109-O0-F4",
+      "path": "evidence/Granite-dungeon-60109-O0-F4.json.gz",
+      "sha256": "6077ab1b8d1bff7ba2277cae482ab275c20923238c0a7d2e9e0527b8b6292a42"
+    },
+    {
+      "id": "Granite-dungeon-60109-O0-F1",
+      "path": "evidence/Granite-dungeon-60109-O0-F1.json.gz",
+      "sha256": "971f25637f3751671aa53947701e85d787007372cbe7600b8e243cece02981eb"
+    },
+    {
+      "id": "Granite-dungeon-60109-O0-F3",
+      "path": "evidence/Granite-dungeon-60109-O0-F3.json.gz",
+      "sha256": "5ca7509d17f85c31235b0ad94a40486ae7349423ee30a975299fac49565a53a3"
+    },
+    {
+      "id": "Granite-dungeon-60216-O5-F0",
+      "path": "evidence/Granite-dungeon-60216-O5-F0.json.gz",
+      "sha256": "68ace7c08aa7325ec4ec6961236c15b32e05d6ef4b0061210216598996f200f7"
+    },
+    {
+      "id": "Granite-dungeon-60216-O3-F0",
+      "path": "evidence/Granite-dungeon-60216-O3-F0.json.gz",
+      "sha256": "7634e1f4bbe3c9eada2fc11ee75a69d3175d6f4c4ccc0f52a5286219822836ab"
+    },
+    {
+      "id": "Granite-dungeon-60216-O1-F0",
+      "path": "evidence/Granite-dungeon-60216-O1-F0.json.gz",
+      "sha256": "6fa0530fba82d1a3701afc25484341160e347252c70e90a40b0b0b1d95da5db8"
+    },
+    {
+      "id": "Granite-dungeon-60216-O0-F0",
+      "path": "evidence/Granite-dungeon-60216-O0-F0.json.gz",
+      "sha256": "55905fb02200a9645e3b4ddd0c6eabcfa96fdc7e7c9ea3f5f273273d746e7a0d"
+    },
+    {
+      "id": "Granite-dungeon-60216-O2-F0",
+      "path": "evidence/Granite-dungeon-60216-O2-F0.json.gz",
+      "sha256": "8d43bdd0c5d39984cdd0b623938504db3995facb53e2d0d961b6f240518631c9"
+    },
+    {
+      "id": "Granite-dungeon-60216-O4-F0",
+      "path": "evidence/Granite-dungeon-60216-O4-F0.json.gz",
+      "sha256": "0a3035b48145a50be97dada50362dddee322b66fa5fe8712746251724e36e38c"
+    },
+    {
+      "id": "Granite-vault-60192-O1-F0",
+      "path": "evidence/Granite-vault-60192-O1-F0.json.gz",
+      "sha256": "dc08292fce8c76bd884aac7ff0113e0662f0a42112bd677d4fe354b3e3be6ec2"
+    },
+    {
+      "id": "Granite-vault-60192-O3-F0",
+      "path": "evidence/Granite-vault-60192-O3-F0.json.gz",
+      "sha256": "3ff6d5405b67248282bebff77655ddd0164f0a8e707864df5d923a2c43431f63"
+    },
+    {
+      "id": "Granite-vault-60192-O0-F0",
+      "path": "evidence/Granite-vault-60192-O0-F0.json.gz",
+      "sha256": "aa74dc1c7417f9e9915a2cda002c78bd2fe89c51b296fa1ccccc3f6c5fa357f4"
+    },
+    {
+      "id": "Granite-vault-60192-O4-F0",
+      "path": "evidence/Granite-vault-60192-O4-F0.json.gz",
+      "sha256": "47155cc2622886dac4cae97eb0e95e7ec2fc9ffd9bbb87ffd8220ff98ca8e688"
+    },
+    {
+      "id": "Granite-vault-60192-O5-F0",
+      "path": "evidence/Granite-vault-60192-O5-F0.json.gz",
+      "sha256": "ec1b2c522857be61552c956ec738a919fc26da015e54faeae79322e2163ae5c4"
+    },
+    {
+      "id": "Granite-vault-60192-O2-F0",
+      "path": "evidence/Granite-vault-60192-O2-F0.json.gz",
+      "sha256": "cdf422d8607fdaebe9c6c441b74d7bb432548da95d207f2edd7cd47729a714e2"
+    },
+    {
+      "id": "Granite-vault-60183-O1-F0",
+      "path": "evidence/Granite-vault-60183-O1-F0.json.gz",
+      "sha256": "121b08eab9c6efebae31debcbf12501f61c6c05a121a8a66ec52fdb152b3a1aa"
+    },
+    {
+      "id": "Granite-vault-60183-O5-F0",
+      "path": "evidence/Granite-vault-60183-O5-F0.json.gz",
+      "sha256": "9e6fbca1a8135660b61b493549e71819bd3379d992c4baa9cd17f28df81fd0e8"
+    },
+    {
+      "id": "Granite-vault-60183-O2-F0",
+      "path": "evidence/Granite-vault-60183-O2-F0.json.gz",
+      "sha256": "3af9f71768900e7f31321e7a9f2c1e44d6efec162186007daec0457aaf65e980"
+    },
+    {
+      "id": "Granite-vault-60183-O4-F0",
+      "path": "evidence/Granite-vault-60183-O4-F0.json.gz",
+      "sha256": "9c31d738a615cdc23ca967557f9f0dae0504c8680aaae66729860fa8aa00cf40"
+    },
+    {
+      "id": "Granite-vault-60183-O3-F0",
+      "path": "evidence/Granite-vault-60183-O3-F0.json.gz",
+      "sha256": "5555df5b9943e75beb6153b87304c9b098feac382837426fb486ea9bc18bed0f"
+    },
+    {
+      "id": "Granite-vault-60183-O0-F0",
+      "path": "evidence/Granite-vault-60183-O0-F0.json.gz",
+      "sha256": "9bea606a81395f509a44e234d44c1c964c605820380e9855ac7cb8eb665ee33b"
+    },
+    {
+      "id": "Granite-puzzle-60241-O1-F0",
+      "path": "evidence/Granite-puzzle-60241-O1-F0.json.gz",
+      "sha256": "0ad45bf4df4adfddce8ea514dd087165e1d16a21b3a5ce9ae30e4ffb4d4aa7d9"
+    },
+    {
+      "id": "Granite-puzzle-60241-O5-F0",
+      "path": "evidence/Granite-puzzle-60241-O5-F0.json.gz",
+      "sha256": "62dae4fa862d13ccf2daa5704be941382f0de6044af97eae8caf0a63b87bdf9e"
+    },
+    {
+      "id": "Granite-puzzle-60241-O0-F0",
+      "path": "evidence/Granite-puzzle-60241-O0-F0.json.gz",
+      "sha256": "e0ffcb90977ca7c0d8cd5780bdaace26958af49e0dc0c409dab3ef655d0ced92"
+    },
+    {
+      "id": "Granite-puzzle-60241-O2-F0",
+      "path": "evidence/Granite-puzzle-60241-O2-F0.json.gz",
+      "sha256": "ce49e1f718d1b08306ae3030acb4e68af2d3e9ba5593673912b3cbb0f135427e"
+    },
+    {
+      "id": "Granite-puzzle-60241-O4-F0",
+      "path": "evidence/Granite-puzzle-60241-O4-F0.json.gz",
+      "sha256": "cd2c9b5a94234bff88ee190f15cb86a89fc929619cd46b2467be33db88a0d424"
+    },
+    {
+      "id": "Granite-puzzle-60241-O3-F0",
+      "path": "evidence/Granite-puzzle-60241-O3-F0.json.gz",
+      "sha256": "d7ac28cca2ae6d06b6372664fd3cbaea2829ec9d9f51bad5f0d5219f92f3ba0c"
+    },
+    {
+      "id": "Qwen-vault-60192-O4-F0",
+      "path": "evidence/Qwen-vault-60192-O4-F0.json.gz",
+      "sha256": "a757df50b3607cdd9499efe5a292d44e144c810a09d2d67c6e0fe9bd05c7ded4"
+    },
+    {
+      "id": "Qwen-vault-60192-O2-F0",
+      "path": "evidence/Qwen-vault-60192-O2-F0.json.gz",
+      "sha256": "b24330729b325498d3d19912b8872c2a1ce95e44d95eee5415af8bbbb4f7781f"
+    },
+    {
+      "id": "Qwen-vault-60192-O0-F0",
+      "path": "evidence/Qwen-vault-60192-O0-F0.json.gz",
+      "sha256": "a7dfc92d01a19209636ec54d790365ed30c84544d885a7f10f1ce6a597c57eeb"
+    },
+    {
+      "id": "Qwen-vault-60192-O3-F0",
+      "path": "evidence/Qwen-vault-60192-O3-F0.json.gz",
+      "sha256": "6addb559fd6e8a48d2082561a00c9ec3f74ec5c8261e02af7dd940c48b48b5b0"
+    },
+    {
+      "id": "Qwen-vault-60192-O1-F0",
+      "path": "evidence/Qwen-vault-60192-O1-F0.json.gz",
+      "sha256": "d6660a2f60bf0e0cb622ba00a5edf697cd540386c89173b6cd691bd8dfb51cf5"
+    },
+    {
+      "id": "Qwen-vault-60192-O5-F0",
+      "path": "evidence/Qwen-vault-60192-O5-F0.json.gz",
+      "sha256": "0381e65a572a95730260c93b127e1b10ccccb7f0ba41464930db20b7ab4dbd84"
+    },
+    {
+      "id": "Qwen-vault-60183-O4-F0",
+      "path": "evidence/Qwen-vault-60183-O4-F0.json.gz",
+      "sha256": "8ec89dbb74b6327275021802279db419f73cc494fe9849805c16ec3f63e12f17"
+    },
+    {
+      "id": "Qwen-vault-60183-O5-F0",
+      "path": "evidence/Qwen-vault-60183-O5-F0.json.gz",
+      "sha256": "b17d179e10dcb8e4d99ac5a452cc3dacfabe0e2c1f6e69dd2b86375c7fb338d0"
+    },
+    {
+      "id": "Qwen-vault-60183-O2-F0",
+      "path": "evidence/Qwen-vault-60183-O2-F0.json.gz",
+      "sha256": "d700e74126dbbacf08144a2dec523765dc6acb482a8c05ff0317dcc00231e4a8"
+    },
+    {
+      "id": "Qwen-vault-60183-O3-F0",
+      "path": "evidence/Qwen-vault-60183-O3-F0.json.gz",
+      "sha256": "755d16be1776794d7312e11b52a1e540020d64a89534fe853356ec8df45c9415"
+    },
+    {
+      "id": "Qwen-vault-60183-O0-F0",
+      "path": "evidence/Qwen-vault-60183-O0-F0.json.gz",
+      "sha256": "56460a8c1a367521a0bf2eb648f3dcd6cbc35394b5a8eb4389ef28cff6dbb305"
+    },
+    {
+      "id": "Qwen-vault-60183-O1-F0",
+      "path": "evidence/Qwen-vault-60183-O1-F0.json.gz",
+      "sha256": "59c3c73576b93af52c104af8d57bfe6297f556403f685f5b78b9e9c14989c82d"
+    },
+    {
+      "id": "Qwen-puzzle-60241-O3-F0",
+      "path": "evidence/Qwen-puzzle-60241-O3-F0.json.gz",
+      "sha256": "3ebe839ed4007429344024fc659cb30807daaa63c619a7bcc30ba6484abf03fa"
+    },
+    {
+      "id": "Qwen-puzzle-60241-O1-F0",
+      "path": "evidence/Qwen-puzzle-60241-O1-F0.json.gz",
+      "sha256": "8eca853e5cdbace653a307d0efbe2995f481290b02410fc0f0a62e37a93bd797"
+    },
+    {
+      "id": "Qwen-puzzle-60241-O4-F0",
+      "path": "evidence/Qwen-puzzle-60241-O4-F0.json.gz",
+      "sha256": "c404fe2274a03f488789e61a34f375daf559ad420289d79ad6af916a6b55c13b"
+    },
+    {
+      "id": "Qwen-puzzle-60241-O2-F0",
+      "path": "evidence/Qwen-puzzle-60241-O2-F0.json.gz",
+      "sha256": "840eea1fff906cd0ed492ce0ae2c96c6ca44318067ba1ca41205aa961d176031"
+    },
+    {
+      "id": "Qwen-puzzle-60241-O0-F0",
+      "path": "evidence/Qwen-puzzle-60241-O0-F0.json.gz",
+      "sha256": "2ecf122a957be6e86d656154b19860a18ce86498be352249fe3e9aa65a6eb944"
+    },
+    {
+      "id": "Qwen-puzzle-60241-O5-F0",
+      "path": "evidence/Qwen-puzzle-60241-O5-F0.json.gz",
+      "sha256": "82e36ced2946c4231e1029353fd25795efd28fc2b2b2aa769ecef445bbdde0d3"
+    },
+    {
+      "id": "SmolLM2-vault-60192-O0-F0",
+      "path": "evidence/SmolLM2-vault-60192-O0-F0.json.gz",
+      "sha256": "8a27ff7934392f016e918ceb070b724ea7afe50696f9eb74212602620463e85c"
+    },
+    {
+      "id": "SmolLM2-vault-60192-O2-F0",
+      "path": "evidence/SmolLM2-vault-60192-O2-F0.json.gz",
+      "sha256": "3dc30a275f18f9c5cd249d7f978610f67bc9325e560b9eb1131ce959cd91af21"
+    },
+    {
+      "id": "SmolLM2-vault-60192-O3-F0",
+      "path": "evidence/SmolLM2-vault-60192-O3-F0.json.gz",
+      "sha256": "ab34d058420b4cb93c01a20db9170050437ed98fb355621963a324f2b3a73c87"
+    },
+    {
+      "id": "SmolLM2-vault-60192-O5-F0",
+      "path": "evidence/SmolLM2-vault-60192-O5-F0.json.gz",
+      "sha256": "d6d147de6b0d9199c8c242bfd2ba8e23bfaf831d9af623325276d24e1f566ddf"
+    },
+    {
+      "id": "SmolLM2-vault-60192-O1-F0",
+      "path": "evidence/SmolLM2-vault-60192-O1-F0.json.gz",
+      "sha256": "9f7c3790da767b55356fbb2663ac8eb656da7fabd85aa4d9a48cbede34964071"
+    },
+    {
+      "id": "SmolLM2-vault-60192-O4-F0",
+      "path": "evidence/SmolLM2-vault-60192-O4-F0.json.gz",
+      "sha256": "b97177789d2586f9350a7a0e9a9b725b1c7d427383a35dd70fa01ea53af643d5"
+    },
+    {
+      "id": "SmolLM2-vault-60183-O2-F0",
+      "path": "evidence/SmolLM2-vault-60183-O2-F0.json.gz",
+      "sha256": "95f52ef67da533a02c27da71ae7ce72d551fd975c0983954efa97c5ea349fe60"
+    },
+    {
+      "id": "SmolLM2-vault-60183-O0-F0",
+      "path": "evidence/SmolLM2-vault-60183-O0-F0.json.gz",
+      "sha256": "64c6b1892202d93dcb03e17120c5476f3536fd886dcc767f424a9f0b71599ea7"
+    },
+    {
+      "id": "SmolLM2-vault-60183-O4-F0",
+      "path": "evidence/SmolLM2-vault-60183-O4-F0.json.gz",
+      "sha256": "9cc82392251a3cf4adc5f59df9eeb06100d5c0e4ba7e0e99ca5be8423de7f564"
+    },
+    {
+      "id": "SmolLM2-vault-60183-O3-F0",
+      "path": "evidence/SmolLM2-vault-60183-O3-F0.json.gz",
+      "sha256": "e144480c282ed5db9f6556ecdd0700158e7d1baf0cda9d4daac44eb6b4c91323"
+    },
+    {
+      "id": "SmolLM2-vault-60183-O5-F0",
+      "path": "evidence/SmolLM2-vault-60183-O5-F0.json.gz",
+      "sha256": "7cc01dee81a0b428109ee09337248aa71264d753d1f3bfcb64e75de632148fe6"
+    },
+    {
+      "id": "SmolLM2-vault-60183-O1-F0",
+      "path": "evidence/SmolLM2-vault-60183-O1-F0.json.gz",
+      "sha256": "f29db4704732fd5cc9820fe3350862fdf3a8d4f9593a0e09b7b45d87da0132c4"
+    },
+    {
+      "id": "SmolLM2-puzzle-60241-O2-F0",
+      "path": "evidence/SmolLM2-puzzle-60241-O2-F0.json.gz",
+      "sha256": "4e5990abc6f853a7e8512fabc8774e55fff772e9b91ffe6971ea4ffb6448e94f"
+    },
+    {
+      "id": "SmolLM2-puzzle-60241-O3-F0",
+      "path": "evidence/SmolLM2-puzzle-60241-O3-F0.json.gz",
+      "sha256": "4e791cb1b74e5254d7bd4f427e8e271d679f34c8c4158dbd366dda915eafd878"
+    },
+    {
+      "id": "SmolLM2-puzzle-60241-O5-F0",
+      "path": "evidence/SmolLM2-puzzle-60241-O5-F0.json.gz",
+      "sha256": "3e2e8c3222e2e1ab76ed5fa8dfa43c6e07b4d7d00401ea2e55721f4229616337"
+    },
+    {
+      "id": "SmolLM2-puzzle-60241-O4-F0",
+      "path": "evidence/SmolLM2-puzzle-60241-O4-F0.json.gz",
+      "sha256": "8bbb90dc78d7cf86c009e3a703520e52e194f1ac03697f1b5485883076f34d0b"
+    },
+    {
+      "id": "SmolLM2-puzzle-60241-O1-F0",
+      "path": "evidence/SmolLM2-puzzle-60241-O1-F0.json.gz",
+      "sha256": "0b4c58c62269ed2306c030ae61df1ddcea8bf955dab8d9c58efc2dcc8dea6ce5"
+    },
+    {
+      "id": "SmolLM2-puzzle-60241-O0-F0",
+      "path": "evidence/SmolLM2-puzzle-60241-O0-F0.json.gz",
+      "sha256": "89b583661f38953a8a9a5ee0ca6c9fff9d4a81779619d62ae431c3056de2837a"
+    },
+    {
+      "id": "Qwen-vault-60051-O0-F0",
+      "path": "evidence/Qwen-vault-60051-O0-F0.json.gz",
+      "sha256": "dc35d12348da5a214e746535732b42ecca81f81f55783e1a52ea62b3bdfa3fc4"
+    },
+    {
+      "id": "Qwen-vault-60051-O0-F1",
+      "path": "evidence/Qwen-vault-60051-O0-F1.json.gz",
+      "sha256": "317ee35ad3f95c53afa44b0913171c6b59731e8ad71c6a819181c9a2da5c1777"
+    },
+    {
+      "id": "Qwen-vault-60051-O0-F3",
+      "path": "evidence/Qwen-vault-60051-O0-F3.json.gz",
+      "sha256": "48319d8c29d20fd90e8e991d8612fc024693b67c6db173e90d3f00709be5e518"
+    },
+    {
+      "id": "Qwen-vault-60051-O0-F2",
+      "path": "evidence/Qwen-vault-60051-O0-F2.json.gz",
+      "sha256": "32603bf23dde12420e89f6746cacb52c45b8f32ba603c6523d3c93361263bab5"
+    },
+    {
+      "id": "Qwen-vault-60051-O0-F4",
+      "path": "evidence/Qwen-vault-60051-O0-F4.json.gz",
+      "sha256": "10321082803bde326c2d241e70f2936bfcf8398db814a9d4a3088b6ab76800ca"
+    },
+    {
+      "id": "Qwen-vault-60188-O5-F0",
+      "path": "evidence/Qwen-vault-60188-O5-F0.json.gz",
+      "sha256": "eef54972526aa3a5a17d32923fb853914c909da2134d33de6ff1de74f4b1f550"
+    },
+    {
+      "id": "Qwen-vault-60188-O4-F0",
+      "path": "evidence/Qwen-vault-60188-O4-F0.json.gz",
+      "sha256": "a46a05fe85df77fbac2ff804e75b1ab7780dad63a85c3b161b40b0e9cfe49fd0"
+    },
+    {
+      "id": "Qwen-vault-60188-O3-F0",
+      "path": "evidence/Qwen-vault-60188-O3-F0.json.gz",
+      "sha256": "320b1e5254fe7473f1f14d0dbd06851efaa0e434f8098067228a62dc54ec0b38"
+    },
+    {
+      "id": "Qwen-vault-60188-O2-F0",
+      "path": "evidence/Qwen-vault-60188-O2-F0.json.gz",
+      "sha256": "5253ddd7078f5ab73a4499a55cc7abb5313b615b3e284efe6f7a02dece9eba53"
+    },
+    {
+      "id": "Qwen-vault-60188-O1-F0",
+      "path": "evidence/Qwen-vault-60188-O1-F0.json.gz",
+      "sha256": "3dcfed65f156237d14b815d5a70df4db427d81f48f6519dc577dd5fd21dfad30"
+    },
+    {
+      "id": "Qwen-vault-60188-O0-F0",
+      "path": "evidence/Qwen-vault-60188-O0-F0.json.gz",
+      "sha256": "171899b4b8f0a3f5481f171b6f677145533c1adc8a5a989e9f440efbb6e5ff33"
+    },
+    {
+      "id": "Qwen-dungeon-60202-O2-F0",
+      "path": "evidence/Qwen-dungeon-60202-O2-F0.json.gz",
+      "sha256": "2897bf2a59b2dae2227198ba100ca9fdbf7341f90300e040f9b55004d89a2485"
+    },
+    {
+      "id": "Qwen-dungeon-60202-O5-F0",
+      "path": "evidence/Qwen-dungeon-60202-O5-F0.json.gz",
+      "sha256": "5783c7bd730dddcf34a4a59e971f204d66dc30e778458904217a1301b1130521"
+    },
+    {
+      "id": "Qwen-dungeon-60202-O1-F0",
+      "path": "evidence/Qwen-dungeon-60202-O1-F0.json.gz",
+      "sha256": "47bbac6f6aa8bb3a3d07780de1b64c3fa498381758946f1be49f4eacd4fc92de"
+    },
+    {
+      "id": "Qwen-dungeon-60202-O3-F0",
+      "path": "evidence/Qwen-dungeon-60202-O3-F0.json.gz",
+      "sha256": "f5e9e31d8d55af15f40986501310357f3fdc96bb64ee868b9462c9980972b5ea"
+    },
+    {
+      "id": "Qwen-dungeon-60202-O4-F0",
+      "path": "evidence/Qwen-dungeon-60202-O4-F0.json.gz",
+      "sha256": "645a4d4b02a303216124aef1202c38a87456d9841c7acec8fbb218075f48963b"
+    },
+    {
+      "id": "Qwen-dungeon-60202-O0-F0",
+      "path": "evidence/Qwen-dungeon-60202-O0-F0.json.gz",
+      "sha256": "89a085bb7142596fbf6bb73af034b322b1be593a5fdb92c5b79bf0ad7aadf0f4"
+    },
+    {
+      "id": "Granite-vault-60051-O0-F3",
+      "path": "evidence/Granite-vault-60051-O0-F3.json.gz",
+      "sha256": "d08b47e6547bd01af91f145aaa2986339d19e6948230318be41e2edbb262f757"
+    },
+    {
+      "id": "Granite-vault-60051-O0-F0",
+      "path": "evidence/Granite-vault-60051-O0-F0.json.gz",
+      "sha256": "5b960a7c3c7ffaa53ebfe2636d497990b2125309004dbb9254e7ff3947f6c4e4"
+    },
+    {
+      "id": "Granite-vault-60051-O0-F2",
+      "path": "evidence/Granite-vault-60051-O0-F2.json.gz",
+      "sha256": "f31101318beda4ca8743c892215072509184fcd33924fa2c53437fe81542a879"
+    },
+    {
+      "id": "Granite-vault-60051-O0-F1",
+      "path": "evidence/Granite-vault-60051-O0-F1.json.gz",
+      "sha256": "2a871ac1e5d320bad55507febd5a49ee840c440350b8fec24317b1a3b5b431bd"
+    },
+    {
+      "id": "Granite-vault-60051-O0-F4",
+      "path": "evidence/Granite-vault-60051-O0-F4.json.gz",
+      "sha256": "3d4a74123f5d08a167ab009d8828802f665e0ecc5a0a83f2d64b72e673ac478c"
+    },
+    {
+      "id": "Granite-vault-60188-O4-F0",
+      "path": "evidence/Granite-vault-60188-O4-F0.json.gz",
+      "sha256": "3f584277ddfc3fbd3a4eb0ad27f1c640e68bafc9a2eacd146bbebaf75240d1f7"
+    },
+    {
+      "id": "Granite-vault-60188-O2-F0",
+      "path": "evidence/Granite-vault-60188-O2-F0.json.gz",
+      "sha256": "6ecc766c48a46a2aaeb8a8edda5278aea18a421db7ef9bdc754fa969500b0fe3"
+    },
+    {
+      "id": "Granite-vault-60188-O5-F0",
+      "path": "evidence/Granite-vault-60188-O5-F0.json.gz",
+      "sha256": "255e7a2eeeef8336efe22f483166703e2ea69993428b09e439c3cef37c3d942b"
+    },
+    {
+      "id": "Granite-vault-60188-O1-F0",
+      "path": "evidence/Granite-vault-60188-O1-F0.json.gz",
+      "sha256": "dc0589b2adcda3e18676f72891e5fffb5f1ad0851062e5b70de3b688c835fcf6"
+    },
+    {
+      "id": "Granite-vault-60188-O0-F0",
+      "path": "evidence/Granite-vault-60188-O0-F0.json.gz",
+      "sha256": "a093e4aac2b7e55a70456744c85e9f47584d5263bb43144e4a4492f08b8db81f"
+    },
+    {
+      "id": "Granite-vault-60188-O3-F0",
+      "path": "evidence/Granite-vault-60188-O3-F0.json.gz",
+      "sha256": "7a6857e59211aea7535fcfafcd9223f610e7bb17c6433ea3f77647f82d834ad0"
+    },
+    {
+      "id": "Granite-dungeon-60202-O0-F0",
+      "path": "evidence/Granite-dungeon-60202-O0-F0.json.gz",
+      "sha256": "0e0f58cd8d6056f36ca7a0552c5d11e764a26839bfc032b9fd75a0d853a7270b"
+    },
+    {
+      "id": "Granite-dungeon-60202-O3-F0",
+      "path": "evidence/Granite-dungeon-60202-O3-F0.json.gz",
+      "sha256": "56d68a0aaa55630a32991e82ea10cf9539d97a2a31487f879d6d2118704e1a10"
+    },
+    {
+      "id": "Granite-dungeon-60202-O5-F0",
+      "path": "evidence/Granite-dungeon-60202-O5-F0.json.gz",
+      "sha256": "32f48a746d37da551eecd4ff38236b08dac49d46bcc9d5c2b81da42c60505d0f"
+    },
+    {
+      "id": "Granite-dungeon-60202-O1-F0",
+      "path": "evidence/Granite-dungeon-60202-O1-F0.json.gz",
+      "sha256": "0f16eebf753c417b0539d97277e2e9dbf8e882201d135cb53c62865f10526241"
+    },
+    {
+      "id": "Granite-dungeon-60202-O4-F0",
+      "path": "evidence/Granite-dungeon-60202-O4-F0.json.gz",
+      "sha256": "15671f1f6e014a54070cc0868716350bc2b55bfd373358f8d90bb12bf727d35e"
+    },
+    {
+      "id": "Granite-dungeon-60202-O2-F0",
+      "path": "evidence/Granite-dungeon-60202-O2-F0.json.gz",
+      "sha256": "f8a08282679b94aca888883a8cdaf800348d77f875e397ee52f48149d4bb97fd"
+    },
+    {
+      "id": "SmolLM2-vault-60051-O0-F2",
+      "path": "evidence/SmolLM2-vault-60051-O0-F2.json.gz",
+      "sha256": "8145c83beeebd061a02d0d888951ef795845fec83d9b6fedf1b626b4c320fd38"
+    },
+    {
+      "id": "SmolLM2-vault-60051-O0-F4",
+      "path": "evidence/SmolLM2-vault-60051-O0-F4.json.gz",
+      "sha256": "cf7fc910fdf4ec36b21280af8cf3f6eaa212c12ca0b894965e7691666e23d82b"
+    },
+    {
+      "id": "SmolLM2-vault-60051-O0-F3",
+      "path": "evidence/SmolLM2-vault-60051-O0-F3.json.gz",
+      "sha256": "f7299fa33866d1c0bcd1df96df938bb4af5a3fd8df09cd1bb839991e09ab62d6"
+    },
+    {
+      "id": "SmolLM2-vault-60051-O0-F0",
+      "path": "evidence/SmolLM2-vault-60051-O0-F0.json.gz",
+      "sha256": "8f82a3e58767a3a880363d765fa9e51b6cc3ffbc7d594674ff60e3eae2bbc375"
+    },
+    {
+      "id": "SmolLM2-vault-60051-O0-F1",
+      "path": "evidence/SmolLM2-vault-60051-O0-F1.json.gz",
+      "sha256": "cf093a64caac1d94f6b8e5a8a5a9104ef85e98b9d2376de59aa042ff931501da"
+    },
+    {
+      "id": "SmolLM2-vault-60188-O5-F0",
+      "path": "evidence/SmolLM2-vault-60188-O5-F0.json.gz",
+      "sha256": "b968ae0a5f65beac6ec2a06adc833d4b5b714d3945ad927622b3e54cf7c44fbf"
+    },
+    {
+      "id": "SmolLM2-vault-60188-O3-F0",
+      "path": "evidence/SmolLM2-vault-60188-O3-F0.json.gz",
+      "sha256": "c26beffc0f707a950a63b126e9f973dcba635b9eea1f6a94943512a830858c7c"
+    },
+    {
+      "id": "SmolLM2-vault-60188-O4-F0",
+      "path": "evidence/SmolLM2-vault-60188-O4-F0.json.gz",
+      "sha256": "d66d462f0a2e2153b425524f3680de3e953ecc9af2b8753d87f6daaf494c7522"
+    },
+    {
+      "id": "SmolLM2-vault-60188-O1-F0",
+      "path": "evidence/SmolLM2-vault-60188-O1-F0.json.gz",
+      "sha256": "e9752af323f272b86f6d9ca193af007a0aed91a957d17b917c3a0a9cdea2ea44"
+    },
+    {
+      "id": "SmolLM2-vault-60188-O2-F0",
+      "path": "evidence/SmolLM2-vault-60188-O2-F0.json.gz",
+      "sha256": "32ac9126743e29ade637baeb4c13549b1e8c5cf4f78895bff325c16524df4b6a"
+    },
+    {
+      "id": "SmolLM2-vault-60188-O0-F0",
+      "path": "evidence/SmolLM2-vault-60188-O0-F0.json.gz",
+      "sha256": "331152b91c8e272247409037b16f833060409296933fe3851d0005723bd647c9"
+    },
+    {
+      "id": "SmolLM2-dungeon-60202-O4-F0",
+      "path": "evidence/SmolLM2-dungeon-60202-O4-F0.json.gz",
+      "sha256": "513803b53f9344d0414c3f3385d5391b2371df96b05c428ee3eac0871ae43929"
+    },
+    {
+      "id": "SmolLM2-dungeon-60202-O2-F0",
+      "path": "evidence/SmolLM2-dungeon-60202-O2-F0.json.gz",
+      "sha256": "99a1fe16e8d192cb672a42f78fe7650cd8b36f7d1297772fb5ac0dc9e94ead8e"
+    },
+    {
+      "id": "SmolLM2-dungeon-60202-O0-F0",
+      "path": "evidence/SmolLM2-dungeon-60202-O0-F0.json.gz",
+      "sha256": "603e12eb1982373909dacacaeabe9fb02a0ed7b27f755d7d53aa93fc002102eb"
+    },
+    {
+      "id": "SmolLM2-dungeon-60202-O5-F0",
+      "path": "evidence/SmolLM2-dungeon-60202-O5-F0.json.gz",
+      "sha256": "a1b2d5c89c7bf19ad34d86ebe3d5aaff90218bfe64971353d416cddd267afc15"
+    },
+    {
+      "id": "SmolLM2-dungeon-60202-O1-F0",
+      "path": "evidence/SmolLM2-dungeon-60202-O1-F0.json.gz",
+      "sha256": "21f10df39b2fc0031c4f576871746e61bdae1659c4d16aa9b2de853d90eef20b"
+    },
+    {
+      "id": "SmolLM2-dungeon-60202-O3-F0",
+      "path": "evidence/SmolLM2-dungeon-60202-O3-F0.json.gz",
+      "sha256": "507411b40f20eaa6c40febcf2fe8bc879c577afcdb0dd9eda29917373e4d2413"
+    },
+    {
+      "id": "SmolLM2-vault-60190-O4-F0",
+      "path": "evidence/SmolLM2-vault-60190-O4-F0.json.gz",
+      "sha256": "8685067e47f204c2fd301e6fcc5165ef6fd8b24ff101b42822d341fbab48fab5"
+    },
+    {
+      "id": "SmolLM2-vault-60190-O1-F0",
+      "path": "evidence/SmolLM2-vault-60190-O1-F0.json.gz",
+      "sha256": "780104c22dd1224c590fad37d449d11cb3e52a9ddca6b22010d6a2dd8105d5ac"
+    },
+    {
+      "id": "SmolLM2-vault-60190-O3-F0",
+      "path": "evidence/SmolLM2-vault-60190-O3-F0.json.gz",
+      "sha256": "0b7e2c0dbfe734ba8a20e307fc31d21c73461d8d10ab3dbb3bae881541aee8a5"
+    },
+    {
+      "id": "SmolLM2-vault-60190-O2-F0",
+      "path": "evidence/SmolLM2-vault-60190-O2-F0.json.gz",
+      "sha256": "415af4184ec2a8c017947c41239f5e2720549b116d4f309be206de25928c0c5c"
+    },
+    {
+      "id": "SmolLM2-vault-60190-O5-F0",
+      "path": "evidence/SmolLM2-vault-60190-O5-F0.json.gz",
+      "sha256": "a615ac5c9a67fb88df73e93b03ee471f58336d6a8134ff79b2662cd95ffa78ff"
+    },
+    {
+      "id": "SmolLM2-vault-60190-O0-F0",
+      "path": "evidence/SmolLM2-vault-60190-O0-F0.json.gz",
+      "sha256": "7d4caa03c1c4e210a345e5c0f28a97a17f648cb91bcc11c51d77879d453ac2e6"
+    },
+    {
+      "id": "SmolLM2-dungeon-60114-O0-F1",
+      "path": "evidence/SmolLM2-dungeon-60114-O0-F1.json.gz",
+      "sha256": "1d40ea07e32d556e676b94275cdf49039f4f9ff0110a2e79d20a85a1ba46080e"
+    },
+    {
+      "id": "SmolLM2-dungeon-60114-O0-F3",
+      "path": "evidence/SmolLM2-dungeon-60114-O0-F3.json.gz",
+      "sha256": "f67b48e6d638367ef0aba20ca142243d3e7a299458ee5930fbb649a41f225908"
+    },
+    {
+      "id": "SmolLM2-dungeon-60114-O0-F2",
+      "path": "evidence/SmolLM2-dungeon-60114-O0-F2.json.gz",
+      "sha256": "b8d46ab70b644f34b080ee33a2c930e08547614e687b7eb9d9234d84b4bb77ae"
+    },
+    {
+      "id": "SmolLM2-dungeon-60114-O0-F4",
+      "path": "evidence/SmolLM2-dungeon-60114-O0-F4.json.gz",
+      "sha256": "bd0a87964fdf525873cdbfe87b965726b7734009f4a017afd413feb9c0fe2e32"
+    },
+    {
+      "id": "SmolLM2-dungeon-60114-O0-F0",
+      "path": "evidence/SmolLM2-dungeon-60114-O0-F0.json.gz",
+      "sha256": "e8192994b6a1a2b76d3c776b119e8008ecd146ba238cf1725aa9e8b0ef013576"
+    },
+    {
+      "id": "SmolLM2-puzzle-60230-O0-F0",
+      "path": "evidence/SmolLM2-puzzle-60230-O0-F0.json.gz",
+      "sha256": "6c4a032548e4653ed446e28b8e16f1d02e218d657b9a460f371d01f9a4fb2a0b"
+    },
+    {
+      "id": "SmolLM2-puzzle-60230-O2-F0",
+      "path": "evidence/SmolLM2-puzzle-60230-O2-F0.json.gz",
+      "sha256": "069556317472a48f233584700c72ae72071b0b23a4883ae3b6ac25971055868f"
+    },
+    {
+      "id": "SmolLM2-puzzle-60230-O4-F0",
+      "path": "evidence/SmolLM2-puzzle-60230-O4-F0.json.gz",
+      "sha256": "7823116087f4815a2bebcbbeb681ed2302c6bb22b1b7e889220581aef52b4d79"
+    },
+    {
+      "id": "SmolLM2-puzzle-60230-O5-F0",
+      "path": "evidence/SmolLM2-puzzle-60230-O5-F0.json.gz",
+      "sha256": "5e88e759d1933cbc204db026ef05c1180633abce58400e4015d6a8c81cd9b5da"
+    },
+    {
+      "id": "SmolLM2-puzzle-60230-O3-F0",
+      "path": "evidence/SmolLM2-puzzle-60230-O3-F0.json.gz",
+      "sha256": "4d6956a3c04adff11c335f29a7bf548dc9268bbc65eae3bfd2a32a2d9f1fc9c2"
+    },
+    {
+      "id": "SmolLM2-puzzle-60230-O1-F0",
+      "path": "evidence/SmolLM2-puzzle-60230-O1-F0.json.gz",
+      "sha256": "e43f8b4662c5824c7aeb68fca255debdb46e23ce5eff79b4cdee1528add844a8"
+    },
+    {
+      "id": "Qwen-vault-60190-O1-F0",
+      "path": "evidence/Qwen-vault-60190-O1-F0.json.gz",
+      "sha256": "df79d5aada318e7a229d4f40a8f4b42e34b4b2f69f96e8961bde3e0ab4a1980b"
+    },
+    {
+      "id": "Qwen-vault-60190-O0-F0",
+      "path": "evidence/Qwen-vault-60190-O0-F0.json.gz",
+      "sha256": "06d785cf2c246e461e2d60bc8c0c65fc00f2815a3e1ee75c19ddc8a210a5aeb4"
+    },
+    {
+      "id": "Qwen-vault-60190-O2-F0",
+      "path": "evidence/Qwen-vault-60190-O2-F0.json.gz",
+      "sha256": "95888aea3f34edb10b2504c02c8fa9c22a7c958c8c597563bac6f4e229375189"
+    },
+    {
+      "id": "Qwen-vault-60190-O3-F0",
+      "path": "evidence/Qwen-vault-60190-O3-F0.json.gz",
+      "sha256": "9a8811823b21334a0dee760db53ec5fbc38e8faecf6431f50810c5fdcf9b703b"
+    },
+    {
+      "id": "Qwen-vault-60190-O4-F0",
+      "path": "evidence/Qwen-vault-60190-O4-F0.json.gz",
+      "sha256": "8864719e7169c35ea0a3ea6c59b47d8c1beb2c2fb601dd5264d220c379767096"
+    },
+    {
+      "id": "Qwen-vault-60190-O5-F0",
+      "path": "evidence/Qwen-vault-60190-O5-F0.json.gz",
+      "sha256": "cad5813821b02e482716e7fa93f0e14f5d08ee154c215d70e4c28610bf77056f"
+    },
+    {
+      "id": "Qwen-dungeon-60114-O0-F4",
+      "path": "evidence/Qwen-dungeon-60114-O0-F4.json.gz",
+      "sha256": "3656fad066d71c5d1bbaf848d4faa510331b3a3757cae83d8a031d5c4d281381"
+    },
+    {
+      "id": "Qwen-dungeon-60114-O0-F0",
+      "path": "evidence/Qwen-dungeon-60114-O0-F0.json.gz",
+      "sha256": "ab2734f5f6e99817f6ae0a0a82d85a6f5266e2231e33b2ea2cfe8037d75bcffd"
+    },
+    {
+      "id": "Qwen-dungeon-60114-O0-F3",
+      "path": "evidence/Qwen-dungeon-60114-O0-F3.json.gz",
+      "sha256": "bb8fbdc55730d55a1230b5cc7756a758a2a953b43003dd23f0f7d0ad7bb5b3f9"
+    },
+    {
+      "id": "Qwen-dungeon-60114-O0-F1",
+      "path": "evidence/Qwen-dungeon-60114-O0-F1.json.gz",
+      "sha256": "c53c9a395b6b1b5af4177305c17802148bbe6400ffc32d9551d8c254871eee41"
+    },
+    {
+      "id": "Qwen-dungeon-60114-O0-F2",
+      "path": "evidence/Qwen-dungeon-60114-O0-F2.json.gz",
+      "sha256": "15dff2a2538aa334665982979220d9336fcd215f8c362750d9a0ab83fe627a84"
+    },
+    {
+      "id": "Qwen-puzzle-60230-O2-F0",
+      "path": "evidence/Qwen-puzzle-60230-O2-F0.json.gz",
+      "sha256": "e893da845c548be1eeb0e24c76a54efc886dd67151cb854a6b426ec14a6004e5"
+    },
+    {
+      "id": "Qwen-puzzle-60230-O5-F0",
+      "path": "evidence/Qwen-puzzle-60230-O5-F0.json.gz",
+      "sha256": "f8af1dbd99ad820f9d1d56601095a505c43e92ccf499d28141fc1e003747bc3f"
+    },
+    {
+      "id": "Qwen-puzzle-60230-O4-F0",
+      "path": "evidence/Qwen-puzzle-60230-O4-F0.json.gz",
+      "sha256": "12c042c7514e3c09b0633a28eca62458cbbfde38888e2b6c7b0bb8873a9f659d"
+    },
+    {
+      "id": "Qwen-puzzle-60230-O0-F0",
+      "path": "evidence/Qwen-puzzle-60230-O0-F0.json.gz",
+      "sha256": "cc614e2b682f7586346b20115fa99c4f4e9d480039a9d7d46dc544c9ac43ce1c"
+    },
+    {
+      "id": "Qwen-puzzle-60230-O3-F0",
+      "path": "evidence/Qwen-puzzle-60230-O3-F0.json.gz",
+      "sha256": "1880414b0eec49a2f6d860c5d6a1298205aa13d494eb35a19fffa0da418eb378"
+    },
+    {
+      "id": "Qwen-puzzle-60230-O1-F0",
+      "path": "evidence/Qwen-puzzle-60230-O1-F0.json.gz",
+      "sha256": "728ec34fef48539bf4bf8553c713ef6976775697352892271081cb56a8afff78"
+    },
+    {
+      "id": "Granite-vault-60190-O5-F0",
+      "path": "evidence/Granite-vault-60190-O5-F0.json.gz",
+      "sha256": "5a40c554253b61eb6d93a3d81bdad2b4e5d91d1ec6d1e4ef026f6e67a5e27234"
+    },
+    {
+      "id": "Granite-vault-60190-O2-F0",
+      "path": "evidence/Granite-vault-60190-O2-F0.json.gz",
+      "sha256": "7f5ce4c981d077c248ccb68a4e6ab314e127d086b3620035fe4bb63d6dd4067b"
+    },
+    {
+      "id": "Granite-vault-60190-O1-F0",
+      "path": "evidence/Granite-vault-60190-O1-F0.json.gz",
+      "sha256": "8941013347d906193fc2058b01cbcfe700c012c273c1659d5f7c1e22cd710696"
+    },
+    {
+      "id": "Granite-vault-60190-O3-F0",
+      "path": "evidence/Granite-vault-60190-O3-F0.json.gz",
+      "sha256": "3bf7e5acaee3b2e87c6609243ccdfeb42b5d892d4cc92fae63e4af4cb4cd79bd"
+    },
+    {
+      "id": "Granite-vault-60190-O0-F0",
+      "path": "evidence/Granite-vault-60190-O0-F0.json.gz",
+      "sha256": "56df97820cb02d7520cf724ee1b6f65c406ff7297790477514890cd5fea9ee43"
+    },
+    {
+      "id": "Granite-vault-60190-O4-F0",
+      "path": "evidence/Granite-vault-60190-O4-F0.json.gz",
+      "sha256": "b7490383673fe0030ea3ca111d4cda608b2129ab0397936d0595396015429a05"
+    },
+    {
+      "id": "Granite-dungeon-60114-O0-F2",
+      "path": "evidence/Granite-dungeon-60114-O0-F2.json.gz",
+      "sha256": "acc77b4dad481f9c36716011efd69ca71f6f8ade201be1b32d329e4d969233f6"
+    },
+    {
+      "id": "Granite-dungeon-60114-O0-F4",
+      "path": "evidence/Granite-dungeon-60114-O0-F4.json.gz",
+      "sha256": "ae77aaf4195be7301b85dd3204ab4dfd6297e34b173400c7a020a21e0190e6b9"
+    },
+    {
+      "id": "Granite-dungeon-60114-O0-F3",
+      "path": "evidence/Granite-dungeon-60114-O0-F3.json.gz",
+      "sha256": "e02a9d28aa085058cddd737e738861efdea90a5bb22a9942288abf66c89e1fcb"
+    },
+    {
+      "id": "Granite-dungeon-60114-O0-F0",
+      "path": "evidence/Granite-dungeon-60114-O0-F0.json.gz",
+      "sha256": "361d5a73518397dc4bf501adfd9fb545ca29d0916b91fe713789bec44983d2e8"
+    },
+    {
+      "id": "Granite-dungeon-60114-O0-F1",
+      "path": "evidence/Granite-dungeon-60114-O0-F1.json.gz",
+      "sha256": "2c047473d0983ece6cf015a34d8408519d2a87c23d07e805ea1eb703b78f68e9"
+    },
+    {
+      "id": "Granite-puzzle-60230-O2-F0",
+      "path": "evidence/Granite-puzzle-60230-O2-F0.json.gz",
+      "sha256": "ab2b1e588e2c3628a76b56159a09785f2759f252591e5b08589be149de0b76f6"
+    },
+    {
+      "id": "Granite-puzzle-60230-O0-F0",
+      "path": "evidence/Granite-puzzle-60230-O0-F0.json.gz",
+      "sha256": "b578c127ebf322faa10d9cf722dc610de1aa4c0cb95e8e93ad8f079f2dd6c1fa"
+    },
+    {
+      "id": "Granite-puzzle-60230-O1-F0",
+      "path": "evidence/Granite-puzzle-60230-O1-F0.json.gz",
+      "sha256": "802cb46a69fa4df215e6b952fed2e4930139bd326267ff2d49b17dc73c990b72"
+    },
+    {
+      "id": "Granite-puzzle-60230-O5-F0",
+      "path": "evidence/Granite-puzzle-60230-O5-F0.json.gz",
+      "sha256": "020755eb4a6cb64c44f18a4d4127ddc29631c6c2960891e15ac835c09be29c03"
+    },
+    {
+      "id": "Granite-puzzle-60230-O4-F0",
+      "path": "evidence/Granite-puzzle-60230-O4-F0.json.gz",
+      "sha256": "ace4be50e39870fef451b572371fce3f23981b5ddb223f210eea90f4755a8b85"
+    },
+    {
+      "id": "Granite-puzzle-60230-O3-F0",
+      "path": "evidence/Granite-puzzle-60230-O3-F0.json.gz",
+      "sha256": "87a2cc5e556e719b3e24c29761411af78f27758bacf3b5eab79a2cf0764e0bad"
+    },
+    {
+      "id": "SmolLM2-vault-60194-O0-F0",
+      "path": "evidence/SmolLM2-vault-60194-O0-F0.json.gz",
+      "sha256": "cc53e5f97fba716b57336ad1b2ae696e0f4a7fd2ee4af7138ecef8212092f468"
+    },
+    {
+      "id": "SmolLM2-vault-60194-O2-F0",
+      "path": "evidence/SmolLM2-vault-60194-O2-F0.json.gz",
+      "sha256": "b03f06591b529e1c91608435ef3929eba321cc724c00d4fa8ea46fca723b9874"
+    },
+    {
+      "id": "SmolLM2-vault-60194-O1-F0",
+      "path": "evidence/SmolLM2-vault-60194-O1-F0.json.gz",
+      "sha256": "9d5fb18a6786dbe7c061586c000499f75a2ce1edf056e880283bed66c32d61d2"
+    },
+    {
+      "id": "SmolLM2-vault-60194-O4-F0",
+      "path": "evidence/SmolLM2-vault-60194-O4-F0.json.gz",
+      "sha256": "c8dec7243f479f79d5b838fe92389cafc33f6b89c348bfaba7ea08bc150a286b"
+    },
+    {
+      "id": "SmolLM2-vault-60194-O3-F0",
+      "path": "evidence/SmolLM2-vault-60194-O3-F0.json.gz",
+      "sha256": "3fe7dfbf1768c125316c33fdf6c1fb59027335265b6d7fd00ee51b0a4ffeff88"
+    },
+    {
+      "id": "SmolLM2-vault-60194-O5-F0",
+      "path": "evidence/SmolLM2-vault-60194-O5-F0.json.gz",
+      "sha256": "371d2e7c1540bbc22643a4512b2d87a90801cb175bbd1db3ce6ae04dff7ae266"
+    },
+    {
+      "id": "SmolLM2-dungeon-60215-O0-F0",
+      "path": "evidence/SmolLM2-dungeon-60215-O0-F0.json.gz",
+      "sha256": "b85c3928d3ce1d06a012645a0bccc7927d3b33c181edbb2deeaa5ee8449f5314"
+    },
+    {
+      "id": "SmolLM2-dungeon-60215-O5-F0",
+      "path": "evidence/SmolLM2-dungeon-60215-O5-F0.json.gz",
+      "sha256": "8112b50dd534f06fb5bad489f692c25fe9d2ca26ca2bcdeb8faa94333df8f57a"
+    },
+    {
+      "id": "SmolLM2-dungeon-60215-O2-F0",
+      "path": "evidence/SmolLM2-dungeon-60215-O2-F0.json.gz",
+      "sha256": "a1c2907dc91a1728ad3b8e255697230f1697a0126cdbc04e55ba3b4214df3c7f"
+    },
+    {
+      "id": "SmolLM2-dungeon-60215-O3-F0",
+      "path": "evidence/SmolLM2-dungeon-60215-O3-F0.json.gz",
+      "sha256": "1428fb82cdbf1035009547e7d4b4dc43bb305e97850266d45b080cfc06516557"
+    },
+    {
+      "id": "SmolLM2-dungeon-60215-O4-F0",
+      "path": "evidence/SmolLM2-dungeon-60215-O4-F0.json.gz",
+      "sha256": "7e167665706163eb1f07530afae7a679e11686790f7dc08843d54e7587850c55"
+    },
+    {
+      "id": "SmolLM2-dungeon-60215-O1-F0",
+      "path": "evidence/SmolLM2-dungeon-60215-O1-F0.json.gz",
+      "sha256": "9814cac8c138b55979029b3bd696d2024000c87044c84eb564b8ab54a4fdd38c"
+    },
+    {
+      "id": "SmolLM2-vault-60052-O0-F2",
+      "path": "evidence/SmolLM2-vault-60052-O0-F2.json.gz",
+      "sha256": "103ae0b272cb2163bf061ecc2d242c83084b0604ba9408d3e20d23959a57fbc7"
+    },
+    {
+      "id": "SmolLM2-vault-60052-O0-F0",
+      "path": "evidence/SmolLM2-vault-60052-O0-F0.json.gz",
+      "sha256": "51e3e536b3911aa33cd88d9538aebc0fbbe01e25189f2474b7253f139fab06d9"
+    },
+    {
+      "id": "SmolLM2-vault-60052-O0-F1",
+      "path": "evidence/SmolLM2-vault-60052-O0-F1.json.gz",
+      "sha256": "3b7acf26adf71bc24a8831f48f34d6fa61d8e502996e1bb1a4462a65de7cdf07"
+    },
+    {
+      "id": "SmolLM2-vault-60052-O0-F4",
+      "path": "evidence/SmolLM2-vault-60052-O0-F4.json.gz",
+      "sha256": "66615d6ff326218bfc01237b57db85548493172a72a7de31dc8d8bc0c8e925ba"
+    },
+    {
+      "id": "SmolLM2-vault-60052-O0-F3",
+      "path": "evidence/SmolLM2-vault-60052-O0-F3.json.gz",
+      "sha256": "d0b41f98f9196d92e663916b2f9d2952d4985c005254ada810321988a6f0ef59"
+    },
+    {
+      "id": "Granite-vault-60194-O3-F0",
+      "path": "evidence/Granite-vault-60194-O3-F0.json.gz",
+      "sha256": "b6ba1fe997346524a4d364fdb53ce00550f3b8b68a57d287390087b43305301f"
+    },
+    {
+      "id": "Granite-vault-60194-O2-F0",
+      "path": "evidence/Granite-vault-60194-O2-F0.json.gz",
+      "sha256": "aab3f5b2d75b02c5b06ee3cc042c08252e9d605d266c67370eaee13e4be7af7a"
+    },
+    {
+      "id": "Granite-vault-60194-O1-F0",
+      "path": "evidence/Granite-vault-60194-O1-F0.json.gz",
+      "sha256": "803cc15ea8194fef977e8c80e87efc74bf6ff8a94f5b3abd115bcb5fc591b685"
+    },
+    {
+      "id": "Granite-vault-60194-O5-F0",
+      "path": "evidence/Granite-vault-60194-O5-F0.json.gz",
+      "sha256": "38d27b1ec7bdbefa80fcdfe13e43e976d3f3ef124978b991a1bef6cd24673310"
+    },
+    {
+      "id": "Granite-vault-60194-O4-F0",
+      "path": "evidence/Granite-vault-60194-O4-F0.json.gz",
+      "sha256": "c526e0c3d1fe4032b625471fad7f17b51957184bf250a3274ec66a93f5b71be6"
+    },
+    {
+      "id": "Granite-vault-60194-O0-F0",
+      "path": "evidence/Granite-vault-60194-O0-F0.json.gz",
+      "sha256": "8e175c2c6b8b4a5031a0f072018012d8783958ba8b9ea86b05c92baa572bbfb5"
+    },
+    {
+      "id": "Granite-dungeon-60215-O2-F0",
+      "path": "evidence/Granite-dungeon-60215-O2-F0.json.gz",
+      "sha256": "d21d5e419347fd9bf3e3ec54860ae66bc13f002e8029c2a635eadbf3e1e4260a"
+    },
+    {
+      "id": "Granite-dungeon-60215-O0-F0",
+      "path": "evidence/Granite-dungeon-60215-O0-F0.json.gz",
+      "sha256": "575dbe2c6e86866f5dc0950ddbc3f006a32c212d9673d713643acdd708a8a18d"
+    },
+    {
+      "id": "Granite-dungeon-60215-O1-F0",
+      "path": "evidence/Granite-dungeon-60215-O1-F0.json.gz",
+      "sha256": "4d76703ad8c235168a3fcb7fb0930e60a6f7c981ebd3018e824453365b6bb7bc"
+    },
+    {
+      "id": "Granite-dungeon-60215-O3-F0",
+      "path": "evidence/Granite-dungeon-60215-O3-F0.json.gz",
+      "sha256": "33ffff5ce4a380d5cc4f1da55360c98031494619edc38415c2a3c086bcef5a13"
+    },
+    {
+      "id": "Granite-dungeon-60215-O5-F0",
+      "path": "evidence/Granite-dungeon-60215-O5-F0.json.gz",
+      "sha256": "0d42e9076bf057fba9ec4f677f30e38035e2852f89dda58eedc49ecb8233daca"
+    },
+    {
+      "id": "Granite-dungeon-60215-O4-F0",
+      "path": "evidence/Granite-dungeon-60215-O4-F0.json.gz",
+      "sha256": "db927437cdf7d905c92e6364e78e4a0f0e69a811d456079d1696b882dafd468a"
+    },
+    {
+      "id": "Granite-vault-60052-O0-F4",
+      "path": "evidence/Granite-vault-60052-O0-F4.json.gz",
+      "sha256": "57027a40604f448db7aa3f58107f99ddbde32c4c0c85cb7e1210005c858d592c"
+    },
+    {
+      "id": "Granite-vault-60052-O0-F1",
+      "path": "evidence/Granite-vault-60052-O0-F1.json.gz",
+      "sha256": "c79f15383bcb4842c1217e248403b1a16f76560a1ea89da0fc2c25668c8dea2b"
+    },
+    {
+      "id": "Granite-vault-60052-O0-F0",
+      "path": "evidence/Granite-vault-60052-O0-F0.json.gz",
+      "sha256": "dff3a9c57090bedfc006d4994b1eca81232fabfb1e13c39a729ee07fbc50bb68"
+    },
+    {
+      "id": "Granite-vault-60052-O0-F2",
+      "path": "evidence/Granite-vault-60052-O0-F2.json.gz",
+      "sha256": "3efa0907789f50056a7a8dc046809bda44094cdfef2d0604165a28174edb9439"
+    },
+    {
+      "id": "Granite-vault-60052-O0-F3",
+      "path": "evidence/Granite-vault-60052-O0-F3.json.gz",
+      "sha256": "853f6cd17ab902d8caf76c96c8bcd1de4fd0c8aa4f647260866d9d7154b50c50"
+    },
+    {
+      "id": "Qwen-vault-60194-O2-F0",
+      "path": "evidence/Qwen-vault-60194-O2-F0.json.gz",
+      "sha256": "26adcba45c21375bde86d0e6a1fd65caf0ed2a52a066181d54c57035361257ed"
+    },
+    {
+      "id": "Qwen-vault-60194-O1-F0",
+      "path": "evidence/Qwen-vault-60194-O1-F0.json.gz",
+      "sha256": "315c3fb25351c44ea3a199a7907bcd31ae8f849ce223cb1d4010e8d25993f480"
+    },
+    {
+      "id": "Qwen-vault-60194-O3-F0",
+      "path": "evidence/Qwen-vault-60194-O3-F0.json.gz",
+      "sha256": "8719f21cefc567f53d163bea2ccd8c6288cd027b002486ac4607894d3ce0fc0a"
+    },
+    {
+      "id": "Qwen-vault-60194-O0-F0",
+      "path": "evidence/Qwen-vault-60194-O0-F0.json.gz",
+      "sha256": "931f6646bbd5381d92b2ca44265e11c59c26c56692619a8b81f39fdf34db4f31"
+    },
+    {
+      "id": "Qwen-vault-60194-O5-F0",
+      "path": "evidence/Qwen-vault-60194-O5-F0.json.gz",
+      "sha256": "f60618d640c40417e88595bf8d8be887e649ada49b05459493e782973d0facdb"
+    },
+    {
+      "id": "Qwen-vault-60194-O4-F0",
+      "path": "evidence/Qwen-vault-60194-O4-F0.json.gz",
+      "sha256": "3f4a5947b4013b065ec62000f42cd56aa378aecbcb243ddc7d13190f7de6b74f"
+    },
+    {
+      "id": "Qwen-dungeon-60215-O0-F0",
+      "path": "evidence/Qwen-dungeon-60215-O0-F0.json.gz",
+      "sha256": "fe764d6ada8f05b8ee7984443d12f2fa0b57e582fdf723b042c4e631edf893fb"
+    },
+    {
+      "id": "Qwen-dungeon-60215-O4-F0",
+      "path": "evidence/Qwen-dungeon-60215-O4-F0.json.gz",
+      "sha256": "e52be7bcf0ce464aec348912692838d3289624c7814972e6fedc27c79bb0173c"
+    },
+    {
+      "id": "Qwen-dungeon-60215-O3-F0",
+      "path": "evidence/Qwen-dungeon-60215-O3-F0.json.gz",
+      "sha256": "c28fbe849ee692466c381698b543d1cf0c7289ced95289d8c6f6ce6c372b0aaa"
+    },
+    {
+      "id": "Qwen-dungeon-60215-O2-F0",
+      "path": "evidence/Qwen-dungeon-60215-O2-F0.json.gz",
+      "sha256": "2c483978f8e9684a34bd35d90dd99e7efef9c2da846a7e89d86f3ee340724d6f"
+    },
+    {
+      "id": "Qwen-dungeon-60215-O1-F0",
+      "path": "evidence/Qwen-dungeon-60215-O1-F0.json.gz",
+      "sha256": "017c6c05f3ac4477d15ed3e2ed7d1a592021ebc13d8cdd9dfdb1c30c8eafd808"
+    },
+    {
+      "id": "Qwen-dungeon-60215-O5-F0",
+      "path": "evidence/Qwen-dungeon-60215-O5-F0.json.gz",
+      "sha256": "56388421f2a655f6048e9e16c4feed4394675f7e9462ef417769857f0188cc20"
+    },
+    {
+      "id": "Qwen-vault-60052-O0-F3",
+      "path": "evidence/Qwen-vault-60052-O0-F3.json.gz",
+      "sha256": "ef3f22fd771a40b78594897cee35c1e0962cbfd8e6892da498878fc69ffd754d"
+    },
+    {
+      "id": "Qwen-vault-60052-O0-F1",
+      "path": "evidence/Qwen-vault-60052-O0-F1.json.gz",
+      "sha256": "f119d04c52bdf3bc32cc3bbcf3ccd1a6e478780efe1da941459c162c115e4b9b"
+    },
+    {
+      "id": "Qwen-vault-60052-O0-F2",
+      "path": "evidence/Qwen-vault-60052-O0-F2.json.gz",
+      "sha256": "33f25cf8957dd8896e8a7b04e13d4d6eafafcc31647d81e7d7f3586b637fce6c"
+    },
+    {
+      "id": "Qwen-vault-60052-O0-F4",
+      "path": "evidence/Qwen-vault-60052-O0-F4.json.gz",
+      "sha256": "058cf528dcaab13113df6fa6b24cbdf62a52575bcd12a50efaf5c07893436c1f"
+    },
+    {
+      "id": "Qwen-vault-60052-O0-F0",
+      "path": "evidence/Qwen-vault-60052-O0-F0.json.gz",
+      "sha256": "d29a430f460f6c07efd0629c18197e7a90a7f518b43327c95fda7fb9df2577c6"
+    },
+    {
+      "id": "SmolLM2-puzzle-60235-O2-F0",
+      "path": "evidence/SmolLM2-puzzle-60235-O2-F0.json.gz",
+      "sha256": "3234ea7c75e21f1ba306ad7eccc3523c5d517fba55afd2d0772cbb6983ec5794"
+    },
+    {
+      "id": "SmolLM2-puzzle-60235-O0-F0",
+      "path": "evidence/SmolLM2-puzzle-60235-O0-F0.json.gz",
+      "sha256": "6dc0e404d42326733ce9cbb7dca4621db094b9dcac71cff315dd6592f7f1bc5d"
+    },
+    {
+      "id": "SmolLM2-puzzle-60235-O5-F0",
+      "path": "evidence/SmolLM2-puzzle-60235-O5-F0.json.gz",
+      "sha256": "d3e1674aeb627b1837cf2ec610f9df546631603c6c995496ee33231c6bce3f4e"
+    },
+    {
+      "id": "SmolLM2-puzzle-60235-O4-F0",
+      "path": "evidence/SmolLM2-puzzle-60235-O4-F0.json.gz",
+      "sha256": "b3f64cef98eb49e531bd5cac4cd60f58b515041ea7db661a734185f29ea519d9"
+    },
+    {
+      "id": "SmolLM2-puzzle-60235-O3-F0",
+      "path": "evidence/SmolLM2-puzzle-60235-O3-F0.json.gz",
+      "sha256": "dcb8229415a2178748110dccc4d318e0ab142ce79c48e8c912fc4f9a9bc58a13"
+    },
+    {
+      "id": "SmolLM2-puzzle-60235-O1-F0",
+      "path": "evidence/SmolLM2-puzzle-60235-O1-F0.json.gz",
+      "sha256": "7982433114cd17791d5d6e7dcfadbe52192301dc8839886592a56b42a1ac7351"
+    },
+    {
+      "id": "SmolLM2-dungeon-60099-O0-F1",
+      "path": "evidence/SmolLM2-dungeon-60099-O0-F1.json.gz",
+      "sha256": "47393d2a064546b067d2d783591f2f1f605f629ea159cf7987a7085fc3b0d593"
+    },
+    {
+      "id": "SmolLM2-dungeon-60099-O0-F3",
+      "path": "evidence/SmolLM2-dungeon-60099-O0-F3.json.gz",
+      "sha256": "eb96ec2be01400186cef78e12548e835fcb28eba256aabe3b5dc0a6d15e68395"
+    },
+    {
+      "id": "SmolLM2-dungeon-60099-O0-F4",
+      "path": "evidence/SmolLM2-dungeon-60099-O0-F4.json.gz",
+      "sha256": "efc5e313f31ba008e8eef5e846d5a6148891dcb04cab11070ae670513c7ab944"
+    },
+    {
+      "id": "SmolLM2-dungeon-60099-O0-F0",
+      "path": "evidence/SmolLM2-dungeon-60099-O0-F0.json.gz",
+      "sha256": "b6619e9f7aaf7c5aed06bb7b4cab21c8b186d3902a0b24293abd6cfb72cfa6d6"
+    },
+    {
+      "id": "SmolLM2-dungeon-60099-O0-F2",
+      "path": "evidence/SmolLM2-dungeon-60099-O0-F2.json.gz",
+      "sha256": "8a3797f18cb816e1a24f4f25fc5105666686b875d77fea4c20bdf650f7a177c6"
+    },
+    {
+      "id": "SmolLM2-dungeon-60217-O2-F0",
+      "path": "evidence/SmolLM2-dungeon-60217-O2-F0.json.gz",
+      "sha256": "5fff085f1fad7c2f4cbfd252ebaec82c46247b5af612dc15c2bcafcd72c59811"
+    },
+    {
+      "id": "SmolLM2-dungeon-60217-O3-F0",
+      "path": "evidence/SmolLM2-dungeon-60217-O3-F0.json.gz",
+      "sha256": "be692fe3834e0f01aa731237378e510c10feb520bef9747e828530b22b93645d"
+    },
+    {
+      "id": "SmolLM2-dungeon-60217-O4-F0",
+      "path": "evidence/SmolLM2-dungeon-60217-O4-F0.json.gz",
+      "sha256": "ff0dc32ba8d37709573e6612bcebb5a18ebd078080495b14e1d0f953d96435ce"
+    },
+    {
+      "id": "SmolLM2-dungeon-60217-O1-F0",
+      "path": "evidence/SmolLM2-dungeon-60217-O1-F0.json.gz",
+      "sha256": "1cbb53dde22c415a17562f59b2396ab83f01ec5d4bcb847de9405cdb1a19373d"
+    },
+    {
+      "id": "SmolLM2-dungeon-60217-O0-F0",
+      "path": "evidence/SmolLM2-dungeon-60217-O0-F0.json.gz",
+      "sha256": "751877f34d7c82595711ff62a8af7020308de1866f17acd74be3bcf66baba5d4"
+    },
+    {
+      "id": "SmolLM2-dungeon-60217-O5-F0",
+      "path": "evidence/SmolLM2-dungeon-60217-O5-F0.json.gz",
+      "sha256": "84c350278b1aac05855002bf60ad10f2c06560e12d2746b5418f2cf4477c1ff1"
+    },
+    {
+      "id": "Granite-puzzle-60235-O0-F0",
+      "path": "evidence/Granite-puzzle-60235-O0-F0.json.gz",
+      "sha256": "b781ca12b7bef0ceee4ebef5072979c8e0b3e98f4b02a6632dca9b40f633984b"
+    },
+    {
+      "id": "Granite-puzzle-60235-O4-F0",
+      "path": "evidence/Granite-puzzle-60235-O4-F0.json.gz",
+      "sha256": "559e24c68aeb362d649d0f1c9d8f187558ebd0d3c30f0ed636d4f07c8d49658e"
+    },
+    {
+      "id": "Granite-puzzle-60235-O5-F0",
+      "path": "evidence/Granite-puzzle-60235-O5-F0.json.gz",
+      "sha256": "88359b0a20a9ccf801d2e1246494c89be31b3fea3262ad71430b87df54dfd38b"
+    },
+    {
+      "id": "Granite-puzzle-60235-O2-F0",
+      "path": "evidence/Granite-puzzle-60235-O2-F0.json.gz",
+      "sha256": "77ae87c910d5f29e41fa7e979fba7f0eb82e9dc2643c1ce4303c49a5e98127a9"
+    },
+    {
+      "id": "Granite-puzzle-60235-O3-F0",
+      "path": "evidence/Granite-puzzle-60235-O3-F0.json.gz",
+      "sha256": "067de970c7a12fa82cfe7425b2db68818f9f5817c282faae60c04212634eb002"
+    },
+    {
+      "id": "Granite-puzzle-60235-O1-F0",
+      "path": "evidence/Granite-puzzle-60235-O1-F0.json.gz",
+      "sha256": "d3e40f5ccabb7c960dd7f43929fb33e7e7c23c648bc156bb10a588baff12dbf8"
+    },
+    {
+      "id": "Granite-dungeon-60099-O0-F4",
+      "path": "evidence/Granite-dungeon-60099-O0-F4.json.gz",
+      "sha256": "81d68af9f71d6459dde3c4becdd631400e5564df7ac7ec881b25021fea5d3fab"
+    },
+    {
+      "id": "Granite-dungeon-60099-O0-F1",
+      "path": "evidence/Granite-dungeon-60099-O0-F1.json.gz",
+      "sha256": "064f9eb2389374c9cae385fdcf2f1599d209aaec86fb6d24e3b51202e1ac5891"
+    },
+    {
+      "id": "Granite-dungeon-60099-O0-F3",
+      "path": "evidence/Granite-dungeon-60099-O0-F3.json.gz",
+      "sha256": "e0ad189a68e09533fda52ce9291eb64338e0b02279698f928f7929f30d275160"
+    },
+    {
+      "id": "Granite-dungeon-60099-O0-F0",
+      "path": "evidence/Granite-dungeon-60099-O0-F0.json.gz",
+      "sha256": "c88eb94c030ca3bcdcd60bfcb4daa12cf0c54db54534730c49a5a28f17e085e3"
+    },
+    {
+      "id": "Granite-dungeon-60099-O0-F2",
+      "path": "evidence/Granite-dungeon-60099-O0-F2.json.gz",
+      "sha256": "6ee270f889f96ca1727627f721b8175289dc863bf9cde142b9d695130a6318ae"
+    },
+    {
+      "id": "Granite-dungeon-60217-O2-F0",
+      "path": "evidence/Granite-dungeon-60217-O2-F0.json.gz",
+      "sha256": "fbca640ceb7cfb7d7f3a8394664695aa2ce2056bfd53fda8652b9ff3cc170b3d"
+    },
+    {
+      "id": "Granite-dungeon-60217-O0-F0",
+      "path": "evidence/Granite-dungeon-60217-O0-F0.json.gz",
+      "sha256": "5bc10a758e358c2ebcf6bd9a3c75ae4d00ae24952c630b4fc3016df5d8f74fbd"
+    },
+    {
+      "id": "Granite-dungeon-60217-O3-F0",
+      "path": "evidence/Granite-dungeon-60217-O3-F0.json.gz",
+      "sha256": "92b832b759cd34ceb2a4fdc4cc636a51df17be7ad4c1747fbd95b83a7f96827b"
+    },
+    {
+      "id": "Granite-dungeon-60217-O1-F0",
+      "path": "evidence/Granite-dungeon-60217-O1-F0.json.gz",
+      "sha256": "287f52161d196355b51f05de04feea7f9b1914fc5477d92c0c62f18d25129fa3"
+    },
+    {
+      "id": "Granite-dungeon-60217-O5-F0",
+      "path": "evidence/Granite-dungeon-60217-O5-F0.json.gz",
+      "sha256": "fcd135567cee1906382e6ab612843fc1269a7cba62bdb9a0b953a60137524b9b"
+    },
+    {
+      "id": "Granite-dungeon-60217-O4-F0",
+      "path": "evidence/Granite-dungeon-60217-O4-F0.json.gz",
+      "sha256": "a8f562fd0b1b2f051fa97e0ef692a08b06edb7b09a8ae63a1e6a602677a39e59"
+    },
+    {
+      "id": "Qwen-puzzle-60235-O4-F0",
+      "path": "evidence/Qwen-puzzle-60235-O4-F0.json.gz",
+      "sha256": "99f8a14707b064dd41491410646980d4f0a53c3d578cb7d17307e788f7689ead"
+    },
+    {
+      "id": "Qwen-puzzle-60235-O3-F0",
+      "path": "evidence/Qwen-puzzle-60235-O3-F0.json.gz",
+      "sha256": "37dab84737a5dde23d1e4f77fcf468b9a94d04167428b1e5ca28c9fb6bcdae25"
+    },
+    {
+      "id": "Qwen-puzzle-60235-O2-F0",
+      "path": "evidence/Qwen-puzzle-60235-O2-F0.json.gz",
+      "sha256": "3cba539db64c81beb1ac8739efbba1f91e14ef9072ab05b0dca16ad657b9bbae"
+    },
+    {
+      "id": "Qwen-puzzle-60235-O5-F0",
+      "path": "evidence/Qwen-puzzle-60235-O5-F0.json.gz",
+      "sha256": "df8959f4b513acd501fe791af2f3ed5e25feebc4a0a03fd0e9aba2a2bc8dbe62"
+    },
+    {
+      "id": "Qwen-puzzle-60235-O1-F0",
+      "path": "evidence/Qwen-puzzle-60235-O1-F0.json.gz",
+      "sha256": "b3da2799bbb4cf145332eac849ba8a9bf7bce126cd6af7174453ef5328e46f38"
+    },
+    {
+      "id": "Qwen-puzzle-60235-O0-F0",
+      "path": "evidence/Qwen-puzzle-60235-O0-F0.json.gz",
+      "sha256": "c7e5d6cd7a58370afeab5576b3d9ede6d4395af6bbe6a5f870f23fbde327e31e"
+    },
+    {
+      "id": "Qwen-dungeon-60099-O0-F0",
+      "path": "evidence/Qwen-dungeon-60099-O0-F0.json.gz",
+      "sha256": "2451ef602fb847ea0135d95e6d739b0fa90de166cef6e2f17999ff7bf8cf990f"
+    },
+    {
+      "id": "Qwen-dungeon-60099-O0-F4",
+      "path": "evidence/Qwen-dungeon-60099-O0-F4.json.gz",
+      "sha256": "a02636663d700684618c0531745807be8364e9d4c05d2bebe1454209c8bb1703"
+    },
+    {
+      "id": "Qwen-dungeon-60099-O0-F1",
+      "path": "evidence/Qwen-dungeon-60099-O0-F1.json.gz",
+      "sha256": "3b79e05f8e95f61886c1eeefcb5d8a692cb9e1f7e4623da417e623f9c4b0c515"
+    },
+    {
+      "id": "Qwen-dungeon-60099-O0-F2",
+      "path": "evidence/Qwen-dungeon-60099-O0-F2.json.gz",
+      "sha256": "65639d588d93d8284ec90f0bdbdcc1dd87db106320eaa0d20179f6ce52635b9b"
+    },
+    {
+      "id": "Qwen-dungeon-60099-O0-F3",
+      "path": "evidence/Qwen-dungeon-60099-O0-F3.json.gz",
+      "sha256": "0271bbb9e31c67e037d743b9c0163b4482c44b9af96dac1083ef347c734953e6"
+    },
+    {
+      "id": "Qwen-dungeon-60217-O2-F0",
+      "path": "evidence/Qwen-dungeon-60217-O2-F0.json.gz",
+      "sha256": "65e3bd0b2ba999503986df5f08cde6085ff1e81521339d42a7d60b4aada0b6ac"
+    },
+    {
+      "id": "Qwen-dungeon-60217-O5-F0",
+      "path": "evidence/Qwen-dungeon-60217-O5-F0.json.gz",
+      "sha256": "033585d64fa2fde714c4717d1cf085769dfb254ed43d46bb74065cf40344149e"
+    },
+    {
+      "id": "Qwen-dungeon-60217-O4-F0",
+      "path": "evidence/Qwen-dungeon-60217-O4-F0.json.gz",
+      "sha256": "ce20756332e41c94222a635bb355453a78bc6e0938a0dc5ec91dd596e8345021"
+    },
+    {
+      "id": "Qwen-dungeon-60217-O3-F0",
+      "path": "evidence/Qwen-dungeon-60217-O3-F0.json.gz",
+      "sha256": "956e81ed6c9102ac51efff11e19080c476655942c689dd2688a320b88b8b9522"
+    },
+    {
+      "id": "Qwen-dungeon-60217-O1-F0",
+      "path": "evidence/Qwen-dungeon-60217-O1-F0.json.gz",
+      "sha256": "4c94dcfc4ffa15c6f845dac209f6922fc28fba112380ce8626f705baa529f52a"
+    },
+    {
+      "id": "Qwen-dungeon-60217-O0-F0",
+      "path": "evidence/Qwen-dungeon-60217-O0-F0.json.gz",
+      "sha256": "c59ce1b92cf847a21165652f48ff14ba3f77b333870b912d62fa1846702267e0"
+    },
+    {
+      "id": "SmolLM2-puzzle-60238-O2-F0",
+      "path": "evidence/SmolLM2-puzzle-60238-O2-F0.json.gz",
+      "sha256": "fe7a33e80e29ebce8ced39127afdce07e1b37c7d1dbd62326414bf09f54b00cd"
+    },
+    {
+      "id": "SmolLM2-puzzle-60238-O0-F0",
+      "path": "evidence/SmolLM2-puzzle-60238-O0-F0.json.gz",
+      "sha256": "57adf887e7039c770a3447e4a28fddff64bfd566ef6cffae59e177096a0af575"
+    },
+    {
+      "id": "SmolLM2-puzzle-60238-O1-F0",
+      "path": "evidence/SmolLM2-puzzle-60238-O1-F0.json.gz",
+      "sha256": "2d909b4835c2d0e6c6b09cf978595a430b15b691b5e561a5354e28f22fae67bd"
+    },
+    {
+      "id": "SmolLM2-puzzle-60238-O5-F0",
+      "path": "evidence/SmolLM2-puzzle-60238-O5-F0.json.gz",
+      "sha256": "d4b477c4f36ba30c76d6904f459914a1b1f1b760e9fc57597912c4bc6d452546"
+    },
+    {
+      "id": "SmolLM2-puzzle-60238-O4-F0",
+      "path": "evidence/SmolLM2-puzzle-60238-O4-F0.json.gz",
+      "sha256": "5766f3a38d057fb1d164ca8abb3be174e921a067ec267f11cd311503c384832d"
+    },
+    {
+      "id": "SmolLM2-puzzle-60238-O3-F0",
+      "path": "evidence/SmolLM2-puzzle-60238-O3-F0.json.gz",
+      "sha256": "8b4e284aea783c1a324d5858f67898844bfc14e41015dc675800ac2b4626ed2c"
+    },
+    {
+      "id": "SmolLM2-vault-60033-O0-F4",
+      "path": "evidence/SmolLM2-vault-60033-O0-F4.json.gz",
+      "sha256": "de42a1e99e3d6daf5c3bc000011c994282c53d7c4b93289b53d46d654a70a90c"
+    },
+    {
+      "id": "SmolLM2-vault-60033-O0-F0",
+      "path": "evidence/SmolLM2-vault-60033-O0-F0.json.gz",
+      "sha256": "e01644aa97f25baa1e54d390a891714ece6c0d79a42627de5fe6b1f82b420699"
+    },
+    {
+      "id": "SmolLM2-vault-60033-O0-F3",
+      "path": "evidence/SmolLM2-vault-60033-O0-F3.json.gz",
+      "sha256": "14f8b470717436bfaa69f0abe918fab50826949ad0648ec6f86804c2521f3e59"
+    },
+    {
+      "id": "SmolLM2-vault-60033-O0-F2",
+      "path": "evidence/SmolLM2-vault-60033-O0-F2.json.gz",
+      "sha256": "b9413851e126c1df0c1aae7153420f612156f8cfbfcad238bdde14c45e216590"
+    },
+    {
+      "id": "SmolLM2-vault-60033-O0-F1",
+      "path": "evidence/SmolLM2-vault-60033-O0-F1.json.gz",
+      "sha256": "5375dcf7057342cf52f3aff369640e20ad5a1ed0c979802aaa1a873785b6981d"
+    },
+    {
+      "id": "SmolLM2-puzzle-60176-O0-F3",
+      "path": "evidence/SmolLM2-puzzle-60176-O0-F3.json.gz",
+      "sha256": "937c7e67627ab593a2735ea2b72f1ba2139844f8d7e7fed7f440bfc1975ef2ea"
+    },
+    {
+      "id": "SmolLM2-puzzle-60176-O0-F1",
+      "path": "evidence/SmolLM2-puzzle-60176-O0-F1.json.gz",
+      "sha256": "02107564f65f5a56142017835cb9fd8dfe55a3ecc727b1550275fe02b448dc6f"
+    },
+    {
+      "id": "SmolLM2-puzzle-60176-O0-F2",
+      "path": "evidence/SmolLM2-puzzle-60176-O0-F2.json.gz",
+      "sha256": "1b1c060c5243e4f3e1b4f13dbc8675dd70d66cfdda6794fdedc53b2d3df3b9ed"
+    },
+    {
+      "id": "SmolLM2-puzzle-60176-O0-F4",
+      "path": "evidence/SmolLM2-puzzle-60176-O0-F4.json.gz",
+      "sha256": "36f85d91fe20ecd1986a8f10b17301093b2b07fc76ca7d4564a979f30c2b2217"
+    },
+    {
+      "id": "SmolLM2-puzzle-60176-O0-F0",
+      "path": "evidence/SmolLM2-puzzle-60176-O0-F0.json.gz",
+      "sha256": "c6d05649b8c3548aa449a1319ae7fc6a6e831797c7a4983e4557c3dd0ab320b0"
+    },
+    {
+      "id": "Qwen-puzzle-60238-O0-F0",
+      "path": "evidence/Qwen-puzzle-60238-O0-F0.json.gz",
+      "sha256": "55f923fcc91f947dbc33b2bc53401c60cb29c0fba4ae63e42caca5cf180c1e85"
+    },
+    {
+      "id": "Qwen-puzzle-60238-O4-F0",
+      "path": "evidence/Qwen-puzzle-60238-O4-F0.json.gz",
+      "sha256": "78677b43d3038fb5555d3047092d990f702aa484fe90feb839956b122596e744"
+    },
+    {
+      "id": "Qwen-puzzle-60238-O2-F0",
+      "path": "evidence/Qwen-puzzle-60238-O2-F0.json.gz",
+      "sha256": "59da72953d4d38219c430d77fbc3b2ca343251a6553a706e1d1a8d2178c4a11b"
+    },
+    {
+      "id": "Qwen-puzzle-60238-O1-F0",
+      "path": "evidence/Qwen-puzzle-60238-O1-F0.json.gz",
+      "sha256": "4cb5e031533936b7365ceb74bff5a639f0a2c25ae92ccc1c74a88318d6b4f3a4"
+    },
+    {
+      "id": "Qwen-puzzle-60238-O3-F0",
+      "path": "evidence/Qwen-puzzle-60238-O3-F0.json.gz",
+      "sha256": "c27168d2fdebd25ba3051cdc243f8597d67bd31e75cb49750827b5d50d3938da"
+    },
+    {
+      "id": "Qwen-puzzle-60238-O5-F0",
+      "path": "evidence/Qwen-puzzle-60238-O5-F0.json.gz",
+      "sha256": "f22a5a1c38af81c59960081dd725f10bf5fa53fa549bca65e3614596125521fa"
+    },
+    {
+      "id": "Qwen-vault-60033-O0-F4",
+      "path": "evidence/Qwen-vault-60033-O0-F4.json.gz",
+      "sha256": "1a46140305e645c14c1dd448547d9ef2bd2c8f58b47ed0cfccf88974f6d50736"
+    },
+    {
+      "id": "Qwen-vault-60033-O0-F1",
+      "path": "evidence/Qwen-vault-60033-O0-F1.json.gz",
+      "sha256": "38255b63415f607db6800309e0f69e2e24336c9857bab48c826e5ec23ab484b5"
+    },
+    {
+      "id": "Qwen-vault-60033-O0-F0",
+      "path": "evidence/Qwen-vault-60033-O0-F0.json.gz",
+      "sha256": "a62270b08220ec118b6e276efd59cc1398bde00855c8e510252db1b0866ff87c"
+    },
+    {
+      "id": "Qwen-vault-60033-O0-F3",
+      "path": "evidence/Qwen-vault-60033-O0-F3.json.gz",
+      "sha256": "f7a06d62c7670b963d457c9b67a748cf27f8a6e96dc58032bbd77ae06f5b545b"
+    },
+    {
+      "id": "Qwen-vault-60033-O0-F2",
+      "path": "evidence/Qwen-vault-60033-O0-F2.json.gz",
+      "sha256": "a2cd2ae27306a112f0a44df4d0e2baa2e243d163d824a3c4ebd74eb7877a1d68"
+    },
+    {
+      "id": "Qwen-puzzle-60176-O0-F0",
+      "path": "evidence/Qwen-puzzle-60176-O0-F0.json.gz",
+      "sha256": "107f664f951a24f0088d8bd7ba5c2acfd3e62d9aeb915039534b8783e79228d5"
+    },
+    {
+      "id": "Qwen-puzzle-60176-O0-F2",
+      "path": "evidence/Qwen-puzzle-60176-O0-F2.json.gz",
+      "sha256": "24c92312b5bb4427792ca3514c2af191015b6a5062e558949ed537e70195c013"
+    },
+    {
+      "id": "Qwen-puzzle-60176-O0-F4",
+      "path": "evidence/Qwen-puzzle-60176-O0-F4.json.gz",
+      "sha256": "11b72b8e8d25e0285990af861520f0ab33d3590928e8a042188ac023fc6e7249"
+    },
+    {
+      "id": "Qwen-puzzle-60176-O0-F3",
+      "path": "evidence/Qwen-puzzle-60176-O0-F3.json.gz",
+      "sha256": "a87054c2ea96b161a8b9a852da95cacf8d6ffb39bdc0bce5f85b08acf35c1cad"
+    },
+    {
+      "id": "Qwen-puzzle-60176-O0-F1",
+      "path": "evidence/Qwen-puzzle-60176-O0-F1.json.gz",
+      "sha256": "8ef42de05fd0302f7a394e3030440681e965e668f13fb047b9f60242bfe377ca"
+    },
+    {
+      "id": "Granite-puzzle-60238-O2-F0",
+      "path": "evidence/Granite-puzzle-60238-O2-F0.json.gz",
+      "sha256": "d61340f8da3cc0191fa8fb84af2979989a55548a86eec117696d83d168722b8a"
+    },
+    {
+      "id": "Granite-puzzle-60238-O4-F0",
+      "path": "evidence/Granite-puzzle-60238-O4-F0.json.gz",
+      "sha256": "911135594e9026654fa8f325ab49302af514a781a10bb227260e8c5b24915808"
+    },
+    {
+      "id": "Granite-puzzle-60238-O1-F0",
+      "path": "evidence/Granite-puzzle-60238-O1-F0.json.gz",
+      "sha256": "f798d5091a2b707511ac7df8c3d941bebe14c330612172aa9583abb3d6993535"
+    },
+    {
+      "id": "Granite-puzzle-60238-O0-F0",
+      "path": "evidence/Granite-puzzle-60238-O0-F0.json.gz",
+      "sha256": "5ea53a7edefede22da8f2cbeeb955529338e41ffacc0a94e27d68457a21e5410"
+    },
+    {
+      "id": "Granite-puzzle-60238-O3-F0",
+      "path": "evidence/Granite-puzzle-60238-O3-F0.json.gz",
+      "sha256": "78186faed043d8fd51f54e4536a9b6e4b4ca816b4edcb5a6522c0afb28059d73"
+    },
+    {
+      "id": "Granite-puzzle-60238-O5-F0",
+      "path": "evidence/Granite-puzzle-60238-O5-F0.json.gz",
+      "sha256": "45a3c8dfedb7c552cd87014b13ac036716107568bea5c2f2d4ae2fadf3bcecbb"
+    },
+    {
+      "id": "Granite-vault-60033-O0-F0",
+      "path": "evidence/Granite-vault-60033-O0-F0.json.gz",
+      "sha256": "8e3dd516375f133497d9b29969c3d425b93bbf8448182acc2bc9f68c884c1751"
+    },
+    {
+      "id": "Granite-vault-60033-O0-F4",
+      "path": "evidence/Granite-vault-60033-O0-F4.json.gz",
+      "sha256": "98842a9ca1ee40077c52325840f4283fd40505f123102b50dca86c4661102103"
+    },
+    {
+      "id": "Granite-vault-60033-O0-F3",
+      "path": "evidence/Granite-vault-60033-O0-F3.json.gz",
+      "sha256": "c227e0716bc02ee242155e6b320bf36e5213e2bdd9cfd34f376ecf3134abe377"
+    },
+    {
+      "id": "Granite-vault-60033-O0-F2",
+      "path": "evidence/Granite-vault-60033-O0-F2.json.gz",
+      "sha256": "ae77e8e6c984db43aa45fed4ffa0428d06830030878fa64e0bd82625c0d02242"
+    },
+    {
+      "id": "Granite-vault-60033-O0-F1",
+      "path": "evidence/Granite-vault-60033-O0-F1.json.gz",
+      "sha256": "b7f2d73694a8d3729af90ce0befc5d6af7ca4662db560faaddcf59afffd4853a"
+    },
+    {
+      "id": "Granite-puzzle-60176-O0-F4",
+      "path": "evidence/Granite-puzzle-60176-O0-F4.json.gz",
+      "sha256": "ced87fb669f46b491a2a12b6bbaf6b94b5f46b00514bd2ceba796211d34053fd"
+    },
+    {
+      "id": "Granite-puzzle-60176-O0-F3",
+      "path": "evidence/Granite-puzzle-60176-O0-F3.json.gz",
+      "sha256": "07c734fa5a62eb9ff3654e4e2ffe5f6c18c275ef7713d00b57165fce58ff10ce"
+    },
+    {
+      "id": "Granite-puzzle-60176-O0-F2",
+      "path": "evidence/Granite-puzzle-60176-O0-F2.json.gz",
+      "sha256": "6cc81c3bab11496b950563bbd978b0a06864ea8ffdbaf83bd3765d90e050e0e9"
+    },
+    {
+      "id": "Granite-puzzle-60176-O0-F1",
+      "path": "evidence/Granite-puzzle-60176-O0-F1.json.gz",
+      "sha256": "cd68153d4dbc78e1910e0d43c1ee1a960a81e0ebe8d40270bbbb84228affabf2"
+    },
+    {
+      "id": "Granite-puzzle-60176-O0-F0",
+      "path": "evidence/Granite-puzzle-60176-O0-F0.json.gz",
+      "sha256": "96123e462ca2bf8f5a7b3fb1d4ace6ef355dd1c01319e91d78d26e42bd320237"
+    },
+    {
+      "id": "Granite-puzzle-60123-O0-F4",
+      "path": "evidence/Granite-puzzle-60123-O0-F4.json.gz",
+      "sha256": "fd385df51899037387f0c4f36441ab24d2a924ffe1422ae08d16c9d8599740f5"
+    },
+    {
+      "id": "Granite-puzzle-60123-O0-F3",
+      "path": "evidence/Granite-puzzle-60123-O0-F3.json.gz",
+      "sha256": "c17b61b1545ba15b8ef1869c323a9c102192ffc1ccf2c113d496757157bbe1aa"
+    },
+    {
+      "id": "Granite-puzzle-60123-O0-F0",
+      "path": "evidence/Granite-puzzle-60123-O0-F0.json.gz",
+      "sha256": "eb7f37dbef91ac5676a09deee8eb4d755277063bb850619551f5df2fa898a62a"
+    },
+    {
+      "id": "Granite-puzzle-60123-O0-F1",
+      "path": "evidence/Granite-puzzle-60123-O0-F1.json.gz",
+      "sha256": "3b9cecdbff2f0e3ce0241a6804157b3fb17485ac7c212cc14440b50816f3d26c"
+    },
+    {
+      "id": "Granite-puzzle-60123-O0-F2",
+      "path": "evidence/Granite-puzzle-60123-O0-F2.json.gz",
+      "sha256": "c9e17a38b7c87e67824c12c6eb64f7b746afcd39ab4cc16ae0093ed5b7e94465"
+    },
+    {
+      "id": "Granite-dungeon-60213-O1-F0",
+      "path": "evidence/Granite-dungeon-60213-O1-F0.json.gz",
+      "sha256": "2c7145a44d4c798eb1f215a023d0de757a08dc02d3e66ee81a6addbd19e3cd8e"
+    },
+    {
+      "id": "Granite-dungeon-60213-O0-F0",
+      "path": "evidence/Granite-dungeon-60213-O0-F0.json.gz",
+      "sha256": "ce1f211f63bf6457c1a29e120dc01addc0176634f0728950f1feb090cd148754"
+    },
+    {
+      "id": "Granite-dungeon-60213-O2-F0",
+      "path": "evidence/Granite-dungeon-60213-O2-F0.json.gz",
+      "sha256": "57141501629867b7440a3fcfe43248806e415493a07096c5a2443513b25ac7f6"
+    },
+    {
+      "id": "Granite-dungeon-60213-O4-F0",
+      "path": "evidence/Granite-dungeon-60213-O4-F0.json.gz",
+      "sha256": "d32297fa2f546072bc35f62b998c617ade761f79b7127218b1f3508c7d4d6a1d"
+    },
+    {
+      "id": "Granite-dungeon-60213-O5-F0",
+      "path": "evidence/Granite-dungeon-60213-O5-F0.json.gz",
+      "sha256": "bd7ac28d51c86d23fbf503b444f7170d399ecff66e503f71018374e923f10a46"
+    },
+    {
+      "id": "Granite-dungeon-60213-O3-F0",
+      "path": "evidence/Granite-dungeon-60213-O3-F0.json.gz",
+      "sha256": "391a997d02a5e99b47ceff454e96d7b2c65cc7a22dbf12bf943b4fc7a5041b69"
+    },
+    {
+      "id": "Granite-vault-60198-O4-F0",
+      "path": "evidence/Granite-vault-60198-O4-F0.json.gz",
+      "sha256": "3183f273a86ac12da07e79ec4308f52cd2332a14f8626279d8aff489e7979e79"
+    },
+    {
+      "id": "Granite-vault-60198-O3-F0",
+      "path": "evidence/Granite-vault-60198-O3-F0.json.gz",
+      "sha256": "76cd8f06ee96fb04434400ebf05d5f6db06aab7710da8e995a452de445f8bacc"
+    },
+    {
+      "id": "Granite-vault-60198-O0-F0",
+      "path": "evidence/Granite-vault-60198-O0-F0.json.gz",
+      "sha256": "d56fd076542ab9488a0eec8b246be730ef951fe44439d6d7066a1e494358b97e"
+    },
+    {
+      "id": "Granite-vault-60198-O5-F0",
+      "path": "evidence/Granite-vault-60198-O5-F0.json.gz",
+      "sha256": "429c01ba7aa8980d90d11ab5e3ec60a607a09a3176292846fb9cbecbc1720d26"
+    },
+    {
+      "id": "Granite-vault-60198-O1-F0",
+      "path": "evidence/Granite-vault-60198-O1-F0.json.gz",
+      "sha256": "f29110b7d52baf83ccfcfd9644cd5e60625b08ba615e04ca1494fbc487976b00"
+    },
+    {
+      "id": "Granite-vault-60198-O2-F0",
+      "path": "evidence/Granite-vault-60198-O2-F0.json.gz",
+      "sha256": "7acf159b29e22e1826d065c7d4a2c2d54c06eaaaddae2050efeebfb517f8d375"
+    },
+    {
+      "id": "SmolLM2-puzzle-60123-O0-F4",
+      "path": "evidence/SmolLM2-puzzle-60123-O0-F4.json.gz",
+      "sha256": "64997faf97d978028874dd4e027aaf47915181edc04c0567936561ca8fa3b413"
+    },
+    {
+      "id": "SmolLM2-puzzle-60123-O0-F2",
+      "path": "evidence/SmolLM2-puzzle-60123-O0-F2.json.gz",
+      "sha256": "7cd9230ecbbcdd048c4243c1fedebc58fe154df8a12c720cf86f0cb0baa2924d"
+    },
+    {
+      "id": "SmolLM2-puzzle-60123-O0-F3",
+      "path": "evidence/SmolLM2-puzzle-60123-O0-F3.json.gz",
+      "sha256": "6c73fe9875873a7b7609f3a12b6fd5d231cf69b91f5971ca561b3117ec077569"
+    },
+    {
+      "id": "SmolLM2-puzzle-60123-O0-F0",
+      "path": "evidence/SmolLM2-puzzle-60123-O0-F0.json.gz",
+      "sha256": "59cab5fcd1f4ad6565517456d8d589df9c4d23e092005444c2eb0e35f8b1a859"
+    },
+    {
+      "id": "SmolLM2-puzzle-60123-O0-F1",
+      "path": "evidence/SmolLM2-puzzle-60123-O0-F1.json.gz",
+      "sha256": "995dcd6198846c32eea2d83801d793829ae7b1ad36950b411a0e27504dad2ef6"
+    },
+    {
+      "id": "SmolLM2-dungeon-60213-O3-F0",
+      "path": "evidence/SmolLM2-dungeon-60213-O3-F0.json.gz",
+      "sha256": "bceba37a80316af8c60abe4a795e8fd2e44c4c7a44dbbd13ef34688c249176aa"
+    },
+    {
+      "id": "SmolLM2-dungeon-60213-O5-F0",
+      "path": "evidence/SmolLM2-dungeon-60213-O5-F0.json.gz",
+      "sha256": "c30e0c46b2da775c5e0d55b3a5d2412da71cd44a289cd91ff60089f580863094"
+    },
+    {
+      "id": "SmolLM2-dungeon-60213-O0-F0",
+      "path": "evidence/SmolLM2-dungeon-60213-O0-F0.json.gz",
+      "sha256": "01f2812537e4041242d80ac6d5aa9bf403cb9bc0c76ee5b5c27017f2d31b832e"
+    },
+    {
+      "id": "SmolLM2-dungeon-60213-O1-F0",
+      "path": "evidence/SmolLM2-dungeon-60213-O1-F0.json.gz",
+      "sha256": "f3ca3be7679a58a5cf2d0fee0122404ea1c8bc90fa46364310e62b570ed0649a"
+    },
+    {
+      "id": "SmolLM2-dungeon-60213-O4-F0",
+      "path": "evidence/SmolLM2-dungeon-60213-O4-F0.json.gz",
+      "sha256": "c6aa57b74105c539f21f76f85d7982708d119aae2587e52f4da1e48c8e3ba757"
+    },
+    {
+      "id": "SmolLM2-dungeon-60213-O2-F0",
+      "path": "evidence/SmolLM2-dungeon-60213-O2-F0.json.gz",
+      "sha256": "7b4ab85928b3f8dba35aa78908e11d3e72e4d7f1a7cacf90b632220d1ad7a8de"
+    },
+    {
+      "id": "SmolLM2-vault-60198-O4-F0",
+      "path": "evidence/SmolLM2-vault-60198-O4-F0.json.gz",
+      "sha256": "0b85adcc32503b9c87e10d091f5cb47a60f66700f553a022bd4d0fc1b348c6ae"
+    },
+    {
+      "id": "SmolLM2-vault-60198-O0-F0",
+      "path": "evidence/SmolLM2-vault-60198-O0-F0.json.gz",
+      "sha256": "e27312f962c40772da3cdbb18989f12d91cdb8eff1207394baf371627c747802"
+    },
+    {
+      "id": "SmolLM2-vault-60198-O5-F0",
+      "path": "evidence/SmolLM2-vault-60198-O5-F0.json.gz",
+      "sha256": "7db1a4f660f81b103ba994cee861a263b6880d370ed307903c11a2f1c8e76f86"
+    },
+    {
+      "id": "SmolLM2-vault-60198-O3-F0",
+      "path": "evidence/SmolLM2-vault-60198-O3-F0.json.gz",
+      "sha256": "19ba268d30ce281c88c36f0b6cc57706689aed76b9d5b1139be0c2eddc060e35"
+    },
+    {
+      "id": "SmolLM2-vault-60198-O2-F0",
+      "path": "evidence/SmolLM2-vault-60198-O2-F0.json.gz",
+      "sha256": "e8d7dd006b915205df401276eb8be33b74b88a82c68b137639016714e534897f"
+    },
+    {
+      "id": "SmolLM2-vault-60198-O1-F0",
+      "path": "evidence/SmolLM2-vault-60198-O1-F0.json.gz",
+      "sha256": "b3c11ee916b1b65b398227e2104d3f7635ae4c8eb01fed5e923fbe9b2416685f"
+    },
+    {
+      "id": "Qwen-puzzle-60123-O0-F0",
+      "path": "evidence/Qwen-puzzle-60123-O0-F0.json.gz",
+      "sha256": "3ed423b10d96d07ba76b15626c56e8677ac9329ef7cc5f7c3170e3f9850b7ae9"
+    },
+    {
+      "id": "Qwen-puzzle-60123-O0-F3",
+      "path": "evidence/Qwen-puzzle-60123-O0-F3.json.gz",
+      "sha256": "f69b103e521637d246ec84c1f56a7e73e91e40edd781d801ae25d1c1e929b2c3"
+    },
+    {
+      "id": "Qwen-puzzle-60123-O0-F4",
+      "path": "evidence/Qwen-puzzle-60123-O0-F4.json.gz",
+      "sha256": "a6a3c6bcf7e5cf6f50dd9ac54c572e176daa71a4b9459963c0a4c87f68d8095a"
+    },
+    {
+      "id": "Qwen-puzzle-60123-O0-F1",
+      "path": "evidence/Qwen-puzzle-60123-O0-F1.json.gz",
+      "sha256": "b606289e57ccdf4acf356d1b20b7d6d28e45892556c38a4d86831e090de42a7f"
+    },
+    {
+      "id": "Qwen-puzzle-60123-O0-F2",
+      "path": "evidence/Qwen-puzzle-60123-O0-F2.json.gz",
+      "sha256": "2ead092d4d56640758c5fbf693ae8c3ee99342e503d00a4b36a2c820bebe1fe7"
+    },
+    {
+      "id": "Qwen-dungeon-60213-O5-F0",
+      "path": "evidence/Qwen-dungeon-60213-O5-F0.json.gz",
+      "sha256": "7eb16fd3218f72be83b53a99133a4fa1082f0dc59e9e7648c6fbd4689c8d5029"
+    },
+    {
+      "id": "Qwen-dungeon-60213-O1-F0",
+      "path": "evidence/Qwen-dungeon-60213-O1-F0.json.gz",
+      "sha256": "dc9af1eff594cbe97a751894a4babfc11ff8463a338a63bca1194f630e53ba0a"
+    },
+    {
+      "id": "Qwen-dungeon-60213-O0-F0",
+      "path": "evidence/Qwen-dungeon-60213-O0-F0.json.gz",
+      "sha256": "8967122a50cee16efeabda79943e7b301582c1c4a20a3c27552ea1befc9801b7"
+    },
+    {
+      "id": "Qwen-dungeon-60213-O3-F0",
+      "path": "evidence/Qwen-dungeon-60213-O3-F0.json.gz",
+      "sha256": "43ca3131e1ab496e69b17efb706d14295a87e6a3530a72c5427ef41b1c3b909a"
+    },
+    {
+      "id": "Qwen-dungeon-60213-O2-F0",
+      "path": "evidence/Qwen-dungeon-60213-O2-F0.json.gz",
+      "sha256": "a960c8988d4572e8c97c1c6f9d8ead91c18792473ef3501ce071281faff370bd"
+    },
+    {
+      "id": "Qwen-dungeon-60213-O4-F0",
+      "path": "evidence/Qwen-dungeon-60213-O4-F0.json.gz",
+      "sha256": "f90772f2881b7a8c173bbf34a33516a26af85488c4a367b48d1e22d5aa0a73ee"
+    },
+    {
+      "id": "Qwen-vault-60198-O0-F0",
+      "path": "evidence/Qwen-vault-60198-O0-F0.json.gz",
+      "sha256": "317bccee1e2c895fb22fbe3d2f343890b027f6a9702bcc8bad2447be11c702e4"
+    },
+    {
+      "id": "Qwen-vault-60198-O2-F0",
+      "path": "evidence/Qwen-vault-60198-O2-F0.json.gz",
+      "sha256": "d61e998c6f72172ea22808ae03bb99bda0441ffbdcb4fc6e8e881b790c98b26e"
+    },
+    {
+      "id": "Qwen-vault-60198-O5-F0",
+      "path": "evidence/Qwen-vault-60198-O5-F0.json.gz",
+      "sha256": "2eb35e40ba9c8b0a02ab49d300ccc7ba9ab7eb8f471328a35d2f65e4a81521dd"
+    },
+    {
+      "id": "Qwen-vault-60198-O4-F0",
+      "path": "evidence/Qwen-vault-60198-O4-F0.json.gz",
+      "sha256": "e6807fc5159821ba7991be97f2a5121f303e2ab4d86ed5d1a8115b4905e808bb"
+    },
+    {
+      "id": "Qwen-vault-60198-O1-F0",
+      "path": "evidence/Qwen-vault-60198-O1-F0.json.gz",
+      "sha256": "3718dcecef0eadd0188f823ede86cd3c59191a7b8817f393b1bcadf812548c31"
+    },
+    {
+      "id": "Qwen-vault-60198-O3-F0",
+      "path": "evidence/Qwen-vault-60198-O3-F0.json.gz",
+      "sha256": "c289d81a1f82ab3687b6d9aad69a4c5dacf60c4a11bd8ea4f97fd0f69da10dcd"
+    },
+    {
+      "id": "Granite-vault-60191-O4-F0",
+      "path": "evidence/Granite-vault-60191-O4-F0.json.gz",
+      "sha256": "fa0fd3c82ffb9df1cf6b9817210b7ee7ca948259f14eab5e8306ce58b885ce0a"
+    },
+    {
+      "id": "Granite-vault-60191-O5-F0",
+      "path": "evidence/Granite-vault-60191-O5-F0.json.gz",
+      "sha256": "5c950f8437cea09802567b68da4ec1b05b98ecab5ea25c06207071382733cb27"
+    },
+    {
+      "id": "Granite-vault-60191-O1-F0",
+      "path": "evidence/Granite-vault-60191-O1-F0.json.gz",
+      "sha256": "f96a297534d82df4f7e8484f3c6e3cc9c20e72eb9b66b89b14293bad722fae62"
+    },
+    {
+      "id": "Granite-vault-60191-O0-F0",
+      "path": "evidence/Granite-vault-60191-O0-F0.json.gz",
+      "sha256": "1e2c84bed7ce27d4ed37a64c432589fba76c3a88d660626026bcd264f03b8c1c"
+    },
+    {
+      "id": "Granite-vault-60191-O3-F0",
+      "path": "evidence/Granite-vault-60191-O3-F0.json.gz",
+      "sha256": "2e81fdcb22ff217e71462e123c07773e2aa6081a78908e950cfdcbcdd3335e55"
+    },
+    {
+      "id": "Granite-vault-60191-O2-F0",
+      "path": "evidence/Granite-vault-60191-O2-F0.json.gz",
+      "sha256": "97090874bd62421cc77ed7e6459cdc37d141cbfafc9d53be2112f433a32df7df"
+    },
+    {
+      "id": "Granite-puzzle-60139-O0-F0",
+      "path": "evidence/Granite-puzzle-60139-O0-F0.json.gz",
+      "sha256": "75f1ed8b189973a0b65815dbaec9464d88bc47ca61557dfc96565c6ed4dbe18b"
+    },
+    {
+      "id": "Granite-puzzle-60139-O0-F2",
+      "path": "evidence/Granite-puzzle-60139-O0-F2.json.gz",
+      "sha256": "29c6c88498c775af254398619ee9bb43f22000f4e966521f1c557dd624ba4c63"
+    },
+    {
+      "id": "Granite-puzzle-60139-O0-F4",
+      "path": "evidence/Granite-puzzle-60139-O0-F4.json.gz",
+      "sha256": "914deed5d5d78edb9c8b2284b54d83017fe098852097ce52733477144e327274"
+    },
+    {
+      "id": "Granite-puzzle-60139-O0-F1",
+      "path": "evidence/Granite-puzzle-60139-O0-F1.json.gz",
+      "sha256": "8bad8e487c1440980c24059955cbbddc0a748f96e2cb5bd7bb8be3c7f077fc6c"
+    },
+    {
+      "id": "Granite-puzzle-60139-O0-F3",
+      "path": "evidence/Granite-puzzle-60139-O0-F3.json.gz",
+      "sha256": "42c724868759747c97256508cebe3c0c2d91d264cbbaf13f2399742a00befcda"
+    },
+    {
+      "id": "Granite-dungeon-60210-O1-F0",
+      "path": "evidence/Granite-dungeon-60210-O1-F0.json.gz",
+      "sha256": "d402459b078c3ad73c951d368018cde055a442aa3bfb7f90be9e106eeb94488e"
+    },
+    {
+      "id": "Granite-dungeon-60210-O0-F0",
+      "path": "evidence/Granite-dungeon-60210-O0-F0.json.gz",
+      "sha256": "ac8c5d4662dacf169c0330855eb09d3ec1293c6f40026b706d07f7ff4da1af34"
+    },
+    {
+      "id": "Granite-dungeon-60210-O5-F0",
+      "path": "evidence/Granite-dungeon-60210-O5-F0.json.gz",
+      "sha256": "9331a59563efd9fef4a25524b3e3e7be064b44a6b0a03303bdb956978f3d9a71"
+    },
+    {
+      "id": "Granite-dungeon-60210-O3-F0",
+      "path": "evidence/Granite-dungeon-60210-O3-F0.json.gz",
+      "sha256": "c32ca4880f6c15d60e794c5d98b9012478371864dead6d9871d1dbb776262732"
+    },
+    {
+      "id": "Granite-dungeon-60210-O2-F0",
+      "path": "evidence/Granite-dungeon-60210-O2-F0.json.gz",
+      "sha256": "ef439afc1e63873974ad3c5c1a50177c9ce9482e88088191befcbc98bfb29921"
+    },
+    {
+      "id": "Granite-dungeon-60210-O4-F0",
+      "path": "evidence/Granite-dungeon-60210-O4-F0.json.gz",
+      "sha256": "a925991d2e87aee275f04c8359ab0ad819d83066c5bd38b58bcb406754311ec5"
+    },
+    {
+      "id": "SmolLM2-vault-60191-O2-F0",
+      "path": "evidence/SmolLM2-vault-60191-O2-F0.json.gz",
+      "sha256": "3b963a54a4a86cf9f341b609726c8b1bf738ce2a5dfe3d0e4f1dd6ff136fc651"
+    },
+    {
+      "id": "SmolLM2-vault-60191-O0-F0",
+      "path": "evidence/SmolLM2-vault-60191-O0-F0.json.gz",
+      "sha256": "2d8ac8c936f421de70c785aee1597c8ebc0fa8e0791d159693c8ba2dd923b12c"
+    },
+    {
+      "id": "SmolLM2-vault-60191-O4-F0",
+      "path": "evidence/SmolLM2-vault-60191-O4-F0.json.gz",
+      "sha256": "789add4a01d88dbb85a7452f02ccee1ab3def4a634da25b003a3b611b5fc5b48"
+    },
+    {
+      "id": "SmolLM2-vault-60191-O1-F0",
+      "path": "evidence/SmolLM2-vault-60191-O1-F0.json.gz",
+      "sha256": "da55d18c658c794d6b719f4502d5892095641ac450ca9220bb3dbcf74d6e89c9"
+    },
+    {
+      "id": "SmolLM2-vault-60191-O3-F0",
+      "path": "evidence/SmolLM2-vault-60191-O3-F0.json.gz",
+      "sha256": "4f13b1dcf046ab3d7960469d23c2a028fcd3309a045c78ec2dc7d1fd25889292"
+    },
+    {
+      "id": "SmolLM2-vault-60191-O5-F0",
+      "path": "evidence/SmolLM2-vault-60191-O5-F0.json.gz",
+      "sha256": "982de03c1255fa045e3c136d9e90cebc2be4e79ff2883fe35762d87d5b9c6b40"
+    },
+    {
+      "id": "SmolLM2-puzzle-60139-O0-F4",
+      "path": "evidence/SmolLM2-puzzle-60139-O0-F4.json.gz",
+      "sha256": "2f616d683e15930ac7c10048e3baf35f99cacdeef8ffa1fdb8b0182604f05c01"
+    },
+    {
+      "id": "SmolLM2-puzzle-60139-O0-F1",
+      "path": "evidence/SmolLM2-puzzle-60139-O0-F1.json.gz",
+      "sha256": "bd02e50665c324e7aa81badfb19e580ae35cd19f3e465c02eaee5e25280924ec"
+    },
+    {
+      "id": "SmolLM2-puzzle-60139-O0-F3",
+      "path": "evidence/SmolLM2-puzzle-60139-O0-F3.json.gz",
+      "sha256": "946eccb2542a14b8dbeddb7cf03e7d044aa6a79835e03f3df33d854827779997"
+    },
+    {
+      "id": "SmolLM2-puzzle-60139-O0-F2",
+      "path": "evidence/SmolLM2-puzzle-60139-O0-F2.json.gz",
+      "sha256": "ff38fdd954c24d16ecaf1ec5ab06745fa1d043d56f9ccadeacbad634ad7dffd7"
+    },
+    {
+      "id": "SmolLM2-puzzle-60139-O0-F0",
+      "path": "evidence/SmolLM2-puzzle-60139-O0-F0.json.gz",
+      "sha256": "5b3c41a569819251b7d9a14c6943f64599b390651f48992760f2fbde3f50e6d6"
+    },
+    {
+      "id": "SmolLM2-dungeon-60210-O1-F0",
+      "path": "evidence/SmolLM2-dungeon-60210-O1-F0.json.gz",
+      "sha256": "ea3df864d5ccc479bd681dbb950339f49d224e5ba3be0a7bce8cb52976608ec1"
+    },
+    {
+      "id": "SmolLM2-dungeon-60210-O5-F0",
+      "path": "evidence/SmolLM2-dungeon-60210-O5-F0.json.gz",
+      "sha256": "7092a49c5e5ee4b3705e4f023bd5b06c88f023c1c708d790b4e28ff30c07ac23"
+    },
+    {
+      "id": "SmolLM2-dungeon-60210-O0-F0",
+      "path": "evidence/SmolLM2-dungeon-60210-O0-F0.json.gz",
+      "sha256": "826299c62ce756987f31f5066c04fc564126c9135a860ece06ff3027d40a6883"
+    },
+    {
+      "id": "SmolLM2-dungeon-60210-O2-F0",
+      "path": "evidence/SmolLM2-dungeon-60210-O2-F0.json.gz",
+      "sha256": "b0b719f88bbfb73994e5e9dad0139aba6f80a59abbdaefe4cdd72de77333f939"
+    },
+    {
+      "id": "SmolLM2-dungeon-60210-O4-F0",
+      "path": "evidence/SmolLM2-dungeon-60210-O4-F0.json.gz",
+      "sha256": "439605a2f46591deec880aa84e120be9d6579c0a7cf40f5c1018a04642f6faaf"
+    },
+    {
+      "id": "SmolLM2-dungeon-60210-O3-F0",
+      "path": "evidence/SmolLM2-dungeon-60210-O3-F0.json.gz",
+      "sha256": "7d7634af69d8330d46d3a951f34a0468b8fb0564bf9381714cc265f84dc22173"
+    },
+    {
+      "id": "Qwen-vault-60191-O0-F0",
+      "path": "evidence/Qwen-vault-60191-O0-F0.json.gz",
+      "sha256": "e0d0a308188d45408f35a804343f6e80b22a61684f88570a78a3fdd5b4ab88f2"
+    },
+    {
+      "id": "Qwen-vault-60191-O2-F0",
+      "path": "evidence/Qwen-vault-60191-O2-F0.json.gz",
+      "sha256": "d871f6d48e85936089dbc854a0a78461fd69fdc8a167243c6062cee5bee9351d"
+    },
+    {
+      "id": "Qwen-vault-60191-O1-F0",
+      "path": "evidence/Qwen-vault-60191-O1-F0.json.gz",
+      "sha256": "af53fb82ed424e9f1e4eb96594f6a861928abf36fb238dd3be39a05e16ff08cf"
+    },
+    {
+      "id": "Qwen-vault-60191-O5-F0",
+      "path": "evidence/Qwen-vault-60191-O5-F0.json.gz",
+      "sha256": "18fafabba2f4f9e758add14969c9aac8db5a1994998bfff75474ce6aa3dc8c85"
+    },
+    {
+      "id": "Qwen-vault-60191-O3-F0",
+      "path": "evidence/Qwen-vault-60191-O3-F0.json.gz",
+      "sha256": "d017735bbf9e3a26edc61bee5057d407e73c8caebefe57c0e7ccb6d5c58e0c64"
+    },
+    {
+      "id": "Qwen-vault-60191-O4-F0",
+      "path": "evidence/Qwen-vault-60191-O4-F0.json.gz",
+      "sha256": "2fc4688cee2aa86c7bc90d07e3a80ed27fe7382bdc9fa65c2adde4b28d189efd"
+    },
+    {
+      "id": "Qwen-puzzle-60139-O0-F2",
+      "path": "evidence/Qwen-puzzle-60139-O0-F2.json.gz",
+      "sha256": "331d4df3560b7b28ed51cdecf77ccc4fd0de826a4727a9467c52a2e81c9af222"
+    },
+    {
+      "id": "Qwen-puzzle-60139-O0-F0",
+      "path": "evidence/Qwen-puzzle-60139-O0-F0.json.gz",
+      "sha256": "5091529df04f078a054b32239e3c3cf8238a9ddbc8c877f288089eea56149419"
+    },
+    {
+      "id": "Qwen-puzzle-60139-O0-F3",
+      "path": "evidence/Qwen-puzzle-60139-O0-F3.json.gz",
+      "sha256": "fd4691fda69d7b924fb08889a05c1ce316854549a43c787ea1318223aea92790"
+    },
+    {
+      "id": "Qwen-puzzle-60139-O0-F1",
+      "path": "evidence/Qwen-puzzle-60139-O0-F1.json.gz",
+      "sha256": "5f327c30f5007181daaa7659b67b9c94373d44725ee8281fa30a42f27e423e39"
+    },
+    {
+      "id": "Qwen-puzzle-60139-O0-F4",
+      "path": "evidence/Qwen-puzzle-60139-O0-F4.json.gz",
+      "sha256": "1de11d538144bea557d714fca9e5bdf4fbbe615ee3185baaee2f4d79bdbb7d21"
+    },
+    {
+      "id": "Qwen-dungeon-60210-O1-F0",
+      "path": "evidence/Qwen-dungeon-60210-O1-F0.json.gz",
+      "sha256": "3dd65492948e0c98d6774c0e946ea4fc8d5c7b113231b52b904c25c3caa2ec64"
+    },
+    {
+      "id": "Qwen-dungeon-60210-O0-F0",
+      "path": "evidence/Qwen-dungeon-60210-O0-F0.json.gz",
+      "sha256": "d67e05ec933340f668b529170a282ab0792480329f0cfdd9ae1eac27b55c4556"
+    },
+    {
+      "id": "Qwen-dungeon-60210-O4-F0",
+      "path": "evidence/Qwen-dungeon-60210-O4-F0.json.gz",
+      "sha256": "d316be136077d6da9123d611f30c7dd9edb26a4d5f8571fb7355b7c6e52bc7af"
+    },
+    {
+      "id": "Qwen-dungeon-60210-O3-F0",
+      "path": "evidence/Qwen-dungeon-60210-O3-F0.json.gz",
+      "sha256": "ec4f1d2f632c7d085736fecea06d1b5c35966b9d37181ffdda4189adab5e2e97"
+    },
+    {
+      "id": "Qwen-dungeon-60210-O2-F0",
+      "path": "evidence/Qwen-dungeon-60210-O2-F0.json.gz",
+      "sha256": "d8a3f6b66b24e2863dad9fd98751496e3732f70e5d167b9237f2d717d00623ca"
+    },
+    {
+      "id": "Qwen-dungeon-60210-O5-F0",
+      "path": "evidence/Qwen-dungeon-60210-O5-F0.json.gz",
+      "sha256": "c44e22ed430fc086f806ffe94bf77d1dd33393bdb45eeb0c01f70a060f132b05"
+    },
+    {
+      "id": "Granite-vault-60002-O0-F0",
+      "path": "evidence/Granite-vault-60002-O0-F0.json.gz",
+      "sha256": "80e5122d9825c52442aa4c93ffc9e324610bef50202bb3d6f53287cd02238a4d"
+    },
+    {
+      "id": "Granite-vault-60002-O0-F4",
+      "path": "evidence/Granite-vault-60002-O0-F4.json.gz",
+      "sha256": "1d9b25882871359ad40ab86f46cf0be36d20c959c1f703ce0f7b973db63a665f"
+    },
+    {
+      "id": "Granite-vault-60002-O0-F1",
+      "path": "evidence/Granite-vault-60002-O0-F1.json.gz",
+      "sha256": "5abae26648079eb33d445853a1e96c3ca8864517641f90619a2ea90906ed4694"
+    },
+    {
+      "id": "Granite-vault-60002-O0-F3",
+      "path": "evidence/Granite-vault-60002-O0-F3.json.gz",
+      "sha256": "a5eecfb5cfb1d8a5963dbdf07867266a3a2e152b225f97e31eb0f7de2f67b32a"
+    },
+    {
+      "id": "Granite-vault-60002-O0-F2",
+      "path": "evidence/Granite-vault-60002-O0-F2.json.gz",
+      "sha256": "158bf49656a404a95d16b6f74109bc7600a7cf8b14d3e8084fc4f6c897a0453e"
+    },
+    {
+      "id": "Granite-vault-60038-O0-F2",
+      "path": "evidence/Granite-vault-60038-O0-F2.json.gz",
+      "sha256": "521582552299a6425c74053710575e385814dec08ce5ff5e8c8b3cc8dd154a2c"
+    },
+    {
+      "id": "Granite-vault-60038-O0-F1",
+      "path": "evidence/Granite-vault-60038-O0-F1.json.gz",
+      "sha256": "0ac3b25135a52938409f7c7da9c2f1267801dd377f0cc1ab83b541aeb124115a"
+    },
+    {
+      "id": "Granite-vault-60038-O0-F3",
+      "path": "evidence/Granite-vault-60038-O0-F3.json.gz",
+      "sha256": "9157be07689a44bde56d62dce7eff03157776b85ee4bbfe527c802d07e6243b9"
+    },
+    {
+      "id": "Granite-vault-60038-O0-F0",
+      "path": "evidence/Granite-vault-60038-O0-F0.json.gz",
+      "sha256": "c18b9d61a2221b8a85e74b8914c500c5aec2ba397f8e69d3e20330588a88a84f"
+    },
+    {
+      "id": "Granite-vault-60038-O0-F4",
+      "path": "evidence/Granite-vault-60038-O0-F4.json.gz",
+      "sha256": "9e2ff16891b22165d6e3a45f4233a50dbbb65eeefcb347d031beedca3c564f99"
+    },
+    {
+      "id": "Granite-puzzle-60125-O0-F2",
+      "path": "evidence/Granite-puzzle-60125-O0-F2.json.gz",
+      "sha256": "abed5d842c728a35efd94959e841a0914e739ac4d59c92fbda1925f419d05dde"
+    },
+    {
+      "id": "Granite-puzzle-60125-O0-F3",
+      "path": "evidence/Granite-puzzle-60125-O0-F3.json.gz",
+      "sha256": "5ce4df095f28c2411101eab6538daecc11a3a1a292afa7ac096a0bb0859afa3b"
+    },
+    {
+      "id": "Granite-puzzle-60125-O0-F1",
+      "path": "evidence/Granite-puzzle-60125-O0-F1.json.gz",
+      "sha256": "d489634aec9ebc6d287aa7de774ed4865c8309d90fa0becfa55b97919f8b1845"
+    },
+    {
+      "id": "Granite-puzzle-60125-O0-F0",
+      "path": "evidence/Granite-puzzle-60125-O0-F0.json.gz",
+      "sha256": "e7e2899caba51b081f61e37463364653786474f7da53b1d3dd7ee05f40841c8a"
+    },
+    {
+      "id": "Granite-puzzle-60125-O0-F4",
+      "path": "evidence/Granite-puzzle-60125-O0-F4.json.gz",
+      "sha256": "b4aecf6156ef87c844577881382e785bceab9829a2b10431304282275280f6cf"
+    },
+    {
+      "id": "Qwen-vault-60002-O0-F3",
+      "path": "evidence/Qwen-vault-60002-O0-F3.json.gz",
+      "sha256": "0465a00da1a4101dbc17481c3c43d9578979c3144a933f6e6a4c8c7bc539c266"
+    },
+    {
+      "id": "Qwen-vault-60002-O0-F4",
+      "path": "evidence/Qwen-vault-60002-O0-F4.json.gz",
+      "sha256": "109d1d2f12d58017c86736049437717bbd99c6a5971e610d070ab89d6a3616b5"
+    },
+    {
+      "id": "Qwen-vault-60002-O0-F2",
+      "path": "evidence/Qwen-vault-60002-O0-F2.json.gz",
+      "sha256": "6577719d6704b29889651c7c85d192f4a9e0e1c8379ba165c79e0e550829e48d"
+    },
+    {
+      "id": "Qwen-vault-60002-O0-F1",
+      "path": "evidence/Qwen-vault-60002-O0-F1.json.gz",
+      "sha256": "4b23f90b9e6ab93463f5c47430b2c77d8b38b6b562f2b0e9f7e80b57fc62e49d"
+    },
+    {
+      "id": "Qwen-vault-60002-O0-F0",
+      "path": "evidence/Qwen-vault-60002-O0-F0.json.gz",
+      "sha256": "b7c5dbf4e73662b50f75dc356633b37cfd9ec04aeab8e158ea5a4ce666fa092d"
+    },
+    {
+      "id": "Qwen-vault-60038-O0-F2",
+      "path": "evidence/Qwen-vault-60038-O0-F2.json.gz",
+      "sha256": "ec3c92abe74c3b5de18c0561bbffd2e1df703d4a6ecdb564fcd9c392f0766f22"
+    },
+    {
+      "id": "Qwen-vault-60038-O0-F0",
+      "path": "evidence/Qwen-vault-60038-O0-F0.json.gz",
+      "sha256": "34a4b725c21b67f183f379836f3caffe23e3ee2e65bd750e0b3bf16bbf267b61"
+    },
+    {
+      "id": "Qwen-vault-60038-O0-F4",
+      "path": "evidence/Qwen-vault-60038-O0-F4.json.gz",
+      "sha256": "3e782918547b0d26226580c7cdf7fb471e0b78f407ac93bd4e97b85d94a1dbb4"
+    },
+    {
+      "id": "Qwen-vault-60038-O0-F1",
+      "path": "evidence/Qwen-vault-60038-O0-F1.json.gz",
+      "sha256": "b430838e4939ffec11dac161c7aa470a8c5a8cc67072e7213a43f75bf34d623a"
+    },
+    {
+      "id": "Qwen-vault-60038-O0-F3",
+      "path": "evidence/Qwen-vault-60038-O0-F3.json.gz",
+      "sha256": "db2a005ff8920aceeae6dbf84ded8be2a6871d2afc813a0b790f71241773466c"
+    },
+    {
+      "id": "Qwen-puzzle-60125-O0-F2",
+      "path": "evidence/Qwen-puzzle-60125-O0-F2.json.gz",
+      "sha256": "7adf4f51b575f452e1569cb1174c05db4d9bfbe1ea991ea345b798368d353fed"
+    },
+    {
+      "id": "Qwen-puzzle-60125-O0-F4",
+      "path": "evidence/Qwen-puzzle-60125-O0-F4.json.gz",
+      "sha256": "4c9dd34a2133d4852045b03e525ff604ed1992095e4794245e3acda65846b5ab"
+    },
+    {
+      "id": "Qwen-puzzle-60125-O0-F3",
+      "path": "evidence/Qwen-puzzle-60125-O0-F3.json.gz",
+      "sha256": "abb6834ecffb657e4340b2ce3211186ff8de4fd7451a1fb9e87df6c535329a6d"
+    },
+    {
+      "id": "Qwen-puzzle-60125-O0-F1",
+      "path": "evidence/Qwen-puzzle-60125-O0-F1.json.gz",
+      "sha256": "431e257147ced3987eafc5354c97eaac8dbef45e4f3895950488e177f2c2253c"
+    },
+    {
+      "id": "Qwen-puzzle-60125-O0-F0",
+      "path": "evidence/Qwen-puzzle-60125-O0-F0.json.gz",
+      "sha256": "f21693df0c1d00c1d43922e706cb107857342d5d5d0712cb4cb0073fd9986d38"
+    },
+    {
+      "id": "SmolLM2-vault-60002-O0-F2",
+      "path": "evidence/SmolLM2-vault-60002-O0-F2.json.gz",
+      "sha256": "c63625bf9d28edfd8824fcda76996ff724aec9452ba7b66c2182b540f4d7ceda"
+    },
+    {
+      "id": "SmolLM2-vault-60002-O0-F4",
+      "path": "evidence/SmolLM2-vault-60002-O0-F4.json.gz",
+      "sha256": "432cb57ee483c6565ed859e55ee0ea7fb69d12b4712e7c1ba21caa245b5e9e27"
+    },
+    {
+      "id": "SmolLM2-vault-60002-O0-F3",
+      "path": "evidence/SmolLM2-vault-60002-O0-F3.json.gz",
+      "sha256": "c393aa060ab20e59c7c06c8591b40bc804adec238d3542c7ce96b6a1fa6bf7f4"
+    },
+    {
+      "id": "SmolLM2-vault-60002-O0-F0",
+      "path": "evidence/SmolLM2-vault-60002-O0-F0.json.gz",
+      "sha256": "b16e1300b3602df55857deba1058de3cde7d5fbee0f02e562b859bb73d0428fc"
+    },
+    {
+      "id": "SmolLM2-vault-60002-O0-F1",
+      "path": "evidence/SmolLM2-vault-60002-O0-F1.json.gz",
+      "sha256": "444b3ed385a4cfbe1a18f13060395c21e56229df32e970b7f107f1447ab83d4d"
+    },
+    {
+      "id": "SmolLM2-vault-60038-O0-F3",
+      "path": "evidence/SmolLM2-vault-60038-O0-F3.json.gz",
+      "sha256": "c936e2442c6b6c1d9f443ca707d6419037eadabe4cab68fecef3b42563501fe1"
+    },
+    {
+      "id": "SmolLM2-vault-60038-O0-F0",
+      "path": "evidence/SmolLM2-vault-60038-O0-F0.json.gz",
+      "sha256": "af8060c794d08a12c0ec2c116d44723c3cb58a1179550bf382e1fc9051474f33"
+    },
+    {
+      "id": "SmolLM2-vault-60038-O0-F2",
+      "path": "evidence/SmolLM2-vault-60038-O0-F2.json.gz",
+      "sha256": "31cd2f83681d30151d9ce751208ee1c226695c580d6fdf03ab19b1dc008ccda2"
+    },
+    {
+      "id": "SmolLM2-vault-60038-O0-F4",
+      "path": "evidence/SmolLM2-vault-60038-O0-F4.json.gz",
+      "sha256": "da9e2f22e04148218b1e4a16c93cfc0be5aa980ccde802a990f7b27b7046c692"
+    },
+    {
+      "id": "SmolLM2-vault-60038-O0-F1",
+      "path": "evidence/SmolLM2-vault-60038-O0-F1.json.gz",
+      "sha256": "cbf29d2dd55398ca1f51c4b3b80ae8b261220596ca6672baf9e95fa6ae025e02"
+    },
+    {
+      "id": "SmolLM2-puzzle-60125-O0-F3",
+      "path": "evidence/SmolLM2-puzzle-60125-O0-F3.json.gz",
+      "sha256": "6e6f8bd18a3a94e5161f0192fa4f193970b4f74a41be75798d8bfa0c5bc0fd18"
+    },
+    {
+      "id": "SmolLM2-puzzle-60125-O0-F0",
+      "path": "evidence/SmolLM2-puzzle-60125-O0-F0.json.gz",
+      "sha256": "492f769a0f3affa8442c130a34482b0353a5933efebb5dd5056d6b383e286aff"
+    },
+    {
+      "id": "SmolLM2-puzzle-60125-O0-F2",
+      "path": "evidence/SmolLM2-puzzle-60125-O0-F2.json.gz",
+      "sha256": "6714211a497178bb8a55725421415f3a38dbacf95518294551983306f60dc670"
+    },
+    {
+      "id": "SmolLM2-puzzle-60125-O0-F4",
+      "path": "evidence/SmolLM2-puzzle-60125-O0-F4.json.gz",
+      "sha256": "69e2d5feb6755b98798fecef884ec508bf9422c5cd07fdc828e69f035d80fdaf"
+    },
+    {
+      "id": "SmolLM2-puzzle-60125-O0-F1",
+      "path": "evidence/SmolLM2-puzzle-60125-O0-F1.json.gz",
+      "sha256": "607cd9969e3cb7d0ccaa0db7518a58485d50ea00e7312fefbca99e76259a3ad6"
+    },
+    {
+      "id": "SmolLM2-dungeon-60214-O2-F0",
+      "path": "evidence/SmolLM2-dungeon-60214-O2-F0.json.gz",
+      "sha256": "0bdca1772f1389252a816709d59b3f46444aa3991fc6bfa1fbe26a5f65bfa4bd"
+    },
+    {
+      "id": "SmolLM2-dungeon-60214-O3-F0",
+      "path": "evidence/SmolLM2-dungeon-60214-O3-F0.json.gz",
+      "sha256": "5cf28d1744ea047a313143efe3de84998d1fb4b9d761a9f61ef94cb6e24b748a"
+    },
+    {
+      "id": "SmolLM2-dungeon-60214-O0-F0",
+      "path": "evidence/SmolLM2-dungeon-60214-O0-F0.json.gz",
+      "sha256": "4e61ce222589b04074aa5cbc4166d75f57b5e308f78be1ca5001467a3655d083"
+    },
+    {
+      "id": "SmolLM2-dungeon-60214-O4-F0",
+      "path": "evidence/SmolLM2-dungeon-60214-O4-F0.json.gz",
+      "sha256": "270b46aec483700b5561514f2fdc4698c12d3adb12f461ffc8648f1e9372b63a"
+    },
+    {
+      "id": "SmolLM2-dungeon-60214-O5-F0",
+      "path": "evidence/SmolLM2-dungeon-60214-O5-F0.json.gz",
+      "sha256": "277cc703ccbaadb63f01765e3427a8735f61db9ef468ea4726456ecfc519d81e"
+    },
+    {
+      "id": "SmolLM2-dungeon-60214-O1-F0",
+      "path": "evidence/SmolLM2-dungeon-60214-O1-F0.json.gz",
+      "sha256": "77283e0043dcb1ce7e4d2c7f879c392122df8ae02f77c49ee0a67573aacb73d2"
+    },
+    {
+      "id": "SmolLM2-vault-60041-O0-F3",
+      "path": "evidence/SmolLM2-vault-60041-O0-F3.json.gz",
+      "sha256": "ee331c4701ad93fc4f9cdb2e8d641461941c57973411174fd69f46d04ab0cd36"
+    },
+    {
+      "id": "SmolLM2-vault-60041-O0-F4",
+      "path": "evidence/SmolLM2-vault-60041-O0-F4.json.gz",
+      "sha256": "579cf1522e82cb18e4eabd5d8ebe7b3841f1f815f91e308dab66e385d5d83e5f"
+    },
+    {
+      "id": "SmolLM2-vault-60041-O0-F1",
+      "path": "evidence/SmolLM2-vault-60041-O0-F1.json.gz",
+      "sha256": "277cb9650175d859a94e4fa29825633ddf649039c596192ba401d72b1cae82c8"
+    },
+    {
+      "id": "SmolLM2-vault-60041-O0-F2",
+      "path": "evidence/SmolLM2-vault-60041-O0-F2.json.gz",
+      "sha256": "a12fad676a3c598d2937de44824f68c92cedf7cc23e3bf5f34745328c9a96074"
+    },
+    {
+      "id": "SmolLM2-vault-60041-O0-F0",
+      "path": "evidence/SmolLM2-vault-60041-O0-F0.json.gz",
+      "sha256": "0ffa7bf95a8910179be99af130a0bdfd6a7ef7f8216477b634f0ec1880f257d0"
+    },
+    {
+      "id": "SmolLM2-vault-60030-O0-F4",
+      "path": "evidence/SmolLM2-vault-60030-O0-F4.json.gz",
+      "sha256": "f97ce8e637ba13671cad245829a829cfc5ba0528efc779886c68f7ca8a7d7a26"
+    },
+    {
+      "id": "SmolLM2-vault-60030-O0-F0",
+      "path": "evidence/SmolLM2-vault-60030-O0-F0.json.gz",
+      "sha256": "1cda8b6172e0469444f462fdc46a2747c36c7b51d9f66273419b926dedccbe5c"
+    },
+    {
+      "id": "SmolLM2-vault-60030-O0-F2",
+      "path": "evidence/SmolLM2-vault-60030-O0-F2.json.gz",
+      "sha256": "6d68658f038c7347e2602f9c7bf9564d89690f6ff326684bcba5f669d7ff532f"
+    },
+    {
+      "id": "SmolLM2-vault-60030-O0-F1",
+      "path": "evidence/SmolLM2-vault-60030-O0-F1.json.gz",
+      "sha256": "0c1853a1c4053f13d63ef0a89ef63dfeb4f692ec8b4e2383fa89bb74469669f2"
+    },
+    {
+      "id": "SmolLM2-vault-60030-O0-F3",
+      "path": "evidence/SmolLM2-vault-60030-O0-F3.json.gz",
+      "sha256": "609e311e0d6b8d20962130a2d67ed10147728240a0492d8c430b57a670b5e389"
+    },
+    {
+      "id": "Qwen-dungeon-60214-O3-F0",
+      "path": "evidence/Qwen-dungeon-60214-O3-F0.json.gz",
+      "sha256": "d03404f86f7185d26e80a5963e7dcc37042e7760617c348805c68435fd7aecd5"
+    },
+    {
+      "id": "Qwen-dungeon-60214-O4-F0",
+      "path": "evidence/Qwen-dungeon-60214-O4-F0.json.gz",
+      "sha256": "f674eab83be0ff419578ca15a9d929a00a35f4c3c67be057f9d125d46051ea47"
+    },
+    {
+      "id": "Qwen-dungeon-60214-O5-F0",
+      "path": "evidence/Qwen-dungeon-60214-O5-F0.json.gz",
+      "sha256": "a5fbd01e37c482d9bf2f836a36cc49ad96fa82fc01aa845e7b03a63cf60a01ad"
+    },
+    {
+      "id": "Qwen-dungeon-60214-O0-F0",
+      "path": "evidence/Qwen-dungeon-60214-O0-F0.json.gz",
+      "sha256": "d9ce2fbecfcdc25f975a3b6de579eb47b5eb5fe7c80a96c33335f444181f5618"
+    },
+    {
+      "id": "Qwen-dungeon-60214-O2-F0",
+      "path": "evidence/Qwen-dungeon-60214-O2-F0.json.gz",
+      "sha256": "74e0b2b8a7018543bffc3e3715938cc112dfe309144e84a916d8aa4c899b4beb"
+    },
+    {
+      "id": "Qwen-dungeon-60214-O1-F0",
+      "path": "evidence/Qwen-dungeon-60214-O1-F0.json.gz",
+      "sha256": "f3fa130ccdfedbb95722c9f296c2a35840be8fe2923ff07a1fff2ae41fbfcc4b"
+    },
+    {
+      "id": "Qwen-vault-60041-O0-F3",
+      "path": "evidence/Qwen-vault-60041-O0-F3.json.gz",
+      "sha256": "79f12dcb56f751319b2068f63db10e9e266b360d85d293d4649b930fef4416ee"
+    },
+    {
+      "id": "Qwen-vault-60041-O0-F1",
+      "path": "evidence/Qwen-vault-60041-O0-F1.json.gz",
+      "sha256": "7aa8201693fd0d750b106bbd6e94239d528d862fc143c78dcc2f82f1ef518a46"
+    },
+    {
+      "id": "Qwen-vault-60041-O0-F4",
+      "path": "evidence/Qwen-vault-60041-O0-F4.json.gz",
+      "sha256": "d7d8f5b27baf1f9d3ff360a3b28a1632b83c20d6986a376db8b71195979a03ba"
+    },
+    {
+      "id": "Qwen-vault-60041-O0-F0",
+      "path": "evidence/Qwen-vault-60041-O0-F0.json.gz",
+      "sha256": "58e10b78b992f8021312381ced9d4276fe778e44cf959b486ad37163a85387e2"
+    },
+    {
+      "id": "Qwen-vault-60041-O0-F2",
+      "path": "evidence/Qwen-vault-60041-O0-F2.json.gz",
+      "sha256": "99ee65cd2bfb955e4ba78e72a8c931dac26a170ea3a46e33a8252202f536edb5"
+    },
+    {
+      "id": "Qwen-vault-60030-O0-F0",
+      "path": "evidence/Qwen-vault-60030-O0-F0.json.gz",
+      "sha256": "9b190f43202e0d2a21919c50c6c53319e6783015757be33cd056678c446b8b7a"
+    },
+    {
+      "id": "Qwen-vault-60030-O0-F2",
+      "path": "evidence/Qwen-vault-60030-O0-F2.json.gz",
+      "sha256": "e4e51f00f20191bc38b30bfe2708f278c9d13405c7d3ef9d7241428a69e0019a"
+    },
+    {
+      "id": "Qwen-vault-60030-O0-F3",
+      "path": "evidence/Qwen-vault-60030-O0-F3.json.gz",
+      "sha256": "b0d642def6411461d784de17d187dd5c2a5332a7721f1fd81414c71653903290"
+    },
+    {
+      "id": "Qwen-vault-60030-O0-F1",
+      "path": "evidence/Qwen-vault-60030-O0-F1.json.gz",
+      "sha256": "619bccabde4f4f0c69dd0f16ecd1e4c57d2bd28ebcaa068f7d00b9f775b67bdd"
+    },
+    {
+      "id": "Qwen-vault-60030-O0-F4",
+      "path": "evidence/Qwen-vault-60030-O0-F4.json.gz",
+      "sha256": "5e6d49f8941c0658575435f0503d09179b1b03e588d352e0e5b3d8a0983daefd"
+    },
+    {
+      "id": "Granite-dungeon-60214-O4-F0",
+      "path": "evidence/Granite-dungeon-60214-O4-F0.json.gz",
+      "sha256": "f32652218973e013a8f3345fabee9b58c73fbe945ffddce1ef44bf6b4c919883"
+    },
+    {
+      "id": "Granite-dungeon-60214-O1-F0",
+      "path": "evidence/Granite-dungeon-60214-O1-F0.json.gz",
+      "sha256": "23f0868ca8a450582cba1d35265e1af0273a91086473bb017079f8a0083d75ee"
+    },
+    {
+      "id": "Granite-dungeon-60214-O2-F0",
+      "path": "evidence/Granite-dungeon-60214-O2-F0.json.gz",
+      "sha256": "c2ec556916db9bff9b81937c9fca4a82255d35c978ff3d0bd4ad9e7848f1788f"
+    },
+    {
+      "id": "Granite-dungeon-60214-O3-F0",
+      "path": "evidence/Granite-dungeon-60214-O3-F0.json.gz",
+      "sha256": "11070c88a3a952526a29630e6e3810eb831461a19633770987689b222a53774d"
+    },
+    {
+      "id": "Granite-dungeon-60214-O5-F0",
+      "path": "evidence/Granite-dungeon-60214-O5-F0.json.gz",
+      "sha256": "95f62250ab03e2fed82e8333d78674732ce74ffe7946bb693bfde8ea3bc089a1"
+    },
+    {
+      "id": "Granite-dungeon-60214-O0-F0",
+      "path": "evidence/Granite-dungeon-60214-O0-F0.json.gz",
+      "sha256": "d5140632f9b529a1831aa49e2791564ff01021962a1207ea522e03ce90a3c678"
+    },
+    {
+      "id": "Granite-vault-60041-O0-F0",
+      "path": "evidence/Granite-vault-60041-O0-F0.json.gz",
+      "sha256": "4c17bba33cf9fee38b20daf40712ebf9bfd06ce129f4614ab0bd0986b27d8267"
+    },
+    {
+      "id": "Granite-vault-60041-O0-F2",
+      "path": "evidence/Granite-vault-60041-O0-F2.json.gz",
+      "sha256": "c5bd84dac5bd097040828ddfd07a03c80258e3fa9dbb37a8917b8f9d02d1e8c0"
+    },
+    {
+      "id": "Granite-vault-60041-O0-F3",
+      "path": "evidence/Granite-vault-60041-O0-F3.json.gz",
+      "sha256": "8bb198a39ec76da605a61292c7c5c52f8ca8b477a3d1b12944c9f1d52a4a2fe7"
+    },
+    {
+      "id": "Granite-vault-60041-O0-F4",
+      "path": "evidence/Granite-vault-60041-O0-F4.json.gz",
+      "sha256": "3b87f0b2ec818aab2c612ebdf117cfc2ffd72f77906e54396c655c4479a96cf7"
+    },
+    {
+      "id": "Granite-vault-60041-O0-F1",
+      "path": "evidence/Granite-vault-60041-O0-F1.json.gz",
+      "sha256": "e6d259850f67f0cebe7d9f81d3dd4979c8b8e193b5c8fca811f756f4046cfddd"
+    },
+    {
+      "id": "Granite-vault-60030-O0-F1",
+      "path": "evidence/Granite-vault-60030-O0-F1.json.gz",
+      "sha256": "347e05dc34770e130fa78329f89258e047f114b98d16139bad322264ed76a1ef"
+    },
+    {
+      "id": "Granite-vault-60030-O0-F3",
+      "path": "evidence/Granite-vault-60030-O0-F3.json.gz",
+      "sha256": "9670ec7381fe6bbb731b3bb7139b3fafbf32bdda53372972cabb0b4c1280bc33"
+    },
+    {
+      "id": "Granite-vault-60030-O0-F2",
+      "path": "evidence/Granite-vault-60030-O0-F2.json.gz",
+      "sha256": "724cc904152884af14f72a939c17e8412053b9f79e21602ceffc4b0b544f9502"
+    },
+    {
+      "id": "Granite-vault-60030-O0-F4",
+      "path": "evidence/Granite-vault-60030-O0-F4.json.gz",
+      "sha256": "8339af13863bc14f4e040694e4ab280cad0b85bb8d8cf7555372829404627e6d"
+    },
+    {
+      "id": "Granite-vault-60030-O0-F0",
+      "path": "evidence/Granite-vault-60030-O0-F0.json.gz",
+      "sha256": "34571c253b8c0bb4db35822840a863cd3f228a57b3d87191612acdfaeeb5447f"
+    },
+    {
+      "id": "SmolLM2-vault-60197-O4-F0",
+      "path": "evidence/SmolLM2-vault-60197-O4-F0.json.gz",
+      "sha256": "f92edf199796b463779cf977946f6f8211c1e3a1835cc015779b4fc88d35ace8"
+    },
+    {
+      "id": "SmolLM2-vault-60197-O5-F0",
+      "path": "evidence/SmolLM2-vault-60197-O5-F0.json.gz",
+      "sha256": "69e0e48f2ccb76936a1865b720c42c1297684c5de82d5cacb7d2c59fc8282dc4"
+    },
+    {
+      "id": "SmolLM2-vault-60197-O2-F0",
+      "path": "evidence/SmolLM2-vault-60197-O2-F0.json.gz",
+      "sha256": "db883044d6bee677ee66976f1409d69f73b771412bd416611884ccabc41193d9"
+    },
+    {
+      "id": "SmolLM2-vault-60197-O3-F0",
+      "path": "evidence/SmolLM2-vault-60197-O3-F0.json.gz",
+      "sha256": "2f9a158d07908b344fa827e56c3466ec0a9f884376f35da3899f2ba53f12ceec"
+    },
+    {
+      "id": "SmolLM2-vault-60197-O0-F0",
+      "path": "evidence/SmolLM2-vault-60197-O0-F0.json.gz",
+      "sha256": "4a012941500f76fcc7b29e75563850bfbb608634b4b2c0fb0e5d5a09ab90ae4b"
+    },
+    {
+      "id": "SmolLM2-vault-60197-O1-F0",
+      "path": "evidence/SmolLM2-vault-60197-O1-F0.json.gz",
+      "sha256": "c109788c53372982d5d1cf4b466eed7a0d4cf156637e9acaa53e8f483318b70a"
+    },
+    {
+      "id": "SmolLM2-dungeon-60211-O1-F0",
+      "path": "evidence/SmolLM2-dungeon-60211-O1-F0.json.gz",
+      "sha256": "1eadc80b37ea3fdd8151b673980b0412bb1cadb5876c6d5b951d21a909ea6838"
+    },
+    {
+      "id": "SmolLM2-dungeon-60211-O2-F0",
+      "path": "evidence/SmolLM2-dungeon-60211-O2-F0.json.gz",
+      "sha256": "59e780b161b084b991dbfcf2231decc462a0f35bb3deac15fa78f6e77a6246c0"
+    },
+    {
+      "id": "SmolLM2-dungeon-60211-O4-F0",
+      "path": "evidence/SmolLM2-dungeon-60211-O4-F0.json.gz",
+      "sha256": "d0c86deb9ebd5b1824c1bf0a71fb1550a13c5002594895c5e183f2fe2c0ae91e"
+    },
+    {
+      "id": "SmolLM2-dungeon-60211-O0-F0",
+      "path": "evidence/SmolLM2-dungeon-60211-O0-F0.json.gz",
+      "sha256": "2b512071022079208b632258ff13c155b1349d33db00820e90a0a2928722a6de"
+    },
+    {
+      "id": "SmolLM2-dungeon-60211-O3-F0",
+      "path": "evidence/SmolLM2-dungeon-60211-O3-F0.json.gz",
+      "sha256": "887b17b799d8e7c383187bb3e5572b3df506a3576fadd477d49e05d76802106e"
+    },
+    {
+      "id": "SmolLM2-dungeon-60211-O5-F0",
+      "path": "evidence/SmolLM2-dungeon-60211-O5-F0.json.gz",
+      "sha256": "82de299642896a56ab04af599232712863b2c54ec8d953d59544037e2067f5db"
+    },
+    {
+      "id": "SmolLM2-puzzle-60242-O3-F0",
+      "path": "evidence/SmolLM2-puzzle-60242-O3-F0.json.gz",
+      "sha256": "aec93721459c25dc8c49b0e5fba7e3fce37a8d4fe0f0821174e6efcd02277c8c"
+    },
+    {
+      "id": "SmolLM2-puzzle-60242-O5-F0",
+      "path": "evidence/SmolLM2-puzzle-60242-O5-F0.json.gz",
+      "sha256": "ce746a5bd745fd549c5b08cfdcb1af4d1d4a20bc05d87f7c8bff7b6ca8c73da5"
+    },
+    {
+      "id": "SmolLM2-puzzle-60242-O2-F0",
+      "path": "evidence/SmolLM2-puzzle-60242-O2-F0.json.gz",
+      "sha256": "5369c1efa868e25d3e26fed31e32bd4869023e5fc1578b6f3aaeec83df7ca962"
+    },
+    {
+      "id": "SmolLM2-puzzle-60242-O1-F0",
+      "path": "evidence/SmolLM2-puzzle-60242-O1-F0.json.gz",
+      "sha256": "b53d483e80bcee9e7a79741d5c92f65a6009c60dd7bd804897f6c2ac9ba345db"
+    },
+    {
+      "id": "SmolLM2-puzzle-60242-O4-F0",
+      "path": "evidence/SmolLM2-puzzle-60242-O4-F0.json.gz",
+      "sha256": "c15bbfd0dea81c7049d352ccc252d2d9a910be92ca9717db97d3f44a2a60b707"
+    },
+    {
+      "id": "SmolLM2-puzzle-60242-O0-F0",
+      "path": "evidence/SmolLM2-puzzle-60242-O0-F0.json.gz",
+      "sha256": "4de8da67a6780c64bdeffdc20d8accd84e90d6947c63af07b1e006d993ce772a"
+    },
+    {
+      "id": "Granite-vault-60197-O2-F0",
+      "path": "evidence/Granite-vault-60197-O2-F0.json.gz",
+      "sha256": "5b1619ca4349e51e63b228a94ca925ee55e37297646d322904e36a0925cbc163"
+    },
+    {
+      "id": "Granite-vault-60197-O0-F0",
+      "path": "evidence/Granite-vault-60197-O0-F0.json.gz",
+      "sha256": "6e3438f7b881a6b2cdf989b15820b21d602b2b9c3c3f31ff82d3808fef5b1ad7"
+    },
+    {
+      "id": "Granite-vault-60197-O3-F0",
+      "path": "evidence/Granite-vault-60197-O3-F0.json.gz",
+      "sha256": "cfc8c8fb990f38c88db5f76fd0c6ebdfe28c4aa5424fb5713583e0be8eac9058"
+    },
+    {
+      "id": "Granite-vault-60197-O4-F0",
+      "path": "evidence/Granite-vault-60197-O4-F0.json.gz",
+      "sha256": "ef7a88812a3491dd51f05d25b38c6de5f8fe09a2aa3e8b396e51253f32efcfbc"
+    },
+    {
+      "id": "Granite-vault-60197-O1-F0",
+      "path": "evidence/Granite-vault-60197-O1-F0.json.gz",
+      "sha256": "22015f84e29b3a4cf82d06360e2033ed7c4e7036eb9a7c23973f15ea05eb6cd8"
+    },
+    {
+      "id": "Granite-vault-60197-O5-F0",
+      "path": "evidence/Granite-vault-60197-O5-F0.json.gz",
+      "sha256": "ee2e20058d067646e70388ff634b86a30cb4a3dc18b0b97b2fbeeb86f2691b89"
+    },
+    {
+      "id": "Granite-dungeon-60211-O0-F0",
+      "path": "evidence/Granite-dungeon-60211-O0-F0.json.gz",
+      "sha256": "8a172e2aad10c9176459ba45186f7b2a3c8490354b4b3eb45b5c33113644c046"
+    },
+    {
+      "id": "Granite-dungeon-60211-O3-F0",
+      "path": "evidence/Granite-dungeon-60211-O3-F0.json.gz",
+      "sha256": "034ed63ea62fb1e41a575e35cd0d0c770f96603e7aac9b2415496c6793c4ab33"
+    },
+    {
+      "id": "Granite-dungeon-60211-O4-F0",
+      "path": "evidence/Granite-dungeon-60211-O4-F0.json.gz",
+      "sha256": "537c33f4d35f09211cc7bd2b4e170aac4ef9d73ffc3b19a2f283d752a00484f3"
+    },
+    {
+      "id": "Granite-dungeon-60211-O1-F0",
+      "path": "evidence/Granite-dungeon-60211-O1-F0.json.gz",
+      "sha256": "29a8ddc69e0c576f5a38a5312ae1ec702e588473910a32ab4d83a4cd91d3d0d4"
+    },
+    {
+      "id": "Granite-dungeon-60211-O5-F0",
+      "path": "evidence/Granite-dungeon-60211-O5-F0.json.gz",
+      "sha256": "eefbcae8ac1b3d3e732e675d65388b238d58b6a1daaad5c16593ac1d607a503f"
+    },
+    {
+      "id": "Granite-dungeon-60211-O2-F0",
+      "path": "evidence/Granite-dungeon-60211-O2-F0.json.gz",
+      "sha256": "91e06fb360bb2833ab42f698d083a398ba52a5f0c5e226e36f4bec3822382c6b"
+    },
+    {
+      "id": "Granite-puzzle-60242-O0-F0",
+      "path": "evidence/Granite-puzzle-60242-O0-F0.json.gz",
+      "sha256": "4d69e039e2b338ab0a46df228d6b3522ab133837ca16788414c5201dae05d477"
+    },
+    {
+      "id": "Granite-puzzle-60242-O1-F0",
+      "path": "evidence/Granite-puzzle-60242-O1-F0.json.gz",
+      "sha256": "27fe1e73e068283019107294bb7913e129bb00c895440946fc90dd795df6185b"
+    },
+    {
+      "id": "Granite-puzzle-60242-O4-F0",
+      "path": "evidence/Granite-puzzle-60242-O4-F0.json.gz",
+      "sha256": "3ad348c2a3f9871e137f2ceb47f465866b4abd3245486aff975f44a131490c9b"
+    },
+    {
+      "id": "Granite-puzzle-60242-O3-F0",
+      "path": "evidence/Granite-puzzle-60242-O3-F0.json.gz",
+      "sha256": "232f66b50d911e38840b31d1dae99d9847446f3e03982cbdc28afc6b2fa9f96f"
+    },
+    {
+      "id": "Granite-puzzle-60242-O5-F0",
+      "path": "evidence/Granite-puzzle-60242-O5-F0.json.gz",
+      "sha256": "4f0a7f8fb05eb37e50407a1c29423bdb55493fb0a95b305582dab222a1d335f0"
+    },
+    {
+      "id": "Granite-puzzle-60242-O2-F0",
+      "path": "evidence/Granite-puzzle-60242-O2-F0.json.gz",
+      "sha256": "b3d258228e0a1216e95a92c5d9513a259d6165721b67d409eedb6c2621abe55b"
+    },
+    {
+      "id": "Qwen-vault-60197-O5-F0",
+      "path": "evidence/Qwen-vault-60197-O5-F0.json.gz",
+      "sha256": "5603070ab4f136961fe4a8664720bd569a8ff4ff80c6e3dc814883cc57e2eff9"
+    },
+    {
+      "id": "Qwen-vault-60197-O2-F0",
+      "path": "evidence/Qwen-vault-60197-O2-F0.json.gz",
+      "sha256": "e6154ef67114f0a5e6697c98d7eded17f514ef1bfdedb3c7d7fd26d33e22d074"
+    },
+    {
+      "id": "Qwen-vault-60197-O0-F0",
+      "path": "evidence/Qwen-vault-60197-O0-F0.json.gz",
+      "sha256": "a827ea8d5d304fbcffdbc84ddfa8a2a5cd6c46c66df08c3a0a36d0ab3c81417f"
+    },
+    {
+      "id": "Qwen-vault-60197-O3-F0",
+      "path": "evidence/Qwen-vault-60197-O3-F0.json.gz",
+      "sha256": "38ce62df6038c118bd81aa374251d778356befb820cc1e3444953cabe5c61946"
+    },
+    {
+      "id": "Qwen-vault-60197-O1-F0",
+      "path": "evidence/Qwen-vault-60197-O1-F0.json.gz",
+      "sha256": "6768fc4738302bb0e6f93203471ef2b7ca3de818158cac70bb9ebd6fef9e8d4f"
+    },
+    {
+      "id": "Qwen-vault-60197-O4-F0",
+      "path": "evidence/Qwen-vault-60197-O4-F0.json.gz",
+      "sha256": "25b133f9e7a017935428ee310585c58be42104b09526327a90ce62d2b5d171a7"
+    },
+    {
+      "id": "Qwen-dungeon-60211-O0-F0",
+      "path": "evidence/Qwen-dungeon-60211-O0-F0.json.gz",
+      "sha256": "da606dbb3a3fdc7545b3d621885f0f229b4948d1f1727acd5380d4adaae7184a"
+    },
+    {
+      "id": "Qwen-dungeon-60211-O3-F0",
+      "path": "evidence/Qwen-dungeon-60211-O3-F0.json.gz",
+      "sha256": "79921ad7104ea5c9a3cb86a80e5ea6ddc67c28da0be5dfe50433c0fb238aa09d"
+    },
+    {
+      "id": "Qwen-dungeon-60211-O4-F0",
+      "path": "evidence/Qwen-dungeon-60211-O4-F0.json.gz",
+      "sha256": "f82787eb16bd8e4f46e0eb5c0e3a81dedf48e8447d245f9129da12b9ba602e85"
+    },
+    {
+      "id": "Qwen-dungeon-60211-O1-F0",
+      "path": "evidence/Qwen-dungeon-60211-O1-F0.json.gz",
+      "sha256": "d1dd34d6d27ac9bf7eef0651a3baf092103fc20a5c44aa02773bc520bdb67ed9"
+    },
+    {
+      "id": "Qwen-dungeon-60211-O5-F0",
+      "path": "evidence/Qwen-dungeon-60211-O5-F0.json.gz",
+      "sha256": "a135401cd6307db3f0a6c2b3572b24257363163bd475c50f05a5913ede94d323"
+    },
+    {
+      "id": "Qwen-dungeon-60211-O2-F0",
+      "path": "evidence/Qwen-dungeon-60211-O2-F0.json.gz",
+      "sha256": "e26a1fade59b42802ed500596ad40aa5216694e2c6ca3af5d332b0035fb3b701"
+    },
+    {
+      "id": "Qwen-puzzle-60242-O0-F0",
+      "path": "evidence/Qwen-puzzle-60242-O0-F0.json.gz",
+      "sha256": "4dcb9f868ab5bae32d4a7a9119271edfb97301d305e7dca4a2a3e25418a42150"
+    },
+    {
+      "id": "Qwen-puzzle-60242-O5-F0",
+      "path": "evidence/Qwen-puzzle-60242-O5-F0.json.gz",
+      "sha256": "3f72e787f506d37ae18b0f4366d807cc9d9f7a7cf57d98903a908844f1c0cfe4"
+    },
+    {
+      "id": "Qwen-puzzle-60242-O3-F0",
+      "path": "evidence/Qwen-puzzle-60242-O3-F0.json.gz",
+      "sha256": "181215665cf9904c00724801f356244c1399fb909511d6ee6a17e1bcd1d76f89"
+    },
+    {
+      "id": "Qwen-puzzle-60242-O2-F0",
+      "path": "evidence/Qwen-puzzle-60242-O2-F0.json.gz",
+      "sha256": "e0f7f093bcf835efae97c1492d7157aed9541a2fb97c9e7ec052638aadc99757"
+    },
+    {
+      "id": "Qwen-puzzle-60242-O4-F0",
+      "path": "evidence/Qwen-puzzle-60242-O4-F0.json.gz",
+      "sha256": "9ad37ed4207ac114d0e7ef60dbcad15468d16d91ebad0f4e7a8d98c3652ada82"
+    },
+    {
+      "id": "Qwen-puzzle-60242-O1-F0",
+      "path": "evidence/Qwen-puzzle-60242-O1-F0.json.gz",
+      "sha256": "1aaf3231faa920f2da0a01cf7b3601461d4614ee86809a72d6cc47a6c173dd9c"
+    },
+    {
+      "id": "SmolLM2-puzzle-60233-O3-F0",
+      "path": "evidence/SmolLM2-puzzle-60233-O3-F0.json.gz",
+      "sha256": "7a0d881695dd9839f14720e1d57c5188bc7c80fb0939f2b9b3ce40bb2d2969e8"
+    },
+    {
+      "id": "SmolLM2-puzzle-60233-O1-F0",
+      "path": "evidence/SmolLM2-puzzle-60233-O1-F0.json.gz",
+      "sha256": "596208e10b964bc7fafd7bfe40049ee4de8fe6bae148fc4c9736807154b2ab19"
+    },
+    {
+      "id": "SmolLM2-puzzle-60233-O2-F0",
+      "path": "evidence/SmolLM2-puzzle-60233-O2-F0.json.gz",
+      "sha256": "d1fc0ab1bb5ed10fa58a4baf3cd40d7eeb02347697644f2f1c13cb92ff07c865"
+    },
+    {
+      "id": "SmolLM2-puzzle-60233-O5-F0",
+      "path": "evidence/SmolLM2-puzzle-60233-O5-F0.json.gz",
+      "sha256": "53e5d171be90d135bbd319a16a4e568f3e368fdf64acc87ae659ffe87ded1828"
+    },
+    {
+      "id": "SmolLM2-puzzle-60233-O4-F0",
+      "path": "evidence/SmolLM2-puzzle-60233-O4-F0.json.gz",
+      "sha256": "0fc93d767834a92388445f6c85546a4a067f362d659257be9d83cade240b0a98"
+    },
+    {
+      "id": "SmolLM2-puzzle-60233-O0-F0",
+      "path": "evidence/SmolLM2-puzzle-60233-O0-F0.json.gz",
+      "sha256": "3d2f681d03a6bc8c7f468ddddd47082368f91319b2e5681d577264a6db7dd065"
+    },
+    {
+      "id": "SmolLM2-vault-60012-O0-F0",
+      "path": "evidence/SmolLM2-vault-60012-O0-F0.json.gz",
+      "sha256": "65b735c531292ac2ee1e15ba0c6dbc3502ee09f2d84124c7abf1dd110ea24a72"
+    },
+    {
+      "id": "SmolLM2-vault-60012-O0-F2",
+      "path": "evidence/SmolLM2-vault-60012-O0-F2.json.gz",
+      "sha256": "cd20e68f61f0cef3fc852c6351e1b715f5a7d08ad01eb6b2ce596fb5c720de94"
+    },
+    {
+      "id": "SmolLM2-vault-60012-O0-F4",
+      "path": "evidence/SmolLM2-vault-60012-O0-F4.json.gz",
+      "sha256": "889d125e16dea259532624af2f9b2ddca3533dacbf724ed128ecb48f3eead1d1"
+    },
+    {
+      "id": "SmolLM2-vault-60012-O0-F1",
+      "path": "evidence/SmolLM2-vault-60012-O0-F1.json.gz",
+      "sha256": "f8819a48b2d45d7ac27c09db918e071a5633ff3b6371e7d2789f2eab636e83b5"
+    },
+    {
+      "id": "SmolLM2-vault-60012-O0-F3",
+      "path": "evidence/SmolLM2-vault-60012-O0-F3.json.gz",
+      "sha256": "db33cd74e831ecac3eddebaaadf03d3eeb404022ec85e96b8be0b2f725932246"
+    },
+    {
+      "id": "SmolLM2-vault-60193-O4-F0",
+      "path": "evidence/SmolLM2-vault-60193-O4-F0.json.gz",
+      "sha256": "4e96812f49b9a27d3e19025dcd4b536e2b725bbedad3c1b1dbe72ab9db331bc4"
+    },
+    {
+      "id": "SmolLM2-vault-60193-O1-F0",
+      "path": "evidence/SmolLM2-vault-60193-O1-F0.json.gz",
+      "sha256": "09ea25f96605fa8b7232a69ac0e6987f759355548d827381b6bad23939b07bba"
+    }
+  ],
+  "protocol": "1bdf2c450d20b18ae2289f6eded174cc90c5481094b20fa93165846ceb05839a"
+}

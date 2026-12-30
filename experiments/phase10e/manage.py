@@ -105,14 +105,24 @@ def pause():
 
 
 def resume():
-    if time.time()>=verify_manifest(LOCK)["protocol"]["collection_cutoff"]:
+    manifest=verify_manifest(LOCK)
+    continued=(RUN/"window-2.json").is_file()
+    if continued:
+        from experiments.phase10e.execution_window import load_window
+        cfg=load_window(RUN,manifest)
+    else:
+        cfg=manifest["protocol"]
+    if time.time()>=cfg["collection_cutoff"]:
         raise RuntimeError("The original authorized window cannot be extended by resume")
     if (RUN/"paused.json").exists():
         reason=base.read(RUN/"paused.json")["reason"]
         if reason not in ("MANUAL_PAUSE","RESOURCE_PAUSED"):
             raise RuntimeError("Pause is resource- or deadline-bound; review before further action")
         (RUN/"paused.json").unlink()
-    start()
+    if continued:
+        launchctl("kickstart")
+    else:
+        start()
 
 
 def stop():
@@ -132,7 +142,8 @@ def uninstall(smoke=False):
 
 def report(command):
     if command in ("deadline","resources","storage"):
-        start_config=base.read(OUT/"manifests/resource-baseline.json")
+        from experiments.phase10e.execution_window import load_window
+        start_config=load_window(RUN,verify_manifest(LOCK)) if (RUN/"window-2.json").is_file() else base.read(OUT/"manifests/resource-baseline.json")
         times={k:datetime.fromtimestamp(start_config[k],timezone.utc).isoformat() for k in ("authorized_start","deadline")}
         values=times|dict(remaining_seconds=max(0,start_config["deadline"]-time.time()))
         if command!="deadline":

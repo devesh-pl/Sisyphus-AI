@@ -1,0 +1,13 @@
+{
+  "states": {
+    "PENDING": 3053,
+    "RUNNING": 1,
+    "VALIDATED": 726
+  },
+  "checkpoint": "SmolLM2-vault-60193-O5-F0",
+  "completed_checkpoint_actions": 7,
+  "worker": 72003,
+  "supervisor": 72001,
+  "deadline": 1798496610.157141,
+  "reclaimed_validated": 0
+}

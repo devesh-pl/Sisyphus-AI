@@ -33,14 +33,22 @@ def reader(run=RUN):
 
 def estimate(db,path):
     """Forecast from observed validated throughput, including worker startup."""
-    cfg=base.read(path)["protocol"]
+    manifest=base.read(path)
+    cfg=manifest["protocol"]
+    if (RUN/"window-2.json").is_file():
+        from experiments.phase10e.execution_window import load_window
+        cfg=load_window(RUN,manifest)
     now=time.time()
     completed=db.execute("SELECT count(*) FROM cells WHERE state='VALIDATED'").fetchone()[0]
     started=db.execute("SELECT min(started) FROM cells").fetchone()[0]
     recorded=db.execute("SELECT coalesce(sum(actions),0) FROM cells").fetchone()[0]
     p=db.execute("SELECT count(*) FROM cells WHERE state NOT IN ('VALIDATED','BLOCKED','FAILED_PERMANENT')").fetchone()[0]
-    elapsed=now-started if started else 0
-    speed=completed/elapsed if elapsed>0 else 0
+    elapsed=now-max(started,cfg["authorized_start"]) if started else 0
+    pointer=RUN/"active-window.json"
+    number=base.read(pointer)["number"] if pointer.is_file() else 2
+    grant=RUN/f"window-{number}.json"
+    previous=base.read(grant)["resumed_from"] if grant.is_file() else 0
+    speed=(completed-previous)/elapsed if elapsed>0 else 0
     return dict(collection_elapsed_seconds=elapsed,validated_per_hour=speed*3600,
                 accepted_actions=recorded,end_projection=completed+min(p,int(speed*max(0,cfg["collection_cutoff"]-now))),
                 seconds_to_finish_processable=p/speed if speed else None,
@@ -350,7 +358,7 @@ def finalize_analysis(run,manifest,deadline):
               validated=audit["validated"],planned=audit["planned"],remaining=remaining,
               solver_replayed=len(diagnostic),predictive_support=pred["status"],landmark_status=landmark_status,
               independently_verified=True,confirmatory=False,behavior=behavior,
-              resources=resource_snapshot(),utc=time.time(),deadline=manifest["protocol"]["deadline"])
+              resources=resource_snapshot(),utc=time.time(),deadline=deadline+10)
     if time.time()<deadline-25:
         from experiments.phase10e.figures import render
         render(behavior,summaries,diagnostic,deadline)
@@ -367,7 +375,11 @@ def finalize_analysis(run,manifest,deadline):
 if __name__=="__main__":
     manifest=verify_manifest(LOCK)
     command=sys.argv[1]
+    cfg=manifest["protocol"]
+    if (RUN/"window-2.json").is_file():
+        from experiments.phase10e.execution_window import load_window
+        cfg=load_window(RUN,manifest)
     if command=="verify":
-        print(json.dumps(audit_evidence(RUN,manifest,manifest["protocol"]["deadline"]-10)[1]|{"evidence":"See verification artifact","outstanding":"See verification artifact"},default=str))
+        print(json.dumps(audit_evidence(RUN,manifest,cfg["deadline"]-10)[1]|{"evidence":"See verification artifact","outstanding":"See verification artifact"},default=str))
     else:
-        finalize_analysis(RUN,manifest,manifest["protocol"]["deadline"]-10)
+        finalize_analysis(RUN,manifest,cfg["deadline"]-10)

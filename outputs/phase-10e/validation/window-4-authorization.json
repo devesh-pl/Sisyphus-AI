@@ -1,0 +1,10 @@
+{
+  "number": 4,
+  "authorized_start": 1798557040.242968,
+  "deadline": 1798593040.242968,
+  "collection_cutoff": 1798592140.242968,
+  "protocol_hash": "1bdf2c450d20b18ae2289f6eded174cc90c5481094b20fa93165846ceb05839a",
+  "manifest_sha256": "3fabb0852fef9823504615ef7319feb3d9c29aa9139b3d05afa0d2dfc95305df",
+  "resumed_from": 3094,
+  "checkpoint": "SmolLM2-dungeon-60111-O0-F1"
+}
