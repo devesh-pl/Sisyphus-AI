@@ -10,6 +10,8 @@ Use the existing checkout at `~/Downloads/Sisyphus-AI`. The evaluator opens with
 | Verify matching PNG and SVG figure pairs | `make phase10e-closure-figure-test` |
 | Build and run Python regressions | `make test` |
 | Exercise all saved research views in Chrome | `make phase10e-closure-browser` |
+| Rebuild the clause dispositions from current evidence | `make phase10e-closure-clauses` |
+| Export the resumable worklist and per-ID open items | `make phase10e-closure-worklist` |
 | Check the completion gates | `make phase10e-final-gates` |
 | Check remaining disk and cumulative storage | `make phase10e-final-resources` |
 

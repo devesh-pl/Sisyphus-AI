@@ -82,3 +82,6 @@ outputs/phase-10e/final/completion/progress.json
 outputs/phase-10e/final/completion/*.log
 outputs/phase-10e/final/completion/validation/pytest.xml
 outputs/phase-10e/final/completion/sensitivity/checkpoints/
+
+# Local traceability export lock
+/outputs/phase-10e/final/completion/requirements/.export.lock

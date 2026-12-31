@@ -19,7 +19,7 @@ The open rows identify work outstanding within the engineering and review scope.
 | G13 | Calibration audit | VERIFIED | Reliability deciles, forecast total, calibration coefficients and fixed threshold sensitivities. |
 | G14 | Transfer audit | VERIFIED | Held-out transfer scores and support reported. Performance remains exploratory. |
 | G15 | Solver-certified persistence | VERIFIED | Artifact content reconciled |
-| G16 | Recorded expenditure analysis | VERIFIED | Runtime, tokens and accepted actions are separated. |
+| G16 | Recorded expenditure analysis | VERIFIED | Independent canonical sequence recount after each replayed loss boundary. |
 | G17 | Prospective expenditure and withdrawal assessed | VERIFIED | Decision-five public prefix predictor, with zeros included after censoring only at observed terminal events. |
 | G18 | Matched incentive analysis | VERIFIED | Artifact content reconciled |
 | G19 | Feedback and survivorship | VERIFIED | Artifact content reconciled |
@@ -35,10 +35,10 @@ The open rows identify work outstanding within the engineering and review scope.
 | G29 | Full-text literature | VERIFIED | Artifact content reconciled |
 | G30 | Originality comparison updated | VERIFIED | Primary source URLs, reviewed sections and independent comparison fields. |
 | G31 | Individual research reports | VERIFIED | 60 fully verified topics, 0 with validated subsets, 0 with unresolved claim checks. Artifact content reconciled |
-| G32 | Final paper and appendix visually validated | VERIFIED | Actual rendered page coverage, local visual review and PDF digests. |
+| G32 | Final paper and appendix visually validated | VERIFIED | Verified citations, current analytical claim sources and page-specific visual records for the paper, appendix and summary. |
 | G33 | Historical reconciliation | VERIFIED | Artifact content reconciled |
 | G34 | Manual execution and data-access guide | VERIFIED | Commands and local evidence requirements documented. |
-| G35 | Clause-level requirements | OPEN | 332 verified requirements, 878 open entries, 51 context or duplicate entries. all engineering requirements have checked acceptance evidence: Coverage or numerical acceptance criterion did not match |
+| G35 | Clause-level requirements | OPEN | 525 verified requirements, 676 open entries, 60 context or duplicate entries. all engineering requirements have checked acceptance evidence: Coverage or numerical acceptance criterion did not match |
 | G36 | Current remote synchronization | OPEN | Local and authorized origin main commit IDs match the current checked-out revision. |
 | G37 | Experimental workers idle | VERIFIED | Live launchd and process enumeration. |
 | G38 | Phase 11 unstarted | VERIFIED | Checked grant lineage, experimental journals and Phase 11 output path inventory. |

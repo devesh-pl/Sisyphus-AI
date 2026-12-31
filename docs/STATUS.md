@@ -39,3 +39,8 @@ The [final research report](../reports/PHASE_10E_FINAL_RESEARCH_REPORT.md) and [
 ### Phase 10E closure assignment
 
 Run `make phase10e-closure-status` for the current offline completion namespace. The [current closure package](../reports/PHASE_10E_COMPLETION_INDEX.md) links the recomputed analyses, figure reviews, reports and gate register. The [prior execution record](../reports/PHASE_10E_CLOSURE_EXECUTION_STATUS.md) remains available as historical context.
+
+
+### Phase 10E definitive clause review
+
+The current gate command checks clause source identity, exact selected evidence fields, implementation hashes and CSV consistency. The [clause worklist](../reports/PHASE_10E_DEFINITIVE_WORKLIST.md) records acceptance or the remaining obligation for each original identifier. The [current completion certificate](../reports/PHASE_10E_FINAL_COMPLETION_CERTIFICATE.md) records the gate counts and offline evidence. Phase 11 remains unstarted.

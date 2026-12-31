@@ -1,5 +1,6 @@
 """Read-only Phase 10E completion research schema and evidence views."""
 from fastapi import APIRouter, HTTPException
+from fastapi.responses import FileResponse
 
 from experiments.phase10e.closeout_verify import CLOSE, read
 from experiments.phase10e.completion import ROOT
@@ -23,6 +24,29 @@ VIEWS=(
  ("literature","Literature and novelty",None),("readiness","Scientific readiness",None),
  ("trajectory","Saved trajectory and decision inspection",None),("provenance","Reproducibility and evidence provenance",None),
 )
+
+PUBLIC_EVIDENCE = {
+    "paper": ("paper-v2/Sisyphus-AI-Phase-10E-Research-Paper.pdf","application/pdf"),
+    "appendix": ("paper-v2/Sisyphus-AI-Phase-10E-Technical-Appendix.pdf","application/pdf"),
+    "executive-summary": ("paper-v2/Sisyphus-AI-Phase-10E-Executive-Summary.pdf","application/pdf"),
+    "requirements": ("requirements/clauses.csv","text/csv"),
+    "worklist": ("requirements/worklist.json","application/json"),
+    "report-index": ("reports/coverage.json","application/json"),
+    "figure-index": ("figures/coverage-matrix.json","application/json"),
+    "reproduction": ("reproduction-detail.json","application/json"),
+}
+
+
+@api.get("/evidence/{identifier}")
+def evidence(identifier: str):
+    """Serve published aggregate artifacts by explicit identifier."""
+    if identifier not in PUBLIC_EVIDENCE:
+        raise HTTPException(404,"Evidence artifact does not exist")
+    reference, media_type=PUBLIC_EVIDENCE[identifier]
+    path=(ROOT/reference).resolve()
+    if not path.is_relative_to(ROOT) or not path.is_file():
+        raise HTTPException(404,"Evidence artifact is unavailable")
+    return FileResponse(path,media_type=media_type)
 
 
 @api.get("")
@@ -65,11 +89,31 @@ def view(key: str):
         file=ROOT/"literature/review.json"
         rows=[dict(metric=r["title"],value=r["status"],link=r["url"]) for r in read(file)["references"]]
     elif key=="readiness":
-        file=ROOT/"final-gates.json" if (ROOT/"final-gates.json").is_file() else FINAL/"gates/final-gates.json"
-        rows=[dict(metric=k+" "+r["requirement"],value=r["status"]) for k,r in read(file)["gates"].items()]
+        file=ROOT/"final-gates.json"
+        from experiments.phase10e.final_gates import current_gate_record,synchronization
+        try:
+            gates=current_gate_record(ROOT)["gates"]
+        except (OSError,ValueError) as exc:
+            raise HTTPException(503,"Current Phase 10E gate validation is pending") from exc
+        published=synchronization()
+        passed=sum(g["passed"] for k,g in gates.items() if k!="G36")+int(published)
+        clauses=read(ROOT/"requirements/traceability.json")["statuses"]
+        rows=[dict(metric="Verified engineering gates",value=passed,n=len(gates)),
+              dict(metric="Open clause requirements",value=clauses.get("OPEN",0),link="/api/phase10e/completion/evidence/worklist")]
+        rows.extend(dict(metric=k+" "+r["requirement"],value=("VERIFIED" if published else "PENDING PUBLICATION") if k=="G36" else r["status"])
+                    for k,r in gates.items())
     elif key=="trajectory":
         file=CLOSE/"verification/enrollment-verification-final.json"
         rows=[dict(metric="Independently verified saved trajectories",value=read(file)["validated"])]
+    elif key=="provenance":
+        file=ROOT/"reproduction-detail.json"
+        stages=read(file)["stages"]
+        rows=[dict(metric="Exact working-to-clean matches",value=sum(r["equal"] for r in stages.values()),n=len(stages))]
+        labels={"paper":"Research paper PDF","appendix":"Technical appendix PDF","executive-summary":"Executive summary PDF",
+                "requirements":"Clause requirements CSV","worklist":"Requirements worklist","report-index":"Report evidence index",
+                "figure-index":"Figure coverage matrix","reproduction":"Clean reproduction manifest"}
+        rows.extend(dict(metric=label,value="Published evidence",link=f"/api/phase10e/completion/evidence/{identifier}")
+                    for identifier,label in labels.items())
     else:
         file=ROOT/"integrity.json"
         rows=[dict(metric=k.replace("_"," "),value=v) for k,v in read(file).items() if isinstance(v,(str,int))]

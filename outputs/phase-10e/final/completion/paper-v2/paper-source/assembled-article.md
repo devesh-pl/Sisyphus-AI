@@ -124,64 +124,66 @@ The strongest result is that these agents repeatedly incur observable gameplay a
 ### References
 The full-text comparison and bibliography in this artifact namespace link the public versions, sections and methodological treatments of Chen et al., Cai et al., Monti et al., Zheng et al., Wei et al., Liu et al., Cui et al., Shi et al., Cao, EsfandyariDoulabi et al., and Zhang et al. Each study's benchmark and definition is documented in the review. The technical appendix contains case-level and scenario-level analysis references.
 
-### Selected primary bibliography
+### Primary bibliography
 
-Gupta Liu and Tanwisuth (2026). Sisyphus in the loop. https://pys8vc40ox3z7qxp.public.blob.vercel-storage.com/files/3903839bf1aa4674-95ee-4054-87da-14f41117bd52-Sisyphus-in-the-loop_-What-Makes-an-LLM-Persist_.pdf
+Citation years follow the verified version. The bibliography evidence register supplies ordered authors, venues, persistent identifiers and access records.
 
-Chen et al. (2026). Knowing When to Stop. https://arxiv.org/html/2610.31895
+Mohan W. Gupta et al. (2026). Sisyphus in the loop: What Makes an LLM Persist?. https://apartresearch.com/sprints/projects/sisyphus-in-the-loop-what-makes-an-llm-persist-yqd9
 
-Wei et al. (2024). Unveiling Selection Biases. https://aclanthology.org/2024.findings-acl.333.pdf
+Chen et al. (2026). Knowing When to Stop: The Evidence-Action Gap in Coding Agents. https://arxiv.org/abs/2610.31895
 
-Zheng et al. (2024). Large Language Models Are Not Robust Multiple Choice Selectors. https://arxiv.org/pdf/2309.03882
+Sheng-Lun Wei et al. (2024). Unveiling Selection Biases: Exploring Order and Token Sensitivity in Large Language Models. https://aclanthology.org/2024.findings-acl.333/
 
-Cui et al. (2026). Text Adventure Learning Environment Suite. https://arxiv.org/html/2504.14128
+Zheng et al. (2023). Large Language Models Are Not Robust Multiple Choice Selectors. https://arxiv.org/abs/2309.03882
 
-Monti et al. (2026). SokoBench. https://arxiv.org/pdf/2601.20856
+Cui et al. (2025). TALES: Text Adventure Learning Environment Suite. https://arxiv.org/abs/2504.14128
 
-Zhang et al. (2026). Don't Blindly Trust It. https://arxiv.org/html/2606.21409
+Monti et al. (2026). SokoBench: Evaluating Long-Horizon Planning and Reasoning in Large Language Models. https://arxiv.org/abs/2601.20856
 
-Cai et al. (2026). Push Your Agent. https://arxiv.org/html/2605.23574
+Zhang et al. (2026). Don't Blindly Trust It: How Unreliable Feedback Breaks Tool-Using LLM Agents. https://arxiv.org/abs/2606.21409
 
-Hou et al. (2026). When Agents Do Not Stop. https://arxiv.org/html/2607.01641
+Cai et al. (2026). Push Your Agent: Measuring and Enforcing Quantitative Goal Persistence in Long-Horizon LLM Agents. https://arxiv.org/abs/2605.23574
 
-Bogdanov Manakina and Lung (2026). Evaluation of Multi-Turn Consistency in LLM Agents. https://arxiv.org/html/2609.29508
+Hou et al. (2026). When Agents Do Not Stop: Uncovering Infinite Agentic Loops in LLM Agents. https://arxiv.org/abs/2607.01641
 
-Shi et al. (2026). EarlyEval. https://arxiv.org/html/2609.02783
+Bogdanov et al. (2026). Evaluation of Multi-Turn Consistency in LLM Agents: Survival Analysis and Failure-Rationale Taxonomy. https://arxiv.org/abs/2609.29508
 
-Cao (2026). Testing-Driven Reliability Audit of Trajectory-Based Early Outcome Prediction. https://arxiv.org/pdf/2609.25647
+Shi et al. (2026). EarlyEval: Cheaper Agent Evaluation via Early Outcome Prediction. https://arxiv.org/abs/2609.02783
 
-EsfandyariDoulabi et al. (2026). Disentangling Task Difficulty from Run-Level Failure. https://arxiv.org/html/2610.05572
+Cao (2026). Testing-Driven Reliability Audit of Trajectory-Based Early Outcome Prediction for LLM Agents: Target-Specific Calibration Transfer Persists Within a Single Benchmark. https://arxiv.org/abs/2609.25647
 
-Yang et al. (2024). SWE-agent. https://arxiv.org/html/2405.15793
+EsfandyariDoulabi et al. (2026). Disentangling Task Difficulty from Run-Level Failure in Agent Failure Prediction. https://arxiv.org/abs/2610.05572
 
-Cantelli-Forti et al. (2026). Make the Adversary Spend More. https://arxiv.org/pdf/2611.34770
+Yang et al. (2024). SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering. https://arxiv.org/abs/2405.15793
 
-Liu et al. (2023). AgentBench. https://arxiv.org/html/2308.03688
+Cantelli-Forti et al. (2026). Make the Adversary Spend More: Stateful Deception as a Cost-Exchange Primitive for AI-Era Cyber Defense. https://arxiv.org/abs/2611.34770
 
-Yao et al. (2022). ReAct. https://arxiv.org/pdf/2210.03629
+Liu et al. (2023). AgentBench: Evaluating LLMs as Agents. https://arxiv.org/abs/2308.03688
 
-Shinn et al. (2023). Reflexion. https://arxiv.org/pdf/2303.11366
+Yao et al. (2022). ReAct: Synergizing Reasoning and Acting in Language Models. https://arxiv.org/abs/2210.03629
 
-Shridhar et al. (2020). ALFWorld. https://arxiv.org/pdf/2010.03768
+Shinn et al. (2023). Reflexion: Language Agents with Verbal Reinforcement Learning. https://arxiv.org/abs/2303.11366
 
-Côté et al. (2018). TextWorld. https://arxiv.org/pdf/1806.11532
+Shridhar et al. (2020). ALFWorld: Aligning Text and Embodied Environments for Interactive Learning. https://arxiv.org/abs/2010.03768
 
-Hausknecht et al. (2019). Interactive Fiction Games. https://arxiv.org/pdf/1909.05398
+Côté et al. (2018). TextWorld: A Learning Environment for Text-based Games. https://arxiv.org/abs/1806.11532
 
-Wang et al. (2022). ScienceWorld. https://arxiv.org/pdf/2203.07540
+Hausknecht et al. (2019). Interactive Fiction Games: A Colossal Adventure. https://arxiv.org/abs/1909.05398
 
-Guo et al. (2017). On Calibration of Modern Neural Networks. https://arxiv.org/pdf/1706.04599
+Wang et al. (2022). ScienceWorld: Is your Agent Smarter than a 5th Grader?. https://arxiv.org/abs/2203.07540
 
-Vaicenavicius et al. (2019). Evaluating Model Calibration in Classification. https://proceedings.mlr.press/v89/vaicenavicius19a/vaicenavicius19a.pdf
+Guo et al. (2017). On Calibration of Modern Neural Networks. https://arxiv.org/abs/1706.04599
 
-Saito and Rehmsmeier (2015). The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets. https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0118432
+Juozas Vaicenavicius et al. (2019). Evaluating model calibration in classification. https://proceedings.mlr.press/v89/vaicenavicius19a.html
 
-Bengio and Grandvalet (2004). No Unbiased Estimator of the Variance of K-Fold Cross-Validation. https://www.jmlr.org/papers/volume5/grandvalet04a/grandvalet04a.pdf
+Takaya Saito et al. (2015). The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets. https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0118432
 
-Bates Hastie and Tibshirani (2022). Cross-validation. https://arxiv.org/html/2104.00673
+Bengio et al. (2004). No Unbiased Estimator of the Variance of K-Fold Cross-Validation. https://www.jmlr.org/papers/v5/grandvalet04a.html
 
-Kapoor et al. (2024). AI Agents That Matter. https://arxiv.org/html/2407.01502
+Bates et al. (2021). Cross-validation: what does it estimate and how well does it do it?. https://arxiv.org/abs/2104.00673
 
-Yao et al. (2024). Tau-bench. https://arxiv.org/html/2406.12045
+Kapoor et al. (2024). AI Agents That Matter. https://arxiv.org/abs/2407.01502
 
-Zhou et al. (2023). WebArena. https://arxiv.org/pdf/2307.13854
+Yao et al. (2024). τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains. https://arxiv.org/abs/2406.12045
+
+Zhou et al. (2023). WebArena: A Realistic Web Environment for Building Autonomous Agents. https://arxiv.org/abs/2307.13854

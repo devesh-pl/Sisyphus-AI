@@ -82,6 +82,17 @@ try{
   await menu.selectOption("readiness");
   await expect(explorer.getByRole("heading",{name:"Scientific readiness",exact:true})).toBeVisible();
   await expect(explorer.getByText("G10", {exact:false})).toBeVisible();
+  const readiness=await (await page.request.get(base+"/api/phase10e/completion/readiness")).json();
+  expect(readiness.rows.find(r=>r.metric==="Verified engineering gates")?.n).toBe(38);
+  const provenance=await (await page.request.get(base+"/api/phase10e/completion/provenance")).json();
+  expect(provenance.rows.find(r=>r.metric==="Exact working-to-clean matches")?.value).toBe(7);
+  for(const row of provenance.rows.filter(r=>r.link)){
+    const response=await page.request.get(base+row.link);
+    expect(response.ok()).toBeTruthy();
+    expect((await response.body()).byteLength).toBeGreaterThan(0);
+  }
+  expect((await page.request.get(base+"/api/phase10e/completion/evidence/private-archive")).status()).toBe(404);
+  proof.tested_controls.push("readiness-count","reproduction-count","published-evidence-links","private-artifact-exclusion");
   proof.tested_controls.push("help","readiness");
   expect(proof.failures).toEqual([]);
   expect(proof.requests.every(([method])=>method==="GET")).toBeTruthy();

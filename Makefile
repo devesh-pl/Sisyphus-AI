@@ -241,3 +241,9 @@ phase10e-closure-figure-test:
 phase10e-final-math phase10e-final-leakage phase10e-final-sensitivity phase10e-final-persistence phase10e-final-incentives phase10e-final-feedback:
 	$(PHASE10E_COMPLETION_PY) $(@:phase10e-final-%=%)
 phase10e-final-landmarks: phase10e-final-feedback
+
+.PHONY: phase10e-closure-clauses phase10e-closure-worklist
+phase10e-closure-clauses:
+	$(PILOT_PY) experiments.phase10e.completion_clauses
+phase10e-closure-worklist:
+	$(PILOT_PY) experiments.phase10e.completion_worklist

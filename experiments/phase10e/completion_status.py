@@ -29,13 +29,16 @@ def run():
     math=read(ROOT/"math/result.json")
     leakage=read(ROOT/"leakage/result.json")
     sensitivity=read(ROOT/"sensitivity/result.json")
+    documents=read(ROOT/"paper-v2/paper-validation.json")
+    worklist=read(ROOT/"requirements/worklist.json")["progress"]
     title="Phase 10E current offline completion"
     lines=[
         f"# {title}",
         f"The current revision records **{verified} verified gates before the GitHub check**. "
         "G36 uses the external post-push receipt for the checked-out revision. "
         "Run `make phase10e-closure-status` for the current total.",
-        "Earlier completion records are preserved in the historical namespace. The initial published closure verified 31 of 38 gates after remote synchronization.",
+        "The starting published revision recorded 37 of 38 gates after remote synchronization. "
+        "Historical gate and clause snapshots remain available through the evidence index.",
         "## Seven gates carried into this window",
         "| Gate | Status | Evidence |\n|---|---|---|\n"+"\n".join(
             f"| {gate} | {current[gate]['status']} | [{current[gate]['requirement']}]({BASE}{current[gate]['artifact'].removeprefix('completion/')}) |"
@@ -57,6 +60,12 @@ def run():
         f"The report register contains {mapped} mapped claims, {topics} topics with passing mapped claims, "
         f"and {reviewed} topics with complete claim verification. "
         f"Clause dispositions are {', '.join(f'{count:,} {status}' for status,count in sorted(counts.items()))}.",
+        f"The reviewed documents contain {documents['main_pages']} research-paper pages, "
+        f"{documents['appendix_pages']} appendix pages and {documents['executive_pages']} executive-summary page. "
+        f"The bibliography ledger covers {documents['checked_references']} references.",
+        f"Of the {worklist['original_open']} baseline open entries, "
+        f"{worklist['original_open_transitions'].get('VERIFIED',0)} now have individual acceptance evidence. "
+        "[Exact disposition by original identifier](PHASE_10E_DEFINITIVE_WORKLIST.md)",
         "### Open engineering work",
         *[f"- **{gate} · {row['requirement']}**. {row['detail']}" for gate,row in open_items],
         "## Scientific status",
@@ -81,8 +90,11 @@ def run():
         "\n".join(f"- {count:,} `{status}`" for status,count in sorted(counts.items()))+"\n\n"+
         f"[Clause register]({BASE}requirements/clauses.csv) · [Traceability manifest]({BASE}requirements/traceability.json)\n")
     write(ROOT/"closure-status.json",dict(namespace="completion",authorization_start=dates["start"],deadline=dates["deadline"],
-          previous_verified_after_push=31,verified_before_push=verified,open_non_remote=[gate for gate,_ in open_items],
-          clause_counts=dict(counts),report_claims=mapped,mapped_topics=topics,verified_topics=reviewed))
+          previous_verified_after_push=37,verified_before_push=verified,open_non_remote=[gate for gate,_ in open_items],
+          clause_counts=dict(counts),baseline_clause_transitions=worklist["original_open_transitions"],
+          report_claims=mapped,mapped_topics=topics,verified_topics=reviewed,
+          pdf_sha256={key:documents[key+"_sha256"] for key in ("main","appendix","executive")},
+          verified_bibliography=documents["checked_references"]))
 
 
 if __name__=="__main__":

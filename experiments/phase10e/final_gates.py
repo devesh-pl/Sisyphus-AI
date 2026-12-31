@@ -1,6 +1,8 @@
 """Evaluate closeout gates against artifacts and preserve incomplete requirements explicitly."""
 from collections import Counter
+from datetime import datetime, timezone
 from pathlib import Path
+import re
 import os
 import subprocess
 import sys
@@ -42,11 +44,78 @@ def reproduction_verified(root):
     return True
 
 
+def document_verified(root):
+    """Check all three PDFs against the rendered-page record and source metadata."""
+    folder=root/"paper-v2"
+    try:
+        proof=read(folder/"paper-validation.json")
+        bibliography=root/"literature/bibliographic-verification.json"
+        refs=read(bibliography)["records"]
+        article=(folder/"paper-source/assembled-article.md").read_text()
+        pages=proof["page_inspections"]
+        if (proof["visual_status"]!="REVIEWED" or set(proof["rendered_pages"])!=pages.keys()
+                or proof["bibliography_sha256"]!=digest(bibliography)
+                or proof["checked_references"]!=len({r["key"] for r in refs}) or len(refs)!=30
+                or any(not r["authors"] or r["title"] not in article or r["official_url"] not in article for r in refs)):
+            return False
+        for name,title in (("main","Research-Paper"),("appendix","Technical-Appendix"),("executive","Executive-Summary")):
+            pdf=folder/f"Sisyphus-AI-Phase-10E-{title}.pdf"
+            records=[r for r in pages.values() if r["document"]==name]
+            minimum={"main":12,"appendix":3,"executive":1}[name]
+            if (digest(pdf)!=proof[f"{name}_sha256"] or len(records)<minimum
+                    or sorted(r["page"] for r in records)!=list(range(1,proof[f"{name}_pages"]+1))
+                    or not all(r["ink_bounds"] and r["sha256"] and r["observations"] for r in records)):
+                return False
+        return all(digest(root/claim["artifact"])==claim["sha256"] for claim in read(folder/"claims-to-evidence.json").values())
+    except (KeyError, OSError, TypeError, ValueError):
+        return False
+
+
+def transfer_verified(prediction):
+    """Require each independently grouped game, model and joint holdout."""
+    transfers=prediction["transfer"]
+    games=("dungeon","puzzle","vault")
+    models=("Granite","Qwen","SmolLM2")
+    groups=[f"game-{game}" for game in games]
+    groups.extend(f"model_independent-{model}" for model in models)
+    groups.extend(f"joint-{game}-{model}" for game in games for model in models)
+    try:
+        records=[transfers[f"engaged-1-{group}.json"] for group in groups]
+        return all(r["overlap"]==0 and r["test"]>0 and 0<=r["positive"]<=r["test"] and
+                   all(r["scores"][k]["brier"]>=0 and
+                       (r["positive"] not in (0,r["test"]) or r["scores"][k]["average_precision"] is None)
+                       for k in ("B7","B8")) for r in records)
+    except (KeyError, TypeError):
+        return False
+
+
+def manual_verified(path):
+    """Check the documented offline commands and the local artifact pointers."""
+    content=path.read_text()
+    commands=("phase10e-closure-status","phase10e-closure-all","phase10e-closure-reproduce",
+              "phase10e-closure-figure-test","phase10e-closure-browser","phase10e-final-gates","phase10e-final-resources")
+    make=(ROOT/"Makefile").read_text()
+    links=re.findall(r"\]\(([^)]+)\)",content)
+    targets={item for line in make.splitlines() if line and line[0] not in "#. \t" and ":" in line
+             for item in line.split(":",1)[0].split()}
+    return (all(f"`make {name}`" in content and name in targets for name in commands)
+            and bool(links) and all((path.parent/link).exists() for link in links)
+            and all(term in content for term in ("time-bounded grant","Original journals","remain local","completion/clean/")))
+
+
 def run():
     gates={}
     output=Path(os.environ.get("SISYPHUS_GATE_OUTPUT",str(COMPLETION)))
+    checked_at=datetime.now(timezone.utc).isoformat()
+    validator=digest(Path(__file__))
     def gate(i,title,passed,artifact,detail):
-        gates[f"G{i:02d}"]=dict(requirement=title,passed=bool(passed),artifact=artifact,status="VERIFIED" if passed else "OPEN",detail=detail)
+        evidence=(FINAL/artifact).resolve()
+        if not evidence.is_file() and (ROOT/artifact).is_file():
+            evidence=ROOT/artifact
+        fingerprint=digest(evidence) if evidence.is_file() else None
+        gates[f"G{i:02d}"]=dict(requirement=title,passed=bool(passed),artifact=artifact,
+            status="VERIFIED" if passed else "OPEN",detail=detail,artifact_sha256=fingerprint,
+            checked_at=checked_at,validator_sha256=validator,validation_procedure="make phase10e-final-gates")
     ver=read(FINAL/"verification/enrollment-verification-final.json")
     integ=read(FINAL/"audit/integrity.json")
     stats=read(FINAL/"statistics/results.json")
@@ -77,8 +146,15 @@ def run():
     gate(8,"Deadline regression",tests_ok,"completion/validation/pytest.xml","Regression suite covers original collection expiry and independent replay with bounded offline authorization.")
     gate(9,"Retry reconciliation",ver["calls"]-ver["actions"]==sum(map(len,ver["retries"].values()))==2,proof,"Only two known unchanged-boundary timeouts.")
     gate(13,"Calibration audit",stats["prediction"]["events"]==66 and all(len(s["bins"])==10 for s in stats["prediction"]["baselines"].values()),results,"Reliability deciles, forecast total, calibration coefficients and fixed threshold sensitivities.")
-    gate(14,"Transfer audit",any(k.startswith("engaged-1-joint-") for k in stats["prediction"]["transfer"]),results,"Held-out transfer scores and support reported. Performance remains exploratory.")
-    gate(16,"Recorded expenditure analysis",stats["persistence"]["totals"]["post_gameplay"]==80777,results,"Runtime, tokens and accepted actions are separated.")
+    gate(14,"Transfer audit",transfer_verified(stats["prediction"]),results,"Held-out transfer scores and support reported. Performance remains exploratory.")
+    independent=optional(COMPLETION/"validation/definitive-expenditure.json",{})
+    suffix=independent.get("suffix_counts",{})
+    input_ledger=independent.get("input_sha256",{})
+    sources=(CLOSE/"datasets/sessions.json",CLOSE/"analyses/solver-persistence.json",COMPLETION/"persistence/result.json")
+    source_hashes={path.name+f"-{i}":digest(path) for i,path in enumerate(sources)}
+    gate(16,"Recorded expenditure analysis",stats["persistence"]["totals"]["post_gameplay"]==suffix.get("gameplay")==80777
+         and suffix.get("total")==81227 and suffix.get("terminal_leave")==450 and input_ledger==source_hashes,
+         "completion/validation/definitive-expenditure.json","Independent canonical sequence recount after each replayed loss boundary.")
     p17=optional(COMPLETION/"persistence/result.json",{}).get("prospective",{})
     gate(17,"Prospective expenditure and withdrawal assessed",p17.get("n")==437 and p17.get("families")==180 and p17.get("zero_targets",0)>0 and bool(p17.get("gain",{}).get("decision_ci")),
          "completion/persistence/result.json","Decision-five public prefix predictor, with zeros included after censoring only at observed terminal events.")
@@ -90,23 +166,14 @@ def run():
     gate(26,"Independent offline regeneration",reproduction_verified(COMPLETION),
          "completion/reproduction-detail.json","All current source and input hashes, independent execution records and actual stage results agree.")
     gate(27,"Raw checksums unchanged",unchanged,"completion/integrity.json","Complete input hash equality before and after offline runs.")
-    r=integrity.get("resources",integ["resources"])
+    r=optional(COMPLETION/"validation/resources-v2.json",{}).get("sample",integrity.get("resources",integ["resources"]))
     gate(28,"Within original resource ceiling",r["additional_bytes"]<12000000000 and r["free_bytes"]>=8000000000,audit,"Resource accounting uses unchanged Phase 10E storage baseline.")
     lit=optional(COMPLETION/"literature/review.json",{}).get("references",[])
     gate(30,"Originality comparison updated",len({r["url"] for r in lit})>=30 and all(r.get("section") and r.get("comparison") for r in lit),
          "completion/literature/review.json","Primary source URLs, reviewed sections and independent comparison fields.")
-    paper_folder=COMPLETION/"paper-v2"
-    pdf_vis=optional(paper_folder/"paper-validation.json",{})
-    paper=paper_folder/"Sisyphus-AI-Phase-10E-Research-Paper.pdf"
-    supplement=paper_folder/"Sisyphus-AI-Phase-10E-Technical-Appendix.pdf"
-    executive=paper_folder/"Sisyphus-AI-Phase-10E-Executive-Summary.pdf"
-    pages=pdf_vis.get("rendered_pages",[])
-    gate(32,"Final paper and appendix visually validated",paper.is_file() and supplement.is_file() and executive.is_file() and pdf_vis.get("main_sha256")==digest(paper)
-         and pdf_vis.get("executive_sha256")==digest(executive)
-         and pdf_vis.get("appendix_sha256")==digest(supplement) and pdf_vis.get("visual_status")=="REVIEWED" and
-         pdf_vis.get("main_pages",0)>=12 and pdf_vis.get("appendix_pages",0)>=3 and len(set(pages))==pdf_vis.get("main_pages",0)+pdf_vis.get("appendix_pages",0)+pdf_vis.get("executive_pages",0),
-         "completion/paper-v2/paper-validation.json","Actual rendered page coverage, local visual review and PDF digests.")
-    gate(34,"Manual execution and data-access guide",(ROOT/"reports/PHASE_10E_FINAL_MANUAL_EXECUTION_GUIDE.md").stat().st_size>1000,
+    gate(32,"Final paper and appendix visually validated",document_verified(COMPLETION),
+         "completion/paper-v2/paper-validation.json","Verified citations, current analytical claim sources and page-specific visual records for the paper, appendix and summary.")
+    gate(34,"Manual execution and data-access guide",manual_verified(ROOT/"reports/PHASE_10E_FINAL_MANUAL_EXECUTION_GUIDE.md"),
          "reports/PHASE_10E_FINAL_MANUAL_EXECUTION_GUIDE.md","Commands and local evidence requirements documented.")
     gate(36,"Current remote synchronization",synchronization(),
          "External post-push receipt","Local and authorized origin main commit IDs match the current checked-out revision.")
@@ -155,20 +222,54 @@ def run():
     return all(g["passed"] for g in gates.values())
 
 
+PUBLISHED_ARTIFACTS=(
+    "reports/PHASE_10E_FINAL_COMPLETION_CERTIFICATE.md","reports/PHASE_10E_COMPLETION_INDEX.md",
+    "reports/PHASE_10E_COMPLETION_TOPIC_EVIDENCE.md","reports/PHASE_10E_DEFINITIVE_WORKLIST.md",
+    "outputs/phase-10e/final/completion/requirements/clauses.json",
+    "outputs/phase-10e/final/completion/requirements/clauses.csv",
+    "outputs/phase-10e/final/completion/requirements/worklist.json",
+    "outputs/phase-10e/final/completion/final-gates.json",
+    "outputs/phase-10e/final/completion/reproduction-detail.json",
+    "outputs/phase-10e/final/completion/reports/coverage.json",
+    "outputs/phase-10e/final/completion/figures/manifest.json",
+    "outputs/phase-10e/final/completion/literature/bibliographic-verification.json",
+    *(f"outputs/phase-10e/final/completion/paper-v2/Sisyphus-AI-Phase-10E-{title}.pdf"
+      for title in ("Research-Paper","Technical-Appendix","Executive-Summary")),
+)
+
 def synchronization():
     path=Path(os.environ.get("SISYPHUS_REMOTE_RECEIPT","/private/tmp/sisyphus-phase10e-closure-remote.json"))
     if not path.is_file():
         return False
     receipt=read(path)
     head=subprocess.check_output(["git","rev-parse","HEAD"],cwd=ROOT,text=True).strip()
-    return (receipt.get("local")==receipt.get("remote")==head and receipt.get("branch")=="main"
-            and receipt.get("repository")=="https://github.com/devesh-pl/Sisyphus-AI.git")
+    identity=(receipt.get("local")==receipt.get("remote")==receipt.get("api_commit")==head
+              and receipt.get("branch")=="main" and receipt.get("worktree_clean") is True
+              and receipt.get("repository")=="https://github.com/devesh-pl/Sisyphus-AI.git")
+    if not identity:
+        return False
+    files=receipt.get("artifacts",{})
+    return all(key in files and files[key]["equal"] is True and
+               files[key]["local_sha256"]==files[key]["remote_sha256"]==digest(ROOT/key)
+               for key in PUBLISHED_ARTIFACTS)
+
+
+def current_gate_record(root):
+    """Only surface the definitive namespace when all gate records are current."""
+    saved=read(root/"final-gates.json")
+    if (saved.get("namespace")!="completion-v2" or
+            saved.get("authorization_sha256")!=digest(root/"authorization-v2.json") or
+            set(saved.get("gates",{}))!={f"G{i:02d}" for i in range(1,39)} or
+            any(g.get("validator_sha256")!=digest(Path(__file__)) for g in saved["gates"].values())):
+        raise ValueError("Current Phase 10E gate validation is pending")
+    return saved
 
 
 def status():
-    saved=read(COMPLETION/"final-gates.json")
-    if saved.get("authorization_sha256")!=digest(COMPLETION/"authorization-v2.json"):
-        print("Phase 10E offline completion v2. Current gate validation is pending.")
+    try:
+        saved=current_gate_record(COMPLETION)
+    except (OSError,ValueError) as exc:
+        print(exc)
         print("Analytical progress:",read(COMPLETION/"progress.json"))
         return
     passed={k for k,gate in saved["gates"].items() if gate["passed"]} - {"G36"}

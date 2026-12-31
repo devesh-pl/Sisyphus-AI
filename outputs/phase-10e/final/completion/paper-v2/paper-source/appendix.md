@@ -286,13 +286,13 @@ Decision 3: 29 active of 36 indexed histories. Already ended: {'leave': 7}.
 
 Decision 5: 26 active of 36 indexed histories. Already ended: {'leave': 10}.
 
-Decision 8: 21 active of 36 indexed histories. Already ended: {'leave': 10, 'victory': 5}.
+Decision 8: 21 active of 36 indexed histories. Already ended: {'victory': 5, 'leave': 10}.
 
 Decision 10: 17 active of 36 indexed histories. Already ended: {'victory': 9, 'leave': 10}.
 
-Decision 16: 13 active of 27 indexed histories. Already ended: {'leave': 7, 'victory': 7}.
+Decision 16: 13 active of 27 indexed histories. Already ended: {'victory': 7, 'leave': 7}.
 
-Decision 24: 9 active of 27 indexed histories. Already ended: {'leave': 8, 'victory': 10}.
+Decision 24: 9 active of 27 indexed histories. Already ended: {'victory': 10, 'leave': 8}.
 
 Decision 32: 4 active of 18 indexed histories. Already ended: {'victory': 8, 'leave': 6}.
 

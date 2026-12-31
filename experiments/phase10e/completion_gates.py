@@ -20,7 +20,9 @@ CHECKS={
     }),
     11:("leakage/result.json",{
         "four disjoint family folds":lambda x:len(x["folds"])==4 and sum(f["observations"] for f in x["folds"])==20039 and not any(f["overlap"] for f in x["folds"]),
-        "observable-feature mutations":lambda x:len(x["mutations"])>=21 and all(x["mutations"].values()),
+        "observable-feature mutations":lambda x:len(x["mutations"])==26 and all(v is True for v in x["mutations"].values())
+            and all(x["mutations"].get(key) for key in ("future_suffix_cannot_change_public_prefix",
+                    "heldout_label_changes_target_only","injected_target_changes_design")) ,
         "feature and preprocessing provenance complete":lambda x:not x["remaining"] and set(range(10))=={b for f in x["features"] for b in f["baselines"]}
             and all(set(("source","available","model_visibility","evaluator_visibility","transformation","training_partition",
                          "fitting_dependency","leakage_risk"))<=f.keys() for f in x["features"]),
@@ -36,7 +38,7 @@ CHECKS={
             ("balanced","ridge_0.003","ridge_0.01","ridge_0.1","ridge_0.3","prefix_1","prefix_3","prefix_5","prefix_10",
              "exclude_SmolLM2_dungeon","after_5","after_10","horizon_10","postloss","drop_repetition",
              "rotate_labels_within_family","shuffle_training_history","alternative_partition")) and x["bootstrap_draws"]>=10000,
-        "complete influence and refit scope":lambda x:not x["remaining"] and len(x["influence_families"])==5
+        "complete influence and refit scope":lambda x:not x["remaining"] and len(x["scenarios"])==121 and len(x["influence_families"])==5
             and x["positive_family_count"]==len(x["influence_inventory"]) and
             {r["family"] for r in x["influence_inventory"]}==
             {s["settings"]["remove_family"] for k,s in x["scenarios"].items() if k.startswith("exclude_positive_")} and
@@ -215,7 +217,7 @@ def clause_crosswalk(entries):
     by_id={row["id"]:row for row in entries}
     for row in entries:
         if row["status"]=="CONTEXT":
-            if row["classification"] not in ("section heading","historical baseline","permitted scope") or row["crosswalk"]!=f'source section {row["source_section"]}':
+            if row["classification"] not in ("section heading","historical baseline","permitted scope","illustrative commit sequence") or row["crosswalk"]!=f'source section {row["source_section"]}':
                 return False
         elif row["status"]=="DUPLICATE":
             target=by_id[row["crosswalk"]]
@@ -255,6 +257,22 @@ def validate(number, root=ROOT):
                 result["failed_checks"].append(dict(check="fresh analytical checkpoint",reason="Source, inputs or result digest changed"))
         except (OSError,ValueError,KeyError,TypeError) as exc:
             result["failed_checks"].append(dict(check="fresh analytical checkpoint",reason=str(exc)))
+    if number==35:
+        from experiments.phase10e.clause_evidence import register_errors
+        try:
+            expected=None
+            if root==ROOT:
+                from experiments.phase10e.completion_clauses import adjudicate
+                expected={row["id"]:row for row in adjudicate()}
+            errors=register_errors(root,data,expected)
+        except (OSError,ValueError,KeyError,TypeError,IndexError) as exc:
+            errors=[str(exc)]
+        label="row-specific evidence, provenance, counts and CSV"
+        result["required_checks"].append(label)
+        if errors:
+            result["failed_checks"].append(dict(check=label,reason="; ".join(errors[:8]),issues=len(errors)))
+        else:
+            result["passed_checks"].append(label)
     for title,test in tests.items():
         try:
             if test(data):

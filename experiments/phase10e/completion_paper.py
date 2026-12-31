@@ -98,7 +98,7 @@ def make():
     p=read(ROOT/"persistence/result.json")
     i=read(ROOT/"incentives/result.json")
     f=read(ROOT/"feedback/result.json")
-    l=read(ROOT/"literature/review.json")
+    bibliography=read(ROOT/"literature/bibliographic-verification.json")
     article=(src/"article.md").read_text()
     math=read(ROOT/"math/result.json")
     leakage=read(ROOT/"leakage/result.json")
@@ -114,10 +114,13 @@ def make():
         f"for all {s['positive_family_count']} event-positive families. The five largest fixed-prediction shifts "
         "determine the highlighted examples. They do not determine which families are refitted.")
 
-    bibliographic=["### Selected primary bibliography"]
-    for r in l["references"]:
-        if r["status"]=="FULL_TEXT_REVIEWED":
-            bibliographic.append(f'{r["authors"]} ({r["year"]}). {r["title"]}. {r["url"]}')
+    bibliographic=["### Primary bibliography",
+                   "Citation years follow the verified version. The bibliography evidence register supplies ordered authors, venues, persistent identifiers and access records."]
+    for r in bibliography["records"]:
+        author=r["authors"][0].split(",")[0] if "," in r["authors"][0] else r["authors"][0]
+        if len(r["authors"])>1:
+            author+=" et al."
+        bibliographic.append(f'{author} ({r["year"]}). {r["title"]}. {r["official_url"]}')
     main=article+"\n"+"\n\n".join(bibliographic)
     (src/"assembled-article.md").write_text(main)
     appendix=["# Technical appendix","### A. Protocol, evaluation and evidence identifiers",

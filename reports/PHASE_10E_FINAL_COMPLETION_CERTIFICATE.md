@@ -2,7 +2,7 @@
 
 The current revision records **36 verified gates before the GitHub check**. G36 uses the external post-push receipt for the checked-out revision. Run `make phase10e-closure-status` for the current total.
 
-Earlier completion records are preserved in the historical namespace. The initial published closure verified 31 of 38 gates after remote synchronization.
+The starting published revision recorded 37 of 38 gates after remote synchronization. Historical gate and clause snapshots remain available through the evidence index.
 
 ## Seven gates carried into this window
 
@@ -20,17 +20,21 @@ Earlier completion records are preserved in the historical namespace. The initia
 
 The read-only replay recovered 3,780 validated sessions, 143,120 requests and 143,118 accepted moves. There were 0 new requests. The original request journal, 270 representation cases with 3,162 matched comparisons and 368 collected landmark branches retain their frozen fingerprints.
 
-Storage accounting measured 0.724 GB in cumulative additional project storage against the 12 GB limit and 54.22 GB free. Both LaunchAgents were idle. The process check detected 0 active inference processes.
+Storage accounting measured 0.730 GB in cumulative additional project storage against the 12 GB limit and 52.93 GB free. Both LaunchAgents were idle. The process check detected 0 active inference processes.
 
-The Python suite passed 324 tests without failures, errors or skips. Chrome exercised 32 views, 22 control checks and 3 viewports.
+The Python suite passed 326 tests without failures, errors or skips. Chrome exercised 32 views, 26 control checks and 3 viewports.
 
 The mathematical suite executed 50 cases. The leakage audit tested 26 mutations and 2,256 game orientations. The sensitivity grid includes 121 scenarios and 61 individual positive-family deletions. The clean process matched 7 of seven stages.
 
-The atlas contains 84 preserved figure sets and 27 derived sets. The report register contains 231 mapped claims, 60 topics with passing mapped claims, and 60 topics with complete claim verification. Clause dispositions are 51 CONTEXT, 878 OPEN, 332 VERIFIED.
+The atlas contains 84 preserved figure sets and 27 derived sets. The report register contains 231 mapped claims, 60 topics with passing mapped claims, and 60 topics with complete claim verification. Clause dispositions are 59 CONTEXT, 1 DUPLICATE, 676 OPEN, 525 VERIFIED.
+
+The reviewed documents contain 20 research-paper pages, 12 appendix pages and 1 executive-summary page. The bibliography ledger covers 30 references.
+
+Of the 878 baseline open entries, 193 now have individual acceptance evidence. [Exact disposition by original identifier](PHASE_10E_DEFINITIVE_WORKLIST.md)
 
 ### Open engineering work
 
-- **G35 · Clause-level requirements**. 332 verified requirements, 878 open entries, 51 context or duplicate entries. all engineering requirements have checked acceptance evidence: Coverage or numerical acceptance criterion did not match
+- **G35 · Clause-level requirements**. 525 verified requirements, 676 open entries, 60 context or duplicate entries. all engineering requirements have checked acceptance evidence: Coverage or numerical acceptance criterion did not match
 
 ## Scientific status
 
