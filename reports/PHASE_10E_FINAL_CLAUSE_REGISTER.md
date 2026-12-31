@@ -1,3 +1,9 @@
-# Clause-level requirements register
+# Phase 10E clause-level requirements
 
-The register tracks 1261 independently enumerable prompt and baseline items. Coverage and verdict are recorded separately. OPEN means that the individual clause has not yet been adjudicated. [Clause register](../outputs/phase-10e/final/completion/requirements/clauses.csv) · [Traceability](../outputs/phase-10e/final/completion/requirements/traceability.json)
+The original 1,261 entries retain their original IDs and wording. Matched items link individual validation records. Unresolved entries require clause-specific adjudication. Section labels and exact duplicates retain a crosswalk.
+
+- 51 `CONTEXT`
+- 878 `OPEN`
+- 332 `VERIFIED`
+
+[Clause register](../outputs/phase-10e/final/completion/requirements/clauses.csv) · [Traceability manifest](../outputs/phase-10e/final/completion/requirements/traceability.json)

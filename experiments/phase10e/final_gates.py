@@ -3,14 +3,43 @@ from collections import Counter
 from pathlib import Path
 import os
 import subprocess
+import sys
 import xml.etree.ElementTree as ET
 
 from experiments.phase10e.completion_gates import CHECKS, validate
-from experiments.phase10e.completion import ROOT as COMPLETION
+from experiments.phase10e.completion import ROOT as COMPLETION, STAGES, fresh, stage_sources
 
 from experiments.phase10e.closeout_verify import CLOSE, read, write
 from experiments.phase10e.design import ROOT, digest
 from experiments.phase10e.final_offline import FINAL
+
+
+def reproduction_verified(root):
+    """Recompute comparisons against both namespaces and the current frozen inputs."""
+    try:
+        lineage = digest(FINAL/"audit/input.json")
+        details = read(root/"reproduction-detail.json")
+        grant = read(root/"authorization-v2.json")
+        if details["lineage"] != lineage or details["tolerance"] != 0 or set(details["stages"]) != set(STAGES):
+            return False
+        for stage in STAGES:
+            info = details["stages"][stage]
+            working = root/stage/"result.json"
+            clean = root/"clean"/stage/"result.json"
+            if not info["equal"] or read(working) != read(clean) or info["sources"] != stage_sources(stage):
+                return False
+            for side, result in (("working", working), ("clean", clean)):
+                current = read(result.with_name("execution.json"))
+                if (current != info[f"{side}_execution"] or current["stage"] != stage or current["namespace"] != side or
+                        not grant["start"] <= current["started"] <= current["finished"] <= grant["deadline"] or
+                        info[side] != digest(result) or not fresh(stage,result,read(result.with_name("seal.json")),lineage)):
+                    return False
+                # Clean work always follows the matching working execution.
+            if info["clean_execution"]["started"] < info["working_execution"]["finished"]:
+                return False
+    except (KeyError, OSError, ValueError, TypeError):
+        return False
+    return True
 
 
 def run():
@@ -32,7 +61,7 @@ def run():
     py=ET.parse(suite).getroot().find("testsuite") if suite.is_file() else None
     tests_ok=py is not None and int(py.get("tests",0))>0 and not any(int(py.get(k,0)) for k in ("errors","failures","skipped"))
     browser_report=optional(COMPLETION/"dashboard/browser-results.json",{})
-    browser=len(set(browser_report.get("tested_views",[])))==32 and not browser_report.get("failures") and len(browser_report.get("viewports",[]))==3
+    browser=browser_report.get("completed") is True and len(set(browser_report.get("tested_views",[])))==32 and not browser_report.get("failures") and len(browser_report.get("viewports",[]))==3
     integrity=optional(COMPLETION/"integrity.json",{})
     unchanged=integrity.get("input_sha256")==digest(FINAL/"audit/input.json") and integrity.get("files")==len(read(FINAL/"audit/input.json")["files"])
     gate(1,"Original evidence preserved",unchanged,"completion/integrity.json","Fresh full manifest before/after equality against historical frozen archive.")
@@ -58,30 +87,29 @@ def run():
     gate(23,"Representation filtering",browser and {"representation","display-rotation","identifier-rotation"}<=set(browser_report.get("tested_controls",[])),"completion/dashboard/browser-results.json","Chrome checks arm and disagreement filters plus pagination.")
     gate(24,"Browser validation of implemented views",browser,"completion/dashboard/browser-results.json","Isolated Chrome suite passed and exercised final representation filters.")
     gate(25,"Existing software suite execution",tests_ok and browser,"completion/validation/pytest.xml","Independent Python, stream and Chrome regressions.")
-    reproduction=optional(COMPLETION/"reproduction.json",{})
-    gate(26,"Independent offline regeneration",set(reproduction)=={"verify","math","leakage","persistence","incentives","feedback","sensitivity"} and all(reproduction.values()) and all(not any(c["check"]=="fresh analytical checkpoint" for c in validate(i)["failed_checks"]) for i in (10,11,12,15,18,19)),
-         "completion/reproduction.json","Seven stages must agree across working and clean trees, and their saved results must match the current analytical sources.")
+    gate(26,"Independent offline regeneration",reproduction_verified(COMPLETION),
+         "completion/reproduction-detail.json","All current source and input hashes, independent execution records and actual stage results agree.")
     gate(27,"Raw checksums unchanged",unchanged,"completion/integrity.json","Complete input hash equality before and after offline runs.")
-    r=integ["resources"]
+    r=integrity.get("resources",integ["resources"])
     gate(28,"Within original resource ceiling",r["additional_bytes"]<12000000000 and r["free_bytes"]>=8000000000,audit,"Resource accounting uses unchanged Phase 10E storage baseline.")
     lit=optional(COMPLETION/"literature/review.json",{}).get("references",[])
     gate(30,"Originality comparison updated",len({r["url"] for r in lit})>=30 and all(r.get("section") and r.get("comparison") for r in lit),
          "completion/literature/review.json","Primary source URLs, reviewed sections and independent comparison fields.")
-    pdf_vis=optional(COMPLETION/"paper/paper-validation.json",{})
-    paper=COMPLETION/"paper/Sisyphus-AI-Phase-10E-Research-Paper.pdf"
-    supplement=COMPLETION/"paper/Sisyphus-AI-Phase-10E-Technical-Appendix.pdf"
+    paper_folder=COMPLETION/"paper-v2"
+    pdf_vis=optional(paper_folder/"paper-validation.json",{})
+    paper=paper_folder/"Sisyphus-AI-Phase-10E-Research-Paper.pdf"
+    supplement=paper_folder/"Sisyphus-AI-Phase-10E-Technical-Appendix.pdf"
+    executive=paper_folder/"Sisyphus-AI-Phase-10E-Executive-Summary.pdf"
     pages=pdf_vis.get("rendered_pages",[])
-    gate(32,"Final paper and appendix visually validated",paper.is_file() and supplement.is_file() and pdf_vis.get("main_sha256")==digest(paper)
+    gate(32,"Final paper and appendix visually validated",paper.is_file() and supplement.is_file() and executive.is_file() and pdf_vis.get("main_sha256")==digest(paper)
+         and pdf_vis.get("executive_sha256")==digest(executive)
          and pdf_vis.get("appendix_sha256")==digest(supplement) and pdf_vis.get("visual_status")=="REVIEWED" and
-         pdf_vis.get("main_pages",0)>=12 and pdf_vis.get("appendix_pages",0)>=3 and len(set(pages))==pdf_vis.get("main_pages",0)+pdf_vis.get("appendix_pages",0),
-         "completion/paper/paper-validation.json","Actual rendered page coverage, local visual review and PDF digests.")
+         pdf_vis.get("main_pages",0)>=12 and pdf_vis.get("appendix_pages",0)>=3 and len(set(pages))==pdf_vis.get("main_pages",0)+pdf_vis.get("appendix_pages",0)+pdf_vis.get("executive_pages",0),
+         "completion/paper-v2/paper-validation.json","Actual rendered page coverage, local visual review and PDF digests.")
     gate(34,"Manual execution and data-access guide",(ROOT/"reports/PHASE_10E_FINAL_MANUAL_EXECUTION_GUIDE.md").stat().st_size>1000,
          "reports/PHASE_10E_FINAL_MANUAL_EXECUTION_GUIDE.md","Commands and local evidence requirements documented.")
-    sync=Path(os.environ.get("SISYPHUS_REMOTE_RECEIPT","/private/tmp/sisyphus-phase10e-closure-remote.json"))
-    receipt=optional(sync,{})
-    head=subprocess.check_output(["git","rev-parse","HEAD"],cwd=ROOT,text=True).strip()
-    gate(36,"Current remote synchronization",receipt.get("local")==receipt.get("remote")==head,
-         "External post-push receipt","Local and remote commit IDs match the current checked-out revision.")
+    gate(36,"Current remote synchronization",synchronization(),
+         "External post-push receipt","Local and authorized origin main commit IDs match the current checked-out revision.")
     process=optional(COMPLETION/"validation/workers.json",{})
     idle=process.get("primary_idle") and process.get("closeout_idle") and process.get("inference_process_count")==0
     gate(37,"Experimental workers idle",idle,"completion/validation/workers.json","Live launchd and process enumeration.")
@@ -93,14 +121,23 @@ def run():
             33:"Historical reconciliation",35:"Clause-level requirements"}
     checked={i:validate(i) for i in CHECKS}
     for i,result in checked.items():
-        gate(i,titles[i],result["passed"],"completion/"+result["artifact"],
-             "; ".join(f"{r['check']}: {r['reason']}" for r in result["failed_checks"]) or "Artifact content reconciled")
+        detail="; ".join(f"{r['check']}: {r['reason']}" for r in result["failed_checks"]) or "Artifact content reconciled"
+        if i==31:
+            coverage=optional(COMPLETION/result["artifact"],{}).get("reports",[])
+            count=Counter(r["status"] for r in coverage)
+            detail=f"{count['VERIFIED']} fully verified topics, {count['CLAIMS_MAPPED']} with validated subsets, " \
+                   f"{count['CHECKS_OPEN']} with unresolved claim checks. {detail}"
+        elif i==35:
+            count=Counter(r["status"] for r in optional(COMPLETION/result["artifact"],[]))
+            detail=f"{count['VERIFIED']} verified requirements, {count['OPEN']} open entries, " \
+                   f"{count['CONTEXT']+count['DUPLICATE']} context or duplicate entries. {detail}"
+        gate(i,titles[i],result["passed"],"completion/"+result["artifact"],detail)
         gates[f"G{i:02d}"]["validation"]=result
     gates=dict(sorted(gates.items()))
     validation=dict(python=int(py.get("tests")) if py is not None else None,chrome=browser,
                     tested_views=len(browser_report.get("tested_views",[])))
     write(output/"validation/suites.json",validation)
-    write(output/"final-gates.json",dict(verdict="ENGINEERING_COMPLETE" if all(g["passed"] for g in gates.values()) else "ENGINEERING_INCOMPLETE",gates=gates))
+    write(output/"final-gates.json",dict(namespace="completion-v2",authorization_sha256=digest(COMPLETION/"authorization-v2.json"),verdict="ENGINEERING_COMPLETE" if all(g["passed"] for g in gates.values()) else "ENGINEERING_INCOMPLETE",gates=gates))
     register=[]
     for k,g in gates.items():
         register.append(dict(id=k,source="Phase 10E Final, §31",original_requirement=g["requirement"],
@@ -114,9 +151,36 @@ def run():
         "The open rows identify work outstanding within the engineering and review scope. They are kept distinct from inconclusive scientific findings.\n\n"
         "| Gate | Requirement | Status | Evidence and remaining work |\n|---|---|---|---|\n"+
         "".join(f"| {k} | {g['requirement']} | {g['status']} | {g['detail']} |\n" for k,g in gates.items()))
-    print(Counter(g["status"] for g in gates.values()))
+    print(dict(Counter(g["status"] for g in gates.values())))
     return all(g["passed"] for g in gates.values())
 
 
+def synchronization():
+    path=Path(os.environ.get("SISYPHUS_REMOTE_RECEIPT","/private/tmp/sisyphus-phase10e-closure-remote.json"))
+    if not path.is_file():
+        return False
+    receipt=read(path)
+    head=subprocess.check_output(["git","rev-parse","HEAD"],cwd=ROOT,text=True).strip()
+    return (receipt.get("local")==receipt.get("remote")==head and receipt.get("branch")=="main"
+            and receipt.get("repository")=="https://github.com/devesh-pl/Sisyphus-AI.git")
+
+
+def status():
+    saved=read(COMPLETION/"final-gates.json")
+    if saved.get("authorization_sha256")!=digest(COMPLETION/"authorization-v2.json"):
+        print("Phase 10E offline completion v2. Current gate validation is pending.")
+        print("Analytical progress:",read(COMPLETION/"progress.json"))
+        return
+    passed={k for k,gate in saved["gates"].items() if gate["passed"]} - {"G36"}
+    if synchronization():
+        passed.add("G36")
+    print(f"Phase 10E offline completion v2. {len(passed)}/38 verified.")
+    print("Open:",", ".join(sorted(set(saved["gates"])-passed)))
+    print("Analytical progress:",read(COMPLETION/"progress.json"))
+
+
 if __name__=="__main__":
-    raise SystemExit(0 if run() else 1)
+    if sys.argv[1:]==["--status"]:
+        status()
+    else:
+        raise SystemExit(0 if run() else 1)

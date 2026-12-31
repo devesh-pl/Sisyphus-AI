@@ -860,15 +860,10 @@ z
      </g>
     </g>
    </g>
-   <g id="LineCollection_1">
+   <g id="line2d_21">
     <path d="M 215.39624 26.385666
 L 355.297554 26.385666
-" clip-path="url(#pa29a16f92f)" style="fill: none; stroke: #157f81; stroke-width: 1.5"/>
-    <path d="M 261.89862 191.731678
-L 564.218104 191.731678
-" clip-path="url(#pa29a16f92f)" style="fill: none; stroke: #157f81; stroke-width: 1.5"/>
-   </g>
-   <g id="line2d_21">
+" clip-path="url(#pa29a16f92f)" style="fill: none; stroke: #157f81; stroke-width: 1.5; stroke-linecap: square"/>
     <defs>
      <path id="m6d0b102ada" d="M 0 4
 L 0 -4
@@ -876,12 +871,15 @@ L 0 -4
     </defs>
     <g clip-path="url(#pa29a16f92f)">
      <use xlink:href="#m6d0b102ada" x="215.39624" y="26.385666" style="fill: #157f81; stroke: #157f81"/>
-     <use xlink:href="#m6d0b102ada" x="261.89862" y="191.731678" style="fill: #157f81; stroke: #157f81"/>
+     <use xlink:href="#m6d0b102ada" x="355.297554" y="26.385666" style="fill: #157f81; stroke: #157f81"/>
     </g>
    </g>
    <g id="line2d_22">
+    <path d="M 261.89862 191.731678
+L 564.218104 191.731678
+" clip-path="url(#pa29a16f92f)" style="fill: none; stroke: #157f81; stroke-width: 1.5; stroke-linecap: square"/>
     <g clip-path="url(#pa29a16f92f)">
-     <use xlink:href="#m6d0b102ada" x="355.297554" y="26.385666" style="fill: #157f81; stroke: #157f81"/>
+     <use xlink:href="#m6d0b102ada" x="261.89862" y="191.731678" style="fill: #157f81; stroke: #157f81"/>
      <use xlink:href="#m6d0b102ada" x="564.218104" y="191.731678" style="fill: #157f81; stroke: #157f81"/>
     </g>
    </g>
@@ -889,25 +887,6 @@ L 0 -4
     <path d="M 101.189186 199.998979
 L 101.189186 18.118365
 " clip-path="url(#pa29a16f92f)" style="fill: none; stroke-dasharray: 2.775,1.2; stroke-dashoffset: 0; stroke: #8794a0; stroke-width: 0.75"/>
-   </g>
-   <g id="line2d_24">
-    <defs>
-     <path id="m3dab36fdf8" d="M 0 3
-C 0.795609 3 1.55874 2.683901 2.12132 2.12132
-C 2.683901 1.55874 3 0.795609 3 0
-C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132
-C 1.55874 -2.683901 0.795609 -3 0 -3
-C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132
-C -2.683901 -1.55874 -3 -0.795609 -3 0
-C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132
-C -1.55874 2.683901 -0.795609 3 0 3
-z
-" style="stroke: #157f81"/>
-    </defs>
-    <g clip-path="url(#pa29a16f92f)">
-     <use xlink:href="#m3dab36fdf8" x="281.641811" y="26.385666" style="fill: #157f81; stroke: #157f81"/>
-     <use xlink:href="#m3dab36fdf8" x="402.972938" y="191.731678" style="fill: #157f81; stroke: #157f81"/>
-    </g>
    </g>
    <g id="patch_3">
     <path d="M 78.03774 199.998979
@@ -918,6 +897,29 @@ L 78.03774 18.118365
     <path d="M 78.03774 199.998979
 L 587.36955 199.998979
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="me223f71770" d="M 0 2.44949
+C 0.649612 2.44949 1.272706 2.191396 1.732051 1.732051
+C 2.191396 1.272706 2.44949 0.649612 2.44949 0
+C 2.44949 -0.649612 2.191396 -1.272706 1.732051 -1.732051
+C 1.272706 -2.191396 0.649612 -2.44949 0 -2.44949
+C -0.649612 -2.44949 -1.272706 -2.191396 -1.732051 -1.732051
+C -2.191396 -1.272706 -2.44949 -0.649612 -2.44949 0
+C -2.44949 0.649612 -2.191396 1.272706 -1.732051 1.732051
+C -1.272706 2.191396 -0.649612 2.44949 0 2.44949
+z
+" style="stroke: #157f81"/>
+    </defs>
+    <g clip-path="url(#pa29a16f92f)">
+     <use xlink:href="#me223f71770" x="281.641811" y="26.385666" style="fill: #157f81; stroke: #157f81"/>
+    </g>
+   </g>
+   <g id="PathCollection_2">
+    <g clip-path="url(#pa29a16f92f)">
+     <use xlink:href="#me223f71770" x="402.972938" y="191.731678" style="fill: #157f81; stroke: #157f81"/>
+    </g>
    </g>
    <g id="text_13">
     <!-- Brier gain and its conditional uncertainty -->

@@ -1,0 +1,9 @@
+Fixture group,estimate,lower,upper,observations,independent_families
+Stable softmax,4,,,50,
+Competing risks,9,,,50,
+Sparse scoring,9,,,50,
+Event timing,3,,,50,
+Feasibility and termination,11,,,50,
+Loss and resources,8,,,50,
+Cluster weighting,5,,,50,
+Prefix exclusion,1,,,50,

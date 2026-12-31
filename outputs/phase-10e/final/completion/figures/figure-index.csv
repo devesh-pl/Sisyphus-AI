@@ -11,3 +11,18 @@ C09,Observed first-action discordance in matched landmarks,feedback/result.json,
 C10,Brier gain and its conditional uncertainty,sensitivity/result.json,Use interval marks to show bounds around the estimate.
 C11,precision-recall,Frozen engaged OOF folds,"20,039 decisions and 66 positives. Endpoint at the no-selection threshold is explicit."
 C12,ROC,Frozen engaged OOF folds,"20,039 decisions and 66 positives. Endpoint at the no-selection threshold is explicit."
+C13,Frozen budget and difficulty balance,closeout/figures/05.csv,240 independent layout families. Exact counts are preserved and bars are grouped by budget.
+C14,Refits after removing influential positive families,sensitivity/result.json,Five largest fixed-prediction shifts among positive families. Each deletion refits both models.
+C15,Budget remaining at withdrawal,closeout/figures/16.csv,66 eligible observations across 61 layout families. Only observed bins receive marks.
+C16,First altered cue decision,closeout/figures/33.csv,456 eligible observations across 120 layout families. Only observed bins receive marks.
+C17,First divergent action in a matched start,closeout/figures/34.csv,"2,160 eligible observations across 180 layout families. Only observed bins receive marks. Series are offset by less than one decision to separate coincident marks."
+C18,Decision at first incident feasibility loss,closeout/figures/51.csv,693 eligible observations across 89 layout families. Only observed bins receive marks.
+C19,Subsequent gameplay actions,closeout/figures/52.csv,"2,205 eligible observations across 185 layout families. Only observed bins receive marks."
+C20,Matched feedback risk differences and bounds,closeout/analyses/feedback-contrasts.json and behavior.json,Each contrast uses 540 matched pairs across 180 layouts. The two intervals use different assumptions.
+C21,Mathematical boundary test coverage,math/result.json,Synthetic and archive-linked checks. Family resampling is inapplicable.
+C22,Predictor provenance register,leakage/result.json,B9 longitudinal evidence is unavailable. A feature definition can expand to several encoded columns.
+C23,Held-out fold separation,leakage/result.json,All four splits have zero training-family overlap. Counts describe independent layouts.
+C24,Literature access and review disposition,literature/review.json,A search inventory and access audit. Counts do not measure study importance.
+C25,Historical provenance sources by phase,history/crosswalk.json,Paths can support related phases. These are document provenance counts.
+C26,Joint holdout by model and game,sensitivity/result.json,The training set excludes the named game and model. Test rows belong to both held-out groups.
+C27,Sisyphus-AI contributions and limits,reports/PHASE_10E_ORIGINALITY_AUDIT.md,Evidence-qualified comparisons from the originality review. This panel makes no priority claim.

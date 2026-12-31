@@ -1,9 +1,39 @@
-# Phase 10E final offline completion record
+# Phase 10E current offline completion
 
-**Engineering status INCOMPLETE. Scientific status EXPLORATORY, REVISE.**
+The current revision records **36 verified gates before the GitHub check**. G36 uses the external post-push receipt for the checked-out revision. Run `make phase10e-closure-status` for the current total.
 
-This record certifies independent evidence verification and scoped offline reproduction only. All original experimental records remain unchanged. The original 3,780 sessions, all 270 representation cases and all 368 eligible collected landmark branches were preserved. Zero sessions were rerun, zero experimental model requests were dispatched during the final offline stage, and no confirmatory evidence or Phase 11 runner was created.
+Earlier completion records are preserved in the historical namespace. The initial published closure verified 31 of 38 gates after remote synchronization.
 
-The final register gives a testable disposition for each engineering completion gate. Open rows include the remaining robustness and leakage battery, full-text coverage, remaining dashboard and figure scope, detailed reporting and historical reconciliation. The evidence supports continued investigation of evaluator-certified post-infeasibility expenditure, while broadly transferable abandonment prediction and intervention effectiveness remain unestablished.
+## Seven gates carried into this window
 
-[Final gate results](../outputs/phase-10e/final/gates/final-gates.json) · [Independent replay](../outputs/phase-10e/final/verification/enrollment-verification-final.json) · [Reproduction](../outputs/phase-10e/final/reproduction/verdict.json) · [Readiness](PHASE_11_READINESS.md)
+| Gate | Status | Evidence |
+|---|---|---|
+| G10 | VERIFIED | [Mathematical boundary matrix](../outputs/phase-10e/final/completion/math/result.json) |
+| G11 | VERIFIED | [Predictive leakage](../outputs/phase-10e/final/completion/leakage/result.json) |
+| G12 | VERIFIED | [B7/B8 sensitivity](../outputs/phase-10e/final/completion/sensitivity/result.json) |
+| G20 | VERIFIED | [Research figure atlas](../outputs/phase-10e/final/completion/figures/manifest.json) |
+| G26 | VERIFIED | [Independent offline regeneration](../outputs/phase-10e/final/completion/reproduction-detail.json) |
+| G31 | VERIFIED | [Individual research reports](../outputs/phase-10e/final/completion/reports/coverage.json) |
+| G35 | OPEN | [Clause-level requirements](../outputs/phase-10e/final/completion/requirements/clauses.json) |
+
+## Evidence and limitations
+
+The read-only replay recovered 3,780 validated sessions, 143,120 requests and 143,118 accepted moves. There were 0 new requests. The original request journal, 270 representation cases with 3,162 matched comparisons and 368 collected landmark branches retain their frozen fingerprints.
+
+Storage accounting measured 0.724 GB in cumulative additional project storage against the 12 GB limit and 54.22 GB free. Both LaunchAgents were idle. The process check detected 0 active inference processes.
+
+The Python suite passed 324 tests without failures, errors or skips. Chrome exercised 32 views, 22 control checks and 3 viewports.
+
+The mathematical suite executed 50 cases. The leakage audit tested 26 mutations and 2,256 game orientations. The sensitivity grid includes 121 scenarios and 61 individual positive-family deletions. The clean process matched 7 of seven stages.
+
+The atlas contains 84 preserved figure sets and 27 derived sets. The report register contains 231 mapped claims, 60 topics with passing mapped claims, and 60 topics with complete claim verification. Clause dispositions are 51 CONTEXT, 878 OPEN, 332 VERIFIED.
+
+### Open engineering work
+
+- **G35 · Clause-level requirements**. 332 verified requirements, 878 open entries, 51 context or duplicate entries. all engineering requirements have checked acceptance evidence: Coverage or numerical acceptance criterion did not match
+
+## Scientific status
+
+Voluntary abandonment remains the primary endpoint. Paired interface changes alter measured withdrawal. Solver-certified post-loss computation is a promising secondary contribution. The predictive improvement is small and sensitive to the dominant model-game group and early decisions. Landmark effects and prospective expenditure prediction remain exploratory. Phase 11 remains unstarted.
+
+[Research package](PHASE_10E_COMPLETION_INDEX.md) · [Gates](../outputs/phase-10e/final/completion/final-gates.json) · [Historical closure](../outputs/phase-10e/final/completion/v1-archive/final-gates.json) · [Independent reproduction](../outputs/phase-10e/final/completion/reproduction-detail.json)

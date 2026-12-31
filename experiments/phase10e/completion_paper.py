@@ -1,5 +1,4 @@
 """Render the editable Sisyphus-AI article and evidence appendix locally."""
-import hashlib
 import re
 import textwrap
 
@@ -34,7 +33,7 @@ def render(source, path, figures, header):
                 if y-.34<.085:
                     pdf.savefig(fig);plt.close(fig);fig,y=page()
                 identifier,title=image.groups()
-                base=ROOT/"paper/diagrams" if identifier.startswith("D") else ROOT/"figures" if identifier.startswith("C") else CLOSE/"figures"
+                base=path.parent/"diagrams" if identifier.startswith("D") else ROOT/"figures" if identifier.startswith("C") else CLOSE/"figures"
                 pic=base/(identifier+".png")
                 ax=fig.add_axes([.1,y-.296,.8,.29])
                 ax.imshow(plt.imread(pic));ax.axis("off")
@@ -62,9 +61,9 @@ def render(source, path, figures, header):
     return pages
 
 
-def diagrams():
+def diagrams(folder):
     """Render compact architecture and observed assignment-flow schematics."""
-    dest=ROOT/"paper/diagrams"
+    dest=folder/"diagrams"
     dest.mkdir(exist_ok=True)
     for name,labels in {
         "D01":["Frozen game engine and legal actions","Public observation and logged model response",
@@ -91,14 +90,30 @@ def diagrams():
 
 
 def make():
-    diagrams()
-    folder=ROOT/"paper"; src=folder/"paper-source"
+    folder=ROOT/"paper-v2"
+    src=folder/"paper-source"
+    src.mkdir(parents=True, exist_ok=True)
+    diagrams(folder)
     s=read(ROOT/"sensitivity/result.json")
     p=read(ROOT/"persistence/result.json")
     i=read(ROOT/"incentives/result.json")
     f=read(ROOT/"feedback/result.json")
     l=read(ROOT/"literature/review.json")
     article=(src/"article.md").read_text()
+    math=read(ROOT/"math/result.json")
+    leakage=read(ROOT/"leakage/result.json")
+    reproduction=read(ROOT/"reproduction-detail.json")
+    clean_matches=sum(result["equal"] for result in reproduction["stages"].values())
+    article=article.replace("{{FINAL_VALIDATION}}",
+        f"{len(math['cases'])} mathematical boundary cases and {len(leakage['mutations'])} predictor checks passed. "
+        f"The independent topology audit compared {leakage['orientations_checked']:,} orientations across "
+        f"{leakage['topology_families']} frozen layout families. "
+        f"The current seven-stage offline analysis yielded {clean_matches} exact working-to-clean analytical matches.")
+    article=article.replace("{{SENSITIVITY}}",
+        f"The {len(s['scenarios'])} sensitivity scenarios include independent single-family deletion refits "
+        f"for all {s['positive_family_count']} event-positive families. The five largest fixed-prediction shifts "
+        "determine the highlighted examples. They do not determine which families are refitted.")
+
     bibliographic=["### Selected primary bibliography"]
     for r in l["references"]:
         if r["status"]=="FULL_TEXT_REVIEWED":
@@ -112,6 +127,8 @@ def make():
     for name,v in sorted(s["scenarios"].items()):
         e=v["paired"]["brier"] if v["paired"] else None
         term=f"gain {e['decision']:.8f}, conditional 95% interval {e['decision_ci'][0]:.8f} to {e['decision_ci'][1]:.8f}" if e else "unsupported"
+        if v["B7"] and v["B8"]:
+            term += f"; B7 {v['B7']['brier']:.8f}, B8 {v['B8']['brier']:.8f}"
         appendix.append(f"{name.replace('_',' ')}. Test observations {v['n']:,}; positive outcomes {v['events']}; {term}.")
     appendix.extend(["### C. Recorded physical losses",
                 "The solver certificate establishes a state transition under the original mechanics. It does not establish what the model recognized."])
@@ -131,6 +148,18 @@ def make():
     figures={}
     mainfile=folder/"Sisyphus-AI-Phase-10E-Research-Paper.pdf"
     appendixfile=folder/"Sisyphus-AI-Phase-10E-Technical-Appendix.pdf"
+    executive=f"""# Phase 10E executive summary
+The archived study has 3,780 original sessions with no new model requests during offline closure. Voluntary abandonment is the original primary outcome. Equivalent interface variations changed the observed withdrawal action in matched states, limiting measurement invariance.
+
+Solver-certified expenditure is a secondary finding. There were {p['loss']['totals']['post_gameplay']:,} gameplay actions following certified loss, excluding terminal LEAVE. This measures observed behavior after a mechanics boundary.
+
+History prediction remains exploratory. The initial Brier improvement was small and disappeared in key exclusions. The prospective expenditure forecast showed no stable gain. These analyses and the archived feedback comparisons do not establish experimental equivalence or support deployment claims.
+
+The paper and appendix link numerical evidence, methodological limits and the offline regeneration record.
+"""
+    (src/"executive-summary.md").write_text(executive)
+    executive_file=folder/"Sisyphus-AI-Phase-10E-Executive-Summary.pdf"
+    executive_pages=render(executive,executive_file,{},"Sisyphus-AI / Executive summary")
     pages=render(main,mainfile,figures,"Sisyphus-AI / Research article")
     apages=render(secondary,appendixfile,figures,"Sisyphus-AI / Technical appendix")
     write(folder/"figure-provenance.json",figures)
@@ -142,7 +171,7 @@ def make():
             "landmark_records":["feedback/result.json","landmark_counts"]}
     write(folder/"claims-to-evidence.json",{k:dict(artifact=v[0],field=v[1],sha256=digest(ROOT/v[0])) for k,v in claims.items()})
     write(folder/"paper-validation.json",dict(main_pages=pages,appendix_pages=apages,
-         main_sha256=digest(mainfile),appendix_sha256=digest(appendixfile),rendered_pages=[],visual_status="PENDING"))
+         main_sha256=digest(mainfile),appendix_sha256=digest(appendixfile),executive_pages=executive_pages,executive_sha256=digest(executive_file),rendered_pages=[],visual_status="PENDING"))
     print(pages,apages)
 
 

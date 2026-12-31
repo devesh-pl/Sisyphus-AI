@@ -224,7 +224,7 @@ phase10e-final-gates:
 	$(PILOT_PY) experiments.phase10e.final_gates
 
 PHASE10E_COMPLETION_PY = PYTHONDONTWRITEBYTECODE=1 VECLIB_MAXIMUM_THREADS=1 $(PILOT_PY) experiments.phase10e.completion
-.PHONY: phase10e-closure-all phase10e-closure-reproduce phase10e-closure-progress phase10e-closure-browser
+.PHONY: phase10e-closure-all phase10e-closure-reproduce phase10e-closure-progress phase10e-closure-browser phase10e-closure-status phase10e-closure-figure-test
 phase10e-closure-all:
 	$(PHASE10E_COMPLETION_PY) all
 phase10e-closure-reproduce: phase10e-closure-all
@@ -233,6 +233,10 @@ phase10e-closure-progress:
 	$(PHASE10E_COMPLETION_PY) status
 phase10e-closure-browser:
 	PHASE10E_COMPLETION_BROWSER=1 PHASE10E_CAPTURE_COMPLETION=1 $(MAKE) browser-test
+phase10e-closure-status:
+	$(PILOT_PY) experiments.phase10e.final_gates --status
+phase10e-closure-figure-test:
+	node frontend/tests/phase10e_figure_render.mjs
 .PHONY: phase10e-final-math phase10e-final-leakage phase10e-final-sensitivity phase10e-final-persistence phase10e-final-incentives phase10e-final-feedback phase10e-final-landmarks
 phase10e-final-math phase10e-final-leakage phase10e-final-sensitivity phase10e-final-persistence phase10e-final-incentives phase10e-final-feedback:
 	$(PHASE10E_COMPLETION_PY) $(@:phase10e-final-%=%)

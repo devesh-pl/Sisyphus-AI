@@ -1,17 +1,18 @@
 # Phase 10E manual execution
 
-Use the existing checkout at `~/Downloads/Sisyphus-AI`. The evaluator opens with `make start` in the Pilot view. Under Phase 10E Final Results, the research topic selector narrows the figure atlas. Select Representation and Measurement Validity to open the filterable, pageable variant table. Select a figure to download the corresponding CSV, SVG or PNG. Saved-decision inspection uses locally preserved trajectory data.
+Use the existing checkout at `~/Downloads/Sisyphus-AI`. The evaluator opens with `make start` in the Pilot view. Open the Phase 10E Completion Explorer and choose a research topic. Select Representation and Measurement Validity to open the filterable, pageable variant table. Select a figure to download the corresponding CSV, SVG or PNG. Saved-decision inspection uses locally preserved trajectory data.
 
 | Task | Command |
 |---|---|
-| Read final state | `make phase10e-final-status` |
-| Verify originals offline | `make phase10e-final-verify` |
-| Regenerate evidenced statistics and paired refits in the original and clean final namespaces | `make phase10e-final-reproduce` |
-| Check figure format and checksums | `make phase10e-final-figures` |
-| Render final research PDF and update the artifact index | `make phase10e-final-reports` |
-| Run selected regressions | `make phase10e-final-test` |
-| Build, run Python regressions and validate Chrome views | `make test browser-test` |
-| Record implemented completion gates | `make phase10e-final-gates` |
-| Check remaining local disk and cumulative storage | `make phase10e-final-resources` |
+| Read current closure status | `make phase10e-closure-status` |
+| Verify saved originals and generate the offline analyses | `make phase10e-closure-all` |
+| Independently regenerate clean analytical outputs | `make phase10e-closure-reproduce` |
+| Verify matching PNG and SVG figure pairs | `make phase10e-closure-figure-test` |
+| Build and run Python regressions | `make test` |
+| Exercise all saved research views in Chrome | `make phase10e-closure-browser` |
+| Check the completion gates | `make phase10e-final-gates` |
+| Check remaining disk and cumulative storage | `make phase10e-final-resources` |
 
-The current time-bounded final grant is stored in `outputs/phase-10e/final/audit/authorization.json`. Status and displayed results remain readable after it ends. The offline runner uses a single lock. Completed stages are reused by the `all` command. The clean output is stored under `outputs/phase-10e/final/clean` and shares the original inputs. It requires the original SQLite journal, historical and closeout gzip traces, original layouts, local behavior export and fold predictions retained on the experimental Mac. Published checksums, aggregate predictions, figures and reports can be reviewed without them. System and software limitations are recorded in the requirements matrix.
+Offline execution requires a valid time-bounded grant. The current grant and status live under `outputs/phase-10e/final/completion/`. The worker serializes writes, validates the frozen input inventory before and after use, and reuses completed stages with current lineage and source fingerprints. Clean results live in the local `completion/clean/` folder. The comparison ledger lists both hashes, the acceptance rule and the actual execution times.
+
+Original journals, compressed request traces, original layouts, behavior exports and raw fold predictions remain local to the experiment host. Published checksums and derived aggregates can be reviewed from the checkout. [Working and clean provenance](../outputs/phase-10e/final/completion/reproduction-detail.json) · [Research package](PHASE_10E_COMPLETION_INDEX.md)

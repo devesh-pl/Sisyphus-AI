@@ -38,4 +38,4 @@ The [final research report](../reports/PHASE_10E_FINAL_RESEARCH_REPORT.md) and [
 
 ### Phase 10E closure assignment
 
-The [closure package](../reports/PHASE_10E_COMPLETION_INDEX.md) records the new paper, verified analyses, browser coverage and open engineering requirements. The [execution record](../reports/PHASE_10E_CLOSURE_EXECUTION_STATUS.md) identifies the expired offline grant and the staged analyses awaiting authorization.
+Run `make phase10e-closure-status` for the current offline completion namespace. The [current closure package](../reports/PHASE_10E_COMPLETION_INDEX.md) links the recomputed analyses, figure reviews, reports and gate register. The [prior execution record](../reports/PHASE_10E_CLOSURE_EXECUTION_STATUS.md) remains available as historical context.

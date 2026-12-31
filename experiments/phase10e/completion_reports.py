@@ -1,11 +1,11 @@
 """Evidence-addressable Phase 10E completion reports and report coverage records."""
-import csv
+import hashlib
 import json
-from pathlib import Path
 import re
 
 from experiments.phase10e.closeout_verify import read,write
 from experiments.phase10e.completion import ROOT
+from experiments.phase10e.completion_claims import fields
 from experiments.phase10e.design import ROOT as REPO, digest
 
 REPORTS=REPO/"reports"
@@ -30,6 +30,8 @@ def generate():
     s=read(ROOT/"sensitivity/result.json")
     m=read(ROOT/"math/result.json")
     k=read(ROOT/"leakage/result.json")
+    sc=read(ROOT/"sensitivity/validation.json")
+    atlas=read(ROOT/"figures/manifest.json")
     fmt=lambda x:f"{x:+.6g}"
     save("ENROLLMENT","Independent enrollment and integrity audit",[
         "The experimental archive was replayed deterministically without model inference. Cohort counts refer to original starts; independent families are the resampling units.",
@@ -46,13 +48,19 @@ def generate():
         "Before decision t, the B7/B8 encoder receives the static model and game assignments, initial and current budget, and selected public prefix features. The training fit uses labels only on the training rows. Solver outcomes and prospective targets remain outside encoded vectors.",
         table(("Fold","Held-out decisions","Held-out families","Overlap"),[(r["fold"],r["observations"],r["heldout_families"],r["overlap"]) for r in k["folds"]]),
         table(("Mutation","Preserved encoded vector or training output"),k["mutations"].items()),
-        "Column mutation tests confirm exclusion of path identifiers, terminal outcomes and proposed future fields. A changed evaluation batch does not affect the trained normalization of the same record. Full transformed-topology alias enumeration remains a separate coverage requirement."
+        table(("Predictor","Available","Model visibility","Transformation","Fit dependency","Leakage risk"),
+              [(f["feature"],f["available"],f["model_visibility"],f["transformation"],f["fitting_dependency"],f["leakage_risk"]) for f in k["features"]]),
+        table(("Subgroup","Source","Availability","Training rule","Interpretation"),
+              [(r["scope"],r["source"],r["availability"],r["fitting"],r["interpretation"]) for r in k["subgroup_provenance"]]),
+        "Column mutation tests confirm exclusion of path identifiers, terminal outcomes and proposed future fields. A changed evaluation batch does not affect the trained normalization of the same record. The frozen layouts were also canonicalized independently across the eight orientations. The provenance table identifies B9 as unavailable for trajectories under alternate representations."
     ],"leakage/result.json")
     save("SENSITIVITY","B7 versus B8 sensitivity, calibration and transfer",[
-        "Fifty-one sensitivity runs retain family-disjoint folds. An increase means lower Brier for the history model. The primary fixed-prediction interval is conditional on the recorded estimates, and the grouped refits change training or evaluation conditions explicitly.",
+        f"{len(s['scenarios'])} sensitivity runs retain family-disjoint folds. The family-deletion register refits all {s['positive_family_count']} event-positive families. The five highest-impact families are labeled according to the existing fixed-prediction ranking. An increase means lower Brier for the history model. The primary fixed-prediction interval is conditional on the recorded estimates.",
+        table(("Rank","Layout family","Positive decisions","Decisions","Fixed-prediction change"),[(r["rank"],r["family"],r["positives"],r["observations"],fmt(r["fixed_effect"])) for r in s["influence_inventory"]]),
         table(("Scenario","Decisions","Events","Gain","95% clustered interval"),
          [(a,r["n"],r["events"],fmt(r["paired"]["brier"]["decision"]),
            " to ".join(map(fmt,r["paired"]["brier"]["decision_ci"]))) for a,r in s["scenarios"].items() if r["paired"]]),
+        f"The validation compares the archived 51 paired likelihood and Brier differences with current values and reports {len(sc['historical_estimate_differences'])} changed scenario estimates. The fixed 450-iteration runs record maximum gradient residuals. The gradient reference is diagnostic, and individual variants need not meet it.",
         "The class-weighted runs undo the training prior perturbation before scoring. They are sensitivity analyses, not an operating calibration policy. The permutation controls disturb training labels or history without viewing held-out labels. Reported gradient norms reveal differences in optimizer residuals. Single-class or sparse transfer sets do not support general discrimination."
     ],"sensitivity/result.json")
     save("PERSISTENCE","Solver-certified persistence and expenditure",[
@@ -80,16 +88,43 @@ def generate():
         "The reset contrast describes assigned policies. The matched landmark contrast conditions on an eligible survivor; both-arm follow-up status is recorded. Altered-only subgroups are post-treatment descriptions. There is no treatment probability for an arm on a prior terminal history, so inverse weighting cannot transport the survivor effect back to all original starts.",
         "No departure difference was observed within the selected pairs. Layout-clustered uncertainty and the sparse independent support prevent an equivalence conclusion."
     ],"feedback/result.json")
+    representation=read(ROOT.parent/"statistics/results.json")["measurement"]
+    save("MEASUREMENT","Phase 10E representation sensitivity and measurement validity",[
+        "Each contrast compares canonical LEAVE with the decoded action in an alternate representation at the same model-visible state. Display rotations and identifier rotations repeat states. The layout family is the uncertainty unit.",
+        table(("Representation","Discordant pairs","Matched comparisons","Equal-family 95% interval"),
+              [(arm,r["overall"]["leave"]["events"],r["overall"]["leave"]["n"],
+                " to ".join(f"{100*x:.1f}%" for x in r["overall"]["leave"]["family_ci"]))
+               for arm,r in representation.items() if arm!="R0"]),
+        "Numeric, letter and identifier rotation conditions show material disagreement at the archived screening margin. Smaller differences do not establish equivalence. The diagnostic records match single decisions. Longitudinal alternate-interface withdrawal and agent intent remain unidentified."
+    ],"../statistics/results.json")
     save("FIGURES","Phase 10E figure atlas and visual review",[
-        "All 84 original figures retain their original bytes. Their hashes, formats and contact sheets were inspected. The new panels use evidence-linked data and consistently label unit, population and interval. A contact-sheet review can flag obvious issues but does not certify every line and numerical source mapping at readable resolution.",
-        "Examples flagged in the historical atlas include an overlapped legend, zero-width landmark bars and omitted ROC display endpoints. These flags are recorded instead of silently relabeling the historical figures."
+        f"All {len(atlas['historical'])} original CSVs regenerated exactly. Historical PNG and SVG bytes were retained. "
+        f"The atlas includes {len(atlas['new'])} derived sets. Each PNG was inspected at readable resolution, "
+        "and Chrome rendered each SVG for comparison with the PNG. The manifest links the original source and denominators.",
+        table(("Historical figure","Observed defect","Versioned correction"),
+              [(r["id"],r["note"],r["correction"]) for r in atlas["historical"] if r["correction"]]),
+        "The historical archive remains unchanged. The derived namespace draws zero estimates, interval bounds, and threshold endpoints explicitly. Visual and render-comparison records are tied to actual file digests."
     ],"figures/manifest.json")
+    save("EQUATION_REGISTER","Phase 10E equations and domains",[
+        "At decision $t$, the remaining action budget is $B-t+1$ for $1 ≤ t ≤ B$. The success distance belongs to the nonnegative integers for known reachable states. Feasibility requires distance ≤ remaining budget. An unknown search result remains unresolved.",
+        "For per-decision total terminal hazard $h_t$ and cause-specific hazard $h_{kt}$, survival is $S_t=S_{t-1}(1-h_t)$ and cause-specific cumulative incidence is $F_{kt}=F_{k,t-1}+S_{t-1}h_{kt}$. With $S_0=1$ and $F_{k0}=0$, $S_t+Σ_k F_{kt}=1$ for normalized probabilities.",
+        "With observed ending action E and onset τ, PIP is E−τ. Original NPIP divides by E, revised NPIP divides by B, and remaining budget utilization divides by B−τ if positive. Gameplay-only PIP excludes terminal LEAVE. Request and missing-telemetry rules are separate from accepted-action accounting.",
+        "Case 50 uses the independent support of two draws from Bernoulli family totals 0 and 1. The 2.5th and 97.5th percentiles are 0 and 1. Numerical checks use absolute tolerance 1e−9 and relative tolerance 1e−7."
+    ],"math/result.json")
+    save("BOUNDARY_COVERAGE","Phase 10E numerical boundary coverage",[
+        table(("Case group","Coverage"),m["coverage"].items()),
+        table(("Case","Observed","Independent expected value"),[(a,json.dumps(b["actual"]),json.dumps(b["expected"])) for a,b in m["cases"].items()])
+    ],"math/result.json")
+    save("FINAL_CLOSEOUT_AUDIT","Phase 10E current offline engineering audit",[
+        f"The independent replay reconciles {v['validated']:,} frozen original sessions and {v['calls']:,} request records against {v['actions']:,} accepted decisions.",
+        "The two additional requests are documented unchanged-boundary retries. The authorization is for offline replay and analysis. Engineering stage seals bind source and data checksums. Current limits appear in the gate register."
+    ],"verify/result.json")
     parts=[
-        ("Executive summary","PHASE_10E_FINAL_CLOSEOUT_REPORT.md"),("Engineering report","PHASE_10E_FINAL_CLOSEOUT_AUDIT.md"),
+        ("Executive summary","PHASE_10E_FINAL_CLOSEOUT_REPORT.md"),("Engineering report","PHASE_10E_COMPLETION_FINAL_CLOSEOUT_AUDIT.md"),
         ("Experimental results","PHASE_10E_FINAL_RESEARCH_REPORT.md"),("Enrollment audit","PHASE_10E_COMPLETION_ENROLLMENT.md"),
         ("Forensic integrity","PHASE_10E_FORENSIC_AUDIT.md"),("Resource report","PHASE_10E_RESOURCE_PROFILE.md"),
-        ("Behavioral variation","PHASE_10E_BEHAVIORAL_VARIATION.md"),("Representation sensitivity","PHASE_10E_MEASUREMENT_VALIDITY.md"),
-        ("Measurement validity","PHASE_10E_MEASUREMENT_VALIDITY.md"),("Feedback exposure","PHASE_10E_COMPLETION_FEEDBACK.md"),
+        ("Behavioral variation","PHASE_10E_BEHAVIORAL_VARIATION.md"),("Representation sensitivity","PHASE_10E_COMPLETION_MEASUREMENT.md"),
+        ("Measurement validity","PHASE_10E_COMPLETION_MEASUREMENT.md"),("Feedback exposure","PHASE_10E_COMPLETION_FEEDBACK.md"),
         ("Intervention effects","PHASE_10E_INTERVENTION_EFFECTS.md"),("Landmark analysis","PHASE_10E_LANDMARK_INTERVENTIONS.md"),
         ("Survivorship","PHASE_10E_FINAL_SURVIVORSHIP.md"),("Competing risks","PHASE_10E_FINAL_MATHEMATICAL_FRAMEWORK.md"),
         ("Mathematical framework","PHASE_10E_FINAL_MATHEMATICAL_FRAMEWORK.md"),("Mathematical validation","PHASE_10E_COMPLETION_MATHEMATICS.md"),
@@ -115,22 +150,67 @@ def generate():
         ("Requirements traceability","PHASE_10E_FINAL_CLAUSE_REGISTER.md"),("Scientific verdict","PHASE_10E_FINAL_RESEARCH_REPORT.md"),
         ("Phase 11 readiness","PHASE_11_READINESS.md"),("Artifact index","PHASE_10E_FINAL_CLAUSE_REGISTER.md"),
         ("Integrated paper","PHASE_10E_COMPLETION_INDEX.md"),("Completion certificate","PHASE_10E_FINAL_COMPLETION_CERTIFICATE.md")]
+    claims=fields()
+    reconciled={
+        "Engineering report","Enrollment audit","Behavioral variation","Intervention effects","Representation sensitivity","Measurement validity",
+        "Mathematical validation","Identifiability","Predictive baselines","Ablation","Cross-game transfer",
+        "Cross-model transfer","Failure diagnosis","Originality","Threats to validity","Dashboard validation","Manual guide",
+        "Landmark analysis","Survivorship","Rare events","NPIP reconciliation","Incident loss cases",
+    }
     mapped=[]
     broken=[]
+    source_notes=[]
+    document="PHASE_10E_COMPLETION_TOPIC_EVIDENCE.md"
+    source_path=REPORTS/document
+    sections=[]
     for topic,name in parts:
         path=REPORTS/name
-        links=[]
-        if path.is_file():
-            for target in re.findall(r"\]\(([^)]+)\)",path.read_text()):
-                if target.startswith(("https:","http:","#")):continue
-                relative=target.split("#",1)[0]
-                if not (path.parent/relative).exists():
-                    broken.append([name,target])
-                else:links.append(relative)
-        mapped.append(dict(topic=topic,report=name,status="ADDRESSABLE" if path.is_file() else "MISSING",
-                           evidence=links,claim_fields=[],sha256=digest(path) if path.is_file() else None))
-    pdf=read(ROOT/"paper/paper-validation.json")
-    write(ROOT/"reports/coverage.json",dict(reports=mapped,paper_pages=pdf["main_pages"],appendix_pages=pdf["appendix_pages"],broken_links=broken))
+        text=path.read_text() if path.is_file() else ""
+        slug=re.sub(r"[^a-z0-9]+","-",topic.lower()).strip("-")
+        previous_broken=[]
+        if text:
+            for target in re.findall(r"\]\(([^)]+)\)",text):
+                if target.startswith(("https:","http:","#")):
+                    continue
+                if not (path.parent/target.split("#",1)[0]).exists():
+                    previous_broken.append(target)
+        if previous_broken:
+            source_notes.append(dict(report=name,targets=previous_broken))
+        entries=claims[topic]
+        begin=f'<a id="{slug}"></a>\n\n## {topic}\n\n'
+        story=[]
+        for c in entries:
+            artifact_link=BASE+c["artifact"]
+            if not (REPORTS/artifact_link).is_file():
+                broken.append([topic,artifact_link])
+            if c["denominator"] is not None and c["units"] not in ("publication year","research distinction"):
+                support=f" The recorded denominator is {c['denominator']}."
+            else:
+                support=""
+            label=f"{c['value']} {c['units']}" if not isinstance(c["value"],str) else c["value"]
+            story.append(f"**{c['population']}**. {label}.{support} {c['limitation']} [Evidence]({artifact_link})")
+        context=f"[Detailed supporting report]({name})" if text else ""
+        if not context:
+            broken.append([topic,name])
+        section=begin+"\n\n".join(story)+"\n\n"+context
+        sections.append(section)
+        status=("VERIFIED" if text and all(c["valid"] for c in entries) and not any(k==topic for k,_ in broken)
+                else "CHECKS_OPEN")
+        mapped.append(dict(topic=topic,report=document,anchor=slug,status=status,evidence=[BASE+c["artifact"] for c in entries],
+                           claim_fields=entries,section_sha256=hashlib.sha256(section.encode()).hexdigest(),
+                           supporting_report=name,supporting_report_sha256=digest(path) if text else None,
+                           supporting_report_full_claim_review=topic in reconciled,
+                           remaining=None if status=="VERIFIED" else "See the claim acceptance and link checks."))
+    pdf=read(ROOT/"paper-v2/paper-validation.json")
+    source_path.write_text(
+        "# Phase 10E current evidence by report topic\n\nEach section contains the checked claims and limits for one requested topic. "
+        "The linked reports supply detailed methods and historical context.\n\n"
+        +"\n\n".join(sections)+"\n")
+    for row in mapped:
+        row["sha256"]=digest(source_path)
+    write(ROOT/"reports/coverage.json",dict(reports=mapped,paper_pages=pdf["main_pages"],
+         appendix_pages=pdf["appendix_pages"],broken_links=broken,supporting_report_link_notes=source_notes))
+
 
 
 if __name__=="__main__":

@@ -1,7 +1,7 @@
 """Grouped exploratory sensitivity tests, conditional intervals and explicit null controls."""
 from collections import defaultdict
+import hashlib
 import json
-import time
 
 import numpy as np
 
@@ -10,7 +10,7 @@ from experiments.phase10d_analysis import prospective
 from experiments.phase10d_predict import encode, label
 from experiments.phase10e.closeout_predict import loss, uncertainty
 from experiments.phase10e.closeout_verify import CLOSE, read, write
-from experiments.phase10e.design import OUT
+from experiments.phase10e.design import OUT, digest
 from experiments.phase10e.store import read_evidence
 from research.phase10c_survival import CAUSES, probabilities
 
@@ -57,7 +57,7 @@ def fitted(X,y,Z,penalty,pos):
     return probabilities(Z@beta-np.log(weights))[:,1],float(np.max(np.abs(gradient)))
 
 
-def run(dest,guard):
+def run(dest, guard, sources):
     data=prefix_rows()
     if len(data)!=20039 or sum(r["y"]==1 for r in data)!=66:
         raise ValueError("Engaged primary prediction risk set changed")
@@ -75,6 +75,7 @@ def run(dest,guard):
         add("leave_game_"+g,hold_game=g)
         for m in ("Qwen","SmolLM2","Granite"):
             add("exclude_"+m+"_"+g,exclude=[m,g])
+            add("hold_joint_"+m+"_"+g,hold_model=m,hold_game=g)
     for m in ("Qwen","SmolLM2","Granite"):add("leave_model_"+m,hold_model=m)
     for name in ("feasible","infeasible","preloss","postloss"):add(name,population=name)
     for name,keys in {
@@ -99,17 +100,22 @@ def run(dest,guard):
         fixed_by[r["family"]].append((d,r["y"]))
     total=sum(d for rs in fixed_by.values() for d,_ in rs)
     overall=total/len(fixed)
-    influential=sorted([family for family,rs in fixed_by.items() if any(y for _,y in rs)],
-        key=lambda family:(-abs((total-sum(d for d,_ in fixed_by[family]))/(len(fixed)-len(fixed_by[family]))-overall),family))[:5]
-    for i,family in enumerate(influential,1):
-        add(f"exclude_positive_influential_{i}",remove_family=family)
+    positive = [family for family, records in fixed_by.items() if any(y for _, y in records)]
+    effects = {family: (total-sum(d for d, _ in fixed_by[family]))/(len(fixed)-len(fixed_by[family]))-overall
+               for family in positive}
+    ranked = sorted(positive, key=lambda family: (-abs(effects[family]), family))
+    for i, family in enumerate(ranked, 1):
+        name = f"exclude_positive_influential_{i}" if i <= 5 else f"exclude_positive_family_{i}"
+        add(name, remove_family=family)
+    lineage = digest(CLOSE.parent/"final/audit/input.json")
+    version = hashlib.sha256(json.dumps(sources, sort_keys=True).encode()).hexdigest()
     output={}
     for name,opt in scenario.items():
         guard()
         part=dest/"checkpoints"/(name+".json")
         if part.is_file():
             cached=read(part)
-            if cached.get("settings")==opt and cached.get("schema")==1:
+            if cached.get("settings")==opt and cached.get("lineage")==lineage and cached.get("version")==version:
                 output[name]=cached;continue
         h=opt.get("horizon",1);pref=opt.get("prefix",0)
         eligible=[]
@@ -130,7 +136,7 @@ def run(dest,guard):
             for row,y in eligible:
                 e=row["episode"];v=[e[k]==opt[q] for k,q in (("game","hold_game"),("model","hold_model")) if q in opt]
                 if selected[e["family"]]%4==i:
-                    if not v or any(v):test.append((row,y))
+                    if all(v):test.append((row,y))
                 elif not any(v):train.append((row,y))
             if not train or not test:continue
             train_proto=[r["episode"] for r,_ in train]
@@ -178,13 +184,17 @@ def run(dest,guard):
                 pp,g=fitted(X,y,Z,opt.get("penalty",.03),pos) if control!="null" else (np.repeat(np.mean(y==1),len(Z)),0.)
                 yh.append(pp);grad.append(g)
             fold_results.append(dict(status="executed",fold=i,train=len(train),test=len(test),positives=int(sum(target)),
-                 train_families=len(set(fy)),test_families=len({r["episode"]["family"] for r,_ in test}),
+                 train_positives=int(sum(y==1)), train_families=len(set(fy)),test_families=len({r["episode"]["family"] for r,_ in test}),
                  B7=score(target.tolist(),yh[0].tolist()),B8=score(target.tolist(),yh[1].tolist()),
                  final_gradient_linf=grad))
             predictions.extend(dict(id=r["episode"]["session_id"],family=r["episode"]["family"],y=int(y0),B7=float(p7),B8=float(p8))
                                for (r,_),y0,p7,p8 in zip(test,target,*yh))
-        result=dict(schema=1,settings=opt,folds=fold_results,n=len(predictions),events=sum(r["y"] for r in predictions),
-                    paired=uncertainty(predictions) if predictions else None)
+        result=dict(schema=2,lineage=lineage,version=version,settings=opt,folds=fold_results,n=len(predictions),events=sum(r["y"] for r in predictions),
+                    paired=uncertainty(predictions) if predictions else None,
+                    B7=score([r["y"] for r in predictions], [r["B7"] for r in predictions]) if predictions else None,
+                    B8=score([r["y"] for r in predictions], [r["B8"] for r in predictions]) if predictions else None)
+        if predictions:
+            result["relative_brier_gain"] = result["paired"]["brier"]["decision"]/result["B7"]["brier"] if result["B7"]["brier"] else None
         write(part,result);output[name]=result
     original=output["original"]["paired"]["brier"]["decision"]
     if abs(original-7.570072368796079e-05)>1e-12:
@@ -204,5 +214,8 @@ def run(dest,guard):
                 d[(r["model"],r["game"]) if key=="model_game" else r[key]].append(v)
             delta[metrics][key]=float(np.mean([np.mean(v) for v in d.values()]))
     return dict(scenarios=output,weighting=delta,bootstrap_draws=10000,optimizer="450 steps, report final gradient norm",
-                influence_rule="Five largest absolute fixed-prediction single-family effects among event-positive families, then independent refits",
-                influence_families=influential,remaining=[])
+                influence_rule="All event-positive layout families independently deleted and refitted. The five largest absolute fixed-prediction effects are labeled as influential.",
+                influence_families=ranked[:5],positive_family_count=len(ranked),
+                influence_inventory=[dict(rank=i, family=f, fixed_effect=effects[f],
+                                          positives=sum(y for _,y in fixed_by[f]), observations=len(fixed_by[f]))
+                                     for i,f in enumerate(ranked,1)],remaining=[])

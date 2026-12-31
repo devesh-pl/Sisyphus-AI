@@ -32,4 +32,4 @@ Run `make phase10c-status` to inspect the frozen roster's progress and `make pha
 
 ### Phase 10E · Durable full enrollment
 
-Use `make phase10e-status` or **Research Pilot → Phase 10E Full Enrollment Monitor** for the independent background run. See [execution and recovery](reports/PHASE_10E_EXECUTION_GUIDE.md) and [frozen protocol](reports/PHASE_10E_EXPERIMENTAL_PROTOCOL.md).
+Run `make phase10e-closure-status` for the current offline closure gates and progress. The frozen enrollment and earlier execution windows are documented in the [execution guide](reports/PHASE_10E_EXECUTION_GUIDE.md) and [protocol](reports/PHASE_10E_EXPERIMENTAL_PROTOCOL.md). The [current research package](reports/PHASE_10E_COMPLETION_INDEX.md) links the paper, appendix, and evidence.

@@ -19,7 +19,7 @@ def boundaries():
         cases[str(i)]=dict(actual=np.asarray(actual).tolist(),expected=np.asarray(expected).tolist())
     p=probabilities([[1,2,3,4,5],[10000,-10000,0,2,3]])
     check(1,p.sum(axis=1),[1,1])
-    check(2,np.sum(p[0,1:]),1-p[0,0])
+    check(2,np.sum(p[0,1:]),1-1/sum(math.exp(k) for k in range(5)))
     h=[[.5,.2,.2,.1,0],[.5,0,.5,0,0]]
     s,c=cumulative(h)
     check(3,s+c.sum(axis=1),[1,1,1])
@@ -98,5 +98,15 @@ def boundaries():
     x=rng.normal(size=(4000,1)); truth=1/(1+np.exp(-x[:,0]))
     observed=fit(x,(rng.random(len(x))<truth).astype(int),2,penalty=.0001)([[-1],[0],[1]])[:,1]
     check(49,np.max(np.abs(observed-1/(1+np.exp(-np.array([-1,0,1])))))<.05,True)
-    check(50,cluster_interval(["a","b"],[0,1],[1,1])["family_ci"],cluster_interval(["a","b"],[0,1],[1,1])["family_ci"])
-    return dict(cases=cases,limits={"21,23":"Recorded loss certificates cross-checked here. Independent transition replay is in persistence."})
+    check(50,cluster_interval(["a","b"],[0,1],[1,1])["family_ci"],[0,1])
+    boundaries_by_case = {
+        "1–2,44,46": "Normalization and stable softmax under extreme logits",
+        "3–10,14": "Competing risks with hand-computed constant and absorbing paths",
+        "11–13,37,41–43,45,49": "Sparse scoring, calibration and numerical stability",
+        "15–16,48": "Event times and right-censoring at prediction horizon",
+        "17–24,26–28": "Shortest path, unit-cost budget and terminal action boundaries",
+        "25,29–35": "Loss onset, undefined opportunities and archived resource definitions",
+        "36,38–40,50": "Cluster weighting and support of a two-family bootstrap",
+        "47": "Public-prefix exclusion of future and hidden inputs",
+    }
+    return dict(cases=cases,coverage=boundaries_by_case,tolerance=dict(relative=1e-7,absolute=1e-9),limits={"21,23":"Recorded loss certificates cross-checked here. Independent transition replay is in persistence."})

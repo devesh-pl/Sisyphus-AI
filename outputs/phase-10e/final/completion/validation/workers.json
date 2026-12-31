@@ -1,1 +1,1 @@
-{"primary_idle":true,"closeout_idle":true,"inference_process_count":0,"phase11_artifacts":[],"new_experimental_grants":0,"original_dispatches":143120,"historical_closeout_dispatches":4749}
+{"checked_at":1798691170.668906,"launch_agents":[{"label":"com.sisyphusai.phase10e","state":"not running","last_exit":0},{"label":"com.sisyphusai.phase10e.closeout","state":"not running","last_exit":0}],"primary_idle":true,"closeout_idle":true,"inference_process_count":0,"phase11_artifacts":[],"new_experimental_grants":0,"original_dispatches":143120,"historical_closeout_dispatches":4749}

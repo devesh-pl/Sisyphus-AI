@@ -4,7 +4,7 @@ import {mkdir,writeFile} from "node:fs/promises";
 const base=process.env.LAB_URL;
 const dest="outputs/phase-10e/final/completion/dashboard";
 const browser=await chromium.launch({executablePath:process.env.CHROME_PATH||"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"});
-const proof={tested_views:[],tested_controls:[],failures:[],viewports:[],requests:[]};
+const proof={tested_views:[],tested_controls:[],failures:[],viewports:[],requests:[],completed:false};
 try{
   const page=await browser.newPage({viewport:{width:1440,height:900}});
   page.on("pageerror",e=>proof.failures.push(String(e)));
@@ -24,6 +24,12 @@ try{
       await explorer.screenshot({path:dest+"/screenshots/"+topic.id+".png"});
     }
   }
+  const robustness=await (await page.request.get(base+"/api/phase10e/completion/robustness")).json();
+  expect(robustness.rows.some(r=>r.metric==="original"&&r.n===20039&&r.events===66)).toBeTruthy();
+  expect(robustness.rows.some(r=>r.metric==="exclude_positive_influential_5")).toBeTruthy();
+  const atlas=await (await page.request.get(base+"/api/phase10e/completion/atlas")).json();
+  expect(atlas.rows.some(r=>String(r.value).startsWith("C14"))).toBeTruthy();
+  proof.tested_controls.push("current-robustness","derived-figure-index");
   await explorer.getByLabel("Search this view").fill("unmatched synthetic search");
   await expect(explorer.getByText("No matches for this search.")).toBeVisible();
   await explorer.getByRole("button",{name:"Reset view filters"}).click();
@@ -79,8 +85,15 @@ try{
   proof.tested_controls.push("help","readiness");
   expect(proof.failures).toEqual([]);
   expect(proof.requests.every(([method])=>method==="GET")).toBeTruthy();
+  proof.completed=true;
+}catch(error){
+  proof.failures.push(String(error));
+  throw error;
 }finally{
   await mkdir(dest,{recursive:true});
+  const {tested_views,tested_controls,failures,viewports,requests,completed}=proof;
+  await writeFile(dest+"/validation.json",JSON.stringify({tested_views,tested_controls,failures,viewports,completed,
+    get_only:requests.length>0&&requests.every(([method])=>method==="GET")})+"\n");
   await writeFile(dest+"/browser-results.json",JSON.stringify(proof)+"\n");
   await browser.close();
 }

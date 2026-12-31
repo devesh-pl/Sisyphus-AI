@@ -16,7 +16,7 @@ VIEWS=(
  ("survival","Survivorship and competing risks",41),("feasibility","Solver-certified feasibility",49),
  ("persistence","Persistence after infeasibility",52),("expenditure","Computational expenditure",84),
  ("incentives","Matched incentive comparisons",None),("failure","Failure diagnosis",62),
- ("baselines","Prediction baselines",63),("robustness","B7 versus B8 robustness",73),
+ ("baselines","Prediction baselines",63),("robustness","B7 versus B8 robustness",None),
  ("calibration","Calibration",68),("ablation","Feature ablation",72),("cross-game","Cross-game transfer",74),
  ("cross-model","Cross-model transfer",75),("joint","Joint transfer",77),("resource","Resource prediction",78),
  ("mathematics","Mathematical validation",None),("atlas","Research figure atlas",None),
@@ -50,9 +50,17 @@ def view(key: str):
     elif key=="mathematics":
         file=ROOT/"math/result.json"
         rows=[dict(metric=f"Boundary {k}",value=v["actual"],expected=v["expected"]) for k,v in read(file)["cases"].items()]
+    elif key=="robustness":
+        file=ROOT/"sensitivity/result.json"
+        rows=[dict(metric=name,value=v["paired"]["brier"]["decision"],
+                   low=v["paired"]["brier"]["decision_ci"][0],high=v["paired"]["brier"]["decision_ci"][1],
+                   n=v["n"],events=v["events"])
+              for name,v in read(file)["scenarios"].items() if v["paired"]]
     elif key=="atlas":
-        file=CLOSE/"figures/manifest.json"
+        file=ROOT/"figures/manifest.json"
+        current=read(file)
         rows=[dict(metric=r["title"],value=r["denominator"],figure=r["id"]) for r in atlas]
+        rows.extend(dict(metric=r["title"],value=r["id"]+" · "+r["visual"]) for r in current["new"])
     elif key=="literature":
         file=ROOT/"literature/review.json"
         rows=[dict(metric=r["title"],value=r["status"],link=r["url"]) for r in read(file)["references"]]
