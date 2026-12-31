@@ -42,6 +42,8 @@ def main():
             subprocess.run([sys.executable,"-m","research.dataset","import"],cwd=root,env=env,check=True)
             subprocess.run([sys.executable,"-m","diagnosis.store"],cwd=root,env=env,check=True)
             subprocess.run(["node","frontend/tests/phase10e.mjs"],cwd=root,env=env,check=True)
+            if os.environ.get("PHASE10E_COMPLETION_BROWSER") == "1":
+                subprocess.run(["node","frontend/tests/phase10e_completion.mjs"],cwd=root,env=env,check=True)
             subprocess.run(["node","frontend/tests/phase10d.mjs"],cwd=root,env=env,check=True)
             subprocess.run(["node","frontend/tests/phase10c.mjs"],cwd=root,env=env,check=True)
             subprocess.run(["node","frontend/tests/timing.mjs"],cwd=root,env=env,check=True)

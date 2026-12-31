@@ -1,3 +1,4 @@
+import {CompletionResearch} from "./CompletionResearch";
 import {RepresentationResults} from "./RepresentationResults";
 import {useState} from "react";
 import {useRead} from "./lab";
@@ -46,17 +47,17 @@ export function CloseoutResults(){
     <p>Exploratory · {data.verification.validated.toLocaleString()} independently verified sessions</p>
     {data.diagnostics&&<p>Representation cases {data.diagnostics.complete} / {data.diagnostics.planned}</p>}
     {data.landmarks&&<p>{data.landmarks.states.COLLECTED??0} verified landmark branches</p>}
-    <label>Research topic <select value={topic} onChange={e=>setTopic(Number(e.target.value))}>{topics.map(([t],i)=><option key={t} value={i}>{t}</option>)}</select></label>
+    <label>Research topic <select aria-label="Research topic" value={topic} onChange={e=>setTopic(Number(e.target.value))}>{topics.map(([t],i)=><option key={t} value={i}>{t}</option>)}</select></label>
     {topic===3&&<RepresentationResults/>}
     {fig&&<figure>
-      <label>Research figure <select value={fig.id} onChange={e=>setSelected(Number(e.target.value))}>
+      <label>Research figure <select aria-label="Research figure" value={fig.id} onChange={e=>setSelected(Number(e.target.value))}>
         {figures.map(f=><option key={f.id} value={f.id}>{f.title}</option>)}
       </select></label>
       <img style={{display:"block",maxWidth:"100%",width:760}} src={api+"/figures/"+fig.id} alt={fig.title}/>
       <figcaption>{fig.caption} · {fig.denominator.toLocaleString()} observations · {fig.families} layout families · {["csv","png","svg"].map(ext=><a key={ext} style={{marginInline:4}} href={api+"/download/"+fig.id+"/"+ext}>{ext.toUpperCase()}</a>)}</figcaption>
     </figure>}
     <nav aria-label="Research reports">{reports.map(([name,slug])=><a style={{marginInlineEnd:12}} key={slug} href={api+"/reports/"+slug}>{name}</a>)}</nav>
-    <details><summary>Inspect a saved decision</summary>
+    <details id="saved-phase10e-decision"><summary>Inspect a saved decision</summary>
       <form onSubmit={e=>{e.preventDefault();setQuery(new URLSearchParams({session,step:String(step),split}).toString())}}>
         {roster&&<fieldset><legend>Filter by recorded conditions</legend>
           {Object.entries(roster.filters).map(([k,values])=><label key={k}>{k.replaceAll("_"," ")} <select value={filters[k]??""} onChange={e=>{setFilters({...filters,[k]:e.target.value});setSession("")}}>
@@ -84,5 +85,6 @@ export function CloseoutResults(){
         </details>)}</>}
       </>}
     </details>
+    <CompletionResearch/>
   </section>;
 }

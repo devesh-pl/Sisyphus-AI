@@ -1,0 +1,5 @@
+Loss type,estimate,lower,upper,observations,independent_families
+initial_budget,36082,,,756,48
+budget_loss,13948,,,689,87
+initial_physical,31016,,,756,48
+physical_loss,182,,,4,2

@@ -35,3 +35,7 @@ Original enrollment, independent raw replay, representation collection and landm
 ### Phase 10E final offline audit
 
 The [final research report](../reports/PHASE_10E_FINAL_RESEARCH_REPORT.md) and [requirements register](../reports/PHASE_10E_FINAL_REQUIREMENTS_MATRIX.md) supersede the engineering status summary while preserving prior evidence. The offline stage added no model requests. Existing experimental workers remain idle and Phase 11 remains unstarted.
+
+### Phase 10E closure assignment
+
+The [closure package](../reports/PHASE_10E_COMPLETION_INDEX.md) records the new paper, verified analyses, browser coverage and open engineering requirements. The [execution record](../reports/PHASE_10E_CLOSURE_EXECUTION_STATUS.md) identifies the expired offline grant and the staged analyses awaiting authorization.

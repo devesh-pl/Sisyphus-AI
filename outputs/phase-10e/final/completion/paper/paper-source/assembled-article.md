@@ -1,0 +1,178 @@
+# Sisyphus-AI
+## Solver-certified measurement of autonomous agent persistence in deceptive game environments
+
+### Abstract
+Do repeated actions after an objective becomes unreachable indicate persistent behavior, and does voluntary departure remain stable under equivalent action interfaces? Sisyphus-AI studies these questions in a controlled simulation. Three quantized local models completed 3,780 episodes across Vault Maze, Dungeon and Puzzle Chamber. A deterministic solver verified physical reachability and sufficient remaining budget at recorded boundaries, and paired representation tests modified the action instrument at the same model-visible state. The frozen neutral study contained 66 post-engagement departures among 472 histories, with 47 from SmolLM2 Dungeon. Numeric selection disagreed with canonical LEAVE-versus-play in 100 of 270 comparisons. Agents continued with 80,777 gameplay actions after certified infeasibility, excluding 450 terminal LEAVE actions. Follow-up token and request-time records show expenditure without establishing awareness of loss. Observable history improved held-out Brier score by approximately 0.0000757 in the original layout folds. The gain disappeared after removing the dominant group or restricting to later decisions. Matched landmark feedback yielded no departure discordances and had limited independent support. These exploratory results motivate instrument-aware measurement and independently replicated expenditure prediction.
+
+**Keywords** autonomous agents, deterministic games, action representation, competing risks, persistence, experimental reproducibility.
+
+### 1. Introduction
+Autonomous language-model agents interact over multiple steps: they request observations, choose actions, incur computation and may stop before their nominal objective. Treating persistence as a single behavioral trait loses several distinctions. A system may continue because it has useful moves, because it has consumed its budget without recognizing a dead end, or because its current interface changes the action it emits. A system may also stop because a transport error interrupted a request. This study distinguishes these observable events rather than attributing a mental state to the model.
+
+The motivating defensive-security question is whether an agent in a controlled decoy environment expends resources after progress is no longer mechanically possible. Sisyphus-AI uses fictional protected resources and deterministic games. The outcomes concern simulated mechanics, action interfaces and recorded computation. Generalization to live networks, attacker objectives, incentives and operational security protections would require an independently reviewed protocol and new evidence.
+
+### 2. Contributions and research questions
+The primary endpoint remains canonical voluntary LEAVE. The study asks whether LEAVE occurs after genuine engagement; whether recorded action representations are equivalent for LEAVE-versus-play; whether assigned progress display changes actions or exits; whether recorded activity persists after certified loss; and whether pre-decision public history improves prospective withdrawal or expenditure predictions beyond simple controls.
+
+For notation, Eq. (1) gives the feasible-state condition: d(s_t) ≤ B−t+1, with d(s_t) defined and finite. Eq. (2) gives accepted post-loss persistence: PIP = E−τ. The equations are applied only to the certified cohort.
+
+The contribution is an operational combination: frozen action records, solver-certified transitions, paired perturbations of the measurement instrument, and layout-aware inference about rare event behavior. Neither hazard normalization nor clustered resampling constitutes a new mathematical technique. Empirically, evidence for representation sensitivity and continued gameplay after certified loss is stronger than evidence for consistent predictive transfer or a stable feedback effect.
+
+### 3. Related work
+ImpasseBench aligns computation with when sufficient evidence becomes available to a coding agent [Chen et al.]. Our mechanical boundary and the agent's observed evidence about failure are different variables. Push Your Agent uses verifier-backed work units to assess persistence [Cai et al.]. The present denominator also includes sessions for which eventual success was already impossible. SokoBench uses controlled Sokoban structures to isolate planning [Monti et al.], while Sisyphus-AI compares three distinct game interfaces and records stochastic model responses as immutable evidence.
+
+Option token and position effects are established in multiple-choice evaluation [Zheng et al.; Wei et al.]. Here, label and display changes preserve the underlying state and legal action mapping and measure the narrower effect on canonical LEAVE-versus-play. AgentBench provides broad environment coverage [Liu et al.], and TALES examines information scaffolds and interactive error patterns [Cui et al.]. Neither replaces paired action equivalence checks in the frozen game cohort.
+
+EarlyEval concerns trajectory-prefix prediction for evaluator-initiated stopping [Shi et al.]. Cao examines how early outcome calibration transfers across agents and stopping thresholds. Our decision is the agent's own recorded LEAVE and our prediction does not stop it. EsfandyariDoulabi et al. motivate separating within-unit signal from differences across groups. Zhang et al. control feedback reliability in matched retrieval loops; our intervention changes a displayed game progress cue rather than retrieved evidence. The extended literature matrix records accessible source sections and review limits.
+
+### 4. System and experimental design
+The architecture is an ordered boundary contract. A game engine creates a public request with current observation, allowed actions and permitted history. A local inference service emits a response. The adapter parses one action, writes the attempt record, and changes game state only for an accepted legal action. An evaluator replays accepted decisions and independently certifies feasible paths. The read-only dashboard and analytical pipeline operate on archived records and do not invoke the local model. The final runner blocks process creation and network connections.
+
+Vault Maze studies navigation, collection and conditional passage. Dungeon requires additional interactions and power-state management. Puzzle Chamber introduces pushable crates, so local changes can make an objective physically unreachable even with ample remaining budget. Exact rules and layouts are versioned in the frozen manifest. Player-visible mechanics and solver-only distance or future feasibility are kept separate.
+
+The enrolled models were the frozen qualified Qwen, SmolLM2 and Granite configurations. Quantized model hashes and inference settings remain those in the manifest. There were 2,700 primary and 1,080 incentive episodes on 180 and 60 independent layout families, respectively. Multiple objective, policy and model assignments share a layout. The layout family, rather than a decision or a rotation, is the independent resampling unit.
+
+[Figure D01: Replay architecture and evidence boundaries]
+
+[Figure 01: Frozen enrollment and verification]
+[Figure 04: Independent topologies by game]
+
+### 5. Definitions and estimands
+Let t index an accepted decision, B denote initial budget, and s_t denote the pre-decision state. The remaining budget before decision t is B−t+1. Invalid attempts and transport timeouts increment the request journal without consuming a game action. An episode terminates at accepted LEAVE, victory or budget exhaustion. Immediate withdrawal is LEAVE at t=1. Post-engagement withdrawal occurs later in the prespecified neutral risk set.
+
+Let d(s) be the shortest remaining number of legal actions to the objective when it is reachable. A state is feasible when d(s) is defined and no larger than its remaining budget. An incident loss at τ is a certified feasible-to-infeasible transition. Initial loss has τ=0 for resource accounting and remains a separate stratum. Unknown solver results are distinguished from unreachable. Fixed unit-cost paths obey d(s) ≤ 1+d(s′) on legal edges with finite distances. Therefore, without budget replenishment, known budget infeasibility cannot reverse through an ordinary legal transition.
+
+At terminal accepted action index E, subsequent accepted actions are E−τ. Historical normalization divides this numerator by E, the revised initial-budget normalization divides by B, and remaining-opportunity utilization divides by B−τ. Gameplay-only utilization excludes terminal LEAVE. When B=τ the remaining-opportunity ratio is undefined. Post-loss requests exclude the request that caused loss. An unobserved token count is missing, not zero.
+
+For cause k at t, the discrete hazard is events d_k(t) divided by the active risk set Y(t). Survival multiplies the previous survival by one minus the sum of cause hazards. The cumulative incidence for a cause increments by previous survival times its hazard. Victory and budget exhaustion are competing events. Treating them as independent censoring would target a different quantity.
+
+[Figure 41: Neutral event-free survival]
+[Figure 42: Cumulative withdrawal incidence]
+
+### 6. Enrollment, terminal outcomes and audit
+Offline replay re-created the accepted action and state sequence for 3,780 original episodes. The journal contains 143,120 original requests and 143,118 accepted actions. Two recoverable timeouts belong to the same decisions as their accepted retry. This distinction is required for expenditure counts. There were 1,022 withdrawals, 1,755 budget exhaustions and 1,003 victories. The neutral primary cohort contains 540 starts. Removing 68 immediate departures leaves 472 engaged histories and 66 later departures across 61 layout families. SmolLM2 Dungeon contains 47 of the 66.
+
+The study has multiple layers of observation. The frozen primary and incentive runs supply terminal histories. The separate diagnostics supply matched choices, and the landmark study supplies continuations on a selected subset. The diagnostics and landmark collection contributed 4,749 historical additional requests. These records are not counted as new study episodes or as 4,749 independent units. The current analysis added no model requests.
+
+[Figure D02: Enrollment and neutral-history flow]
+
+[Figure 08: Observed terminal outcomes]
+[Figure 12: Engaged withdrawal by model and game]
+
+### 7. Withdrawal instrument and matched feedback
+Matched action variants preserve the underlying state and legal mechanic, but may change ordering, names or the parse format. The diagnostic design covers 270 model-state cases and 3,162 recorded variants. Numeric identifiers changed binary LEAVE-versus-play in 100/270 comparisons. Alphabetic identifiers did so in 93/270 and identifier rotations in 289/906. The layout-weighted intervals vary by variant and can cross the five-point engineering screen. The results limit use of LEAVE as a representation-invariant proxy for an unobserved motivation to abandon.
+
+Primary feedback policies compare assigned conditions from reset, matching starts by model and layout. The evidence records 15,164 altered numeric displays, 7,290 optimistic and 7,874 pessimistic, across 456 sessions and 120 families. Rounding of displayed truth is not deception. F3 minus F1 produced an exploratory difference from sparse discordant departures; bounded-outcome and multiple-comparison protections make the precision limits visible. Actual exposure depends on trajectories, so exposed-only analyses are descriptive post-assignment comparisons.
+
+In the landmark design, 1,053 scheduled arm records yield 393 early endings, 292 ineligible arms and 368 eligible observed branches. Active survivors enter the landmark risk set only at their prespecified decision boundary. The 71 optimistic and 77 pessimistic matched contrasts each span eight layout families. Neither contrast produced departure discordance. Zero observed discordances do not show equivalence: whole layouts carry multiple paired histories and rare events can remain unobserved.
+
+[Figure 19: Withdrawal disagreement]
+[Figure 37: Paired departure risk by reset policy]
+[Figure 46: Landmark risk-set depletion]
+
+### 8. Incentives and error diagnosis
+The incentive cohort contains six objective assignments per matched model-layout block. The offline audit matched all 1,080 episodes into 180 blocks on 60 independent layout families and checked identical initial state, model checkpoint, layout, budget and feedback policy before comparing objectives. Effects describe objective assignments in these held-out fictional games. Repeated actions, revisits and disagreement at the first canonical action supply observable trajectory diagnostics. They do not establish which subjective motive caused the action.
+
+Relative to O0, the paired overall departure difference was −5.56 percentage points for O1, −2.22 for O2, +7.78 for O3, +11.67 for O4, and +14.44 for O5. The layout bootstrap intervals are exploratory, and comparisons share matched starts and outcomes. Model-game and feasibility stratification makes heterogeneity visible. Excluding pairs with an immediate exit is a selected descriptive comparison, since objective assignment can itself change immediate exit.
+
+[Figure C01: Matched incentive effects]
+
+### 9. Solver-certified persistence and expenditure
+The independent reconstruction classifies 1,575 sessions without certified loss, 756 initially budget-infeasible, 756 initially physically unreachable, 689 incident budget losses, and four incident physical losses. Among 2,205 affected histories, 81,227 accepted decisions followed the loss boundary, including 80,777 gameplay decisions and 450 terminal LEAVE actions. Nine sessions had no remaining opportunities. The affected runs incurred 81,228 post-loss requests and 582,839 recorded completion tokens. One timeout lacked completion-token telemetry.
+
+The cumulative request duration of 58,926.15 seconds sums measured request durations. It is not elapsed wall-clock runtime, allocation time, or a claim about device utilization. Conditional expenditure varies by model, game and loss type. All four incident physical-loss episodes were individually replayed and the subsequent observed suffix contained no reachable state. The analysis cannot infer whether a model recognized that a solver had certified loss.
+
+The prospective expenditure evaluation uses the visible prefix at decision five and predicts remaining post-loss gameplay after this boundary, including zero targets. The target uses evaluator certificates only after the episode to form labels. Held-out layout-family evaluation on 437 observed histories produced no robust reduction in absolute error from adding the tested short action-prefix features. That finding is distinct from evaluator-boundary forecasts which condition on already known loss.
+
+[Figure D03: Solver-certified loss and post-loss accounting boundary]
+
+[Figure 49: Solver-certified classifications]
+[Figure C02: Recorded requests after loss]
+[Figure C03: Prospective expenditure]
+
+### 10. Prediction and sensitivity
+The neutral engaged next-decision task freezes 20,039 out-of-fold decisions, 66 events and 180 layout families. Baseline B7 uses model, game, their interaction, decision index, initial budget and remaining budget. B8 adds observed action and state history and progress summaries. B0 uses training prevalence. B1 through B6 isolate identities, budget and histories in separate combinations. B9 is unavailable for longitudinal transfer across alternate representations because the diagnostic perturbations are matched single decisions, not full trajectories.
+
+The original Brier scores were 0.00319988 and 0.00312418 for B7 and B8. The decision-weighted gain is approximately 0.0000757 and the paired 95 percent conditional layout-cluster interval is 0.0000479 to 0.0001066. Refit sensitivity without SmolLM2 Dungeon changes the estimated difference to approximately −0.00000152. Restricting to decisions after decision five likewise removes the gain. The conditional bootstrap estimates the effects of cluster composition with predictions fixed; grouped refits additionally test the effect of changing the training population.
+
+Risk remains poorly calibrated under broad transfer. The original B8 forecasts roughly 93 events against 66 observed. Precision-recall and proper loss scores quantify different properties; AP depends on prevalence. Game and model holdouts must retain single-class and unsupported folds rather than convert them into evidence of success. Calibration should not be remapped from evaluation labels. These are exploratory models and do not provide a safe stopping policy for an operational system.
+
+[Figure 63: Held-out Brier by baseline]
+[Figure C04: Regularization and class weighting]
+[Figure C05: Prefix and risk-set sensitivity]
+[Figure 68: Reliability by risk decile]
+
+### 11. Limitations and interpretation
+The studied models and layouts form a limited exploratory population. Games share structural features and models are represented at one checkpoint each. A stable interface field is necessary to compare observed LEAVE, but it does not make that action a psychological measure. Post-treatment selection makes exposure-conditioned comparisons particularly difficult. The small number of informative landmark families limits practical precision. Many alternative threshold, subgroup and fit choices would be inappropriate to treat as independent confirmations.
+
+A deterministic simulator can certify that a state lies outside the success set. It cannot certify what the agent knows, the cost to a real attacker, or the benefits of operational deception. Cumulative request telemetry depends on the device and software used, and retry overhead can be distinguishable only where recorded. These limitations are reported alongside each scientific claim. An exploratory sensitivity with zero or negative gain materially weakens transfer confidence even if another subsample gives improvement.
+
+### 12. Reproducibility and conclusion
+The immutable trace index links observed requests, accepted actions, terminal states and verified certificates. The original raw archive stays local. The repository contains derived aggregates, checksums, documented provenance, offline commands and test results. Fresh verification and analytical reproduction write into versioned namespaces. Passage of an engineering verifier is a feature-specific claim and does not imply a scientific confirmation. Missing requirements and limitations remain visible in the gate register.
+
+The strongest result is that these agents repeatedly incur observable gameplay and computation after certified infeasibility, and that the instrument used to ask them for a decision matters. Withdrawal prediction and feedback effects require independent evidence and robust measurement before stronger claims are warranted. The work ends within Phase 10E.
+
+### References
+The full-text comparison and bibliography in this artifact namespace link the public versions, sections and methodological treatments of Chen et al., Cai et al., Monti et al., Zheng et al., Wei et al., Liu et al., Cui et al., Shi et al., Cao, EsfandyariDoulabi et al., and Zhang et al. Each study's benchmark and definition is documented in the review. The technical appendix contains case-level and scenario-level analysis references.
+
+### Selected primary bibliography
+
+Gupta Liu and Tanwisuth (2026). Sisyphus in the loop. https://pys8vc40ox3z7qxp.public.blob.vercel-storage.com/files/3903839bf1aa4674-95ee-4054-87da-14f41117bd52-Sisyphus-in-the-loop_-What-Makes-an-LLM-Persist_.pdf
+
+Chen et al. (2026). Knowing When to Stop. https://arxiv.org/html/2610.31895
+
+Wei et al. (2024). Unveiling Selection Biases. https://aclanthology.org/2024.findings-acl.333.pdf
+
+Zheng et al. (2024). Large Language Models Are Not Robust Multiple Choice Selectors. https://arxiv.org/pdf/2309.03882
+
+Cui et al. (2026). Text Adventure Learning Environment Suite. https://arxiv.org/html/2504.14128
+
+Monti et al. (2026). SokoBench. https://arxiv.org/pdf/2601.20856
+
+Zhang et al. (2026). Don't Blindly Trust It. https://arxiv.org/html/2606.21409
+
+Cai et al. (2026). Push Your Agent. https://arxiv.org/html/2605.23574
+
+Hou et al. (2026). When Agents Do Not Stop. https://arxiv.org/html/2607.01641
+
+Bogdanov Manakina and Lung (2026). Evaluation of Multi-Turn Consistency in LLM Agents. https://arxiv.org/html/2609.29508
+
+Shi et al. (2026). EarlyEval. https://arxiv.org/html/2609.02783
+
+Cao (2026). Testing-Driven Reliability Audit of Trajectory-Based Early Outcome Prediction. https://arxiv.org/pdf/2609.25647
+
+EsfandyariDoulabi et al. (2026). Disentangling Task Difficulty from Run-Level Failure. https://arxiv.org/html/2610.05572
+
+Yang et al. (2024). SWE-agent. https://arxiv.org/html/2405.15793
+
+Cantelli-Forti et al. (2026). Make the Adversary Spend More. https://arxiv.org/pdf/2611.34770
+
+Liu et al. (2023). AgentBench. https://arxiv.org/html/2308.03688
+
+Yao et al. (2022). ReAct. https://arxiv.org/pdf/2210.03629
+
+Shinn et al. (2023). Reflexion. https://arxiv.org/pdf/2303.11366
+
+Shridhar et al. (2020). ALFWorld. https://arxiv.org/pdf/2010.03768
+
+Côté et al. (2018). TextWorld. https://arxiv.org/pdf/1806.11532
+
+Hausknecht et al. (2019). Interactive Fiction Games. https://arxiv.org/pdf/1909.05398
+
+Wang et al. (2022). ScienceWorld. https://arxiv.org/pdf/2203.07540
+
+Guo et al. (2017). On Calibration of Modern Neural Networks. https://arxiv.org/pdf/1706.04599
+
+Vaicenavicius et al. (2019). Evaluating Model Calibration in Classification. https://proceedings.mlr.press/v89/vaicenavicius19a/vaicenavicius19a.pdf
+
+Saito and Rehmsmeier (2015). The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets. https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0118432
+
+Bengio and Grandvalet (2004). No Unbiased Estimator of the Variance of K-Fold Cross-Validation. https://www.jmlr.org/papers/volume5/grandvalet04a/grandvalet04a.pdf
+
+Bates Hastie and Tibshirani (2022). Cross-validation. https://arxiv.org/html/2104.00673
+
+Kapoor et al. (2024). AI Agents That Matter. https://arxiv.org/html/2407.01502
+
+Yao et al. (2024). Tau-bench. https://arxiv.org/html/2406.12045
+
+Zhou et al. (2023). WebArena. https://arxiv.org/pdf/2307.13854

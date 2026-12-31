@@ -72,3 +72,13 @@ outputs/phase-10e/final/audit/worker.lock
 outputs/phase-10e/final/verification/attempts/
 outputs/phase-10e/final/clean/
 outputs/phase-10e/final/*.log
+
+# Local completion workers, raw replay attempts and clean regeneration.
+outputs/phase-10e/final/completion/worker.lock
+outputs/phase-10e/final/completion/pause.json
+outputs/phase-10e/final/completion/clean/
+outputs/phase-10e/final/completion/verification/attempts/
+outputs/phase-10e/final/completion/progress.json
+outputs/phase-10e/final/completion/*.log
+outputs/phase-10e/final/completion/validation/pytest.xml
+outputs/phase-10e/final/completion/sensitivity/checkpoints/

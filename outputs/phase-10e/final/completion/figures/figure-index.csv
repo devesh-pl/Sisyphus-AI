@@ -1,0 +1,13 @@
+id,title,source,caption
+C01,Matched incentive effect on withdrawal,incentives/result.json,180 matched starts per objective. Intervals resample 60 layout families.
+C02,Recorded post-loss model requests by onset,persistence/result.json,Includes retries. Boundary-causing requests are excluded.
+C03,Prospective expenditure at decision five,persistence/result.json,Estimator receives only pre-decision data. The unconditional post-loss target includes observed zeros.
+C04,Regularization and class-weight sensitivity,sensitivity/result.json,Positive values favor history. The intervals are conditional on the fitted predictions.
+C05,Changes to observable prefix and risk set,sensitivity/result.json,Positive values favor history. The intervals are conditional on the fitted predictions.
+C06,Negative controls on held-out predictions,sensitivity/result.json,Positive values favor history. The intervals are conditional on the fitted predictions.
+C07,Activity across scheduled landmark decisions,feedback/result.json,Denominators are histories scheduled at each landmark; not a comparison of randomized arms.
+C08,Departure divergence in landmark pairs,feedback/result.json,Zero observed differences. Degenerate resampled intervals do not establish equivalence.
+C09,Observed first-action discordance in matched landmarks,feedback/result.json,Points are visible even when sample rates equal zero. This does not establish equivalence.
+C10,Brier gain and its conditional uncertainty,sensitivity/result.json,Use interval marks to show bounds around the estimate.
+C11,precision-recall,Frozen engaged OOF folds,"20,039 decisions and 66 positives. Endpoint at the no-selection threshold is explicit."
+C12,ROC,Frozen engaged OOF folds,"20,039 decisions and 66 positives. Endpoint at the no-selection threshold is explicit."
