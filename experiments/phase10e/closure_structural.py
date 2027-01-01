@@ -71,3 +71,47 @@ if __name__=="__main__":
     structural()
     if len(sys.argv)>1:
         gate_snapshot(Path(sys.argv[1]))
+
+
+def published_obligations():
+    """Select a concrete tracked artifact for each applicable handoff item."""
+    completion="outputs/phase-10e/final/completion/"
+    report="reports/"
+    def published(name):
+        return completion+name
+    def pdf(name):
+        return published(f"paper-v3/Sisyphus-AI-Phase-10E-{name}.pdf")
+    shared={
+        76:pdf("Research-Paper"),77:pdf("Technical-Appendix"),78:pdf("Executive-Summary"),
+        79:published("paper-v3/paper-source/article.md"),80:report+"PHASE_10E_FINAL_REQUIREMENTS_MATRIX.md",
+        81:published("requirements/clauses.csv"),82:published("final-gates.json"),83:published("math/result.json"),
+        84:published("leakage/result.json"),85:published("convergence/historical-comparison.csv"),
+        86:published("persistence/result.json"),87:published("feedback/result.json"),
+        88:published("literature/review.json"),89:report+"PHASE_10E_ORIGINALITY_AUDIT.md",
+        90:published("figures/manifest.json"),91:published("dashboard/screenshots/overview.png"),
+        92:report+"PHASE_10E_FINAL_MANUAL_EXECUTION_GUIDE.md",93:report+"PHASE_10E_FINAL_COMPLETION_CERTIFICATE.md",
+    }
+    package={
+        23:"experiments/phase10e/convergence_fit.py",24:"experiments/phase10e/completion_gates.py",
+        25:"tests/test_phase10e_convergence.py",26:shared[83],27:published("convergence/scenario-results.json"),
+        28:shared[85],29:"frontend/src/CompletionResearch.tsx",30:shared[90],31:published("prediction/principal.json").replace("/prediction/","/convergence/prediction/"),
+        32:published("literature/bibliographic-verification.json"),33:shared[92],34:shared[79],35:shared[76],
+        36:shared[77],37:published("reproduction-detail.json"),38:"README.md",39:shared[82],
+    }
+    return {f"S{section}-{i:03d}":path for section,group in ((24,package),(25,shared)) for i,path in group.items()}
+
+
+def shared_publication():
+    """Bind artifact handoff references to blobs in a verified publication."""
+    import hashlib
+    import subprocess
+    from experiments.phase10e.final_gates import synchronization
+    if not synchronization():
+        raise ValueError("Independent remote receipt required")
+    revision=subprocess.check_output(["git","rev-parse","HEAD"],cwd=REPO,text=True).strip()
+    artifacts={}
+    for key,path in published_obligations().items():
+        result=subprocess.run(["git","show",f"{revision}:{path}"],cwd=REPO,capture_output=True)
+        if result.returncode==0 and result.stdout and result.stdout==(REPO/path).read_bytes():
+            artifacts[key]=dict(path=path,bytes=len(result.stdout),sha256=hashlib.sha256(result.stdout).hexdigest())
+    write(ROOT/"requirements/shared-evidence.json",dict(revision=revision,artifacts=artifacts))

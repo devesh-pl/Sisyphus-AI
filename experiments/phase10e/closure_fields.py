@@ -225,3 +225,26 @@ def review(row, attach):
                 test=lambda sha:sha==digest(article)
             accept(path,fields,test,"Review this manuscript passage against its current evidence: "+phrases[item],
                    "experiments/phase10e/closure_fields.py")
+    if section in (24,25,26):
+        from experiments.phase10e.closure_structural import published_obligations
+        mapping=published_obligations()
+        path=mapping.get(row["id"])
+        if path:
+            accept("requirements/shared-evidence.json",["artifacts/"+row["id"]],
+                   lambda record:record["path"]==path and (REPO/path).is_file() and record["bytes"]>0,
+                   "Verify the artifact bytes at the independently confirmed baseline revision",
+                   "experiments/phase10e/closure_structural.py")
+    if section==26:
+        gate={5:"G01",6:"G10",7:"G12",8:"G22",9:"G20",10:"G29",11:"G33",12:"G32",13:"G32",
+              14:"G26",17:"G03",18:"G38"}.get(item)
+        if gate:
+            def check_gate(record):
+                source=ROOT.parent/record["artifact"]
+                if not source.is_file():
+                    source=REPO/record["artifact"]
+                return (record["passed"] is True and record["artifact_sha256"]==digest(source)
+                        and record["validator_sha256"]==digest(REPO/"experiments/phase10e/final_gates.py")
+                        and not record.get("validation",{}).get("failed_checks"))
+            accept("convergence/independent-gates.json",["gates/"+gate],check_gate,
+                   "Reconcile the acceptance summary to the specific independently evaluated engineering gate",
+                   "experiments/phase10e/closure_structural.py")

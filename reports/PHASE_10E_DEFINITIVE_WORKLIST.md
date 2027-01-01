@@ -259,7 +259,7 @@ Every original identifier is retained. This view lists the exact open obligation
 - `S19-011` · Transfer limitations. Source line 2170. Acceptance evidence for transfer limitations still requires individual review.
 - `S19-012` · Independent confirmation requirements. Source line 2171. Acceptance evidence for independent confirmation requirements still requires individual review.
 
-## G31 · 148 open
+## G31 · 130 open
 
 - `S17-062` · Objective. Source line 1812. Acceptance evidence for objective still requires individual review.
 - `S17-063` · Research question. Source line 1813. Acceptance evidence for research question still requires individual review.
@@ -380,24 +380,6 @@ Every original identifier is retained. This view lists the exact open obligation
 - `S25-072` · Remote SHA. Source line 2612. Acceptance evidence for remote sha still requires individual review.
 - `S25-073` · Synchronization status. Source line 2613. Acceptance evidence for synchronization status still requires individual review.
 - `S25-074` · Working tree status. Source line 2614. Acceptance evidence for working tree status still requires individual review.
-- `S25-076` · Full research paper PDF. Source line 2620. Acceptance evidence for full research paper pdf still requires individual review.
-- `S25-077` · Technical appendix PDF. Source line 2621. Acceptance evidence for technical appendix pdf still requires individual review.
-- `S25-078` · Executive summary PDF. Source line 2622. Acceptance evidence for executive summary pdf still requires individual review.
-- `S25-079` · Editable research paper source. Source line 2623. Acceptance evidence for editable research paper source still requires individual review.
-- `S25-080` · Requirements matrix. Source line 2624. Acceptance evidence for requirements matrix still requires individual review.
-- `S25-081` · Clause-level register. Source line 2625. Acceptance evidence for clause-level register still requires individual review.
-- `S25-082` · Gate results. Source line 2626. Acceptance evidence for gate results still requires individual review.
-- `S25-083` · Mathematical validation. Source line 2627. Acceptance evidence for mathematical validation still requires individual review.
-- `S25-084` · Leakage audit. Source line 2628. Acceptance evidence for leakage audit still requires individual review.
-- `S25-085` · Prediction robustness. Source line 2629. Acceptance evidence for prediction robustness still requires individual review.
-- `S25-086` · Persistence results. Source line 2630. Acceptance evidence for persistence results still requires individual review.
-- `S25-087` · Intervention analysis. Source line 2631. Acceptance evidence for intervention analysis still requires individual review.
-- `S25-088` · Literature review. Source line 2632. Acceptance evidence for literature review still requires individual review.
-- `S25-089` · Originality audit. Source line 2633. Acceptance evidence for originality audit still requires individual review.
-- `S25-090` · Figure atlas. Source line 2634. Acceptance evidence for figure atlas still requires individual review.
-- `S25-091` · Dashboard screenshots. Source line 2635. Acceptance evidence for dashboard screenshots still requires individual review.
-- `S25-092` · Reproduction guide. Source line 2636. Acceptance evidence for reproduction guide still requires individual review.
-- `S25-093` · Completion certificate. Source line 2637. Acceptance evidence for completion certificate still requires individual review.
 - `S25-095` · Check all gates. Source line 2643. Acceptance evidence for check all gates still requires individual review.
 - `S25-096` · Check outstanding clauses. Source line 2644. Acceptance evidence for check outstanding clauses still requires individual review.
 - `S25-097` · Check resource consumption. Source line 2645. Acceptance evidence for check resource consumption still requires individual review.
@@ -508,7 +490,7 @@ Every original identifier is retained. This view lists the exact open obligation
 - `S23-011` · Rerun all gates before final completion. Source line 2382. Acceptance evidence for rerun all gates before final completion still requires individual review.
 - `S00-035` · Independently reconcile original G35 engineering gate Source line 2343. Acceptance evidence for independently reconcile original g35 engineering gate still requires individual review.
 
-## G36 · 38 open
+## G36 · 21 open
 
 - `S01-030` · outputs/phase-10e/final/ Source line 104. Acceptance evidence for outputs/phase-10e/final/ still requires individual review.
 - `S01-031` · outputs/phase-10e/closeout/ Source line 105. Acceptance evidence for outputs/phase-10e/closeout/ still requires individual review.
@@ -530,41 +512,12 @@ Every original identifier is retained. This view lists the exact open obligation
 - `S24-020` · Temporary rendering files. Source line 2445. Acceptance evidence for temporary rendering files still requires individual review.
 - `S24-021` · Local virtual environments. Source line 2446. Acceptance evidence for local virtual environments still requires individual review.
 - `S24-022` · Unnecessary downloaded copyrighted publications. Source line 2447. Acceptance evidence for unnecessary downloaded copyrighted publications still requires individual review.
-- `S24-023` · Source code. Source line 2451. Acceptance evidence for source code still requires individual review.
-- `S24-024` · Validator implementation. Source line 2452. Acceptance evidence for validator implementation still requires individual review.
-- `S24-025` · Test suites. Source line 2453. Acceptance evidence for test suites still requires individual review.
-- `S24-026` · Mathematical calculations. Source line 2454. Acceptance evidence for mathematical calculations still requires individual review.
-- `S24-027` · Statistical analysis. Source line 2455. Acceptance evidence for statistical analysis still requires individual review.
-- `S24-028` · Sensitivity results. Source line 2456. Acceptance evidence for sensitivity results still requires individual review.
-- `S24-029` · Dashboard implementation. Source line 2457. Acceptance evidence for dashboard implementation still requires individual review.
-- `S24-030` · Research figures. Source line 2458. Acceptance evidence for research figures still requires individual review.
-- `S24-031` · Public analytical data. Source line 2459. Acceptance evidence for public analytical data still requires individual review.
-- `S24-032` · Literature metadata. Source line 2460. Acceptance evidence for literature metadata still requires individual review.
-- `S24-033` · Research reports. Source line 2461. Acceptance evidence for research reports still requires individual review.
-- `S24-034` · Research paper source. Source line 2462. Acceptance evidence for research paper source still requires individual review.
-- `S24-035` · Full research PDF. Source line 2463. Acceptance evidence for full research pdf still requires individual review.
-- `S24-036` · Technical appendix. Source line 2464. Acceptance evidence for technical appendix still requires individual review.
-- `S24-037` · Reproduction manifests. Source line 2465. Acceptance evidence for reproduction manifests still requires individual review.
-- `S24-038` · Documentation. Source line 2466. Acceptance evidence for documentation still requires individual review.
-- `S24-039` · Gate evidence. Source line 2467. Acceptance evidence for gate evidence still requires individual review.
 - `S00-036` · Independently reconcile original G36 engineering gate Source line 2343. Verification applies to the final published commit and is recorded in a separate post-push receipt to avoid a self-referential revision.
 
-## G38 · 17 open
+## G38 · 5 open
 
 - `S26-002` · 38 genuinely verified engineering gates. Source line 2691. G35 is still open. An external audit receipt is also required for the pushed revision.
 - `S26-003` · All 12 previous open gates resolved. Source line 2692. Acceptance evidence for all 12 previous open gates resolved still requires individual review.
 - `S26-004` · All executable Phase 10E requirements completed. Source line 2693. The current machine-readable worklist still contains genuine obligations lacking individual acceptance evidence.
-- `S26-005` · All original evidence preserved. Source line 2694. Acceptance evidence for all original evidence preserved still requires individual review.
-- `S26-006` · Complete mathematical validation. Source line 2695. Acceptance evidence for complete mathematical validation still requires individual review.
-- `S26-007` · Complete supported statistical sensitivity analysis. Source line 2696. Acceptance evidence for complete supported statistical sensitivity analysis still requires individual review.
-- `S26-008` · Complete research dashboard. Source line 2697. Acceptance evidence for complete research dashboard still requires individual review.
-- `S26-009` · Complete research figure atlas. Source line 2698. Acceptance evidence for complete research figure atlas still requires individual review.
-- `S26-010` · Complete accessible literature review. Source line 2699. Acceptance evidence for complete accessible literature review still requires individual review.
-- `S26-011` · Complete historical reconciliation. Source line 2700. Acceptance evidence for complete historical reconciliation still requires individual review.
-- `S26-012` · Full academic research paper. Source line 2701. Acceptance evidence for full academic research paper still requires individual review.
-- `S26-013` · Technical appendix. Source line 2702. Acceptance evidence for technical appendix still requires individual review.
-- `S26-014` · Reproducible analytical package. Source line 2703. Acceptance evidence for reproducible analytical package still requires individual review.
 - `S26-015` · Verified GitHub synchronization. Source line 2704. Verification applies to the final published commit and is recorded in a separate post-push receipt to avoid a self-referential revision.
 - `S26-016` · An honest scientific verdict. Source line 2705. Acceptance evidence for an honest scientific verdict still requires individual review.
-- `S26-017` · Zero additional autonomous-agent inference. Source line 2706. Acceptance evidence for zero additional autonomous-agent inference still requires individual review.
-- `S26-018` · Phase 11 unstarted. Source line 2707. Acceptance evidence for phase 11 unstarted still requires individual review.
