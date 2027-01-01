@@ -189,3 +189,39 @@ def review(row, attach):
             accept(file,[f"records/{index}"],lambda r:phrase in r["relationships"] and r["review_section"] and r["official_url"],
                    "Inspect the specific prior study, its reviewed section and its methodological relationship to Phase 10E",
                    "experiments/phase10e/closure_fields.py")
+    if section==18 and item==84:
+        from experiments.phase10e.final_gates import document_verified
+        article=(ROOT/"paper-v3/paper-source/article.md").read_text()
+        if document_verified(ROOT) and "Removing SmolLM2 Dungeon leaves an interval spanning zero" in article:
+            fields=["scenarios/exclude_SmolLM2_dungeon/paired/brier/decision_ci",
+                    "scenarios/original/paired/brier/decision_ci"]
+            accept("convergence/scenario-results.json",fields,lambda excluded,overall:excluded[0]<=0<=excluded[1] and overall[0]>0,
+                   "Compare the two corrected layout-bootstrap intervals to the publication's interpretation",
+                   "experiments/phase10e/convergence_validation.py")
+    if section==18 and item in (7,40,41,85):
+        from experiments.phase10e.final_gates import document_verified
+        article=ROOT/"paper-v3/paper-source/article.md"
+        phrases={7:"Do repeated actions after an objective becomes unreachable",
+                 40:"Training-only estimation precedes all held-out calibration diagnostics.",
+                 41:"positive-family deletions",85:"the equal-layout interval spans zero"}
+        lines=article.read_text().splitlines()
+        match=next((line for line in lines if phrases[item] in line),None)
+        if match and document_verified(ROOT):
+            if item==40:
+                path="convergence/prediction/principal.json"
+                fields=["scores/B8/calibration_deciles","events"]
+                test=lambda deciles,events:len(deciles)==10 and sum(d["events"] for d in deciles)==events
+            elif item==41:
+                path="convergence/validation.json"
+                fields=["scenarios","sensitivity_fits"]
+                test=lambda scenarios,fits:scenarios==121 and fits==960
+            elif item==85:
+                path="convergence/scenario-results.json"
+                fields=["scenarios/after_5/paired/brier/family_ci","scenarios/after_10/paired/brier/decision_ci"]
+                test=lambda a,b:a[0]<=0<=a[1] and b[0]<=0<=b[1]
+            else:
+                path="paper-v3/publication.json"
+                fields=["documents/article/source_sha256"]
+                test=lambda sha:sha==digest(article)
+            accept(path,fields,test,"Review this manuscript passage against its current evidence: "+phrases[item],
+                   "experiments/phase10e/closure_fields.py")

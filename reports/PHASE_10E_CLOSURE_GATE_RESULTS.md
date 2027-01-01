@@ -38,7 +38,7 @@ The open rows identify work outstanding within the engineering and review scope.
 | G32 | Final paper and appendix visually validated | VERIFIED | Verified citations, current analytical claim sources and page-specific visual records for the paper, appendix and summary. |
 | G33 | Historical reconciliation | VERIFIED | Artifact content reconciled |
 | G34 | Manual execution and data-access guide | VERIFIED | Commands and local evidence requirements documented. |
-| G35 | Clause-level requirements | OPEN | 690 verified requirements, 509 open entries, 61 context or duplicate entries. all engineering requirements have checked acceptance evidence: Coverage or numerical acceptance criterion did not match |
+| G35 | Clause-level requirements | OPEN | 691 verified requirements, 508 open entries, 61 context or duplicate entries. all engineering requirements have checked acceptance evidence: Coverage or numerical acceptance criterion did not match |
 | G36 | Current remote synchronization | OPEN | Local and authorized origin main commit IDs match the current checked-out revision. |
 | G37 | Experimental workers idle | VERIFIED | Live launchd and process enumeration. |
 | G38 | Phase 11 unstarted | VERIFIED | Checked grant lineage, experimental journals and Phase 11 output path inventory. |

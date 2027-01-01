@@ -266,15 +266,14 @@ def reconcile_outputs(row, proof):
                        "reports/PHASE_10E_FINAL_HISTORICAL_RECONCILIATION.md","Historical source and correction comparison",
                        f"The crosswalk records {key} for every {group} entry.")
     if section==18:
-        artifact=ROOT/"paper-v2/section-review.json"
-        review=read(artifact)
-        paper=ROOT/"paper-v2/Sisyphus-AI-Phase-10E-Research-Paper.pdf"
-        article=ROOT/"paper-v2/paper-source/assembled-article.md"
-        entry=review["clauses"].get(str(item))
-        if entry and review["assembled_sha256"]==digest(article) and review["paper_sha256"]==digest(paper):
-            if article.read_text().splitlines()[entry["assembled_line"]-1]==entry["paragraph"]:
-                attach(row,artifact,[f"clauses/{item}"],entry["assembled_line"],
-                       "experiments/phase10e/completion_paper.py","Manuscript section and source-bound rendered-page inspection",
+        from experiments.phase10e.final_gates import document_verified
+        article=ROOT/"paper-v3/paper-source/article.md"
+        lookup=ROOT/"paper-v3/retained-section-review.json"
+        if lookup.is_file():
+            entry=read(lookup)["clauses"].get(str(item))
+            if entry and article.read_text().splitlines()[entry["line"]-1]==entry["paragraph"] and document_verified(ROOT):
+                attach(row,lookup,[f"clauses/{item}"],entry["line"],
+                       "experiments/phase10e/completion_paper.py","Match the reviewed paragraph to the current, visually reviewed article",
                        entry["assessment"])
     if section==21:
         artifact=ROOT/"validation/test-executions.json"
@@ -492,9 +491,8 @@ def adjudicate():
                 attach(row,clean,[f"stages/{stage}"],current["working"],"experiments/phase10e/completion.py",
                        "make phase10e-closure-reproduce","The current working and clean stage independently executed and agree exactly.")
         if section==18 and 73<=item<=87:
-            paper=ROOT/"paper-v2/paper-validation.json"
-            paper_record=read(paper)
-            article=(ROOT/"paper-v2/paper-source/assembled-article.md").read_text()
+            from experiments.phase10e.final_gates import document_verified
+            article=(ROOT/"paper-v3/paper-source/article.md").read_text()
             indicators={
                 73:("3,780", "verify/result.json", "validated",3780,0),
                 74:("143,120", "verify/result.json", "calls",143120,0),
@@ -510,21 +508,22 @@ def adjudicate():
                 85:("after decision five","sensitivity/result.json","scenarios/after_5/paired/brier/decision",0,5e-7),
                 87:("no departure discordances","feedback/result.json","landmark_effects/F2/leave/decision",0,0),
             }
-            if item in indicators and paper_record["visual_status"]=="REVIEWED":
+            if item in indicators and item not in (84,85) and document_verified(ROOT):
                 anchor,name,field,expected,tolerance=indicators[item]
                 source_path=ROOT/name
                 actual=select(read(source_path),field)
                 if anchor in article and abs(actual-expected)<=tolerance:
                     attach(row,source_path,[field],actual,"experiments/phase10e/completion_paper.py",
-                           "Reviewed v2 article and its analytical claim record",
+                           "Reviewed v3 article and its analytical claim record",
                            f"The article claim and the named field agree within absolute tolerance {tolerance}.")
         if section==18 and item in (98,99,101,102,103,104,105,106,107,113,114,115):
-            paper=ROOT/"paper-v2/paper-validation.json"
+            from experiments.phase10e.final_gates import document_verified
+            paper=ROOT/"paper-v3/visual-review.json"
             evidence=read(paper)
-            if evidence["visual_status"]=="REVIEWED" and evidence["page_inspections"]:
-                attach(row,paper,["page_inspections","main_sha256","appendix_sha256"],evidence["main_pages"],
-                       "experiments/phase10e/completion_paper.py","Poppler full-page render and per-page review",
-                       "Final page-specific visual proof is bound to the published PDF hashes.")
+            if document_verified(ROOT):
+                attach(row,paper,["documents","method","observations"],sum(len(d["pages"]) for d in evidence["documents"].values()),
+                       "experiments/phase10e/final_gates.py","PDFKit page rasterization and complete visual review",
+                       "Render counts and visually reviewed page bounds are bound to all three published PDF hashes.")
         if row["status"]=="OPEN":
             reconcile_outputs(row,proof)
         if row["status"]=="OPEN":

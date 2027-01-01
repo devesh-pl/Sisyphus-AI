@@ -259,7 +259,7 @@ Every original identifier is retained. This view lists the exact open obligation
 - `S19-011` · Transfer limitations. Source line 2170. Acceptance evidence for transfer limitations still requires individual review.
 - `S19-012` · Independent confirmation requirements. Source line 2171. Acceptance evidence for independent confirmation requirements still requires individual review.
 
-## G31 · 149 open
+## G31 · 148 open
 
 - `S17-062` · Objective. Source line 1812. Acceptance evidence for objective still requires individual review.
 - `S17-063` · Research question. Source line 1813. Acceptance evidence for research question still requires individual review.
@@ -314,7 +314,6 @@ Every original identifier is retained. This view lists the exact open obligation
 - `S18-071` · Prior-work comparison. Source line 2037. Acceptance evidence for prior-work comparison still requires individual review.
 - `S18-072` · Research limitations. Source line 2038. Acceptance evidence for research limitations still requires individual review.
 - `S18-077` · 47 of those departures from SmolLM2 Dungeon. Source line 2047. Acceptance evidence for 47 of those departures from smollm2 dungeon still requires individual review.
-- `S18-084` · Loss of predictive improvement after dominant-group exclusion. Source line 2054. Acceptance evidence for loss of predictive improvement after dominant-group exclusion still requires individual review.
 - `S18-086` · Feedback uncertainty. Source line 2056. Acceptance evidence for feedback uncertainty still requires individual review.
 - `S18-088` · Limitations of independent sample size. Source line 2058. Acceptance evidence for limitations of independent sample size still requires individual review.
 - `S18-089` · Proven cybersecurity effectiveness. Source line 2073. Acceptance evidence for proven cybersecurity effectiveness still requires individual review.
