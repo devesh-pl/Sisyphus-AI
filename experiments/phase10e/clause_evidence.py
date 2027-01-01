@@ -81,7 +81,10 @@ def register_errors(root, rows, expected=None):
                     or target.get("original_requirement")!=row.get("original_requirement")
                     or target.get("source_section")!=row.get("source_section")):
                 errors.append(f"{identifier} has an unsupported or circular duplicate")
-        elif status=="VERIFIED":
+        elif status in ("VERIFIED","AUTHORIZED_DEFERRAL"):
+            if status=="AUTHORIZED_DEFERRAL" and (identifier!="S18-002" or row.get("required_artifact")!="requirements/authorship-decision.json"
+                    or not row.get("remaining_limitation")):
+                errors.append(f"{identifier} has no applicable authorship deferral")
             try:
                 artifact = (root/row["required_artifact"]).resolve()
                 implementation = (REPO/row["implementation_reference"]).resolve()

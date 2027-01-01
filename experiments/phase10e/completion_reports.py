@@ -201,15 +201,15 @@ def generate():
                            supporting_report=name,supporting_report_sha256=digest(path) if text else None,
                            supporting_report_full_claim_review=topic in reconciled,
                            remaining=None if status=="VERIFIED" else "See the claim acceptance and link checks."))
-    pdf=read(ROOT/"paper-v2/paper-validation.json")
+    pdf=read(ROOT/"paper-v3/publication.json")["documents"]
     source_path.write_text(
         "# Phase 10E current evidence by report topic\n\nEach section contains the checked claims and limits for one requested topic. "
         "The linked reports supply detailed methods and historical context.\n\n"
         +"\n\n".join(sections)+"\n")
     for row in mapped:
         row["sha256"]=digest(source_path)
-    write(ROOT/"reports/coverage.json",dict(reports=mapped,paper_pages=pdf["main_pages"],
-         appendix_pages=pdf["appendix_pages"],broken_links=broken,supporting_report_link_notes=source_notes))
+    write(ROOT/"reports/coverage.json",dict(reports=mapped,paper_pages=pdf["article"]["pages"],
+         appendix_pages=pdf["appendix"]["pages"],broken_links=broken,supporting_report_link_notes=source_notes))
 
 
 

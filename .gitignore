@@ -85,3 +85,12 @@ outputs/phase-10e/final/completion/sensitivity/checkpoints/
 
 # Local traceability export lock
 /outputs/phase-10e/final/completion/requirements/.export.lock
+
+# Local independent refits, per-session predictions and full immutable inventories.
+/outputs/phase-10e/final/completion/convergence/checkpoints/
+/outputs/phase-10e/final/completion/convergence/clean/
+/outputs/phase-10e/final/completion/convergence/prediction/*.json.gz
+/outputs/phase-10e/final/completion/convergence/before.json
+/outputs/phase-10e/final/completion/convergence/after.json
+/outputs/phase-10e/final/completion/convergence/logs/*.log
+/outputs/phase-10e/final/completion/convergence/logs/

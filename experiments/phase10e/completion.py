@@ -14,6 +14,12 @@ from experiments.phase10e.store import resource_reason, resource_snapshot
 ROOT = FINAL / "completion"
 
 
+def active_grant(root):
+    """Select the explicitly issued grant for the working namespace."""
+    path = root/"authorization-v3.json"
+    return path if path.is_file() else root/"authorization-v2.json"
+
+
 def budget():
     prior=ROOT/"authorization-v1.json"
     old=read(prior)
@@ -25,6 +31,15 @@ def budget():
             or grant["start"]<old["deadline"] or grant["storage_ceiling"]!=12000000000
             or grant["minimum_free"]!=8000000000):
         raise ValueError("Offline grant lineage, scope or duration changed")
+    if (ROOT/"authorization-v3.json").exists():
+        current = read(ROOT/"authorization-v3.json")
+        if (current["previous"] != digest(ROOT/"authorization-v2.json")
+                or current["start"] < grant["deadline"]
+                or current["deadline"] - current["start"] != 36000
+                or current["inference"] is not False
+                or any(current[k] != grant[k] for k in ("scope","minimum_free","storage_ceiling"))):
+            raise ValueError("Invalid third offline authorization")
+        grant = current
     if (ROOT/"pause.json").exists():
         raise InterruptedError("Offline pause requested")
     if not grant["start"]<=time.time()<grant["deadline"] or resource_reason(resource_snapshot()):
@@ -92,7 +107,7 @@ def run(stages, clean=False):
         "feedback":lambda _: completion_analysis.feedback(),
     }
     budget()
-    grant_start = read(ROOT/"authorization-v2.json")["start"]
+    grant_start = read(active_grant(ROOT))["start"]
     with (ROOT/"worker.lock").open("a") as lock:
         fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
         before=audit()

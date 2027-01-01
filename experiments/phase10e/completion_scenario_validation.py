@@ -3,13 +3,14 @@ from collections import defaultdict
 import math
 
 from experiments.phase10e.closeout_verify import CLOSE, read, write
-from experiments.phase10e.completion import ROOT, budget
+from experiments.phase10e.completion import ROOT
+from experiments.phase10e.closure_window import check
 from experiments.phase10e.design import digest
 from experiments.phase10e.store import read_evidence
 
 
 def validate():
-    budget()
+    check()
     path=ROOT/"sensitivity/result.json"
     report=read(path)
     historical=read(ROOT/"v1-archive/sensitivity.json")["scenarios"]

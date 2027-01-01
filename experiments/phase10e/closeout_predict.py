@@ -64,7 +64,7 @@ def loss(y,p):
     return (p-y)**2,-y*np.log(p)-(1-y)*np.log1p(-p)
 
 
-def evaluate(name,train,test,h,tags,deadline=None):
+def evaluate(name,train,test,h,tags,deadline=None, estimator=None):
     ys=[CAUSES.index(label(r["episode"],r["features"]["decision"],h)) for r in train]
     target=np.array([label(r["episode"],r["features"]["decision"],h)=="leave" for r in test],dtype=int)
     groups={r["episode"]["family"] for r in train}
@@ -90,8 +90,16 @@ def evaluate(name,train,test,h,tags,deadline=None):
         else:
             def feature(r):
                 return encode(r,b,vocab,omit)
-            f=fit([feature(r) for r in train],ys,len(CAUSES))
-            p=f([feature(r) for r in test])[:,1]
+            features=[feature(r) for r in train]
+            held_features=[feature(r) for r in test]
+            if estimator is None:
+                f=fit(features,ys,len(CAUSES))
+                p=f(held_features)[:,1]
+            else:
+                p,diagnostic=estimator(np.asarray(features,float),np.asarray(ys),np.asarray(held_features,float),.03,1)
+                if not diagnostic["converged"]:
+                    raise ValueError(f"Unconverged baseline {name}/{tag}")
+                out.setdefault("fit_diagnostics",{})[tag]=diagnostic
         out["scores"][tag]=score(target,p)
         for rec,prob in zip(records,p):
             rec[tag]=float(prob)
@@ -113,7 +121,8 @@ def uncertainty(rows):
     return result
 
 
-def run(force=False):
+def run(force=False, *, destination=None, estimator=None, deadline=None, guard=lambda: None):
+    destination = PRED if destination is None else destination
     data=samples()
     families=sorted(r["layout_family_id"] for r in read(OUT/"manifests/layouts.json") if r["partition"]=="primary")
     idx={k:i for i,k in enumerate(families)}
@@ -151,20 +160,22 @@ def run(force=False):
         te=[r for r in engaged if idx[r["episode"]["family"]]%4==i]
         selected.append(("engaged",1,"ablation-"+str(i),tr,te,[(f"omit_{k}",8,k) for k in (*HISTORY,"interaction","model","game","budget")]))
     for risk,h,name,tr,te,tags in selected:
-        path=PRED/f"{risk}-{h}-{name}.json.gz"
+        guard()
+        path=destination/f"{risk}-{h}-{name}.json.gz"
         if path.exists() and not force:
             continue
-        summary,records=evaluate(name,tr,te,h,tags)
+        summary,records=evaluate(name,tr,te,h,tags,deadline,estimator)
         final_file(path,dict(summary=summary,records=records))
         if name=="layout-3" and h==1 and risk=="engaged":
-            summarize()
-    summarize()
+            summarize(destination)
+    summarize(destination)
 
 
-def summarize():
+def summarize(destination=None):
+    destination=PRED if destination is None else destination
     rows=[]
     for i in range(4):
-        rows+=read_evidence(PRED/f"engaged-1-layout-{i}.json.gz")["records"]
+        rows+=read_evidence(destination/f"engaged-1-layout-{i}.json.gz")["records"]
     y=np.array([r["y"] for r in rows])
     metrics={}
     for b in range(9):
@@ -178,13 +189,13 @@ def summarize():
         for val in sorted({r[field] for r in rows}):
             rr=[r for r in rows if r[field]==val]
             by_group[field+"/"+val]=uncertainty(rr)
-    write(PRED/"principal.json",dict(n=len(y),events=int(y.sum()),prevalence=float(y.mean()),scores=metrics,
+    write(destination/"principal.json",dict(n=len(y),events=int(y.sum()),prevalence=float(y.mean()),scores=metrics,
          uncertainty=uncertainty(rows),by_group=by_group,bootstrap_draws=10000,seed=SEED,B9="UNIDENTIFIABLE_SINGLE_INTERFACE"))
     others={}
-    for path in sorted(PRED.glob("*.json.gz")):
+    for path in sorted(destination.glob("*.json.gz")):
         val=read_evidence(path)
         others[path.stem]=val["summary"]
-    write(PRED/"folds.json",others)
+    write(destination/"folds.json",others)
 
 
 if __name__=="__main__":

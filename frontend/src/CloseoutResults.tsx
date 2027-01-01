@@ -25,7 +25,7 @@ type Findings={
   landmarks:{states:Record<string,number>}|null,
   figures:Figure[]|null,splits:string[],
 };
-type Decision={requests:Record<string,unknown>[],terminal:{cause:string,decision:number}|null,public:unknown,accepted:string,evaluator:unknown,predictions:Record<string,number>|null,branches:{landmark:number,arm:string,action:string,observation:unknown}[]};
+type Decision={details:Record<string,unknown>,requests:Record<string,unknown>[],terminal:{cause:string,decision:number}|null,public:unknown,accepted:string,evaluator:unknown,predictions:Record<string,number>|null,branches:{landmark:number,arm:string,action:string,observation:unknown}[]};
 
 export function CloseoutResults(){
   const {data}=useRead<Findings>(api);
@@ -73,6 +73,8 @@ export function CloseoutResults(){
       {query&&!decision&&<p>Decision unavailable</p>}
       {decision&&<><p>Accepted action {decision.accepted}</p>
         {decision.terminal&&<p>Recorded episode ended at decision {decision.terminal.decision} · {decision.terminal.cause}</p>}
+        <details><summary>Session, budget and intervention details</summary><dl>{Object.entries(decision.details).map(([k,v])=>
+          <div key={k}><dt>{k.replaceAll("_"," ")}</dt><dd>{v==null?"Unavailable":typeof v==="object"?JSON.stringify(v):String(v)}</dd></div>)}</dl></details>
         <details><summary>Request timing, tokens and feedback</summary><pre style={{whiteSpace:"pre-wrap"}}>{JSON.stringify(decision.requests,null,2)}</pre></details>
         <details><summary>Model-visible request</summary><pre style={{whiteSpace:"pre-wrap"}}>{JSON.stringify(decision.public,null,2)}</pre></details>
         <details><summary>Evaluator-only solver record</summary><pre style={{whiteSpace:"pre-wrap"}}>{JSON.stringify(decision.evaluator,null,2)}</pre></details>

@@ -1,0 +1,6 @@
+category,count
+negative → negative,11
+negative → positive,7
+positive → negative,1
+positive → positive,101
+zero → zero,1

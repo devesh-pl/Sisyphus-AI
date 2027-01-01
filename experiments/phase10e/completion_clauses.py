@@ -528,6 +528,9 @@ def adjudicate():
         if row["status"]=="OPEN":
             reconcile_outputs(row,proof)
         if row["status"]=="OPEN":
+            from experiments.phase10e.closure_fields import review
+            review(row,attach)
+        if row["status"]=="OPEN":
             row["remaining_limitation"]=f"Acceptance evidence for {original.rstrip('.').lower()} still requires individual review."
             row["validation_result"]="No individually justified acceptance result recorded"
             row["required_corrective_action"]=f"Locate and validate clause-specific evidence for {original}"

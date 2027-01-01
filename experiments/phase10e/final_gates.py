@@ -9,7 +9,7 @@ import sys
 import xml.etree.ElementTree as ET
 
 from experiments.phase10e.completion_gates import CHECKS, validate
-from experiments.phase10e.completion import ROOT as COMPLETION, STAGES, fresh, stage_sources
+from experiments.phase10e.completion import ROOT as COMPLETION, STAGES, fresh, stage_sources, active_grant
 
 from experiments.phase10e.closeout_verify import CLOSE, read, write
 from experiments.phase10e.design import ROOT, digest
@@ -21,7 +21,7 @@ def reproduction_verified(root):
     try:
         lineage = digest(FINAL/"audit/input.json")
         details = read(root/"reproduction-detail.json")
-        grant = read(root/"authorization-v2.json")
+        grant = read(active_grant(root))
         if details["lineage"] != lineage or details["tolerance"] != 0 or set(details["stages"]) != set(STAGES):
             return False
         for stage in STAGES:
@@ -46,6 +46,24 @@ def reproduction_verified(root):
 
 def document_verified(root):
     """Check all three PDFs against the rendered-page record and source metadata."""
+    if (root/"paper-v3").is_dir():
+        folder=root/"paper-v3"
+        try:
+            published=read(folder/"publication.json")
+            pages=read(folder/"visual-review.json")["documents"]
+            claims=read(folder/"claims-to-evidence.json")
+            for doc,title in (("article","Research-Paper"),("appendix","Technical-Appendix"),("executive-summary","Executive-Summary")):
+                pdf=folder/f"Sisyphus-AI-Phase-10E-{title}.pdf"
+                entry=published["documents"][doc]
+                record=pages[pdf.name]
+                if (digest(pdf)!=record["sha256"] or entry["sha256"]!=record["sha256"]
+                        or digest(folder/"paper-source"/(doc+".md"))!=entry["source_sha256"]
+                        or [r["page"] for r in record["pages"]]!=list(range(1,entry["pages"]+1))
+                        or not all(r["bounds"] and len(r["render_sha256"])==64 for r in record["pages"])):
+                    return False
+            return all(digest(root/r["artifact"])==r["sha256"] for r in claims.values())
+        except (ValueError,OSError,KeyError,TypeError):
+            return False
     folder=root/"paper-v2"
     try:
         proof=read(folder/"paper-validation.json")
@@ -172,7 +190,7 @@ def run():
     gate(30,"Originality comparison updated",len({r["url"] for r in lit})>=30 and all(r.get("section") and r.get("comparison") for r in lit),
          "completion/literature/review.json","Primary source URLs, reviewed sections and independent comparison fields.")
     gate(32,"Final paper and appendix visually validated",document_verified(COMPLETION),
-         "completion/paper-v2/paper-validation.json","Verified citations, current analytical claim sources and page-specific visual records for the paper, appendix and summary.")
+         "completion/paper-v3/visual-review.json","Verified citations, current analytical claim sources and page-specific visual records for the paper, appendix and summary.")
     gate(34,"Manual execution and data-access guide",manual_verified(ROOT/"reports/PHASE_10E_FINAL_MANUAL_EXECUTION_GUIDE.md"),
          "reports/PHASE_10E_FINAL_MANUAL_EXECUTION_GUIDE.md","Commands and local evidence requirements documented.")
     gate(36,"Current remote synchronization",synchronization(),
@@ -204,7 +222,7 @@ def run():
     validation=dict(python=int(py.get("tests")) if py is not None else None,chrome=browser,
                     tested_views=len(browser_report.get("tested_views",[])))
     write(output/"validation/suites.json",validation)
-    write(output/"final-gates.json",dict(namespace="completion-v2",authorization_sha256=digest(COMPLETION/"authorization-v2.json"),verdict="ENGINEERING_COMPLETE" if all(g["passed"] for g in gates.values()) else "ENGINEERING_INCOMPLETE",gates=gates))
+    write(output/"final-gates.json",dict(namespace="completion-v2",authorization_sha256=digest(active_grant(COMPLETION)),verdict="ENGINEERING_COMPLETE" if all(g["passed"] for g in gates.values()) else "ENGINEERING_INCOMPLETE",gates=gates))
     register=[]
     for k,g in gates.items():
         register.append(dict(id=k,source="Phase 10E Final, §31",original_requirement=g["requirement"],
@@ -258,7 +276,7 @@ def current_gate_record(root):
     """Only surface the definitive namespace when all gate records are current."""
     saved=read(root/"final-gates.json")
     if (saved.get("namespace")!="completion-v2" or
-            saved.get("authorization_sha256")!=digest(root/"authorization-v2.json") or
+            saved.get("authorization_sha256")!=digest(active_grant(root)) or
             set(saved.get("gates",{}))!={f"G{i:02d}" for i in range(1,39)} or
             any(g.get("validator_sha256")!=digest(Path(__file__)) for g in saved["gates"].values())):
         raise ValueError("Current Phase 10E gate validation is pending")

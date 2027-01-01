@@ -39,7 +39,7 @@ def prefix_rows():
     return rows
 
 
-def fitted(X,y,Z,penalty,pos):
+def fitted(X,y,Z,penalty,pos, *, diagnostic=False):
     """Fixed-step ridge softmax; weighted posterior corrected to original class prior."""
     mu=X.mean(axis=0);sd=X.std(axis=0);sd[sd==0]=1
     X=np.c_[np.ones(len(X)),np.clip((X-mu)/sd,-6,6)]
@@ -54,10 +54,17 @@ def fitted(X,y,Z,penalty,pos):
         gradient=X.T@((probabilities(X@beta)-target)*w[:,None])/len(X)
         gradient[1:]+=penalty*beta[1:]
         beta-=gradient/lipschitz
-    return probabilities(Z@beta-np.log(weights))[:,1],float(np.max(np.abs(gradient)))
+    prediction=probabilities(Z@beta-np.log(weights))[:,1]
+    previous_norm=float(np.max(np.abs(gradient)))
+    if diagnostic:
+        from experiments.phase10e.convergence_fit import objective
+        value, final_gradient = objective(beta, X, y, w, penalty)
+        return prediction, dict(final_objective=value, pre_update_gradient_linf=previous_norm,
+                                final_gradient_linf=float(np.max(np.abs(final_gradient))))
+    return prediction, previous_norm
 
 
-def run(dest, guard, sources):
+def run(dest, guard, sources, *, estimator=None):
     data=prefix_rows()
     if len(data)!=20039 or sum(r["y"]==1 for r in data)!=66:
         raise ValueError("Engaged primary prediction risk set changed")
@@ -169,7 +176,7 @@ def run(dest, guard, sources):
             if control=="label":
                 for fam in set(fy):
                     inds=np.flatnonzero(fy==fam);y[inds]=np.roll(y[inds],max(1,len(inds)//3))
-            yh=[];grad=[]
+            yh=[];grad=[];diagnostics=[]
             for b in (7,8):
                 X=np.array([vector(r,b) for r,_ in train],float)
                 Z=np.array([vector(r,b) for r,_ in test],float)
@@ -181,12 +188,22 @@ def run(dest, guard, sources):
                             inds=np.flatnonzero(fy==fam)
                             X[inds,-width:]=np.roll(X[inds,-width:],max(1,len(inds)//3),axis=0)
                     else:X[:,-width:]=X[rng.permutation(len(X)),-width:]
-                pp,g=fitted(X,y,Z,opt.get("penalty",.03),pos) if control!="null" else (np.repeat(np.mean(y==1),len(Z)),0.)
+                if estimator and control != "null":
+                    pp, diag = estimator(X,y,Z,opt.get("penalty",.03),pos)
+                    diagnostics.append(dict(diag, fit_id=f"{name}/{i}/B{b}", scenario=name, fold=i, baseline=b))
+                    g = diag["final_gradient_linf"]
+                    if not diag["converged"]:
+                        write(dest/"failed-fit.json", diagnostics[-1])
+                        raise ArithmeticError(f"Unconverged fit: {name}/{i}/B{b}")
+                else:
+                    pp,g=fitted(X,y,Z,opt.get("penalty",.03),pos) if control!="null" else (np.repeat(np.mean(y==1),len(Z)),0.)
                 yh.append(pp);grad.append(g)
             fold_results.append(dict(status="executed",fold=i,train=len(train),test=len(test),positives=int(sum(target)),
                  train_positives=int(sum(y==1)), train_families=len(set(fy)),test_families=len({r["episode"]["family"] for r,_ in test}),
                  B7=score(target.tolist(),yh[0].tolist()),B8=score(target.tolist(),yh[1].tolist()),
                  final_gradient_linf=grad))
+            if estimator:
+                fold_results[-1]["fit_diagnostics"] = diagnostics
             predictions.extend(dict(id=r["episode"]["session_id"],family=r["episode"]["family"],y=int(y0),B7=float(p7),B8=float(p8))
                                for (r,_),y0,p7,p8 in zip(test,target,*yh))
         result=dict(schema=2,lineage=lineage,version=version,settings=opt,folds=fold_results,n=len(predictions),events=sum(r["y"] for r in predictions),
@@ -197,7 +214,7 @@ def run(dest, guard, sources):
             result["relative_brier_gain"] = result["paired"]["brier"]["decision"]/result["B7"]["brier"] if result["B7"]["brier"] else None
         write(part,result);output[name]=result
     original=output["original"]["paired"]["brier"]["decision"]
-    if abs(original-7.570072368796079e-05)>1e-12:
+    if estimator is None and abs(original-7.570072368796079e-05)>1e-12:
         raise ValueError("Original B7/B8 estimate changed")
     scores=[]
     for i in range(4):
@@ -213,7 +230,7 @@ def run(dest, guard, sources):
             for r,v in zip(scores,dif):
                 d[(r["model"],r["game"]) if key=="model_game" else r[key]].append(v)
             delta[metrics][key]=float(np.mean([np.mean(v) for v in d.values()]))
-    return dict(scenarios=output,weighting=delta,bootstrap_draws=10000,optimizer="450 steps, report final gradient norm",
+    return dict(scenarios=output,**({"weighting":delta} if estimator is None else {"archived_fixed_prediction_weighting":delta}),bootstrap_draws=10000,optimizer="450 steps, report final gradient norm" if estimator is None else "BFGS, active causes",
                 influence_rule="All event-positive layout families independently deleted and refitted. The five largest absolute fixed-prediction effects are labeled as influential.",
                 influence_families=ranked[:5],positive_family_count=len(ranked),
                 influence_inventory=[dict(rank=i, family=f, fixed_effect=effects[f],

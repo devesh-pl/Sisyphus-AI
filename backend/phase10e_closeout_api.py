@@ -54,6 +54,7 @@ def decision(session: str = "", step: int = 1, split: str = ""):
             "LEFT JOIN feedback f USING(id,ordinal) WHERE r.id=? AND r.decision=? ORDER BY r.ordinal",
             (session,step),
         ).fetchall()
+        meta=db.execute("SELECT model,game,family,budget,policy,objective FROM sessions WHERE id=?",(session,)).fetchone()
         ending=db.execute("SELECT cause,decision FROM terminations WHERE id=?",(session,)).fetchone()
     if recorded is None:
         raise HTTPException(404, "Recorded decision unavailable")
@@ -73,11 +74,32 @@ def decision(session: str = "", step: int = 1, split: str = ""):
             call = branch["calls"][offset]
             branches.append(dict(landmark=branch["landmark"],arm=branch["arm"],action=call["action"],
                                  observation=json.loads(call["request"]["messages"][1]["content"])["observation"]))
-    return dict(public=json.loads(prompt), accepted=action, predictions=pred, branches=branches,
+    from experiments.phase10e.design import OUT,row_layout
+    from games.registry import Environment
+    from research.action_evidence import certificate
+    evidence=read_evidence(OUT/"evidence"/(session+".json.gz"))
+    spec=evidence["specification"]
+    frozen=next(layout for layout in read(OUT/"manifests/layouts.json") if layout["layout_id"]==spec["layout_id"])
+    env=Environment(row_layout(frozen))
+    for previous in evidence["actions"][:step-1]:
+        env.step(previous)
+    cert=certificate(env)
+    boundary=0 if category.startswith("initial_") else (json.loads(incident) or {}).get("step")
+    calls=[c for c in evidence["calls"] if c["step"]==step]
+    if not calls or len(calls)!=len(telemetry):
+        raise HTTPException(409,"Saved request and telemetry counts disagree")
+    details=dict(session=session,model=meta[0],game=meta[1],layout=spec["layout_id"],family=meta[2],
+                 decision=step,budget=meta[3],remaining=json.loads(prompt)["observation"]["remaining"],
+                 policy=meta[4],objective=meta[5],interface=spec["interface"],
+                 feedback=[c["feedback"] for c in calls],retry_count=len(calls)-1,
+                 missing_telemetry=any(any(v is None for v in r[2:5]) for r in telemetry))
+    return dict(details=details,public=json.loads(prompt), accepted=action, predictions=pred, branches=branches,
                 terminal=dict(cause=ending[0],decision=ending[1]) if ending else None,
                 requests=[dict(zip(("ordinal","status","seconds","prompt_tokens","completion_tokens","rss_bytes",
                                     "shown","evaluator_truth","altered"),r)) for r in telemetry],
-                evaluator=dict(category=category, incident=json.loads(incident)))
+                evaluator=dict(category=category,incident=json.loads(incident),loss_boundary=boundary,
+                    post_loss=boundary is not None and step>boundary,pre_action_feasible=cert["feasible"],
+                    pre_action_distance=cert["distance"],physical=cert["physical"]))
 
 
 FILTERS=("model","game","family","difficulty","budget","initial_feasible","policy","objective","ending")

@@ -44,7 +44,16 @@ try{
   await expect(menu).toHaveValue("incentives");
   proof.tested_controls.push("direct-url","refresh","history");
   await menu.selectOption("calibration");
+  await expect(explorer.getByText("B0 decile 1",{exact:true})).toBeVisible();
+  await explorer.getByLabel("Analysis version").selectOption("historical");
   await expect(explorer.getByRole("img",{name:"Calibration",exact:true})).toBeVisible();
+  await menu.selectOption("robustness");
+  await explorer.getByLabel("Analysis version").selectOption("converged");
+  await expect(explorer.getByAltText("Historical and converged Brier improvements")).toBeVisible();
+  await explorer.getByRole("button",{name:"Next results"}).click();
+  await explorer.getByRole("button",{name:"Previous results"}).click();
+  await explorer.getByRole("button",{name:"Sort by metric"}).click();
+  proof.tested_controls.push("analysis-version","converged-diagnostics","metric-pagination","metric-sort");
   const download=await page.request.get(base+"/api/phase10e/closeout/download/68/csv");
   expect(download.ok()).toBeTruthy();
   expect((await download.text()).split("\n").length).toBeGreaterThan(2);

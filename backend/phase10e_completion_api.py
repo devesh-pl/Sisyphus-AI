@@ -5,6 +5,7 @@ from fastapi.responses import FileResponse
 from experiments.phase10e.closeout_verify import CLOSE, read
 from experiments.phase10e.completion import ROOT
 from experiments.phase10e.final_offline import FINAL
+from experiments.phase10e.design import digest
 
 api=APIRouter(prefix="/api/phase10e/completion")
 
@@ -37,6 +38,14 @@ PUBLIC_EVIDENCE = {
 }
 
 
+for identifier, ext, mime in (("paper","Research-Paper","application/pdf"),("appendix","Technical-Appendix","application/pdf"),
+        ("executive-summary","Executive-Summary","application/pdf")):
+    PUBLIC_EVIDENCE["corrected-"+identifier]=(f"paper-v3/Sisyphus-AI-Phase-10E-{ext}.pdf",mime)
+for chart in ("effects","iterations","directions","coverage","residuals","clauses"):
+    PUBLIC_EVIDENCE["corrected-"+chart]=(f"convergence/figures/{chart}.svg","image/svg+xml")
+PUBLIC_EVIDENCE["convergence-audit"]=("convergence/validation.json","application/json")
+
+
 @api.get("/evidence/{identifier}")
 def evidence(identifier: str):
     """Serve published aggregate artifacts by explicit identifier."""
@@ -55,10 +64,14 @@ def index():
 
 
 @api.get("/{key}")
-def view(key: str):
+def view(key: str, version: str = "historical"):
     item=next((row for row in VIEWS if row[0]==key),None)
     if item is None: raise HTTPException(404,"Research topic does not exist")
     _,title,number=item
+    if version not in ("historical","converged"):
+        raise HTTPException(400,"Unknown analysis version")
+    if version=="converged":
+        return numerical_view(key,title)
     atlas=read(CLOSE/"figures/manifest.json")
     if number is not None:
         figure=next(r for r in atlas if r["id"]==number)
@@ -112,9 +125,50 @@ def view(key: str):
         labels={"paper":"Research paper PDF","appendix":"Technical appendix PDF","executive-summary":"Executive summary PDF",
                 "requirements":"Clause requirements CSV","worklist":"Requirements worklist","report-index":"Report evidence index",
                 "figure-index":"Figure coverage matrix","reproduction":"Clean reproduction manifest"}
+        if (ROOT/"convergence/validation.json").is_file() and (ROOT/"paper-v3/publication.json").is_file():
+            labels.update({"corrected-paper":"Corrected research paper PDF","corrected-appendix":"Corrected appendix PDF",
+                "corrected-executive-summary":"Corrected executive summary PDF","convergence-audit":"Numerical convergence evidence"})
         rows.extend(dict(metric=label,value="Published evidence",link=f"/api/phase10e/completion/evidence/{identifier}")
                     for identifier,label in labels.items())
     else:
         file=ROOT/"integrity.json"
         rows=[dict(metric=k.replace("_"," "),value=v) for k,v in read(file).items() if isinstance(v,(str,int))]
     return dict(title=title,rows=rows,source=str(file.relative_to(FINAL.parent)))
+
+def numerical_view(key,title):
+    """Display numerical outputs only when sealed by the independent comparison."""
+    folder=ROOT/"convergence"
+    receipt=folder/"validation.json"
+    if not receipt.is_file():
+        raise HTTPException(503,"Independent numerical verification pending")
+    proof=read(receipt)
+    def verified(relative):
+        path=folder/relative
+        if digest(path)!=proof["files"].get(relative):
+            raise HTTPException(503,"Numerical results changed since verification")
+        return read(path)
+    rows=[]
+    image=None
+    if key in ("baselines","calibration"):
+        principal=verified("prediction/principal.json")
+        for name,scores in principal["scores"].items():
+            if key=="baselines":
+                rows.append(dict(metric=name+" Brier score",value=scores["brier"],n=principal["n"]))
+            else:
+                for i,bin_ in enumerate(scores["calibration_deciles"],1):
+                    rows.append(dict(metric=f"{name} decile {i}",value=f"Forecast {bin_['predicted']:.6f} · observed {bin_['observed']:.6f}",n=bin_["n"]))
+    elif key in ("robustness","cross-game","cross-model","joint","ablation"):
+        scenarios=verified("scenario-results.json")["scenarios"]
+        prefix={"robustness":"","cross-game":"leave_game_","cross-model":"leave_model_","joint":"hold_joint_","ablation":"drop_"}[key]
+        for name,scenario in scenarios.items():
+            if name.startswith(prefix) and scenario["paired"]:
+                delta=scenario["paired"]["brier"]
+                rows.append(dict(metric=name,value=delta["decision"],n=scenario["n"],events=scenario["events"],
+                       low=delta["decision_ci"][0],high=delta["decision_ci"][1]))
+        if key=="robustness":
+            image="effects"
+            rows.insert(0,dict(metric="Largest fit gradient residual",value=proof["worst_residual"],n=proof["sensitivity_fits"]))
+    else:
+        raise HTTPException(400,"No numerical refit for this topic")
+    return dict(title=title,rows=rows,source="Convergence-controlled · frozen exploratory observations",
+                image=image,limitations="Layout-bootstrap intervals condition on held-out predictions. Independent validation remains outstanding.")

@@ -1,5 +1,7 @@
 # Sisyphus-AI
 
+The [Phase 10E checkpoint](reports/PHASE_10E_FINAL_COMPLETION_CERTIFICATE.md) records the corrected offline results, reviewed manuscript, and remaining requirements.
+
 ## Phase 08 · Research dataset
 
 Run `make dataset-import dataset-validate dataset-export`, then `make start` and open [Dataset Explorer](http://127.0.0.1:8765/#dataset). The verified archive contains 40 engineering episodes. [Phase report](docs/phases/08.md) · [Research blocker status](reports/RESEARCH_BLOCKER_STATUS.md) · [Reproduction guide](docs/code/dataset_export.md)

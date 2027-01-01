@@ -100,7 +100,7 @@ CHECKS={
             set(r["parent_gate"] for r in x)=={f"G{i:02d}" for i in range(1,39)},
         "original entry crosswalk and accepted evidence hashes agree":lambda x:clause_crosswalk(x),
         "all engineering requirements have checked acceptance evidence":lambda x:all(
-            r["status"] in ("VERIFIED","CORRECTED_VERIFIED","ANALYSIS_COMPLETE_INCONCLUSIVE","NOT_IDENTIFIABLE_FROM_EXISTING_EVIDENCE","REQUIRES_INDEPENDENT_CONFIRMATION")
+            r["status"] in ("VERIFIED","AUTHORIZED_DEFERRAL","CORRECTED_VERIFIED","ANALYSIS_COMPLETE_INCONCLUSIVE","NOT_IDENTIFIABLE_FROM_EXISTING_EVIDENCE","REQUIRES_INDEPENDENT_CONFIRMATION")
             and r["evidence_hash"] and r["validation_result"] for r in x if r["status"] not in ("CONTEXT","DUPLICATE")),
     }),
 }

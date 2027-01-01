@@ -9,13 +9,13 @@ The archive records 15,164 altered requests among 456 sessions across 120 indepe
 | 2 | 36 | 30 | {'leave': 6} |
 | 3 | 36 | 29 | {'leave': 7} |
 | 5 | 36 | 26 | {'leave': 10} |
-| 8 | 36 | 21 | {'victory': 5, 'leave': 10} |
+| 8 | 36 | 21 | {'leave': 10, 'victory': 5} |
 | 10 | 36 | 17 | {'victory': 9, 'leave': 10} |
 | 16 | 27 | 13 | {'victory': 7, 'leave': 7} |
 | 24 | 27 | 9 | {'victory': 10, 'leave': 8} |
-| 32 | 18 | 4 | {'victory': 8, 'leave': 6} |
-| 48 | 18 | 4 | {'victory': 8, 'leave': 6} |
-| 64 | 9 | 1 | {'victory': 4, 'leave': 4} |
+| 32 | 18 | 4 | {'leave': 6, 'victory': 8} |
+| 48 | 18 | 4 | {'leave': 6, 'victory': 8} |
+| 64 | 9 | 1 | {'leave': 4, 'victory': 4} |
 
 
 The reset contrast describes assigned policies. The matched landmark contrast conditions on an eligible survivor; both-arm follow-up status is recorded. Altered-only subgroups are post-treatment descriptions. There is no treatment probability for an arm on a prior terminal history, so inverse weighting cannot transport the survivor effect back to all original starts.

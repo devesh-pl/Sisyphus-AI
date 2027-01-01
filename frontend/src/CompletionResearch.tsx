@@ -5,18 +5,20 @@ const api="/api/phase10e/completion";
 const closeout="/api/phase10e/closeout";
 type Topic={id:string,title:string};
 type Row={metric:string,value:unknown,n?:number,low?:number,high?:number,link?:string,figure?:number};
-type Data={title:string,rows:Row[],figure?:number,source:string};
+type Data={title:string,rows:Row[],figure?:number,source:string,image?:string,limitations?:string};
 const selectedTopic=()=>new URL(window.location.href).searchParams.get("research")??"overview";
 
 export function CompletionResearch(){
   const [selection,setSelection]=useState(selectedTopic);
+  const [version,setVersion]=useState("converged");
+  const numerical=["baselines","robustness","calibration","ablation","cross-game","cross-model","joint"].includes(selection);
   const [query,setQuery]=useState("");
   const [page,setPage]=useState(0);
   const [ordered,setOrdered]=useState(false);
   useEffect(()=>{const update=()=>{setSelection(selectedTopic());setPage(0);setQuery("")};
     window.addEventListener("popstate",update);return ()=>window.removeEventListener("popstate",update)},[]);
   const {data:topics}=useRead<Topic[]>(api);
-  const {data}=useRead<Data>(api+"/"+encodeURIComponent(selection));
+  const {data}=useRead<Data>(api+"/"+encodeURIComponent(selection)+(numerical?"?version="+version:""));
   const rows=(data?.rows??[]).filter(r=>r.metric.toLowerCase().includes(query.toLowerCase()));
   if(ordered)rows.sort((a,b)=>a.metric.localeCompare(b.metric));
   return <section aria-label="Completion explorer">
@@ -25,9 +27,14 @@ export function CompletionResearch(){
       const url=new URL(window.location.href);url.searchParams.set("research",e.target.value);
       window.history.pushState({}, "", url);setSelection(e.target.value);setQuery("");setPage(0);
     }}>{topics?.map(t=><option key={t.id} value={t.id}>{t.title}</option>)}</select></label>
+    {numerical&&<label>Analysis version <select value={version} onChange={e=>{setVersion(e.target.value);setPage(0);setQuery("")}}>
+      <option value="converged">Convergence-controlled fit</option><option value="historical">Historical fixed-iteration fit</option>
+    </select></label>}
     {data&&<>
       <h3>{data.title}</h3>
       <p>Exploratory evidence · Source {data.source}</p>
+      {data.limitations&&<p>{data.limitations}</p>}
+      {data.image&&<img alt="Historical and converged Brier improvements" style={{maxWidth:"100%"}} src={api+"/evidence/corrected-"+data.image}/>}
       {data.figure&&<figure><img style={{display:"block",maxWidth:"100%",width:760}} alt={data.title} src={closeout+"/figures/"+data.figure}/>
         <a href={closeout+"/download/"+data.figure+"/csv"}>Download figure data</a></figure>}
       {selection==="trajectory"&&<a href="#saved-phase10e-decision">Open saved-decision inspector</a>}
