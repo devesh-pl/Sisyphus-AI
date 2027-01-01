@@ -24,23 +24,18 @@ The bounded three-game intervention run, competing-risk estimator, grouped evalu
 
 The Phase 10D development protocol and experimental results are separate from the proposed full enrollment and from all confirmatory data. See [phase record](phases/10d.md) and [feasibility decision](../reports/PHASE_10D_FEASIBILITY_DECISION.md).
 
-## Phase 10E · Full exploratory enrollment
+## Phase 10E · Closed with accepted exception
 
-The locked 3,780-cell roster and ten-hour hard limit are implemented. Consult the local runtime status for observed progress. [Phase scope](phases/10e.md) · [Execution and recovery](../reports/PHASE_10E_EXECUTION_GUIDE.md). No Phase 11 or confirmatory work is authorized by this phase.
+| Item | Final disposition |
+| --- | --- |
+| Engineering status | `CLOSED_WITH_ACCEPTED_EXCEPTION` |
+| Engineering gates | 37/38 verified |
+| G35 | OPEN · owner accepts the exception |
+| Experimental collection | COMPLETE |
+| Numerical convergence | VALIDATED |
+| Scientific status | EXPLORATORY |
+| Authorship | `AUTHORIZED_DEFERRAL` |
 
-### Phase 10E closeout
+The owner accepted the engineering result at the verified revision below. All 1,261 original requirements retain their recorded dispositions, including 461 open entries. No further Phase 10E completion work is required. Phase 11 remains unstarted and requires separate authorization for experimental collection.
 
-Original enrollment, independent raw replay, representation collection and landmark collection are complete. The scientific verdict remains **INCONCLUSIVE** and Phase 11 readiness is **REVISE**. See the [final closeout](../reports/PHASE_10E_FINAL_CLOSEOUT_REPORT.md) for evidence, test scope and pending engineering items.
-
-### Phase 10E final offline audit
-
-The [final research report](../reports/PHASE_10E_FINAL_RESEARCH_REPORT.md) and [requirements register](../reports/PHASE_10E_FINAL_REQUIREMENTS_MATRIX.md) supersede the engineering status summary while preserving prior evidence. The offline stage added no model requests. Existing experimental workers remain idle and Phase 11 remains unstarted.
-
-### Phase 10E closure assignment
-
-Run `make phase10e-closure-status` for the current offline completion namespace. The [current closure package](../reports/PHASE_10E_COMPLETION_INDEX.md) links the recomputed analyses, figure reviews, reports and gate register. The [prior execution record](../reports/PHASE_10E_CLOSURE_EXECUTION_STATUS.md) remains available as historical context.
-
-
-### Phase 10E definitive clause review
-
-The current gate command checks clause source identity, exact selected evidence fields, implementation hashes and CSV consistency. The [clause worklist](../reports/PHASE_10E_DEFINITIVE_WORKLIST.md) records acceptance or the remaining obligation for each original identifier. The [current completion certificate](../reports/PHASE_10E_FINAL_COMPLETION_CERTIFICATE.md) records the gate counts and offline evidence. Phase 11 remains unstarted.
+[Accepted engineering revision](https://github.com/devesh-pl/Sisyphus-AI/commit/58747a3a6e50bee260a29e8e30cc3b95266384b6) · [Closure certificate](../reports/PHASE_10E_FINAL_COMPLETION_CERTIFICATE.md) · [Exact outstanding worklist](../reports/PHASE_10E_DEFINITIVE_WORKLIST.md) · [Research package](../reports/PHASE_10E_COMPLETION_INDEX.md)

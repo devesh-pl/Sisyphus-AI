@@ -1,6 +1,6 @@
 # Sisyphus-AI
 
-The [Phase 10E checkpoint](reports/PHASE_10E_FINAL_COMPLETION_CERTIFICATE.md) records the corrected offline results, reviewed manuscript, and remaining requirements.
+Phase 10E is **closed with an accepted exception**. The owner accepted 37/38 verified engineering gates and G35 remains open. [Closure certificate](reports/PHASE_10E_FINAL_COMPLETION_CERTIFICATE.md) · [Outstanding worklist](reports/PHASE_10E_DEFINITIVE_WORKLIST.md)
 
 ## Phase 08 · Research dataset
 
@@ -34,4 +34,4 @@ Run `make phase10c-status` to inspect the frozen roster's progress and `make pha
 
 ### Phase 10E · Durable full enrollment
 
-Run `make phase10e-closure-status` for the current offline closure gates and progress. The frozen enrollment and earlier execution windows are documented in the [execution guide](reports/PHASE_10E_EXECUTION_GUIDE.md) and [protocol](reports/PHASE_10E_EXPERIMENTAL_PROTOCOL.md). The [current research package](reports/PHASE_10E_COMPLETION_INDEX.md) links the paper, appendix, and evidence.
+The [canonical status](docs/STATUS.md#phase-10e--closed-with-accepted-exception) records the owner's closure decision. The frozen enrollment and earlier execution windows are documented in the [execution guide](reports/PHASE_10E_EXECUTION_GUIDE.md) and [protocol](reports/PHASE_10E_EXPERIMENTAL_PROTOCOL.md). The [current research package](reports/PHASE_10E_COMPLETION_INDEX.md) links the paper, appendix, and evidence.
