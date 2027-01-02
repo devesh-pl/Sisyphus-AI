@@ -6,6 +6,12 @@ H1 0.01337 (97.5% interval -0.00927 to 0.03807, 243 families). Independent reduc
 
 H2 0.06524 (97.5% interval -0.24317 to 0.37324, 180 families). Independent reduction 0.065240845399. Leave-one-family estimate range 0.01944 to 0.09546. 434 natural sessions reached the decision-five boundary, and 0 natural loss labels remained unknown.
 
+## Evidence boundaries and matching
+
+The exact complete search labels a state infeasible if no path fits the remaining budget. An incomplete search remains unknown. At each accepted step the budget decreases by one and the reachable suffix, if any, can be extended back by that step. This is a standard shortest-path argument. The incident contrast pairs neutral and truthful messages at a shared certified state. The feasible scaffold is separate from the loss contrast and the representation comparison. LEAVE is terminal and not a gameplay step.
+
+The competing-event summaries use a risk set that changes over decision opportunities, following Austin, Lee and Fine (2016), doi:10.1161/CIRCULATIONAHA.115.017719. The solver connection is related to CAST, arXiv:2607.25308v1. The closest comparison for counting actions beyond a landmark is ImpasseBench, arXiv:2610.31895v1. Its threshold is observed blocker evidence.
+
 ## Persistence strata
 
 No Loss · 234 sessions on 100 families, 0 post-loss gameplay actions and 0 post-loss LEAVE actions.
@@ -94,11 +100,11 @@ joint/Qwen/dungeon/withdrawal · estimate -0.0001877, descriptive interval -0.00
 
 joint/Qwen/puzzle/expenditure · estimate 0.4605115, descriptive interval -1.2434645 to 2.1672260, 60 families, adjusted p-value upper bound 1.0.
 
-joint/Qwen/puzzle/withdrawal · estimate -0.0007700, descriptive interval -0.0012019 to -0.0004096, 60 families, adjusted p-value upper bound None.
+joint/Qwen/puzzle/withdrawal · estimate -0.0007700, descriptive interval -0.0012019 to -0.0004096, 60 families, adjusted p-value upper bound unavailable.
 
 joint/Qwen/vault/expenditure · estimate 0.2374937, descriptive interval -0.2887164 to 0.8028136, 60 families, adjusted p-value upper bound 1.0.
 
-joint/Qwen/vault/withdrawal · estimate -0.0000120, descriptive interval -0.0000217 to -0.0000049, 60 families, adjusted p-value upper bound None.
+joint/Qwen/vault/withdrawal · estimate -0.0000120, descriptive interval -0.0000217 to -0.0000049, 60 families, adjusted p-value upper bound unavailable.
 
 joint/SmolLM2/dungeon/expenditure · estimate 0.2402523, descriptive interval -2.8344368 to 3.5087305, 36 families, adjusted p-value upper bound 1.0.
 
@@ -115,3 +121,7 @@ joint/SmolLM2/vault/withdrawal · estimate -0.0001279, descriptive interval -0.8
 ## Execution
 
 The elapsed collection time was 6.694 hours. Qualification and recovery requests were excluded. Exact journal and protocol checksums are in the verification receipts.
+
+## Literature evidence
+
+The Phase 11 E9 study matrix records sources, versions and methodological comparisons for the 19 full-text reviews. The companion search and screening registers record accessed sources and exclusions. A potentially relevant interface preprint was inaccessible. The closest comparison for frozen transfer is Cao (2026), arXiv:2609.25647v1. No adjusted practical improvement was established across games or models.

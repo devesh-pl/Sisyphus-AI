@@ -5,6 +5,7 @@ from experiments.phase10e.closeout_verify import read, write
 from experiments.phase10e.design import digest
 from experiments.phase11.closeout_evidence import PUBLIC
 from experiments.phase11.enrollment import admission
+from experiments.phase11.literature import RECEIPT, compute
 from experiments.phase11.planning import OUT
 
 
@@ -54,9 +55,16 @@ def evaluate():
     gate("E8","Offline reproduction and validated research package","closeout/reproduction.json",
          "Compare exact replay, analytical tables, charts and PDF outputs and check rendered pages and evaluator tests",
          len(reproductions["compared"])==44 and all_docs and software["browser"]["exit_status"]==0)
-    gate("E9","Comprehensive prior work and originality audit","reports/PHASE_11_ORIGINALITY_AUDIT.md",
-         "Review primary-source methodology and contrast established and potentially distinct contributions",
-         False,"Scoped primary-source review complete. Broader database coverage and complete per-study population, controls and methods audit remain open.")
+    try:
+        audit_matches = compute() == read(RECEIPT)
+    except (OSError, ValueError, KeyError) as error:
+        audit_matches = False
+        audit_issue = str(error)
+    else:
+        audit_issue = "The verification receipt differs from the current evidence."
+    gate("E9","Comprehensive prior work and originality audit","reports/PHASE_11_E9_ACCEPTANCE.md",
+         "Reconcile recorded searches and included full texts, check all seven contribution dimensions, and compare manuscript claims with sealed results and independent reproduction",
+         audit_matches,audit_issue)
     gate("E10","Authorized runtime, safety and completion","closeout/integrity-and-resources.json",
          "Check request timestamps, archived status and lifecycle guard tests, confirm workers idle and journal immutable",
          run["collection_worker_idle"] and run["model_workers"]==run["new_requests"]==run["reruns"]==0 and

@@ -232,3 +232,7 @@ Run `make start`, open the Pilot view and scroll to Phase 10E Final Results. Sel
 ## Phase 10E final reviewed results
 
 The [final manual](PHASE_10E_FINAL_MANUAL_EXECUTION_GUIDE.md) explains the read-only evaluator, original evidence requirements, independent regeneration and final gate commands.
+
+## Phase 11 offline verification
+
+Use `make -f Phase11.offline.mk phase11-status` to read the final gate registry. The offline guide explains how to verify the locally archived evidence and regenerate the published documents. [Phase 11 guide](PHASE_11_OFFLINE_EXECUTION_GUIDE.md)

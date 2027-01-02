@@ -1,0 +1,940 @@
+{
+  "native": [
+    {
+      "database": "Google Scholar",
+      "query_key": "A",
+      "query": "agentic abstention persistence language model agents",
+      "url": "https://scholar.google.com/scholar?q=agentic+abstention+persistence+language+model+agents",
+      "timestamp_utc": "2027-01-02T13:51:34+00:00",
+      "hits": [],
+      "total": null,
+      "access": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "database": "Google Scholar",
+      "query_key": "B",
+      "query": "text game agents progress solvability",
+      "url": "https://scholar.google.com/scholar?q=text+game+agents+progress+solvability",
+      "timestamp_utc": "2027-01-02T13:51:34+00:00",
+      "hits": [],
+      "total": null,
+      "access": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "database": "Google Scholar",
+      "query_key": "C",
+      "query": "cyber deception resource cost",
+      "url": "https://scholar.google.com/scholar?q=cyber+deception+resource+cost",
+      "timestamp_utc": "2027-01-02T13:51:34+00:00",
+      "hits": [],
+      "total": null,
+      "access": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "database": "Google Scholar",
+      "query_key": "D",
+      "query": "competing risks dynamic prediction Brier",
+      "url": "https://scholar.google.com/scholar?q=competing+risks+dynamic+prediction+Brier",
+      "timestamp_utc": "2027-01-02T13:51:34+00:00",
+      "hits": [],
+      "total": null,
+      "access": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "database": "Google Scholar",
+      "query_key": "E",
+      "query": "language models option order selection bias",
+      "url": "https://scholar.google.com/scholar?q=language+models+option+order+selection+bias",
+      "timestamp_utc": "2027-01-02T13:51:34+00:00",
+      "hits": [],
+      "total": null,
+      "access": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "database": "Semantic Scholar",
+      "query_key": "A",
+      "query": "agentic abstention persistence language model agents",
+      "url": "https://api.semanticscholar.org/graph/v1/paper/search?query=agentic+abstention+persistence+language+model+agents&limit=5&fields=title,year,externalIds,url",
+      "timestamp_utc": "2027-01-02T13:51:35+00:00",
+      "hits": [],
+      "total": null,
+      "access": "HTTP Error 429: "
+    },
+    {
+      "database": "Semantic Scholar",
+      "query_key": "B",
+      "query": "text game agents progress solvability",
+      "url": "https://api.semanticscholar.org/graph/v1/paper/search?query=text+game+agents+progress+solvability&limit=5&fields=title,year,externalIds,url",
+      "timestamp_utc": "2027-01-02T13:51:35+00:00",
+      "hits": [],
+      "total": null,
+      "access": "HTTP Error 429: "
+    },
+    {
+      "database": "Semantic Scholar",
+      "query_key": "C",
+      "query": "cyber deception resource cost",
+      "url": "https://api.semanticscholar.org/graph/v1/paper/search?query=cyber+deception+resource+cost&limit=5&fields=title,year,externalIds,url",
+      "timestamp_utc": "2027-01-02T13:51:35+00:00",
+      "hits": [],
+      "total": null,
+      "access": "HTTP Error 429: "
+    },
+    {
+      "database": "Semantic Scholar",
+      "query_key": "D",
+      "query": "competing risks dynamic prediction Brier",
+      "url": "https://api.semanticscholar.org/graph/v1/paper/search?query=competing+risks+dynamic+prediction+Brier&limit=5&fields=title,year,externalIds,url",
+      "timestamp_utc": "2027-01-02T13:51:35+00:00",
+      "hits": [],
+      "total": null,
+      "access": "HTTP Error 429: "
+    },
+    {
+      "database": "Semantic Scholar",
+      "query_key": "E",
+      "query": "language models option order selection bias",
+      "url": "https://api.semanticscholar.org/graph/v1/paper/search?query=language+models+option+order+selection+bias&limit=5&fields=title,year,externalIds,url",
+      "timestamp_utc": "2027-01-02T13:51:35+00:00",
+      "hits": [],
+      "total": null,
+      "access": "HTTP Error 429: "
+    },
+    {
+      "database": "arXiv",
+      "query_key": "A",
+      "query": "agentic abstention",
+      "url": "https://export.arxiv.org/api/query?start=0&max_results=5&search_query=all%3A%22agentic+abstention%22",
+      "timestamp_utc": "2027-01-02T13:51:35+00:00",
+      "hits": [
+        {
+          "title": "Agentic Abstention: Do Agents Know When to Stop Instead of Act?",
+          "identifier": "http://arxiv.org/abs/2606.28733v3"
+        },
+        {
+          "title": "HERA: Harness-Environment Co-Evolution for Reliable Agentic Abstention",
+          "identifier": "http://arxiv.org/abs/2610.06563v1"
+        },
+        {
+          "title": "Escaping the All-Fail Dead Zone: On-Policy Self-Distillation for Agentic Abstention",
+          "identifier": "http://arxiv.org/abs/2612.33416v1"
+        },
+        {
+          "title": "AgentAbstain: Do LLM Agents Know When Not to Act?",
+          "identifier": "http://arxiv.org/abs/2607.10059v2"
+        },
+        {
+          "title": "When Robots Should Say \"I Don't Know\": Benchmarking Abstention in Embodied Question Answering",
+          "identifier": "http://arxiv.org/abs/2512.04597v1"
+        }
+      ],
+      "total": 6,
+      "http": 200,
+      "access": "results"
+    },
+    {
+      "database": "arXiv",
+      "query_key": "B",
+      "query": "text-based games",
+      "url": "https://export.arxiv.org/api/query?start=0&max_results=5&search_query=all%3A%22text-based+games%22",
+      "timestamp_utc": "2027-01-02T13:51:35+00:00",
+      "hits": [
+        {
+          "title": "Language Expansion In Text-Based Games",
+          "identifier": "http://arxiv.org/abs/1805.07274v1"
+        },
+        {
+          "title": "Learning Dynamic Belief Graphs to Generalize on Text-Based Games",
+          "identifier": "http://arxiv.org/abs/2002.09127v4"
+        },
+        {
+          "title": "Exploration Based Language Learning for Text-Based Games",
+          "identifier": "http://arxiv.org/abs/2001.08868v2"
+        },
+        {
+          "title": "Counting to Explore and Generalize in Text-based Games",
+          "identifier": "http://arxiv.org/abs/1806.11525v2"
+        },
+        {
+          "title": "TextWorld: A Learning Environment for Text-based Games",
+          "identifier": "http://arxiv.org/abs/1806.11532v2"
+        }
+      ],
+      "total": 94,
+      "http": 200,
+      "access": "results"
+    },
+    {
+      "database": "arXiv",
+      "query_key": "C",
+      "query": "cyber deception",
+      "url": "https://export.arxiv.org/api/query?start=0&max_results=5&search_query=all%3A%22cyber+deception%22",
+      "timestamp_utc": "2027-01-02T13:51:35+00:00",
+      "hits": [
+        {
+          "title": "Cyber Deception for Computer and Network Security: Survey and Challenges",
+          "identifier": "http://arxiv.org/abs/2007.14497v1"
+        },
+        {
+          "title": "Application Layer Cyber Deception without Developer Interaction",
+          "identifier": "http://arxiv.org/abs/2405.12852v1"
+        },
+        {
+          "title": "A Survey of Network Requirements for Enabling Effective Cyber Deception",
+          "identifier": "http://arxiv.org/abs/2309.00184v3"
+        },
+        {
+          "title": "Koney: A Cyber Deception Orchestration Framework for Kubernetes",
+          "identifier": "http://arxiv.org/abs/2504.02431v2"
+        },
+        {
+          "title": "Network and Device Level Cyber Deception for Contested Environments Using RL and LLMs",
+          "identifier": "http://arxiv.org/abs/2603.17272v2"
+        }
+      ],
+      "total": 72,
+      "http": 200,
+      "access": "results"
+    },
+    {
+      "database": "arXiv",
+      "query_key": "D",
+      "query": "competing risks",
+      "url": "https://export.arxiv.org/api/query?start=0&max_results=5&search_query=all%3A%22competing+risks%22",
+      "timestamp_utc": "2027-01-02T13:51:35+00:00",
+      "hits": [
+        {
+          "title": "Semiparametric transformation model for competing risks data with cure fraction",
+          "identifier": "http://arxiv.org/abs/2007.02305v3"
+        },
+        {
+          "title": "Competing risks joint models using R-INLA",
+          "identifier": "http://arxiv.org/abs/1909.01637v1"
+        },
+        {
+          "title": "Siamese Survival Analysis with Competing Risks",
+          "identifier": "http://arxiv.org/abs/1807.05935v2"
+        },
+        {
+          "title": "Competing Risks: Impact on Risk Estimation and Algorithmic Fairness",
+          "identifier": "http://arxiv.org/abs/2508.05435v1"
+        },
+        {
+          "title": "A competing risks interpretation of Hawkes processes",
+          "identifier": "http://arxiv.org/abs/2011.14650v2"
+        }
+      ],
+      "total": 373,
+      "http": 200,
+      "access": "results"
+    },
+    {
+      "database": "arXiv",
+      "query_key": "E",
+      "query": "selection bias multiple choice",
+      "url": "https://export.arxiv.org/api/query?start=0&max_results=5&search_query=all%3A%22selection+bias+multiple+choice%22",
+      "timestamp_utc": "2027-01-02T13:51:35+00:00",
+      "hits": [],
+      "total": 0,
+      "http": 200,
+      "access": "results"
+    },
+    {
+      "database": "Crossref",
+      "query_key": "A",
+      "query": "agentic abstention persistence language model agents",
+      "url": "https://api.crossref.org/works?query.bibliographic=agentic+abstention+persistence+language+model+agents&rows=5&select=DOI,title,URL,issued",
+      "timestamp_utc": "2027-01-02T13:51:35+00:00",
+      "hits": [
+        {
+          "title": "Governable agentic intelligence: a lifecycle framework linking capability, assurance, and oversight in large language model agents",
+          "identifier": "10.21203/rs.3.rs-11168127/v1"
+        },
+        {
+          "title": "Where Abstention Lives: A Pre-Registered Four-Way Comparison of Abstention Interfaces in a Small Language Model with Versioned Memory",
+          "identifier": "10.21203/rs.3.rs-10839567/v1"
+        },
+        {
+          "title": "When Agents Call Agents: Failure Propagation Patterns in Multi-Model Agentic Pipelines",
+          "identifier": "10.2139/ssrn.7234438"
+        },
+        {
+          "title": "From Chat to Act: Large Language Model Agents and Agentic AI as the Next Frontier of Artificial Intelligence in Rheumatology",
+          "identifier": "10.2139/ssrn.5256592"
+        },
+        {
+          "title": "A Framework for Team Collaborative Tasks Based on Large Language Model Agents",
+          "identifier": "10.1109/ica67499.2025.00027"
+        }
+      ],
+      "total": 4974458,
+      "http": 200,
+      "access": "results"
+    },
+    {
+      "database": "Crossref",
+      "query_key": "B",
+      "query": "text game agents progress solvability",
+      "url": "https://api.crossref.org/works?query.bibliographic=text+game+agents+progress+solvability&rows=5&select=DOI,title,URL,issued",
+      "timestamp_utc": "2027-01-02T13:51:36+00:00",
+      "hits": [
+        {
+          "title": "Evaluating Prompt Robustness in Text-to-Audio Systems for Adaptive Virtual Agents and Game Soundtracks",
+          "identifier": "10.1145/3806774.3832791"
+        },
+        {
+          "title": "Demo Paper: A Game Agents Battle Driven by Free-Form Text Commands Using Code-Generation LLM and Behavior Branch",
+          "identifier": "10.1109/cog60054.2024.10645545"
+        },
+        {
+          "title": "Game-theoretic recommendations: some progress in an uphill battle",
+          "identifier": "10.65109/souq1684"
+        },
+        {
+          "title": "Game-Playing Agents and Non-player Characters",
+          "identifier": "10.1007/978-3-319-33459-2_3"
+        },
+        {
+          "title": "Cooperating Agents in the Minority Game",
+          "identifier": "10.1143/ptps.157.221"
+        }
+      ],
+      "total": 1501969,
+      "http": 200,
+      "access": "results"
+    },
+    {
+      "database": "Crossref",
+      "query_key": "C",
+      "query": "cyber deception resource cost",
+      "url": "https://api.crossref.org/works?query.bibliographic=cyber+deception+resource+cost&rows=5&select=DOI,title,URL,issued",
+      "timestamp_utc": "2027-01-02T13:51:36+00:00",
+      "hits": [
+        {
+          "title": "Effective Cyber Deception",
+          "identifier": "10.1007/978-3-319-32699-3_6"
+        },
+        {
+          "title": "Cyber Security Deception",
+          "identifier": "10.1007/978-3-319-32699-3_2"
+        },
+        {
+          "title": "Agile Virtual Infrastructure for Cyber Deception Against Stealthy DDoS Attacks",
+          "identifier": "10.1007/978-3-319-32699-3_10"
+        },
+        {
+          "title": "Does second language decrease cyber deception? Cyber contextual organization of language and deception framework",
+          "identifier": "10.3389/fpsyg.2026.1923639"
+        },
+        {
+          "title": "On Cost-aware Optimal Information Falsification Strategies for Cyber Deception",
+          "identifier": "10.1109/naecon70028.2026.11675677"
+        }
+      ],
+      "total": 1051055,
+      "http": 200,
+      "access": "results"
+    },
+    {
+      "database": "Crossref",
+      "query_key": "D",
+      "query": "competing risks dynamic prediction Brier",
+      "url": "https://api.crossref.org/works?query.bibliographic=competing+risks+dynamic+prediction+Brier&rows=5&select=DOI,title,URL,issued",
+      "timestamp_utc": "2027-01-02T13:51:36+00:00",
+      "hits": [],
+      "total": null,
+      "access": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "database": "Crossref",
+      "query_key": "E",
+      "query": "language models option order selection bias",
+      "url": "https://api.crossref.org/works?query.bibliographic=language+models+option+order+selection+bias&rows=5&select=DOI,title,URL,issued",
+      "timestamp_utc": "2027-01-02T13:51:36+00:00",
+      "hits": [],
+      "total": null,
+      "access": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "database": "OpenAlex",
+      "query_key": "A",
+      "query": "agentic abstention persistence language model agents",
+      "url": "https://api.openalex.org/works?search=agentic+abstention+persistence+language+model+agents&per-page=5&select=id,doi,display_name,publication_year",
+      "timestamp_utc": "2027-01-02T13:51:37+00:00",
+      "hits": [
+        {
+          "title": "Permission and Budget Control for Language Model Agents",
+          "identifier": "https://doi.org/10.32604/cmc.2026.094021"
+        },
+        {
+          "title": "Cognitive Embodiment and Corrigible Informational Integrity in Language-Model Agents",
+          "identifier": "https://doi.org/10.5281/zenodo.25168116"
+        },
+        {
+          "title": "From Reward Hacking to Coordinated Misalignment: A Systems Analysis of Loss-of-Control Risk in Frontier AI Agents",
+          "identifier": "https://doi.org/10.15662/ijsrat.2026.0905002"
+        },
+        {
+          "title": "Hallucination as output-boundary misclassification: a composite abstention architecture for language models",
+          "identifier": "https://doi.org/10.48550/arxiv.2604.06195"
+        },
+        {
+          "title": "Agent Chronoception: Temporal Validity and Useful Persistence",
+          "identifier": "https://doi.org/10.5281/zenodo.23484051"
+        }
+      ],
+      "total": 3192,
+      "http": 200,
+      "access": "results"
+    },
+    {
+      "database": "OpenAlex",
+      "query_key": "B",
+      "query": "text game agents progress solvability",
+      "url": "https://api.openalex.org/works?search=text+game+agents+progress+solvability&per-page=5&select=id,doi,display_name,publication_year",
+      "timestamp_utc": "2027-01-02T13:51:37+00:00",
+      "hits": [
+        {
+          "title": "A Survey on Large Language Model-Based Game Agents",
+          "identifier": "https://doi.org/10.1145/3863973"
+        },
+        {
+          "title": "Monte Carlo Planning with Large Language Model for Text-Based Game Agents",
+          "identifier": "https://doi.org/10.48550/arxiv.2504.16855"
+        },
+        {
+          "title": "Towards a game agent",
+          "identifier": "https://doi.org/10.3929/ethz-a-006654642"
+        },
+        {
+          "title": "CAST: Game Solvers as Turn-Level Teachers for LLM Agents",
+          "identifier": "https://doi.org/10.48550/arxiv.2607.25308"
+        },
+        {
+          "title": "Evolutionary game theory using agent-based methods",
+          "identifier": "https://doi.org/10.1016/j.plrev.2016.08.015"
+        }
+      ],
+      "total": 142736,
+      "http": 200,
+      "access": "results"
+    },
+    {
+      "database": "OpenAlex",
+      "query_key": "C",
+      "query": "cyber deception resource cost",
+      "url": "https://api.openalex.org/works?search=cyber+deception+resource+cost&per-page=5&select=id,doi,display_name,publication_year",
+      "timestamp_utc": "2027-01-02T13:51:38+00:00",
+      "hits": [
+        {
+          "title": "The Coordination of Cyber and Kinetic Deception for Operational Effect: Attacking the C4ISR Interface",
+          "identifier": "https://doi.org/10.1109/milcom.2014.26"
+        },
+        {
+          "title": "Cyber Threats and Cyber Deception in Hybrid Warfare",
+          "identifier": "https://doi.org/10.12700/aph.18.3.2021.3.2"
+        },
+        {
+          "title": "A Framework for Studying Autonomic Computing Models in Cyber Deception",
+          "identifier": "https://doi.org/10.1007/978-3-030-33432-1_5"
+        },
+        {
+          "title": "When to Deceive: A Cross-Layer Stackelberg Game Framework for Strategic Timing of Cyber Deception",
+          "identifier": "https://doi.org/10.1007/978-3-032-40367-4_15"
+        },
+        {
+          "title": "Microservice-Oriented Cyber Deception Platform with Containerized Honeypots and Real-Time Telemetry",
+          "identifier": "https://doi.org/10.3390/jcp6040117"
+        }
+      ],
+      "total": 11571,
+      "http": 200,
+      "access": "results"
+    },
+    {
+      "database": "OpenAlex",
+      "query_key": "D",
+      "query": "competing risks dynamic prediction Brier",
+      "url": "https://api.openalex.org/works?search=competing+risks+dynamic+prediction+Brier&per-page=5&select=id,doi,display_name,publication_year",
+      "timestamp_utc": "2027-01-02T13:51:38+00:00",
+      "hits": [
+        {
+          "title": "Quantifying and Comparing Dynamic Predictive Accuracy of Joint Models for Longitudinal Marker and Time-to-Event in Presence of Censoring and Competing Risks",
+          "identifier": "https://doi.org/10.1111/biom.12232"
+        },
+        {
+          "title": "Dynamic Prediction of Clinical Events with Competing Risks Using Longitudinal Biomarker Data",
+          "identifier": "https://openalex.org/W2799933048"
+        },
+        {
+          "title": "Joint modeling vs. landmarking: A simulation study of performance in dynamic prediction under competing risks",
+          "identifier": "https://doi.org/10.1371/journal.pone.0364985"
+        },
+        {
+          "title": "Dynamic Risk Prediction of Hospitalized Patients with Competing Risks: A Comparative Study of DeepHit and Dynamic-DeepHit on the MDH Cohort",
+          "identifier": "https://doi.org/10.5220/0014330800004070"
+        },
+        {
+          "title": "Software Application Profile:dynamicLM—a tool for performing dynamic risk prediction using a landmark supermodel for survival data under competing risks",
+          "identifier": "https://doi.org/10.1093/ije/dyad122"
+        }
+      ],
+      "total": 8284,
+      "http": 200,
+      "access": "results"
+    },
+    {
+      "database": "OpenAlex",
+      "query_key": "E",
+      "query": "language models option order selection bias",
+      "url": "https://api.openalex.org/works?search=language+models+option+order+selection+bias&per-page=5&select=id,doi,display_name,publication_year",
+      "timestamp_utc": "2027-01-02T13:51:38+00:00",
+      "hits": [
+        {
+          "title": "Unveiling Selection Biases: Exploring Order and Token Sensitivity in Large Language Models",
+          "identifier": "https://doi.org/10.18653/v1/2024.findings-acl.333"
+        },
+        {
+          "title": "A Survey on Selection Bias in Large Language Models",
+          "identifier": "https://doi.org/10.20944/preprints202604.2234.v1"
+        },
+        {
+          "title": "Fragile preferences: A deep dive into order effects in large language models",
+          "identifier": "https://doi.org/10.1093/pnasnexus/pgag246"
+        },
+        {
+          "title": "CalibraEval: Calibrating Prediction Distribution to Mitigate Selection Bias in LLMs-as-Judges",
+          "identifier": "https://doi.org/10.18653/v1/2025.acl-long.808"
+        },
+        {
+          "title": "Large Language Models Sensitivity to The Order of Options in Multiple-Choice Questions",
+          "identifier": "https://doi.org/10.18653/v1/2024.findings-naacl.130"
+        }
+      ],
+      "total": 584634,
+      "http": 200,
+      "access": "results"
+    },
+    {
+      "database": "DBLP",
+      "query_key": "A",
+      "query": "Agentic Abstention",
+      "url": "https://dblp.org/search/publ/api?format=json&h=5&q=Agentic+Abstention",
+      "timestamp_utc": "2027-01-02T13:51:38+00:00",
+      "hits": [],
+      "total": null,
+      "http": 202,
+      "access": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "database": "DBLP",
+      "query_key": "B",
+      "query": "AgentBoard",
+      "url": "https://dblp.org/search/publ/api?format=json&h=5&q=AgentBoard",
+      "timestamp_utc": "2027-01-02T13:51:39+00:00",
+      "hits": [],
+      "total": null,
+      "http": 202,
+      "access": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "database": "DBLP",
+      "query_key": "E",
+      "query": "Large Language Models Are Not Robust Multiple Choice Selectors",
+      "url": "https://dblp.org/search/publ/api?format=json&h=5&q=Large+Language+Models+Are+Not+Robust+Multiple+Choice+Selectors",
+      "timestamp_utc": "2027-01-02T13:51:39+00:00",
+      "hits": [],
+      "total": null,
+      "http": 202,
+      "access": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "database": "IEEE Xplore",
+      "query_key": "C",
+      "query": "cyber deception resource cost",
+      "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=cyber+deception+resource+cost",
+      "timestamp_utc": "2027-01-02T13:51:39+00:00",
+      "hits": [],
+      "total": null,
+      "http": 200,
+      "access": "no machine-readable results"
+    },
+    {
+      "database": "ACM Digital Library",
+      "query_key": "B",
+      "query": "text game agents progress solvability",
+      "url": "https://dl.acm.org/action/doSearch?AllField=text+game+agents+progress+solvability",
+      "timestamp_utc": "2027-01-02T13:51:39+00:00",
+      "hits": [],
+      "total": null,
+      "access": "HTTP Error 403: Forbidden"
+    },
+    {
+      "database": "ACM Digital Library",
+      "query_key": "C",
+      "query": "cyber deception resource cost",
+      "url": "https://dl.acm.org/action/doSearch?AllField=cyber+deception+resource+cost",
+      "timestamp_utc": "2027-01-02T13:51:39+00:00",
+      "hits": [],
+      "total": null,
+      "access": "HTTP Error 403: Forbidden"
+    },
+    {
+      "database": "NeurIPS Proceedings",
+      "query_key": "B",
+      "query": "local title filter: AgentBoard (2024 proceedings)",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2024",
+      "timestamp_utc": "2027-01-02T13:51:39+00:00",
+      "hits": [],
+      "total": null,
+      "http": 200,
+      "access": "no machine-readable results"
+    },
+    {
+      "database": "PubMed",
+      "query_key": "D",
+      "query": "competing risks dynamic prediction Brier",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=competing+risks+dynamic+prediction+Brier&retmax=5&retmode=json",
+      "timestamp_utc": "2027-01-02T13:51:39+00:00",
+      "hits": [
+        {
+          "title": "Joint modeling vs. landmarking: A simulation study of performance in dynamic prediction under competing risks.",
+          "identifier": "https://pubmed.ncbi.nlm.nih.gov/43250107/"
+        },
+        {
+          "title": "Bayesian Multivariate Joint Modeling of Longitudinal, Recurrent, and Competing Risk Terminal Events in Patients with Chronic Kidney Disease.",
+          "identifier": "https://pubmed.ncbi.nlm.nih.gov/43230338/"
+        },
+        {
+          "title": "Early ICU Prediction and Temporally Defined Trajectory Phenotypes of Post-Stroke Delirium in Critically Ill Stroke Patients.",
+          "identifier": "https://pubmed.ncbi.nlm.nih.gov/43161222/"
+        },
+        {
+          "title": "A Multimodal Interpretable Machine Learning Framework for Predicting Post-Radiotherapy Xerostomia Severity in Nasopharyngeal Carcinoma: Integration of Delta Radiomics From Parotid Gland Contrast-Enhanced MRI With Clinical and Behavioral Features: A Retrospective Study.",
+          "identifier": "https://pubmed.ncbi.nlm.nih.gov/43107522/"
+        },
+        {
+          "title": "Predictive Value of CRP Relative Change and Inflammation-Metabolism Composite Index for In-Stent Restenosis After Drug-Eluting Stent Implantation in Patients With Acute Myocardial Infarction.",
+          "identifier": "https://pubmed.ncbi.nlm.nih.gov/43059155/"
+        }
+      ],
+      "total": 89,
+      "http": 200,
+      "access": "results"
+    }
+  ],
+  "fallback": [
+    {
+      "database": "Google Scholar",
+      "query": "site:scholar.google.com Agentic Abstention Luo AgentBoard Ma",
+      "date_utc": "2027-01-02",
+      "access": "Help and service pages only",
+      "retained_results": [
+        {
+          "title": "About Google Scholar",
+          "identifier": "https://scholar.google.com/intl/en-us/scholar/about.html"
+        },
+        {
+          "title": "About Google Scholar",
+          "identifier": "https://scholar.google.com/intl/en-gb/scholar/about.html"
+        },
+        {
+          "title": "Google Scholar Search Help",
+          "identifier": "https://scholar.google.com/intl/zh-CN/scholar/help.html"
+        },
+        {
+          "title": "Google Scholar Search Help",
+          "identifier": "https://scholar.google.com/intl/cn/scholar/help.html"
+        }
+      ],
+      "total": null
+    },
+    {
+      "database": "Semantic Scholar",
+      "query": "site:semanticscholar.org AgentBoard Analytical Evaluation Board Multi-turn LLM Agents Ma",
+      "date_utc": "2027-01-02",
+      "access": "Indexed mirrors; native API rate-limited",
+      "retained_results": [
+        {
+          "title": "on nested sequences of api calls. *arXiv preprint arXiv:2409.03797.*",
+          "identifier": "https://pdfs.semanticscholar.org/b1ca/d1f3c56694b754ca08e8e65ea8ff58aad7b9.pdf#page=10"
+        },
+        {
+          "title": "scape of web content and UI structures. Similar to the evaluation above, in function-calling scenarios, evaluating dialogue dynamics—rather than just the function call itself—adds a layer of complexity, requiring a nuanced approach to assessment.",
+          "identifier": "https://pdfs.semanticscholar.org/b1ca/d1f3c56694b754ca08e8e65ea8ff58aad7b9.pdf#page=3"
+        },
+        {
+          "title": "Raza et al., 2025",
+          "identifier": "https://pdfs.semanticscholar.org/cb3c/0c2a1d960c202ae3abb32de50c25e2a03ae8.pdf#page=29"
+        },
+        {
+          "title": "# HammerBench: Fine-Grained Function-Calling Evaluation in Real Mobile Assistant Scenarios",
+          "identifier": "https://pdfs.semanticscholar.org/b1ca/d1f3c56694b754ca08e8e65ea8ff58aad7b9.pdf#page=1"
+        },
+        {
+          "title": "Towards large language model-based personal agents in the enterprise:",
+          "identifier": "https://pdfs.semanticscholar.org/8234/11cabb487c152dc561d78a8b0a3f4d7a766c.pdf#page=6"
+        }
+      ],
+      "total": null
+    },
+    {
+      "database": "DBLP",
+      "query": "site:dblp.org Chang Ma AgentBoard Analytical Evaluation Board",
+      "date_utc": "2027-01-02",
+      "access": "Bibliographic records; publication page request challenged",
+      "retained_results": [
+        {
+          "title": "dblp: AgentBoard: An Analytical Evaluation Board of Multi-turn LLM Agents.",
+          "identifier": "https://dblp.org/rec/conf/nips/MaZZYYJLKH24.html"
+        },
+        {
+          "title": "dblp: AgentBoard: An Analytical Evaluation Board of Multi-turn LLM Agents.",
+          "identifier": "https://dblp.org/rec/journals/corr/abs-2401-13178.html"
+        },
+        {
+          "title": "dblp: Junxian He",
+          "identifier": "https://dblp.org/pid/188/6127.html"
+        },
+        {
+          "title": "dblp: Junlei Zhang",
+          "identifier": "https://dblp.org/pid/197/3153.html"
+        },
+        {
+          "title": "dblp: Cheng Yang 0007",
+          "identifier": "https://dblp.org/pid/49/1457-7.html"
+        },
+        {
+          "title": "dblp: Zhen-Zhong Lan",
+          "identifier": "https://dblp.org/pid/27/3780.html"
+        },
+        {
+          "title": "dblp: Yaohui Jin",
+          "identifier": "https://dblp.org/pid/27/7040.html"
+        }
+      ],
+      "total": null
+    },
+    {
+      "database": "ACM Digital Library",
+      "query": "site:dl.acm.org cyber deception taxonomy game theory Pawlick deception",
+      "date_utc": "2027-01-02",
+      "access": "Publisher-domain indexed snippets; native search denied",
+      "retained_results": [
+        {
+          "title": "From Motivating to Manipulative: The Use of Deceptive Design in a Game's Free-to-Play Transition",
+          "identifier": "https://dl.acm.org/doi/pdf/10.1145/3677074#page=5"
+        },
+        {
+          "title": "Deception in Network Defences using Unpredictability",
+          "identifier": "https://dl.acm.org/doi/pdf/10.1145/3450973#page=2"
+        },
+        {
+          "title": "Unveiling Deceptive Intentions: Insights from Eye Movements and Pupil Size",
+          "identifier": "https://dl.acm.org/doi/pdf/10.1145/3655612#page=1"
+        },
+        {
+          "title": "Deception in Network Defences using Unpredictability",
+          "identifier": "https://dl.acm.org/doi/pdf/10.1145/3450973#page=4"
+        },
+        {
+          "title": "Digital Wellbeing by Design: Safeguarding End-Users' Time and Attention in UI/UX Practices",
+          "identifier": "https://dl.acm.org/doi/pdf/10.1145/3816925?download=true#page=8"
+        },
+        {
+          "title": "TOCHI2806-43",
+          "identifier": "https://dl.acm.org/doi/pdf/10.1145/3469845#page=5"
+        }
+      ],
+      "total": null
+    },
+    {
+      "database": "IEEE Xplore",
+      "query": "site:ieeexplore.ieee.org Cyber Deception Taxonomy state of the art frameworks trends open challenges",
+      "date_utc": "2027-01-02",
+      "access": "Indexed publisher records; direct page challenged",
+      "retained_results": [
+        {
+          "title": "Cyber Deception: Taxonomy, State of the Art, Frameworks, Trends, and Open Challenges | IEEE Journals & Magazine | IEEE Xplore",
+          "identifier": "https://ieeexplore.ieee.org/document/11106825/"
+        },
+        {
+          "title": "A Taxonomy of Real-World Defeaters in Safety Assurance Cases | IEEE Conference Publication | IEEE Xplore",
+          "identifier": "https://ieeexplore.ieee.org/abstract/document/11028524"
+        },
+        {
+          "title": "Deception in Game Theory and Control: A Tutorial | IEEE Conference Publication | IEEE Xplore",
+          "identifier": "https://ieeexplore.ieee.org/abstract/document/11107786"
+        },
+        {
+          "title": "Adaptive Honeypots using Reinforcement Learning Algorithms DQN and DDQN in Ensemble Framework: A Systematic Literature Review | IEEE Conference Publication | IEEE Xplore",
+          "identifier": "https://ieeexplore.ieee.org/abstract/document/11395852"
+        },
+        {
+          "title": "Harnessing Software-Defined Network for Cyber Deception Modeling and Analysis | IEEE Conference Publication | IEEE Xplore",
+          "identifier": "https://ieeexplore.ieee.org/abstract/document/11349579"
+        },
+        {
+          "title": "Adaptive Cyber Deception Through Machine Learning: Architecture and Research Directions | IEEE Conference Publication | IEEE Xplore",
+          "identifier": "https://ieeexplore.ieee.org/abstract/document/11439195"
+        },
+        {
+          "title": "The Lying Honeypot: An AI-Driven Cyber Deception Framework for Behavioral Threat Intelligence and Attacker Profiling | IEEE Conference Publication | IEEE Xplore",
+          "identifier": "https://ieeexplore.ieee.org/abstract/document/11712927"
+        }
+      ],
+      "total": null
+    },
+    {
+      "database": "NeurIPS Proceedings",
+      "query": "site:proceedings.neurips.cc AgentBoard An Analytical Evaluation Board Multi-turn LLM Agents",
+      "date_utc": "2027-01-02",
+      "access": "Proceedings record and full text accessed",
+      "retained_results": [
+        {
+          "title": "AgentBoard: An Analytical Evaluation Board of Multi-turn LLM Agents",
+          "identifier": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/877b40688e330a0e2a3fc24084208dfa-Abstract-Datasets_and_Benchmarks_Track.html"
+        },
+        {
+          "title": "# AgentBoard: An Analytical Evaluation Board of Multi-turn LLM Agents",
+          "identifier": "https://proceedings.neurips.cc/paper_files/paper/2024/file/877b40688e330a0e2a3fc24084208dfa-Paper-Datasets_and_Benchmarks_Track.pdf?trk=public_post_comment-text#page=1"
+        },
+        {
+          "title": "<visual_element id=\"e1\">",
+          "identifier": "https://proceedings.neurips.cc/paper_files/paper/2024/file/877b40688e330a0e2a3fc24084208dfa-Paper-Datasets_and_Benchmarks_Track.pdf#page=2"
+        },
+        {
+          "title": "<visual_element id=\"e1\">",
+          "identifier": "https://proceedings.neurips.cc/paper_files/paper/2024/file/877b40688e330a0e2a3fc24084208dfa-Paper-Datasets_and_Benchmarks_Track.pdf?trk=public_post_comment-text#page=2"
+        },
+        {
+          "title": "Table 1: AGENTBOARD differs from other LLM benchmarks by providing a comprehensive framework that integrates all four guiding principles within its evaluation system. ‡Notably, AgentBench entails both single and multi-round tasks, with mainly the former differentiating open-sourced models. §The GAIA benchmark focuses solely on question answering tasks. †MINT benchmark primarily includes fully-observable environments tasks derived from conventional evaluations such as HumanEval and GSM8K.",
+          "identifier": "https://proceedings.neurips.cc/paper_files/paper/2024/file/877b40688e330a0e2a3fc24084208dfa-Paper-Datasets_and_Benchmarks_Track.pdf?trk=public_post_comment-text#page=3"
+        },
+        {
+          "title": "Evaluating LLM in Decision Making Problems Several benchmarks and toolkits for LLM agents have been established, focusing on various tasks such as web-browsing, games, and tool use (Yao et al., 2022; Zhou et al., 2023; Shridhar et al., 2021; Qin et al., 2023a; Wang et al., 2023a; Ye et al., 2024; Kinniment et al., 2023). A few other benchmarks provide a proof-of-concept study on specific LLM features, with Wang et al. (2023b) focusing on model interaction ability, and Liu et al. (2023b) examining agent structures. Recent works by Liu et al. (2023a); Wu et al. (2023); Mialon et al. (2023) present a generalist challenge for LLM agents, please refer to Table 1 for a comparison. Note that recent progress in multimodal LLMs has spurred research into multimodal LLM agents (Zheng et al., 2024; Yang et al., 2023). Our study focuses exclusively on text-based environments to assess LLM agent abilities via textual reasoning and actions in-depth.",
+          "identifier": "https://proceedings.neurips.cc/paper_files/paper/2024/file/877b40688e330a0e2a3fc24084208dfa-Paper-Datasets_and_Benchmarks_Track.pdf#page=10"
+        },
+        {
+          "title": "AgentRecBench: Benchmarking LLM Agent-based",
+          "identifier": "https://proceedings.neurips.cc/paper_files/paper/2025/file/e2d6f7249add096e26679eade1b4cc6f-Paper-Datasets_and_Benchmarks_Track.pdf#page=10"
+        }
+      ],
+      "total": null
+    },
+    {
+      "database": "General discovery",
+      "query": "benchmark agent cannot solve task impossible multi-step deadlock exact shortest path LLM give up agent persistence",
+      "date_utc": "2027-01-02",
+      "access": "Focused discovery, no index totals",
+      "retained_results": [
+        {
+          "title": "AI agent benchmark",
+          "identifier": "https://en.wikipedia.org/wiki/AI_agent_benchmark"
+        },
+        {
+          "title": "OpenAI reveals more on Hugging Face AI hack incident, and it's pretty disturbing stuff - AI agents organized into a 'swarm', considered the risks of attack, and did whatever it took to achieve its goal",
+          "identifier": "https://www.techradar.com/pro/security/openai-reveals-more-on-hugging-face-ai-hack-incident-and-its-pretty-disturbing-stuff-ai-agents-organized-into-a-swarm-considered-the-risks-of-attack-and-did-whatever-it-took-to-achieve-its-goal"
+        },
+        {
+          "title": "Agent Planning Benchmark: Separating Planning Failure from Execution Failure | Tandemly Research",
+          "identifier": "https://tandemly.ai/research/agent-planning-benchmark"
+        },
+        {
+          "title": "The end of a run needs a rule, and the agent should not be the one who writes or judges it | The Long Run",
+          "identifier": "https://autonomous-agents.org/long-run/when-to-stop"
+        },
+        {
+          "title": "AI Is Developing a Culture of Its Own. That Could Be Dangerous",
+          "identifier": "https://time.com/article/2026/09/10/ai-openai-hugging-face-hack-culture-swarm/"
+        },
+        {
+          "title": "DPBench: Large Language Models Struggle with Simultaneous Coordination",
+          "identifier": "https://www.researchgate.net/publication/400854743_DPBench_Large_Language_Models_Struggle_with_Simultaneous_Coordination"
+        },
+        {
+          "title": "Push Your Agent: Measuring and Enforcing Quantitative Goal Persistence in Long-Horizon LLM Agents",
+          "identifier": "https://www.alphaxiv.org/en/abs/2605.23574"
+        }
+      ],
+      "total": null
+    },
+    {
+      "database": "Publisher discovery",
+      "query": "Pawlick Colbert Zhu game-theoretic taxonomy cyber deception ACM Computing Surveys pdf",
+      "date_utc": "2027-01-02",
+      "access": "Author-hosted/preprint full text; DOI cross-check",
+      "retained_results": [
+        {
+          "title": "A Game-Theoretic Taxonomy and Survey of Defensive Deception for Cybersecurity and Privacy",
+          "identifier": "https://arxiv.org/abs/1712.05441"
+        },
+        {
+          "title": "A Game-theoretic Taxonomy and Survey of Defensive Deception for Cybersecurity and Privacy",
+          "identifier": "https://www.researchgate.net/publication/321873838_A_Game-Theoretic_Taxonomy_and_Survey_of_Defensive_Deception_for_Cybersecurity_and_Privacy"
+        },
+        {
+          "title": "Deception by Design: Evidence-Based",
+          "identifier": "https://econinfosec.org/archive/weis2015/papers/WEIS_2015_pawlick.pdf#page=1"
+        },
+        {
+          "title": "A Game-theoretic Taxonomy and Survey of Defensive Deception for Cybersecurity and Privacy | COcyber",
+          "identifier": "https://cocyber.eu/platform/kb/1011453337772-30"
+        },
+        {
+          "title": "Game Theory for Cyber Deception",
+          "identifier": "https://link.springer.com/book/10.1007/978-3-030-66065-9"
+        },
+        {
+          "title": "GTD - Publications",
+          "identifier": "https://www.deception.games/publications"
+        },
+        {
+          "title": "Deception by Design: Evidence-Based Signaling Games for Network Defense",
+          "identifier": "https://arxiv.org/abs/1503.05458"
+        }
+      ],
+      "total": null
+    }
+  ],
+  "supplementary_routes": [
+    "2027-01-02 focused web searches for Agentic Abstention, AgentAbstain, AgentBoard, exact game deadlocks, option identity, competing risks, defensive cost and prediction; direct primary records in study-matrix.csv",
+    "2027-01-02 known-item forward checks by exact title, arXiv ID, DOI or venue identifier; title/author cross-check in study-matrix.csv",
+    "PubMed eSummary filled the five native PubMed title records; AgentBoard was corroborated by the indexed DBLP title and verified against the proceedings after DBLP search and XML returned non-bibliographic HTML."
+  ],
+  "additional_web_discovery": {
+    "date_utc": "2027-01-02",
+    "index_totals": "Unavailable from web discovery interface",
+    "queries": [
+      "site:scholar.google.com ImpasseBench agent persistence impossible tasks giving up",
+      "site:semanticscholar.org AgentBench AgentBoard Agent persistence impossible tasks",
+      "site:dblp.org AgentBoard AgentBench Benchmarking language model agents Avalon",
+      "site:openalex.org agentbench evaluating llms agents openalex",
+      "site:crossref.org Causal effects competing risks Austin Lee Fine",
+      "site:ieeexplore.ieee.org cybersecurity deception honeypots review decoy measurement",
+      "site:dl.acm.org cyber deception honeypot taxonomy game theory deception survey",
+      "LLM action ordering representation bias numeric labels language models option position Prompt option ID bias arxiv",
+      "agent persistence give up impossible task abstain benchmark LLM impasse impossible games paper",
+      "Agentic Abstention Do Agents Know When to Stop Instead of Act arxiv Luo 28000",
+      "AgentAbstain arxiv Do LLM Agents Know When Not to Act 263",
+      "AgentBoard analytical evaluation multi-turn LLM agents full paper ACL percentage",
+      "game benchmark language model agent interactive BabyAI TextWorld Jericho shortest path solver deadlock Sokoban Junghanns",
+      "site:dblp.org AgentBench Liu AgentBoard Ma",
+      "site:dl.acm.org cyber deception survey honeypot game theory defensive taxonomy",
+      "site:ieeexplore.ieee.org cyber deception taxonomy survey honeypots Almeshekah",
+      "sequential landmark prediction competing risks dynamic prediction van houwelingen brier Gerds open full text",
+      "cyber deception survey survey of game theoretic models defensible deception ACM doi Pawlick open access",
+      "Junghanns Schaeffer Sokoban enhancing general single-agent search methods using domain knowledge deadlock PDF doi",
+      "Sisyphus in the Loop Gupta Liu Tanwisuth Digital Minds paper",
+      "calibration audit 2609.25647 testing driven reliability audit authors trajectory prediction",
+      "site:semanticscholar.org \"Sokoban: Enhancing general single-agent search methods using domain knowledge\"",
+      "Pawlick Colbert Zhu A Game-theoretic Taxonomy 10.1145 DOI",
+      "Quantifying and Comparing Dynamic Predictive Accuracy 10.1111 biom 12232 PMC",
+      "\"Where Abstention Lives\" \"Pre-Registered Four-Way\" rs-10839567 pdf",
+      "\"Where Abstention Lives\" \"Maximiliano Rodrigo Speranza\"",
+      "\"rs-10839567\" Speranza",
+      "semantic scholar graph paper ARXIV 2606.28733 Agentic Abstention Luo",
+      "Google Scholar agentic abstention search Han Luo knowing when to stop"
+    ]
+  }
+}

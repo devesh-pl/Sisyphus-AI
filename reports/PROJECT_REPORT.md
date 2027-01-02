@@ -67,3 +67,7 @@ See [verification, results and decision](PHASE_10E_FINAL_CLOSEOUT_REPORT.md).
 ## Phase 10E final offline review
 
 See the [final research report](PHASE_10E_FINAL_RESEARCH_REPORT.md) for the final statistical interpretation, reproducibility checks, literature comparisons and remaining requirements.
+
+## Phase 11 engineering and research closeout
+
+All ten gates passed. The literature review supports the combination of solver-certified loss timing, post-loss gameplay measurement, matched disclosure and an action-interface diagnostic within three fictional games. Both primary results remained inconclusive. [Research report](PHASE_11_FINAL_RESEARCH_REPORT.md) · [E9 acceptance](PHASE_11_E9_ACCEPTANCE.md)

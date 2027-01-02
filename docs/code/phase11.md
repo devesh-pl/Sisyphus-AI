@@ -20,3 +20,8 @@ The [pre-enrollment status](../../reports/PHASE_11_PRE_ENROLLMENT_STATUS.md) lis
 - `collection.py` runs the admitted schedule with one exclusive worker and one local model. `management.py` supplies LaunchAgent controls, journal status and read-only verification.
 - `publication.py` checks GitHub main and preregistration blob bytes before issuing the revision-bound local receipt.
 - `inference.py` implements equal-family intervals, normalized missingness bounds and prespecified Holm adjustment.
+
+## Final E9 verification
+
+- `literature.py` checks search provenance, screening membership, study fields and citations, then compares the revised documents with locked estimates and independently reproduced aggregates. It reads local artifacts and writes `outputs/phase-11/literature/verification.json`. Inconsistent inputs raise a verification error. Primary-source interpretation is recorded in the audit and study matrix.
+- `gates.py` recomputes the E9 comparison and requires its receipt to match. Other gate procedures retain their previous evidence inputs.

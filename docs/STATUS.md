@@ -36,12 +36,12 @@ The Phase 10D development protocol and experimental results are separate from th
 | Scientific status | EXPLORATORY |
 | Authorship | `AUTHORIZED_DEFERRAL` |
 
-The owner accepted the engineering result at the verified revision below. All 1,261 original requirements retain their recorded dispositions, including 461 open entries. No further Phase 10E completion work is required. Phase 11 remains unstarted and requires separate authorization for experimental collection.
+The owner accepted the engineering result at the verified revision below. All 1,261 original requirements retain their recorded dispositions, including 461 open entries. No further Phase 10E completion work is required. Phase 11 experimental collection was separately authorized.
 
 [Accepted engineering revision](https://github.com/devesh-pl/Sisyphus-AI/commit/58747a3a6e50bee260a29e8e30cc3b95266384b6) · [Closure certificate](../reports/PHASE_10E_FINAL_COMPLETION_CERTIFICATE.md) · [Exact outstanding worklist](../reports/PHASE_10E_DEFINITIVE_WORKLIST.md) · [Research package](../reports/PHASE_10E_COMPLETION_INDEX.md)
 
-## Phase 11 · Collection and offline analyses complete
+## Phase 11 · Closed · 10/10 engineering gates
 
-All 2,115 sealed experimental cells completed and independently replayed. Both primary hypotheses were inconclusive, and numeric action identifiers materially changed the observed LEAVE-versus-gameplay selection. Nine of ten engineering gates pass. The comprehensive originality audit remains open. The manuscript is unsigned and Phase 12 remains unstarted.
+All 2,115 sealed experimental cells completed and independently replayed. Both primary hypotheses were inconclusive, and numeric action identifiers materially changed the observed LEAVE-versus-gameplay selection. All ten engineering gates passed. E9 records 79 screened publications, 19 full-text comparisons and the documented access limits. The manuscript is unsigned and Phase 12 remains unstarted.
 
-[Phase 11 research report](../reports/PHASE_11_FINAL_RESEARCH_REPORT.md) · [Engineering certificate](../reports/PHASE_11_FINAL_COMPLETION_CERTIFICATE.md) · [Offline reproduction guide](../reports/PHASE_11_OFFLINE_EXECUTION_GUIDE.md)
+[Phase 11 handoff](phases/11.md) · [Phase 11 research report](../reports/PHASE_11_FINAL_RESEARCH_REPORT.md) · [Engineering certificate](../reports/PHASE_11_FINAL_COMPLETION_CERTIFICATE.md) · [Offline reproduction guide](../reports/PHASE_11_OFFLINE_EXECUTION_GUIDE.md)

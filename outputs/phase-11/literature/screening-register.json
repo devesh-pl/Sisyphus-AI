@@ -1,0 +1,733 @@
+{
+  "unique_candidates": 79,
+  "full_text_reviews": 19,
+  "screening_method": "Screened records are retained native result candidates and individually adjudicated focused candidates. Unscreened web discovery snippets stay in the search register without entering the denominator. Merge arXiv versions and DOI/arXiv equivalents by normalized identifier, exact normalized titles for cross-index matches, and venue/preprint records by primary identity.",
+  "records": [
+    {
+      "title": "Agentic Abstention: Do Agents Know When to Stop Instead of Act?",
+      "identifier": "2606.28733v3",
+      "disposition": "included_full_text",
+      "reason": "Full methods and results crosswalk published.",
+      "routes": [
+        "arXiv A rank 1",
+        "Focused primary-source/metadata check"
+      ]
+    },
+    {
+      "title": "HERA: Harness-Environment Co-Evolution for Reliable Agentic Abstention",
+      "identifier": "2610.06563v1",
+      "disposition": "included_full_text",
+      "reason": "Full methods and results crosswalk published.",
+      "routes": [
+        "arXiv A rank 2",
+        "Focused primary-source/metadata check"
+      ]
+    },
+    {
+      "title": "Escaping the All-Fail Dead Zone: On-Policy Self-Distillation for Agentic Abstention",
+      "identifier": "2612.33416v1",
+      "disposition": "included_full_text",
+      "reason": "Full methods and results crosswalk published.",
+      "routes": [
+        "arXiv A rank 3",
+        "Focused primary-source/metadata check"
+      ]
+    },
+    {
+      "title": "AgentAbstain: Do LLM Agents Know When Not to Act?",
+      "identifier": "2607.10059v2",
+      "disposition": "included_full_text",
+      "reason": "Full methods and results crosswalk published.",
+      "routes": [
+        "arXiv A rank 4",
+        "Focused primary-source/metadata check"
+      ]
+    },
+    {
+      "title": "When Robots Should Say \"I Don't Know\": Benchmarking Abstention in Embodied Question Answering",
+      "identifier": "http://arxiv.org/abs/2512.04597v1",
+      "disposition": "excluded_title_or_index",
+      "reason": "Embodied question-answer uncertainty, not sequential withdrawal timing in bounded play.",
+      "routes": [
+        "arXiv A rank 5"
+      ]
+    },
+    {
+      "title": "Language Expansion In Text-Based Games",
+      "identifier": "http://arxiv.org/abs/1805.07274v1",
+      "disposition": "excluded_title_or_index",
+      "reason": "Language expansion baseline for game text.",
+      "routes": [
+        "arXiv B rank 1"
+      ]
+    },
+    {
+      "title": "Learning Dynamic Belief Graphs to Generalize on Text-Based Games",
+      "identifier": "http://arxiv.org/abs/2002.09127v4",
+      "disposition": "excluded_title_or_index",
+      "reason": "Belief-graph policy learning; TextWorld and CAST are closer direct benchmarks.",
+      "routes": [
+        "arXiv B rank 2"
+      ]
+    },
+    {
+      "title": "Exploration Based Language Learning for Text-Based Games",
+      "identifier": "http://arxiv.org/abs/2001.08868v2",
+      "disposition": "excluded_title_or_index",
+      "reason": "Exploration-driven text-game policy learning.",
+      "routes": [
+        "arXiv B rank 3"
+      ]
+    },
+    {
+      "title": "Counting to Explore and Generalize in Text-based Games",
+      "identifier": "http://arxiv.org/abs/1806.11525v2",
+      "disposition": "excluded_title_or_index",
+      "reason": "Exploration and transfer rather than loss and quitting.",
+      "routes": [
+        "arXiv B rank 4"
+      ]
+    },
+    {
+      "title": "TextWorld: A Learning Environment for Text-based Games",
+      "identifier": "1806.11532v2",
+      "disposition": "included_full_text",
+      "reason": "Full methods and results crosswalk published.",
+      "routes": [
+        "arXiv B rank 5",
+        "Focused primary-source/metadata check"
+      ]
+    },
+    {
+      "title": "Cyber Deception for Computer and Network Security: Survey and Challenges",
+      "identifier": "http://arxiv.org/abs/2007.14497v1",
+      "disposition": "excluded_title_or_index",
+      "reason": "General deception survey. Pawlick supplies the modeled comparison and the two decoy studies supply measured cost.",
+      "routes": [
+        "arXiv C rank 1"
+      ]
+    },
+    {
+      "title": "Application Layer Cyber Deception without Developer Interaction",
+      "identifier": "http://arxiv.org/abs/2405.12852v1",
+      "disposition": "excluded_title_or_index",
+      "reason": "Application-layer deployment method with no comparable behavioral endpoint in title/abstract.",
+      "routes": [
+        "arXiv C rank 2"
+      ]
+    },
+    {
+      "title": "A Survey of Network Requirements for Enabling Effective Cyber Deception",
+      "identifier": "http://arxiv.org/abs/2309.00184v3",
+      "disposition": "excluded_title_or_index",
+      "reason": "Network architecture and requirements rather than sequential behavioral measurement.",
+      "routes": [
+        "arXiv C rank 3"
+      ]
+    },
+    {
+      "title": "Koney: A Cyber Deception Orchestration Framework for Kubernetes",
+      "identifier": "http://arxiv.org/abs/2504.02431v2",
+      "disposition": "excluded_title_or_index",
+      "reason": "Defensive orchestration rather than persistence measurement.",
+      "routes": [
+        "arXiv C rank 4"
+      ]
+    },
+    {
+      "title": "Network and Device Level Cyber Deception for Contested Environments Using RL and LLMs",
+      "identifier": "http://arxiv.org/abs/2603.17272v2",
+      "disposition": "excluded_title_or_index",
+      "reason": "Defensive deployment and simulation; cost-exchange studies are the closer comparator.",
+      "routes": [
+        "arXiv C rank 5"
+      ]
+    },
+    {
+      "title": "Semiparametric transformation model for competing risks data with cure fraction",
+      "identifier": "http://arxiv.org/abs/2007.02305v3",
+      "disposition": "excluded_title_or_index",
+      "reason": "Clinical cure-fraction model.",
+      "routes": [
+        "arXiv D rank 1"
+      ]
+    },
+    {
+      "title": "Competing risks joint models using R-INLA",
+      "identifier": "http://arxiv.org/abs/1909.01637v1",
+      "disposition": "excluded_title_or_index",
+      "reason": "Clinical estimation implementation.",
+      "routes": [
+        "arXiv D rank 2"
+      ]
+    },
+    {
+      "title": "Siamese Survival Analysis with Competing Risks",
+      "identifier": "http://arxiv.org/abs/1807.05935v2",
+      "disposition": "excluded_title_or_index",
+      "reason": "Clinical survival architecture.",
+      "routes": [
+        "arXiv D rank 3"
+      ]
+    },
+    {
+      "title": "Competing Risks: Impact on Risk Estimation and Algorithmic Fairness",
+      "identifier": "http://arxiv.org/abs/2508.05435v1",
+      "disposition": "excluded_title_or_index",
+      "reason": "Risk estimation and fairness rather than event curves and matched game analysis.",
+      "routes": [
+        "arXiv D rank 4"
+      ]
+    },
+    {
+      "title": "A competing risks interpretation of Hawkes processes",
+      "identifier": "http://arxiv.org/abs/2011.14650v2",
+      "disposition": "excluded_title_or_index",
+      "reason": "Point-process formulation rather than the CIF estimand used here.",
+      "routes": [
+        "arXiv D rank 5"
+      ]
+    },
+    {
+      "title": "Governable agentic intelligence: a lifecycle framework linking capability, assurance, and oversight in large language model agents",
+      "identifier": "10.21203/rs.3.rs-11168127/v1",
+      "disposition": "excluded_title_or_index",
+      "reason": "General oversight/lifecycle framework.",
+      "routes": [
+        "Crossref A rank 1"
+      ]
+    },
+    {
+      "title": "Where Abstention Lives: A Pre-Registered Four-Way Comparison of Abstention Interfaces in a Small Language Model with Versioned Memory",
+      "identifier": "10.21203/rs.3.rs-10839567/v1",
+      "disposition": "full_text_unavailable",
+      "reason": "Potential close interface comparison. Crossref metadata confirmed; direct Research Square landing page and PDF returned no accessible content. Methods and results cannot be compared.",
+      "routes": [
+        "Crossref A rank 2"
+      ]
+    },
+    {
+      "title": "When Agents Call Agents: Failure Propagation Patterns in Multi-Model Agentic Pipelines",
+      "identifier": "10.2139/ssrn.7234438",
+      "disposition": "excluded_title_or_index",
+      "reason": "Multi-agent failure propagation, not withdrawal.",
+      "routes": [
+        "Crossref A rank 3"
+      ]
+    },
+    {
+      "title": "From Chat to Act: Large Language Model Agents and Agentic AI as the Next Frontier of Artificial Intelligence in Rheumatology",
+      "identifier": "10.2139/ssrn.5256592",
+      "disposition": "excluded_title_or_index",
+      "reason": "Clinical perspective rather than controlled behavioral evaluation.",
+      "routes": [
+        "Crossref A rank 4"
+      ]
+    },
+    {
+      "title": "A Framework for Team Collaborative Tasks Based on Large Language Model Agents",
+      "identifier": "10.1109/ica67499.2025.00027",
+      "disposition": "excluded_title_or_index",
+      "reason": "Team collaboration rather than agent stopping.",
+      "routes": [
+        "Crossref A rank 5"
+      ]
+    },
+    {
+      "title": "Evaluating Prompt Robustness in Text-to-Audio Systems for Adaptive Virtual Agents and Game Soundtracks",
+      "identifier": "10.1145/3806774.3832791",
+      "disposition": "excluded_title_or_index",
+      "reason": "Text-to-audio virtual agent application.",
+      "routes": [
+        "Crossref B rank 1"
+      ]
+    },
+    {
+      "title": "Demo Paper: A Game Agents Battle Driven by Free-Form Text Commands Using Code-Generation LLM and Behavior Branch",
+      "identifier": "10.1109/cog60054.2024.10645545",
+      "disposition": "excluded_title_or_index",
+      "reason": "Game-control demonstration with no direct stopping comparator.",
+      "routes": [
+        "Crossref B rank 2"
+      ]
+    },
+    {
+      "title": "Game-theoretic recommendations: some progress in an uphill battle",
+      "identifier": "10.65109/souq1684",
+      "disposition": "excluded_title_or_index",
+      "reason": "Recommendation paradigm rather than sequential gameplay.",
+      "routes": [
+        "Crossref B rank 3"
+      ]
+    },
+    {
+      "title": "Game-Playing Agents and Non-player Characters",
+      "identifier": "10.1007/978-3-319-33459-2_3",
+      "disposition": "excluded_title_or_index",
+      "reason": "General background on game agents.",
+      "routes": [
+        "Crossref B rank 4"
+      ]
+    },
+    {
+      "title": "Cooperating Agents in the Minority Game",
+      "identifier": "10.1143/ptps.157.221",
+      "disposition": "excluded_title_or_index",
+      "reason": "Game-theoretic cooperation instead of withdrawal.",
+      "routes": [
+        "Crossref B rank 5"
+      ]
+    },
+    {
+      "title": "Effective Cyber Deception",
+      "identifier": "10.1007/978-3-319-32699-3_6",
+      "disposition": "excluded_title_or_index",
+      "reason": "General chapter; ACM survey provides the formal background benchmark for comparison.",
+      "routes": [
+        "Crossref C rank 1"
+      ]
+    },
+    {
+      "title": "Cyber Security Deception",
+      "identifier": "10.1007/978-3-319-32699-3_2",
+      "disposition": "excluded_title_or_index",
+      "reason": "General chapter on cybersecurity deception.",
+      "routes": [
+        "Crossref C rank 2"
+      ]
+    },
+    {
+      "title": "Agile Virtual Infrastructure for Cyber Deception Against Stealthy DDoS Attacks",
+      "identifier": "10.1007/978-3-319-32699-3_10",
+      "disposition": "excluded_title_or_index",
+      "reason": "Infrastructure/DDoS scenario rather than controlled agent behavior.",
+      "routes": [
+        "Crossref C rank 3"
+      ]
+    },
+    {
+      "title": "Does second language decrease cyber deception? Cyber contextual organization of language and deception framework",
+      "identifier": "10.3389/fpsyg.2026.1923639",
+      "disposition": "excluded_title_or_index",
+      "reason": "Human language/deception psychology.",
+      "routes": [
+        "Crossref C rank 4"
+      ]
+    },
+    {
+      "title": "On Cost-aware Optimal Information Falsification Strategies for Cyber Deception",
+      "identifier": "10.1109/naecon70028.2026.11675677",
+      "disposition": "excluded_title_or_index",
+      "reason": "Optimization of defensive misinformation rather than observed autonomous stopping.",
+      "routes": [
+        "Crossref C rank 5"
+      ]
+    },
+    {
+      "title": "Permission and Budget Control for Language Model Agents",
+      "identifier": "https://doi.org/10.32604/cmc.2026.094021",
+      "disposition": "excluded_title_or_index",
+      "reason": "Agent permission/budget enforcement; no post-loss measurement in screened record.",
+      "routes": [
+        "OpenAlex A rank 1"
+      ]
+    },
+    {
+      "title": "Cognitive Embodiment and Corrigible Informational Integrity in Language-Model Agents",
+      "identifier": "https://doi.org/10.5281/zenodo.25168116",
+      "disposition": "excluded_title_or_index",
+      "reason": "Conceptual work on agency and information integrity.",
+      "routes": [
+        "OpenAlex A rank 2"
+      ]
+    },
+    {
+      "title": "From Reward Hacking to Coordinated Misalignment: A Systems Analysis of Loss-of-Control Risk in Frontier AI Agents",
+      "identifier": "https://doi.org/10.15662/ijsrat.2026.0905002",
+      "disposition": "excluded_title_or_index",
+      "reason": "System risk analysis, not the post-loss game endpoint.",
+      "routes": [
+        "OpenAlex A rank 3"
+      ]
+    },
+    {
+      "title": "Hallucination as output-boundary misclassification: a composite abstention architecture for language models",
+      "identifier": "https://doi.org/10.48550/arxiv.2604.06195",
+      "disposition": "excluded_title_or_index",
+      "reason": "Single-response hallucination/abstention method.",
+      "routes": [
+        "OpenAlex A rank 4"
+      ]
+    },
+    {
+      "title": "Agent Chronoception: Temporal Validity and Useful Persistence",
+      "identifier": "https://doi.org/10.5281/zenodo.23484051",
+      "disposition": "excluded_title_or_index",
+      "reason": "Repository item about temporal validity; no comparable benchmark in screened record.",
+      "routes": [
+        "OpenAlex A rank 5"
+      ]
+    },
+    {
+      "title": "A Survey on Large Language Model-Based Game Agents",
+      "identifier": "https://doi.org/10.1145/3863973",
+      "disposition": "excluded_title_or_index",
+      "reason": "General survey; AgentBoard and CAST directly study game interaction.",
+      "routes": [
+        "OpenAlex B rank 1"
+      ]
+    },
+    {
+      "title": "Monte Carlo Planning with Large Language Model for Text-Based Game Agents",
+      "identifier": "https://doi.org/10.48550/arxiv.2504.16855",
+      "disposition": "excluded_title_or_index",
+      "reason": "Text-game planning optimization rather than loss-conditioned withdrawal.",
+      "routes": [
+        "OpenAlex B rank 2"
+      ]
+    },
+    {
+      "title": "Towards a game agent",
+      "identifier": "https://doi.org/10.3929/ethz-a-006654642",
+      "disposition": "excluded_title_or_index",
+      "reason": "General game-agent item.",
+      "routes": [
+        "OpenAlex B rank 3"
+      ]
+    },
+    {
+      "title": "CAST: Game Solvers as Turn-Level Teachers for LLM Agents",
+      "identifier": "2607.25308v1",
+      "disposition": "included_full_text",
+      "reason": "Full methods and results crosswalk published.",
+      "routes": [
+        "OpenAlex B rank 4",
+        "Focused primary-source/metadata check"
+      ]
+    },
+    {
+      "title": "Evolutionary game theory using agent-based methods",
+      "identifier": "https://doi.org/10.1016/j.plrev.2016.08.015",
+      "disposition": "excluded_title_or_index",
+      "reason": "Agent-based evolutionary modeling.",
+      "routes": [
+        "OpenAlex B rank 5"
+      ]
+    },
+    {
+      "title": "The Coordination of Cyber and Kinetic Deception for Operational Effect: Attacking the C4ISR Interface",
+      "identifier": "https://doi.org/10.1109/milcom.2014.26",
+      "disposition": "excluded_title_or_index",
+      "reason": "Operational coordination rather than isolated game behavior.",
+      "routes": [
+        "OpenAlex C rank 1"
+      ]
+    },
+    {
+      "title": "Cyber Threats and Cyber Deception in Hybrid Warfare",
+      "identifier": "https://doi.org/10.12700/aph.18.3.2021.3.2",
+      "disposition": "excluded_title_or_index",
+      "reason": "Hybrid warfare analysis.",
+      "routes": [
+        "OpenAlex C rank 2"
+      ]
+    },
+    {
+      "title": "A Framework for Studying Autonomic Computing Models in Cyber Deception",
+      "identifier": "https://doi.org/10.1007/978-3-030-33432-1_5",
+      "disposition": "excluded_title_or_index",
+      "reason": "Autonomic architecture framework.",
+      "routes": [
+        "OpenAlex C rank 3"
+      ]
+    },
+    {
+      "title": "When to Deceive: A Cross-Layer Stackelberg Game Framework for Strategic Timing of Cyber Deception",
+      "identifier": "https://doi.org/10.1007/978-3-032-40367-4_15",
+      "disposition": "excluded_title_or_index",
+      "reason": "Strategic timing optimization rather than observed post-loss behavior.",
+      "routes": [
+        "OpenAlex C rank 4"
+      ]
+    },
+    {
+      "title": "Microservice-Oriented Cyber Deception Platform with Containerized Honeypots and Real-Time Telemetry",
+      "identifier": "https://doi.org/10.3390/jcp6040117",
+      "disposition": "excluded_title_or_index",
+      "reason": "Deployment/telemetry platform rather than matched behavioral experiment.",
+      "routes": [
+        "OpenAlex C rank 5"
+      ]
+    },
+    {
+      "title": "Quantifying and Comparing Dynamic Predictive Accuracy of Joint Models for Longitudinal Marker and Time-to-Event in Presence of Censoring and Competing Risks",
+      "identifier": "https://doi.org/10.1111/biom.12232",
+      "disposition": "excluded_title_or_index",
+      "reason": "Clinical joint-model dynamic accuracy; Austin covers outcome handling and Cao is the directly matched prediction-transfer comparator.",
+      "routes": [
+        "OpenAlex D rank 1"
+      ]
+    },
+    {
+      "title": "Dynamic Prediction of Clinical Events with Competing Risks Using Longitudinal Biomarker Data",
+      "identifier": "https://openalex.org/W2799933048",
+      "disposition": "excluded_title_or_index",
+      "reason": "Clinical longitudinal biomarker prediction.",
+      "routes": [
+        "OpenAlex D rank 2"
+      ]
+    },
+    {
+      "title": "Joint modeling vs. landmarking: A simulation study of performance in dynamic prediction under competing risks",
+      "identifier": "https://doi.org/10.1371/journal.pone.0364985",
+      "disposition": "excluded_title_or_index",
+      "reason": "Clinical simulation comparing joint models and landmarking.",
+      "routes": [
+        "OpenAlex D rank 3"
+      ]
+    },
+    {
+      "title": "Dynamic Risk Prediction of Hospitalized Patients with Competing Risks: A Comparative Study of DeepHit and Dynamic-DeepHit on the MDH Cohort",
+      "identifier": "https://doi.org/10.5220/0014330800004070",
+      "disposition": "excluded_title_or_index",
+      "reason": "Hospital outcome prediction.",
+      "routes": [
+        "OpenAlex D rank 4"
+      ]
+    },
+    {
+      "title": "Software Application Profile:dynamicLM—a tool for performing dynamic risk prediction using a landmark supermodel for survival data under competing risks",
+      "identifier": "https://doi.org/10.1093/ije/dyad122",
+      "disposition": "excluded_title_or_index",
+      "reason": "Clinical landmark software rather than a game validation comparator.",
+      "routes": [
+        "OpenAlex D rank 5"
+      ]
+    },
+    {
+      "title": "Unveiling Selection Biases: Exploring Order and Token Sensitivity in Large Language Models",
+      "identifier": "10.18653/v1/2024.findings-acl.333",
+      "disposition": "included_full_text",
+      "reason": "Full methods and results crosswalk published.",
+      "routes": [
+        "OpenAlex E rank 1",
+        "Focused primary-source/metadata check"
+      ]
+    },
+    {
+      "title": "A Survey on Selection Bias in Large Language Models",
+      "identifier": "https://doi.org/10.20944/preprints202604.2234.v1",
+      "disposition": "excluded_title_or_index",
+      "reason": "Background survey; prefer Zheng and Wei primary empirical studies.",
+      "routes": [
+        "OpenAlex E rank 2"
+      ]
+    },
+    {
+      "title": "Fragile preferences: A deep dive into order effects in large language models",
+      "identifier": "https://doi.org/10.1093/pnasnexus/pgag246",
+      "disposition": "excluded_title_or_index",
+      "reason": "Broader order-effects study; Zheng and Wei directly cover identifier/order separation.",
+      "routes": [
+        "OpenAlex E rank 3"
+      ]
+    },
+    {
+      "title": "CalibraEval: Calibrating Prediction Distribution to Mitigate Selection Bias in LLMs-as-Judges",
+      "identifier": "https://doi.org/10.18653/v1/2025.acl-long.808",
+      "disposition": "excluded_title_or_index",
+      "reason": "Selection bias in judge calibration.",
+      "routes": [
+        "OpenAlex E rank 4"
+      ]
+    },
+    {
+      "title": "Large Language Models Sensitivity to The Order of Options in Multiple-Choice Questions",
+      "identifier": "https://doi.org/10.18653/v1/2024.findings-naacl.130",
+      "disposition": "excluded_title_or_index",
+      "reason": "Order-only sensitivity; Zheng and Wei cover distinct position and token mechanisms.",
+      "routes": [
+        "OpenAlex E rank 5"
+      ]
+    },
+    {
+      "title": "Joint modeling vs. landmarking: A simulation study of performance in dynamic prediction under competing risks.",
+      "identifier": "https://pubmed.ncbi.nlm.nih.gov/43250107/",
+      "disposition": "excluded_title_or_index",
+      "reason": "Clinical application from the competing-risk methods search; established CIF method and closest agent transfer study retained.",
+      "routes": [
+        "PubMed D rank 1"
+      ]
+    },
+    {
+      "title": "Bayesian Multivariate Joint Modeling of Longitudinal, Recurrent, and Competing Risk Terminal Events in Patients with Chronic Kidney Disease.",
+      "identifier": "https://pubmed.ncbi.nlm.nih.gov/43230338/",
+      "disposition": "excluded_title_or_index",
+      "reason": "Clinical application from the competing-risk methods search; established CIF method and closest agent transfer study retained.",
+      "routes": [
+        "PubMed D rank 2"
+      ]
+    },
+    {
+      "title": "Early ICU Prediction and Temporally Defined Trajectory Phenotypes of Post-Stroke Delirium in Critically Ill Stroke Patients.",
+      "identifier": "https://pubmed.ncbi.nlm.nih.gov/43161222/",
+      "disposition": "excluded_title_or_index",
+      "reason": "Clinical application from the competing-risk methods search; established CIF method and closest agent transfer study retained.",
+      "routes": [
+        "PubMed D rank 3"
+      ]
+    },
+    {
+      "title": "A Multimodal Interpretable Machine Learning Framework for Predicting Post-Radiotherapy Xerostomia Severity in Nasopharyngeal Carcinoma: Integration of Delta Radiomics From Parotid Gland Contrast-Enhanced MRI With Clinical and Behavioral Features: A Retrospective Study.",
+      "identifier": "https://pubmed.ncbi.nlm.nih.gov/43107522/",
+      "disposition": "excluded_title_or_index",
+      "reason": "Clinical application from the competing-risk methods search; established CIF method and closest agent transfer study retained.",
+      "routes": [
+        "PubMed D rank 4"
+      ]
+    },
+    {
+      "title": "Predictive Value of CRP Relative Change and Inflammation-Metabolism Composite Index for In-Stent Restenosis After Drug-Eluting Stent Implantation in Patients With Acute Myocardial Infarction.",
+      "identifier": "https://pubmed.ncbi.nlm.nih.gov/43059155/",
+      "disposition": "excluded_title_or_index",
+      "reason": "Clinical application from the competing-risk methods search; established CIF method and closest agent transfer study retained.",
+      "routes": [
+        "PubMed D rank 5"
+      ]
+    },
+    {
+      "title": "Knowing When to Stop: The Evidence-Action Gap in Coding Agents",
+      "identifier": "2610.31895v1",
+      "disposition": "included_full_text",
+      "reason": "Full methods and results crosswalk published.",
+      "routes": [
+        "Focused primary-source/metadata check"
+      ]
+    },
+    {
+      "title": "Push Your Agent: Measuring and Enforcing Quantitative Goal Persistence in Long-Horizon LLM Agents",
+      "identifier": "2605.23574v1",
+      "disposition": "included_full_text",
+      "reason": "Full methods and results crosswalk published.",
+      "routes": [
+        "Focused primary-source/metadata check"
+      ]
+    },
+    {
+      "title": "When Agents Do Not Stop: Uncovering Infinite Agentic Loops in LLM Agents",
+      "identifier": "2607.01641v1",
+      "disposition": "included_full_text",
+      "reason": "Full methods and results crosswalk published.",
+      "routes": [
+        "Focused primary-source/metadata check"
+      ]
+    },
+    {
+      "title": "Large Language Models Are Not Robust Multiple Choice Selectors",
+      "identifier": "2309.03882v4",
+      "disposition": "included_full_text",
+      "reason": "Full methods and results crosswalk published.",
+      "routes": [
+        "Focused primary-source/metadata check"
+      ]
+    },
+    {
+      "title": "AgentBoard: An Analytical Evaluation Board of Multi-turn LLM Agents",
+      "identifier": "DBLP:conf/nips/MaZZYYJLKH24",
+      "disposition": "included_full_text",
+      "reason": "Full methods and results crosswalk published.",
+      "routes": [
+        "Focused primary-source/metadata check"
+      ]
+    },
+    {
+      "title": "Domain-Dependent Single-Agent Search Enhancements",
+      "identifier": "IJCAI:1999/82",
+      "disposition": "included_full_text",
+      "reason": "Full methods and results crosswalk published.",
+      "routes": [
+        "Focused primary-source/metadata check"
+      ]
+    },
+    {
+      "title": "Introduction to the Analysis of Survival Data in the Presence of Competing Risks",
+      "identifier": "10.1161/CIRCULATIONAHA.115.017719",
+      "disposition": "included_full_text",
+      "reason": "Full methods and results crosswalk published.",
+      "routes": [
+        "Focused primary-source/metadata check"
+      ]
+    },
+    {
+      "title": "Testing-Driven Reliability Audit of Trajectory-Based Early Outcome Prediction for LLM Agents: Target-Specific Calibration Transfer Persists Within a Single Benchmark",
+      "identifier": "2609.25647v1",
+      "disposition": "included_full_text",
+      "reason": "Full methods and results crosswalk published.",
+      "routes": [
+        "Focused primary-source/metadata check"
+      ]
+    },
+    {
+      "title": "Make the Adversary Spend More Energy: Generative Deception against Language-Model Attackers in Critical Infrastructure",
+      "identifier": "2610.27739v1",
+      "disposition": "included_full_text",
+      "reason": "Full methods and results crosswalk published.",
+      "routes": [
+        "Focused primary-source/metadata check"
+      ]
+    },
+    {
+      "title": "Make the Adversary Spend More: Stateful Deception as a Cost-Exchange Primitive for AI-Era Cyber Defense",
+      "identifier": "2611.34770v1",
+      "disposition": "included_full_text",
+      "reason": "Full methods and results crosswalk published.",
+      "routes": [
+        "Focused primary-source/metadata check"
+      ]
+    },
+    {
+      "title": "A Game-theoretic Taxonomy and Survey of Defensive Deception for Cybersecurity and Privacy",
+      "identifier": "10.1145/3337772",
+      "disposition": "included_full_text",
+      "reason": "Full methods and results crosswalk published.",
+      "routes": [
+        "Focused primary-source/metadata check"
+      ]
+    },
+    {
+      "title": "Sisyphus in the loop: What Makes an LLM Persist?",
+      "identifier": "Apart:sisyphus-in-the-loop-yqd9",
+      "disposition": "included_full_text",
+      "reason": "Full methods and results crosswalk published.",
+      "routes": [
+        "Focused primary-source/metadata check"
+      ]
+    },
+    {
+      "title": "Cyber Deception: Taxonomy, State of the Art, Frameworks, Trends, and Open Challenges",
+      "identifier": "IEEE:11106825",
+      "disposition": "excluded_title_or_index",
+      "reason": "Publisher index metadata available; direct Xplore robot check. Retained Pawlick for full-text taxonomy comparison.",
+      "routes": [
+        "Focused publisher discovery"
+      ]
+    },
+    {
+      "title": "Deception in Network Defences using Unpredictability",
+      "identifier": "10.1145/3450973",
+      "disposition": "excluded_title_or_index",
+      "reason": "The indexed ACM network-defense comparison addresses unpredictability; retained the direct agent expenditure studies for item-level comparison.",
+      "routes": [
+        "Focused publisher discovery"
+      ]
+    }
+  ],
+  "unavailable_metadata": {
+    "metadata_url": "https://api.crossref.org/works/10.21203/rs.3.rs-10839567/v1",
+    "title": "Where Abstention Lives: A Pre-Registered Four-Way Comparison of Abstention Interfaces in a Small Language Model with Versioned Memory",
+    "authors": [
+      "Maximiliano Rodrigo Speranza"
+    ],
+    "year": 2026
+  }
+}

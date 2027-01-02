@@ -1,6 +1,6 @@
 # Phase 11 engineering closeout certificate
 
-**Nine of ten engineering gates passed.** Full collection and analysis are verified. E9 remains open for broader database coverage and the complete study-by-study methods, controls and population crosswalk. Both preregistered primary results are inconclusive. The manuscript remains unsigned.
+**Ten of ten engineering gates passed.** Phase 11 is closed. Full collection, offline analysis and the literature audit are verified. Both preregistered primary results are inconclusive. The manuscript remains unsigned.
 
 | Gate | Result | Primary verification |
 | --- | --- | --- |
@@ -11,8 +11,8 @@
 | E5 | PASS | Separate primary reductions and known-answer mathematics and competing-risk tests |
 | E6 | PASS | Exact replay of all eligible saved predictions, frozen coefficients and convergence residuals |
 | E7 | PASS | Two sealed primary comparisons and the incident, feasible, representation and transfer comparison families |
-| E8 | PASS | Independent exact byte regeneration, 10 figure views, browser regression, 15 visually reviewed PDF pages |
-| E9 | OPEN | Scoped comparative review supports a limited experimental and measurement contribution. Broader source coverage and item-level audit remain open. |
+| E8 | PASS | Independent exact byte regeneration, 10 figure views, browser regression, 18 visually reviewed PDF pages across five publications |
+| E9 | PASS | 79 candidates screened, 19 full texts compared, access limits disclosed, and literature claims reconciled against the manuscript and sealed results. [Acceptance matrix](PHASE_11_E9_ACCEPTANCE.md) |
 | E10 | PASS | Saved requests inside the authorized window, recovery receipts, completed worker, hash-stable journal and no active model process |
 
 The locked study design and runtime source remain at `cf3b9855e2c4741defc173d584362cf8b90696cf`. This closeout preserved the frozen journal, which stays local under the raw evidence policy. No experimental sessions or requests were rerun, no additional models were downloaded, and Phase 12 remains unstarted.
