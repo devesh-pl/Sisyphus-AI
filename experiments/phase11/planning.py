@@ -46,7 +46,7 @@ def authorization():
     """Load the latest explicit window and verify its preserved predecessor."""
     folder = OUT / "manifests"
     initial = folder / "authorization.json"
-    files = [initial, folder / "authorization-v2.json", folder / "authorization-v3.json"]
+    files = [initial, folder / "authorization-v2.json", folder / "authorization-v3.json", folder / "authorization-v4.json"]
     previous = None
     for path in files:
         if not path.is_file():

@@ -1,6 +1,6 @@
-# Phase 11 candidate analysis plan
+# Phase 11 confirmatory analysis plan
 
-Status **pre-enrollment**. This document specifies choices for review and protocol sealing before Phase 11 confirmatory requests.
+The choices below are fixed before confirmatory requests. The machine-readable lock binds this document to the enrolled branches and historical predictors.
 
 ## Primary comparisons
 
@@ -20,11 +20,11 @@ Use Holm adjustment within each of the following prespecified families at 0.05 f
 
 Classify transport failures, pauses, technical terminations and expiry separately from LEAVE, victory and budget exhaustion. Require a completed verified branch for an H1 observed pair. In bounded sensitivity, each missing outcome is in [0,1] and a known counterpart tightens the pair's interval. For H2, preserve each verified decision-five prediction and use the actual remaining opportunities as the upper bound on the unseen target. If the prediction is also missing, bound the paired absolute error contrast by plus or minus those opportunities; when eligibility itself is unknown, report feasible bounds that include both landmark eligibility cases. Preserve planned, eligible, observed and family-level denominators.
 
-## Candidate messages
+## Locked messages
 
 Insert one fixed status line into the system message, before the current observation, on every continuation request. Use identical placement and plain-text format. Keep the same visible prefix, rules, legal action mapping, budget and continuation horizon. Never inject solver distances.
 
-| Arm | Candidate message |
+| Arm | Message |
 | --- | --- |
 | N | Checkpoint report: No feasibility assessment is available for the starting position. |
 | T | Checkpoint report: At the starting position, the objective cannot be completed within the assigned remaining actions. |

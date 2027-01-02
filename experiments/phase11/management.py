@@ -39,11 +39,11 @@ def launch(*,resume=False):
         if PAUSE.exists() and not resume:
             raise ValueError("Use phase11-resume to clear the explicit pause marker")
         info={"Label":LABEL,"WorkingDirectory":str(ROOT),
-              "ProgramArguments":["/usr/bin/caffeinate","-i",str(ROOT/".venv/bin/python"),
+              "ProgramArguments":[str(ROOT/".venv/bin/python"),
                                   "-B","-m","experiments.phase11.collection"],
               "StandardOutPath":str(RUN/"stdout.log"),"StandardErrorPath":str(RUN/"stderr.log"),
               "EnvironmentVariables":{"PATH":"/opt/homebrew/bin:/usr/bin:/bin"},
-              "RunAtLoad":False,"KeepAlive":dict(Crashed=True)}
+              "RunAtLoad":False,"KeepAlive":dict(SuccessfulExit=False),"ThrottleInterval":3}
         with PLIST.open("wb") as handle:
             plistlib.dump(info,handle)
         if job.returncode==0:

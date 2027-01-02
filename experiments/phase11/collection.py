@@ -61,6 +61,8 @@ def collect():
     with exclusive(RUN/"worker.lock"):
         if subprocess.run(["pgrep","-x","llama-server"],capture_output=True).returncode!=1:
             raise RuntimeError("Cannot establish one-model process exclusivity")
+        subprocess.Popen(["/usr/bin/caffeinate","-i","-w",str(os.getpid())],
+                         stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
         models=protocol["models"]
         draft=read(OUT/"planning/draft-layouts.json")
         rows={r["layout_family_id"]:r for r in draft["layouts"]}
@@ -76,6 +78,9 @@ def collect():
             if time.monotonic()-checked_at>=15:
                 resources=snapshot()
                 checked_at=time.monotonic()
+                write(RUN/"heartbeat.json",dict(pid=os.getpid(),revision=revision,utc=time.time(),
+                    authorization_deadline=grant["deadline"],additional_bytes=resources["additional_bytes"],
+                    free_bytes=resources["free_bytes"]))
             limits(grant,resources,time.time())
         started=time.time()
         with closing(journal.connect(RUN/"collection.sqlite")) as db:
@@ -100,7 +105,10 @@ def collect():
                     terminal=db.execute("SELECT terminal FROM session WHERE id=?",(cell.id,)).fetchone()[0]
                     if terminal:
                         continue
-                    if active!=cell.model or proc is None or proc.poll() is not None:
+                    def ensure_model():
+                        nonlocal current,proc,active
+                        if active==cell.model and proc is not None and proc.poll() is None:
+                            return
                         if current is not None:
                             current.__exit__(None,None,None)
                             current=None
@@ -109,6 +117,8 @@ def collect():
                         current=pending
                         active=cell.model
                     def transport(body):
+                        guard()
+                        ensure_model()
                         guard()
                         rss=int(subprocess.check_output(["ps","-o","rss=","-p",str(proc.pid)],text=True))*1024
                         if rss>3*2**30:
@@ -137,4 +147,11 @@ def collect():
 
 
 if __name__=="__main__":
-    collect()
+    import traceback
+    try:
+        collect()
+    except Exception as error:
+        # Report a handled verification/runtime failure and wait for operator review.
+        # Launchd still restarts an externally killed worker.
+        write(RUN/"failure.json",dict(reason=str(error),utc=time.time()))
+        traceback.print_exc()
