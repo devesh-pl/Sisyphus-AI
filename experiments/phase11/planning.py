@@ -46,14 +46,20 @@ def authorization():
     """Load the latest explicit window and verify its preserved predecessor."""
     folder = OUT / "manifests"
     initial = folder / "authorization.json"
-    latest = folder / "authorization-v2.json"
-    path = latest if latest.is_file() else initial
-    grant = read(path)
-    if (grant["deadline"]-grant["start"]!=36000
-            or grant["maximum_additional_bytes"]!=12_000_000_000
-            or grant["minimum_free_bytes"]!=8_000_000_000
-            or (path==latest and grant.get("previous_sha256")!=digest(initial))):
-        raise ValueError("Invalid Phase 11 window")
+    files = [initial, folder / "authorization-v2.json", folder / "authorization-v3.json"]
+    previous = None
+    for path in files:
+        if not path.is_file():
+            if path == initial or any(p.is_file() for p in files[files.index(path)+1:]):
+                raise ValueError("Missing Phase 11 authorization predecessor")
+            break
+        grant = read(path)
+        if (grant["deadline"]-grant["start"]!=36000
+                or grant["maximum_additional_bytes"]!=12_000_000_000
+                or grant["minimum_free_bytes"]!=8_000_000_000
+                or (previous is not None and grant.get("previous_sha256")!=digest(previous))):
+            raise ValueError("Invalid Phase 11 window")
+        previous = path
     return grant
 
 

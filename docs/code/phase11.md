@@ -13,3 +13,10 @@ The [pre-enrollment status](../../reports/PHASE_11_PRE_ENROLLMENT_STATUS.md) lis
 - `independence.py` compares archived and draft wall masks after rotations, reflections and exterior-padding normalization.
 - `journal.py` stores the full request and a separate prospective prediction atomically before transport. Recovery marks ambiguous attempts while retaining one accepted action per boundary.
 - `status.py` shows the current pre-enrollment record and archived timing estimate without model access.
+
+- `runner.py` constructs exact public requests and replays every accepted transition from the cohort start. It separates scripted prefixes, metadata and predictions from inference inputs.
+- `prospective.py` evaluates historical fits on the current public observation and accepted prefix. The journal persists predictions separately from the model request.
+- `enrollment.py` derives stable cell IDs and deterministic model ordering, and checks the published lock and exact frozen file bytes.
+- `collection.py` runs the admitted schedule with one exclusive worker and one local model. `management.py` supplies LaunchAgent controls, journal status and read-only verification.
+- `publication.py` checks GitHub main and preregistration blob bytes before issuing the revision-bound local receipt.
+- `inference.py` implements equal-family intervals, normalized missingness bounds and prespecified Holm adjustment.

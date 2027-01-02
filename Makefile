@@ -268,3 +268,11 @@ phase11-status:
 
 phase11-estimate:
 	$(UV) run --locked python -m experiments.phase11.status estimate
+
+.PHONY: phase11-deadline phase11-preflight phase11-start phase11-pause phase11-resume phase11-verify phase11-missing
+phase11-deadline phase11-preflight phase11-start phase11-pause phase11-resume phase11-verify phase11-missing:
+	$(UV) run --locked python -m experiments.phase11.management $(@:phase11-%=%)
+
+.PHONY: phase11-publication-receipt
+phase11-publication-receipt:
+	$(UV) run --locked python -m experiments.phase11.publication

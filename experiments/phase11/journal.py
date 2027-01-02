@@ -76,6 +76,15 @@ def receive(db, cell, step, ordinal, response, *, usable):
             raise ValueError("Response has no live dispatch")
 
 
+def uncertain(db, cell, step, ordinal, reason):
+    """Record a transport error without asserting whether inference happened."""
+    with atomic(db):
+        updated=db.execute("UPDATE attempt SET state='UNCERTAIN',response=? WHERE cell=? AND step=? AND ordinal=? AND state='DISPATCHED'",
+                           (canonical({"error":reason}),cell,step,ordinal))
+        if updated.rowcount!=1:
+            raise ValueError("Uncertain transport has no live dispatch")
+
+
 def recover(db):
     """Mark unknown transport attempts without advancing the accepted-action boundary."""
     with atomic(db):

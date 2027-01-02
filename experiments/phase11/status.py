@@ -11,13 +11,16 @@ from experiments.phase11.planning import OUT, authorization
 def status():
     grant = authorization()
     roster = read(OUT/"planning/draft-validation.json")
-    return dict(state="PRE_ENROLLMENT", frozen=False, worker="NO_CONFIRMATORY_RUNNER_INSTALLED",
+    from experiments.phase11.management import progress
+    counts=progress()
+    active=counts["worker"]
+    return dict(state=active["state"] if active else "PRE_ENROLLMENT", frozen=counts["frozen"], worker=active,
                 engineering_gates=dict(E1="PASS", **{f"E{i}":"OPEN" for i in range(2,11)}),
                 deadline_utc=datetime.fromtimestamp(grant["deadline"],timezone.utc).isoformat(),
                 authorization_active=grant["start"]<=time.time()<grant["deadline"],
                 proposed_families=roster["families"], proposed_cells=roster["proposed_cells"],
-                completed_confirmatory_by_cohort={c:0 for c in roster["proposed_cells"]},
-                confirmatory_requests=0, confirmatory_accepted_actions=0)
+                completed_confirmatory_by_cohort=counts["completed"], missing_confirmatory_by_cohort=counts["missing"],
+                confirmatory_dispatch_attempts=counts["persisted_dispatch_attempts"], confirmatory_accepted_actions=counts["accepted_actions"])
 
 
 def estimate():
