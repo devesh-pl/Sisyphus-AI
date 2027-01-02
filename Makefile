@@ -247,3 +247,17 @@ phase10e-closure-clauses:
 	$(PILOT_PY) experiments.phase10e.completion_clauses
 phase10e-closure-worklist:
 	$(PILOT_PY) experiments.phase10e.completion_worklist
+
+.PHONY: phase11-plan phase11-resources
+phase11-plan:
+	$(UV) run --locked python -m experiments.phase11.planning
+
+phase11-resources:
+	$(UV) run --locked python -c 'from experiments.phase11.planning import snapshot; print(snapshot())'
+
+.PHONY: phase11-qualify phase11-draft-layouts
+phase11-qualify:
+	$(UV) run --locked python -m experiments.phase11.qualification
+
+phase11-draft-layouts:
+	$(UV) run --locked python -m experiments.phase11.layouts

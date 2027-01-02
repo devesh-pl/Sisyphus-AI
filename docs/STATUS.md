@@ -39,3 +39,7 @@ The Phase 10D development protocol and experimental results are separate from th
 The owner accepted the engineering result at the verified revision below. All 1,261 original requirements retain their recorded dispositions, including 461 open entries. No further Phase 10E completion work is required. Phase 11 remains unstarted and requires separate authorization for experimental collection.
 
 [Accepted engineering revision](https://github.com/devesh-pl/Sisyphus-AI/commit/58747a3a6e50bee260a29e8e30cc3b95266384b6) · [Closure certificate](../reports/PHASE_10E_FINAL_COMPLETION_CERTIFICATE.md) · [Exact outstanding worklist](../reports/PHASE_10E_DEFINITIVE_WORKLIST.md) · [Research package](../reports/PHASE_10E_COMPLETION_INDEX.md)
+
+## Phase 11 · Pre-enrollment
+
+The authorized Phase 11 preparation produced a solver-replayed draft roster of 666 layout families, canonical-interface local model qualification, historical predictor candidates and preliminary precision estimates. Confirmatory collection remains unstarted. [Phase 11 status and gates](../reports/PHASE_11_PRE_ENROLLMENT_STATUS.md)

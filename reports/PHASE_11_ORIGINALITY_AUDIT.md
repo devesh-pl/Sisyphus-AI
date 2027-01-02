@@ -1,0 +1,5 @@
+# Phase 11 originality audit draft
+
+Exact graph search, randomized matched contrasts, competing risks, holdout prediction and confidence intervals are established methods. Comparing action representations is an adaptation of prior selector sensitivity work. Repeating the observation of post-infeasibility expenditure on unseen layouts would be a replication within the tested generator. A potentially distinct combination is a shortest-path-certified incident loss followed by matched disclosure and a separately frozen pre-loss expenditure forecast. Treat this as a candidate contribution until the full prior-work review and independent study are complete.
+
+The closest conceptual comparator reviewed so far is the evidence-action gap in ImpasseBench. Its blocker evidence boundary and the proposed mechanical budget boundary answer different questions. Neither the draft design nor an absence of directly matching search results establishes originality. [Closest-work comparison](PHASE_11_CLOSEST_WORK_COMPARISON.md)

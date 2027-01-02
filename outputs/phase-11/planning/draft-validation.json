@@ -1,0 +1,1 @@
+{"draft_sha256":"d233e20f29b4e3033d4f7c7098c4401be539d26bcfb025224909625287809bed","families":666,"proposed_cells":{"A":540,"B":729,"C":720,"D":126},"model_game_groups":36,"scripted_checkpoints":306,"solver":"independent engine-transition breadth-first search","solver_comparisons":1278,"status":"DRAFT_REPLAY_VERIFIED"}

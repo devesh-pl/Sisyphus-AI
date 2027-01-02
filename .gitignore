@@ -94,3 +94,8 @@ outputs/phase-10e/final/completion/sensitivity/checkpoints/
 /outputs/phase-10e/final/completion/convergence/after.json
 /outputs/phase-10e/final/completion/convergence/logs/*.log
 /outputs/phase-10e/final/completion/convergence/logs/
+
+# Phase 11 local qualification state and raw collection artifacts.
+outputs/phase-11/qualification/worker.lock
+outputs/phase-11/qualification/model-process.json
+outputs/phase-11/qualification/progress.json
