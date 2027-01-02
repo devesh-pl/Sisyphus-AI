@@ -261,3 +261,10 @@ phase11-qualify:
 
 phase11-draft-layouts:
 	$(UV) run --locked python -m experiments.phase11.layouts
+
+.PHONY: phase11-status phase11-estimate
+phase11-status:
+	$(UV) run --locked python -m experiments.phase11.status status
+
+phase11-estimate:
+	$(UV) run --locked python -m experiments.phase11.status estimate

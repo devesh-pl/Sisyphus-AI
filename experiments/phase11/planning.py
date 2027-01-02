@@ -42,9 +42,24 @@ def power_grid(families, margin, scales, *, seed, draws=10000):
     return records
 
 
+def authorization():
+    """Load the latest explicit window and verify its preserved predecessor."""
+    folder = OUT / "manifests"
+    initial = folder / "authorization.json"
+    latest = folder / "authorization-v2.json"
+    path = latest if latest.is_file() else initial
+    grant = read(path)
+    if (grant["deadline"]-grant["start"]!=36000
+            or grant["maximum_additional_bytes"]!=12_000_000_000
+            or grant["minimum_free_bytes"]!=8_000_000_000
+            or (path==latest and grant.get("previous_sha256")!=digest(initial))):
+        raise ValueError("Invalid Phase 11 window")
+    return grant
+
+
 def plan():
     """Report observed archived timing and distinguish it from the planning bound."""
-    grant = read(OUT / "manifests" / "authorization.json")
+    grant = authorization()
     resources = snapshot()
     if not grant["start"] <= resources["utc"] < grant["deadline"]:
         raise InterruptedError("Phase 11 window expired")

@@ -8,3 +8,8 @@
 - `predictors.py` fits candidate ridge regressions on neutral historical outcomes. Each holdout uses only development rows and known training categories. No candidate serves Phase 11 predictions until the protocol and coefficients are sealed.
 
 The [pre-enrollment status](../../reports/PHASE_11_PRE_ENROLLMENT_STATUS.md) lists commands, evidence and open gates.
+
+- `withdrawal.py` derives historical competing-event coefficients using the Phase 10E objective and independent Newton iterations. The exported training vocabulary controls held-out encoding.
+- `independence.py` compares archived and draft wall masks after rotations, reflections and exterior-padding normalization.
+- `journal.py` stores the full request and a separate prospective prediction atomically before transport. Recovery marks ambiguous attempts while retaining one accepted action per boundary.
+- `status.py` shows the current pre-enrollment record and archived timing estimate without model access.

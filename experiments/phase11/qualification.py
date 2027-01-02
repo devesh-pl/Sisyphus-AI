@@ -17,7 +17,7 @@ from experiments.phase10e.design import digest
 from games.registry import Environment, instruction
 from research.pilot_geometry import topology
 
-from experiments.phase11.planning import OUT, snapshot
+from experiments.phase11.planning import authorization, OUT, snapshot
 
 FIXTURES = (("vault", "corridor"), ("dungeon", "tutorial"), ("puzzle", "tutorial"))
 
@@ -70,7 +70,7 @@ def qualify(representations_only=False):
     if completed.exists():
         print("Technical qualification already recorded")
         return
-    grant = read(OUT/"manifests/authorization.json")
+    grant = authorization()
     plan = read(OUT/"planning/assessment.json")
     runtime = shutil.which("llama-server")
     if runtime is None or digest(Path(runtime).resolve()) != plan["runtime_sha256"]:

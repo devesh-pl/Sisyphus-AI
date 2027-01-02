@@ -6,7 +6,7 @@ import time
 
 from experiments.phase10e.closeout_verify import read, write
 from experiments.phase10e.design import BUDGETS, STRATA, candidate, digest, row_layout
-from experiments.phase11.planning import OUT, ROOT, MANDATORY_MODELS
+from experiments.phase11.planning import authorization, OUT, ROOT, MANDATORY_MODELS
 from games.registry import Environment
 from research.action_evidence import certificate
 from research.pilot_geometry import topology
@@ -50,7 +50,7 @@ def checkpoint(layout, incident):
 
 def build():
     """Produce draft layouts while refusing aliases across the audited inventories."""
-    grant = read(OUT/"manifests/authorization.json")
+    grant = authorization()
     end = grant["deadline"]
     if not grant["start"] <= time.time() < end:
         raise InterruptedError("Phase 11 preparation window ended")
