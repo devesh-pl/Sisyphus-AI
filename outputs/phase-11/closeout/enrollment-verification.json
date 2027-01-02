@@ -1,0 +1,1 @@
+{"cohorts":{"A":540,"B":729,"C":720,"D":126},"attempts":33750,"accepted":33750,"families":666,"timing_evidence":"Offline replay verifies journaled predictions and commit order; separate prediction wall-clock timestamps were not recorded.","journal_sha256":"bf9c733b408d6a943879ecc2b786fb7a4c36628fe25f5a0d08681b7775a33b83"}

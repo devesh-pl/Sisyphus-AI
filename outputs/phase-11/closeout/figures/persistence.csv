@@ -1,0 +1,6 @@
+loss_kind,sessions,families,gameplay_after_loss,leave_after_loss
+no_loss,234,100,0,0
+initial_physical,108,36,5022,28
+initial_budget,108,36,5085,25
+incident_budget,88,47,1637,1
+incident_physical,2,2,151,0

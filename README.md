@@ -1,5 +1,7 @@
 # Sisyphus-AI
 
+[Phase 11 confirmatory results](reports/PHASE_11_FINAL_RESEARCH_REPORT.md) cover all 2,115 sealed cells. Both primary results were inconclusive. [Closeout certificate](reports/PHASE_11_FINAL_COMPLETION_CERTIFICATE.md) · [Offline reproduction](reports/PHASE_11_OFFLINE_EXECUTION_GUIDE.md)
+
 Phase 10E is **closed with an accepted exception**. The owner accepted 37/38 verified engineering gates and G35 remains open. [Closure certificate](reports/PHASE_10E_FINAL_COMPLETION_CERTIFICATE.md) · [Outstanding worklist](reports/PHASE_10E_DEFINITIVE_WORKLIST.md)
 
 ## Phase 08 · Research dataset

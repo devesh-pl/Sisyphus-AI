@@ -40,6 +40,8 @@ The owner accepted the engineering result at the verified revision below. All 1,
 
 [Accepted engineering revision](https://github.com/devesh-pl/Sisyphus-AI/commit/58747a3a6e50bee260a29e8e30cc3b95266384b6) · [Closure certificate](../reports/PHASE_10E_FINAL_COMPLETION_CERTIFICATE.md) · [Exact outstanding worklist](../reports/PHASE_10E_DEFINITIVE_WORKLIST.md) · [Research package](../reports/PHASE_10E_COMPLETION_INDEX.md)
 
-## Phase 11 · Pre-enrollment
+## Phase 11 · Collection and offline analyses complete
 
-The authorized Phase 11 preparation produced a solver-replayed draft roster of 666 layout families, canonical-interface local model qualification, historical predictor candidates and preliminary precision estimates. Confirmatory collection remains unstarted. [Phase 11 status and gates](../reports/PHASE_11_PRE_ENROLLMENT_STATUS.md)
+All 2,115 sealed experimental cells completed and independently replayed. Both primary hypotheses were inconclusive, and numeric action identifiers materially changed the observed LEAVE-versus-gameplay selection. Nine of ten engineering gates pass. The comprehensive originality audit remains open. The manuscript is unsigned and Phase 12 remains unstarted.
+
+[Phase 11 research report](../reports/PHASE_11_FINAL_RESEARCH_REPORT.md) · [Engineering certificate](../reports/PHASE_11_FINAL_COMPLETION_CERTIFICATE.md) · [Offline reproduction guide](../reports/PHASE_11_OFFLINE_EXECUTION_GUIDE.md)

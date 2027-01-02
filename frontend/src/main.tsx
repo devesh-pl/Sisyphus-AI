@@ -26,6 +26,7 @@ import { Timing } from "./Timing";
 import { Phase10C } from "./Phase10C";
 import { Phase10D } from "./Phase10D";
 import { Phase10E } from "./Phase10E";
+import { Phase11 } from "./Phase11";
 import { Diagnosis } from "./Diagnosis";
 import { Dataset } from "./Dataset";
 import { Evidence } from "./Evidence";
@@ -205,7 +206,7 @@ function Dashboard() {
           />
         )}
         {page.id === "vault" && <Vault refresh={token + tick} />}
-        {page.id === "pilot" && <><Pilot /><Timing /><Phase10C /><Phase10D /><Phase10E /></>}
+        {page.id === "pilot" && <><Pilot /><Timing /><Phase10C /><Phase10D /><Phase10E /><Phase11 /></>}
         {page.id === "diagnosis" && <Diagnosis />}
         {page.id === "dataset" && <Dataset />}
         {page.id === "history" && <HistoryPage entries={entries} />}
