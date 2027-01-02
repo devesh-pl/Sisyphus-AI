@@ -70,12 +70,19 @@ def verify_inputs():
     return plan,first,second,lifecycle,derive(read(draft))
 
 
-def seal():
+def seal(*, repair=False):
     """Freeze the previous candidates exactly, with separate post-push verification."""
     target=OUT/"manifests"
     lock=target/"protocol-lock.json"
+    supersedes=None
     if lock.exists():
-        raise ValueError("Protocol is already sealed")
+        runtime=OUT/"runtime"
+        previous=read(lock)
+        excluded=str((OUT/"qualification/progress.json").relative_to(ROOT))
+        if (not repair or (runtime/"collection.sqlite").exists() or (runtime/"publication-receipt.json").exists()
+            or excluded not in previous["sha256"]):
+            raise ValueError("Protocol is already sealed")
+        supersedes=digest(lock)
     plan,expenditure,withdrawal,lifecycle,cells=verify_inputs()
     write(target/"frozen-predictors.json",dict(status="FROZEN_HISTORICAL_ONLY", confirmatory_refit=False,
           expenditure=expenditure,withdrawal=withdrawal,withdrawal_boundary="prior to next request from decision 2",
@@ -95,7 +102,9 @@ def seal():
     sources.update(str(p.relative_to(ROOT)) for p in (ROOT/"experiments/phase11").glob("*.py"))
     sources.update(f"reports/{n}" for n in DESIGN)
     sources.update(("pyproject.toml","uv.lock","Makefile"))
-    sources.update(str(p.relative_to(ROOT)) for folder in ("qualification","planning") for p in (OUT/folder).glob("*.json"))
+    sources.update(str(p.relative_to(ROOT)) for p in (OUT/"planning").glob("*.json"))
+    sources.update(str((OUT/"qualification"/name).relative_to(ROOT)) for name in
+                   ("results.json","representation-results.json","lifecycle-validation.json"))
     sources.update(str((target/n).relative_to(ROOT)) for n in ("frozen-predictors.json","enrollment.json","analysis-plan.json"))
     values=dict(status="FROZEN_CONFIRMATORY",schema=1,engine_sha256=plan["runtime_sha256"],
                 models=plan["roster"],engine_args=list(worker.ENGINE_ARGS),retries=dict(maximum_attempts=2,
@@ -104,6 +113,9 @@ def seal():
                 status_lines=STATUS_LINES,representations=sorted(ARMS["C"]),
                 qualification_requests_excluded=50+lifecycle["technical_requests"]+lifecycle["preceding_failed_policy_fixture"]["technical_requests"],
                 historical_training_only=True,sha256={p:digest(ROOT/p) for p in sorted(sources)})
+    if supersedes:
+        values["supersedes_unlaunched_lock"]=supersedes
+        values["repair_reason"]="Remove ignored local qualification progress file; no enrolled requests or design changes"
     write(lock,values)
     print(digest(lock),len(cells))
 
@@ -111,7 +123,9 @@ def seal():
 if __name__=="__main__":
     cli=argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--verify-only",action="store_true")
-    if cli.parse_args().verify_only:
+    cli.add_argument("--repair-local-progress-dependency",action="store_true")
+    args=cli.parse_args()
+    if args.verify_only:
         verify_inputs()
     else:
-        seal()
+        seal(repair=args.repair_local_progress_dependency)
